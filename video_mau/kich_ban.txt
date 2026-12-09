@@ -1,0 +1,5 @@
+KHUNG 01: Đây là cảnh mẫu hoạt họa hai chiều. Mỗi video có thể dùng thẻ chữ, hình học và nhạc nền riêng.
+KHUNG 02: Sang cảnh tiếp theo, chúng ta thấy mô hình vật thể ba chiều, có ánh sáng và chiều sâu.
+
+Gợi ý: đếm số tiếng / 3 rồi cộng thêm 0,6 giây để ước lượng thời lượng từng cảnh.
+Giọng được lưu vào voice/khung_01.m4a, ...; mã tự tính thời lượng giọng + 0,35 giây.

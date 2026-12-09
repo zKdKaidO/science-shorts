@@ -1,0 +1,11 @@
+TÊN VIDEO
+Lực từ và lực Lorentz khác nhau chỗ nào? 🧲 Quy tắc nắm tay phải, bàn tay trái — Vật lí 12
+
+MÔ TẢ
+Cùng là từ trường đẩy điện tích chuyển động: xét cả đoạn dây có dòng điện → lực từ F = B·I·L·sinθ;
+xét một hạt mang điện → lực Lorentz f = |q|·v·B·sinα. Tay phải tìm chiều đường sức (dây thẳng, ống dây),
+tay trái tìm chiều lực; electron thì đảo chiều. Lực Lorentz không sinh công, chỉ bẻ cong quỹ đạo:
+cực quang, máy gia tốc. Câu hỏi cuối: electron lệch lên hay xuống? Để lại đáp án ở bình luận!
+
+HASHTAG
+#vatly12 #luctu #luclorentz #quytacbantaytrai #quytacnamtayphai #tutruong #hoccungtiktok #physics

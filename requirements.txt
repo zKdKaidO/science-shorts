@@ -1,0 +1,7 @@
+# Python 3.9.13 trên Windows x64
+numpy==2.0.2
+Pillow==11.3.0
+moderngl==5.12.0
+glcontext==3.1.0
+glfw==2.10.0
+fonttools==4.54.1

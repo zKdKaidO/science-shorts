@@ -1,0 +1,7 @@
+# Bảng phiên âm cho cong_cu/sinh_voice.py — mỗi dòng: từ gốc = cách đọc
+# Khớp nguyên từ, phân biệt hoa thường; cụm dài được thay trước. Dòng bắt đầu bằng # bị bỏ qua.
+Lorentz = Lo-ren
+Röntgen = Rơn-ghen
+λ = lam-đa
+Tia X = Tia ích
+tia X = tia ích

@@ -1,0 +1,6 @@
+Khung 01: Con lắc lò xo chuyển động qua lại. Lực đàn hồi luôn hướng về vị trí cân bằng.
+Khung 02: Viên bi ném xiên chuyển động theo quỹ đạo parabol dưới tác dụng trọng lực.
+Khung 03: Đường sức điện chạy từ điện tích dương tới điện tích âm.
+Khung 04: Thấu kính hội tụ làm khúc xạ tia sáng để tạo ảnh.
+Khung 05: Nhiệt độ tăng làm các phân tử khí chuyển động nhanh hơn.
+Khung 06: Nam châm chuyển động tương đối với cuộn dây, làm thay đổi từ thông.

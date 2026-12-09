@@ -1,0 +1,21 @@
+# Môi trường, cache
+tts_env/
+__pycache__/
+*.pyc
+.venv/
+
+# Dữ liệu cá nhân: giọng mẫu và voice AI clone giọng người dùng
+giong_mau/
+video_*/voice/
+
+# Kết quả dựng (nặng, sinh lại được)
+out/
+*.mp4
+*.zip
+
+# Tin quét hằng ngày (sinh lại mỗi ngày)
+du_lieu/
+
+# Bí mật
+.env
+*.token
