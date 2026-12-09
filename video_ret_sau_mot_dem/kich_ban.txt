@@ -1,8 +1,8 @@
-# NÓNG 34 °C GIỮA ĐÔNG, RỒI RÉT SAU MỘT ĐÊM — kịch bản (bản 1, chờ duyệt)
+# NÓNG 34 °C GIỮA ĐÔNG, RỒI RÉT SAU MỘT ĐÊM — kịch bản (bản 2, đã duyệt 09/12)
 
-**Thời lượng:** khoảng 1 phút 36 giây · 7 khung · 324 tiếng (96,0 s, đếm bằng `cong_cu/dem_tieng.py`)
+**Thời lượng:** khoảng 1 phút 37 giây · 7 khung · 326 tiếng (96,6 s, đếm bằng `cong_cu/dem_tieng.py`)
 **Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
-**Đọc:** công thức chỉ hiện trên hình, không đọc. "Xi-bia" = Siberia, "En Ni-nô" = El Niño, "frông" = front (thuật ngữ khí tượng tiếng Việt). Chữ trên hình tiếng Anh.
+**Đọc:** công thức chỉ hiện trên hình, không đọc. "Si-bê-ri-a" = Siberia, "Eo Ni-nô" = El Niño, "frông" = front (người dùng chốt cách đọc 09/12). Chữ trên hình tiếng Anh.
 **Ranh giới nội dung:** không quy đợt nóng cho biến đổi khí hậu (cơ quan khí tượng nói cần nghiên cứu riêng); El Niño chỉ "góp phần". Không dự báo thay cơ quan khí tượng; không nói ngày rét cụ thể sắp tới. Không chính sách, không địa danh ngoài số liệu trạm.
 **Tin gốc (móc):**
 - VnExpress 07/12/2026 — 42 trạm đạt/vượt kỷ lục tháng 12, Hòa Bình 34,6 °C: https://vnexpress.net/giua-dong-mien-bac-nong-ky-luc-5153246.html
@@ -36,9 +36,9 @@
 
 ---
 
-### Khung 02 — Cuộc giằng co của hai khối khí   `[49 tiếng · ~14,5 s]`
+### Khung 02 — Cuộc giằng co của hai khối khí   `[51 tiếng · ~15,1 s]`
 
-**Voice:** Mùa đông miền Bắc là cuộc giằng co giữa hai khối khí. Một khối lạnh và khô, sinh ra trên vùng Xi-bia. Một khối ấm hơn ở phía nam và phía tây. Đợt này, khối lạnh yếu, còn vùng áp thấp phía tây kéo khí ấm tràn về.
+**Voice:** Mùa đông miền Bắc là cuộc giằng co giữa hai khối khí. Một khối lạnh và khô, sinh ra trên vùng Si-bê-ri-a. Một khối ấm hơn ở phía nam và phía tây. Đợt này, khối lạnh yếu, còn vùng áp thấp phía tây kéo khí ấm tràn về.
 
 **Kiến thức:** Áp cao Siberia là nguồn chính của khối khí lạnh, khô đẩy xuống phía nam vào mùa đông (Britannica — Siberian anticyclone). Nguyên nhân đợt nóng: vùng áp thấp phía tây đưa khí ấm về, không khí lạnh chưa tăng cường đủ mạnh (TS Trương Bá Kiên, qua VnExpress 08/12).
 **Hình ảnh & chuyển động:** Toàn cảnh bản đồ châu Á thu nhỏ rồi zoom về Bắc Bộ. Phía trên (Siberia) một khối khí xanh băng lớn, nặng nề, có hạt tuyết li ti trôi bên trong; phía tây nam một khối cam ấm. Hai khối đẩy qua đẩy lại ở ranh giới trên Bắc Bộ (đường ranh gợn sóng). Mũi tên xanh từ phía bắc co ngắn lại (yếu đi); một vòng xoáy nhãn `LOW` phía tây quay và "hút" mũi tên cam phủ dần lên Bắc Bộ.
@@ -69,7 +69,7 @@
 **Voice:** Trời gần như không còn mây, nắng chiếu thẳng xuống mặt đất suốt buổi trưa. Đến đêm, khối khí ấm vẫn phủ kín, nên nhiệt độ chỉ hạ xuống khoảng hai mươi bốn độ, cao hơn bình thường bốn đến sáu độ.
 
 **Kiến thức:** Ít mây → bức xạ Mặt Trời tới mặt đất nhiều hơn → nóng nhanh ban ngày. Đêm 6/12: Láng 24,5 °C; nhiều trạm 23–25 °C, cao hơn mức thường gặp tháng 12 khoảng 4–6 °C (VnExpress 07–08/12).
-**Hình ảnh & chuyển động:** Phố Hà Nội tượng trưng (khối nhà low-poly, không biển hiệu thật) dưới bầu trời xanh trong; tia nắng vàng chiếu xiên, mặt đường loé sáng (glow). Đồng hồ 3D quay nhanh từ trưa sang đêm: trời tối, sao hiện, nhưng một lớp "chăn" cam mờ vẫn phủ trên mái nhà; nhiệt kế dừng ở `24 °C`, bên cạnh vạch mờ `normal ≈ 18–20 °C` (xem ghi chú số liệu).
+**Hình ảnh & chuyển động:** Phố Hà Nội tượng trưng (khối nhà low-poly, không biển hiệu thật) dưới bầu trời xanh trong; tia nắng vàng chiếu xiên, mặt đường loé sáng (glow). Đồng hồ 3D quay nhanh từ trưa sang đêm: trời tối, sao hiện, nhưng một lớp "chăn" cam mờ vẫn phủ trên mái nhà; nhiệt kế dừng ở `24 °C`, nhãn `+4 to 6 °C above normal`.
 **Góc máy:** góc thấp nhìn lên trời → cam_dolly lên ngang mái nhà khi chuyển đêm.
 **Chữ trên hình:** chip `CLEAR SKY = MORE SUNSHINE`; số đếm `24 °C AT NIGHT`; nhãn `+4 to 6 °C above normal`
 **Công thức:** —
@@ -96,10 +96,10 @@
 
 **Voice:** Vì vậy nhiệt độ không nguội dần từ từ. Cả khối không khí trên đầu bạn được thay bằng một khối khác. Gió chuyển sang hướng đông bắc, và chỉ qua một đêm, nhiệt độ có thể giảm cả chục độ.
 
-**Kiến thức:** Khi frông lạnh đi qua, khối khí phía sau thay thế khối khí ấm (NWS). Dự báo đợt này: gió đông bắc cấp 2–3 trên đất liền; Hà Nội thấp nhất 17–19 °C, giảm khoảng 10 °C so với ngày trước (TT Dự báo KTTV quốc gia và AccuWeather, qua VnExpress 09/12) — **cần đối chiếu số đo thực tế ngày 10/12 trước khi chốt**.
+**Kiến thức:** Khi frông lạnh đi qua, khối khí phía sau thay thế khối khí ấm (NWS). Dự báo đợt này: gió đông bắc cấp 2–3 trên đất liền; Hà Nội thấp nhất dự báo 17–19 °C (TT Dự báo KTTV quốc gia, qua VnExpress 09/12). Voice nói "có thể giảm cả chục độ" (dự báo, đúng mức); hình ghi rõ `FORECAST`.
 **Hình ảnh & chuyển động:** Trở lại bản đồ nổi Bắc Bộ, chia đôi màn hình theo thời gian: hai bản đồ giống nhau, trên ghi `DEC 9 · 9 PM`, dưới `DEC 10 · 6 AM`. Lớp khí cam phủ trên bản đồ trên bị lớp xanh băng phía dưới trượt vào thay thế từ đông bắc; mũi tên gió xoay sang hướng NE. Nhiệt kế giữa hai bản đồ tụt từ đỏ xuống xanh, số đếm ngược.
 **Góc máy:** nhìn xiên từ trên (pitch 0.7), drift rất chậm.
-**Chữ trên hình:** chip `WHOLE AIR MASS REPLACED`; mũi tên + nhãn `NORTHEAST WIND`; số đếm ngược nhiệt kế (giá trị chốt sau 10/12)
+**Chữ trên hình:** chip `WHOLE AIR MASS REPLACED`; mũi tên + nhãn `NORTHEAST WIND`; nhiệt kế đếm ngược `34 °C (DEC 7 HIGH)` → `17–19 °C (DEC 10 LOW, FORECAST)`
 **Công thức:** —
 **Âm thanh:** swish khi lớp xanh trượt vào, countdown_beep nhẹ theo nhiệt kế, thud khi dừng
 **Tham chiếu engine:** typography.count (đếm ngược), wipe, arrow3d, cam drift
@@ -108,7 +108,7 @@
 
 ### Khung 07 — Kết: El Niño góp phần, nhưng đừng cất áo ấm   `[59 tiếng · ~17,4 s]`
 
-**Voice:** Ngoài Thái Bình Dương, En Ni-nô đang rất mạnh, góp phần làm mùa đông năm nay ấm hơn. Nhưng đông ấm không có nghĩa là hết rét đậm. Tháng một năm hai nghìn không trăm mười sáu, giữa một mùa đông En Ni-nô, miền Bắc vẫn có băng giá và tuyết. Đừng vội cất áo ấm nhé.
+**Voice:** Ngoài Thái Bình Dương, Eo Ni-nô đang rất mạnh, góp phần làm mùa đông năm nay ấm hơn. Nhưng đông ấm không có nghĩa là hết rét đậm. Tháng một năm hai nghìn không trăm mười sáu, giữa một mùa đông Eo Ni-nô, miền Bắc vẫn có băng giá và tuyết. Đừng vội cất áo ấm nhé.
 
 **Kiến thức:** El Niño rất mạnh "góp phần tạo bối cảnh thuận lợi cho những giai đoạn ấm bất thường", là nguyên nhân gián tiếp; hình thế thời tiết là nguyên nhân trực tiếp. Mùa đông El Niño rất mạnh 2015–2016 vẫn có đợt rét nghiêm trọng cuối tháng 1/2016, gây băng giá và tuyết nhiều nơi (TS Trương Bá Kiên, qua VnExpress 08/12).
 **Hình ảnh & chuyển động:** Quả địa cầu 3D xoay về Thái Bình Dương, vùng nước ấm xích đạo phát sáng cam (chip `EL NIÑO`). Cắt về núi phía bắc: cảnh đỉnh núi phủ băng giá trắng, tuyết rơi lất phất, nhãn năm `JAN 2016`. Cuối cùng một chiếc áo khoác 3D treo trên móc lắc nhẹ, nhiệt kế góc phải xanh, chữ kết hiện.
@@ -127,11 +127,10 @@
 | Kỷ lục Hòa Bình | 34,6 °C, kỷ lục cũ 33,2 °C (2/12/1998) | VnExpress 07/12; Công Luận | chắc (không dùng trong voice) |
 | Hà Nội (Láng) cao nhất | 34 °C ngày 7/12 | VnExpress 08–09/12 | chắc |
 | Nhiệt độ đêm | 23–25 °C, Láng 24,5 °C đêm 6/12; cao hơn thường gặp 4–6 °C | VnExpress 07–08/12 (dẫn TT Dự báo KTTV) | chắc |
-| Mức bình thường đêm tháng 12 (vạch mờ khung 4) | ≈ 18–20 °C (suy từ "cao hơn 4–6 °C") | suy ra từ số trên | **cần kiểm** — tra trung bình nhiệt độ thấp nhất tháng 12 trạm Láng (NCHMF/ Niên giám thống kê) |
 | Nguồn khối khí lạnh | áp cao Siberia | Britannica — Siberian anticyclone | chắc |
 | Khí khô chìm xuống nóng lên | ≈ 9,8 °C/km (voice: "chừng mười độ") | Britannica — adiabatic lapse rate; UCAR MetEd (NOAA SPC ghi ≈ 9,6 °C/km) | chắc |
 | Cơ chế frông lạnh | khí lạnh đặc hơn chui dưới, nâng khí ấm | NWS basic fronts; UCAR SciJinks; NASA | chắc (mô hình "cái nêm" là mô hình giảng dạy chuẩn, đã giản lược) |
-| Mức giảm nhiệt sau khi khí lạnh về | Hà Nội thấp nhất 17–19 °C; "giảm hơn 10 °C" | NCHMF + AccuWeather qua VnExpress 09/12 | **cần kiểm** — chốt bằng số đo thật ngày 10/12 trước khi code khung 6 |
+| Mức giảm nhiệt sau khi khí lạnh về | Hà Nội thấp nhất 17–19 °C; "giảm hơn 10 °C" | NCHMF qua VnExpress 09/12 | chắc ở mức "dự báo" — hình ghi FORECAST, voice nói "có thể" |
 | Vai trò El Niño | góp phần, nguyên nhân gián tiếp | TS Trương Bá Kiên qua VnExpress 08/12 | chắc (nói đúng mức) |
 | Rét 1/2016 trong mùa đông El Niño 2015–16 | băng giá, tuyết nhiều nơi | VnExpress 08/12 | chắc |
 
