@@ -16,5 +16,6 @@ def create(name):
     return target
 
 if __name__=='__main__':
+    import sys;sys.stdout.reconfigure(encoding='utf-8')
     p=argparse.ArgumentParser();p.add_argument('name');a=p.parse_args()
     print('Đã tạo:',create(a.name))
