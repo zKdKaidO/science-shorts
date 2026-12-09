@@ -18,7 +18,8 @@
 - `thu_vien_3d/` — `hinh_hoc` (lưới tam giác), `vat_ly` (hàm SI theo SGK), `hat_nhan`, `y_khoa`.
 - `fonts/` — BeVietnamPro, Inter, PatrickHand, DejaVuSansMono. `shaders/` — GLSL. `assets_chung/` — ảnh dùng chung cho `photo_card`.
 - `video_*/` — mỗi video một thư mục; `video_mau/` là khuôn (`python tao_video_moi.py <ten>`), `video_demo/` là mẫu nhỏ. Các video cũ đầy đủ (lò phản ứng, sóng điện từ, tia X, E10, bình gas, Lorentz) đã xoá khỏi thư mục nhưng còn trong git ở tag `luu-chu-de-cu`: xem bằng `git show luu-chu-de-cu:video_song_dien_tu/canh_a.py`.
-- `cong_cu/thu_thap.py` — quét tin theo `nguon_chu_de/nguon.yaml` → `du_lieu/tin_<ngày>.md`; tự chạy lần đầu mở máy mỗi ngày (Task Scheduler, xem `NGUON_CHU_DE.md`).
+- `cong_cu/thu_thap.py` — quét tin theo `nguon_chu_de/nguon.yaml` → `du_lieu/tin_<ngày>.md`; tự chạy lần đầu mở máy mỗi ngày (Task Scheduler `ScienceShorts-ThuThapTin`, đặt bằng `cong_cu/dat_lich_thu_thap.ps1`).
+- `quy_trinh/cham_diem.md` — người dùng nói "chấm điểm tin hôm nay" → lọc + chấm 6 tiêu chí → `de_xuat/de_xuat_chu_de_<ngày>.md`. `quy_trinh/khuon_kich_ban.md` — gói nghiên cứu → kịch bản có kế hoạch hình từng khung.
 - `render.py` — lệnh dựng; `kiem_tra.py` — kiểm tra môi trường + logic; `tests/` — unittest; `SO_TAY_API.md`, `PHIEN_BAN.txt`, `BAO_CAO.md` — tài liệu.
 - Mỗi video `video_<ten>/`: `video.py`, `the_gioi.py` (helper riêng), `canh_a.py`, `canh_b.py`, `kich_ban.txt` (nội dung markdown), `tieu_de.txt`, `assets/` (tuỳ chọn), `voice/khung_NN.{wav,mp3,m4a,aac,flac,ogg}`. Bàn giao = zip đúng thư mục đó, không kèm `out/`, `__pycache__`.
 - Lệnh (cờ thật, parse ở `core/pipeline.py:main`; `render.py` chỉ tự xử lý `--list`, `--draft`):

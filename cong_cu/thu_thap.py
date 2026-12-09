@@ -216,7 +216,7 @@ def main(argv=None):
     L = ["# Tin {} — đầu vào cho bước chấm điểm".format(hom_nay), "",
          "Quét lúc {} · {} nguồn · {} tin mới · {} có từ khoá ưu tiên · {} bị loại (chính trị/giải trí…) · {} tin đã thấy hôm trước".format(
              dt.datetime.now().strftime("%H:%M"), len(nguon) - len(loi), len(tat_ca), len(uu_tien), so_loai, so_cu), "",
-         "Bước tiếp: mở Claude và nói *\"chấm điểm tin hôm nay\"* → Claude đọc file này, xếp hạng theo tiêu chí trong NGUON_CHU_DE.md, ghi `de_xuat_chu_de_{}.md`.".format(hom_nay), ""]
+         "Bước tiếp: mở Claude và nói *\"chấm điểm tin hôm nay\"* → Claude đọc file này, xếp hạng theo tiêu chí trong NGUON_CHU_DE.md, ghi `de_xuat/de_xuat_chu_de_{}.md`.".format(hom_nay), ""]
     if loi:
         L += ["> Nguồn lỗi: " + " · ".join(loi), ""]
     N = TOI_DA_DONG

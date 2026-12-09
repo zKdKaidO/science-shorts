@@ -78,7 +78,7 @@ Luật kênh trong CLAUDE.md vẫn giữ nguyên: không chính trị, không tr
 
 ---
 
-## Hướng tới quy trình tự động (chưa làm, chỉ định hướng)
+## Quy trình tự động (bước 1 đã chạy; bước 2–3 theo `quy_trinh/`)
 
 ```
 [1 Thu thập]  →  [2 Lọc + chấm điểm]  →  [3 Gói nghiên cứu]  →  [4 Người dùng duyệt]  →  [5 Quy trình hiện có]
