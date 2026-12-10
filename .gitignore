@@ -19,3 +19,5 @@ du_lieu/
 # Bí mật
 .env
 *.token
+yeu_cau/
+web/loi_web.txt

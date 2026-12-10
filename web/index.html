@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>science-shorts · bảng điều khiển</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span>science-shorts</div>
+  <nav id="tabs">
+    <button data-tab="tin" class="on">Tin</button>
+    <button data-tab="dexuat">Đề xuất</button>
+    <button data-tab="video">Video</button>
+    <button data-tab="hangdoi">Hàng đợi <span id="badge" class="badge" hidden>0</span></button>
+  </nav>
+  <div class="now" id="now"></div>
+</header>
+
+<div id="nhac" class="nhac" hidden>
+  Có <b id="nhac_so">0</b> yêu cầu đang chờ. Nhắn Claude: <code>làm việc trên web</code>
+  <button class="ghost nho" id="chep_lenh">Chép câu này</button>
+</div>
+
+<main>
+  <section id="tab_tin" class="tab on">
+    <div class="toolbar">
+      <select id="ngay"></select>
+      <input id="tim" type="search" placeholder="Tìm trong tiêu đề, tóm tắt…">
+      <select id="vung"><option value="">Mọi nguồn</option><option value="vn">Việt Nam</option><option value="the_gioi">Thế giới</option></select>
+      <label class="chk"><input type="checkbox" id="chi_tu_khoa" checked> Chỉ tin có từ khoá khoa học</label>
+      <span class="spacer"></span>
+      <button id="btn_cham" class="primary">Chấm điểm tin ngày này</button>
+    </div>
+    <div id="dem_tin" class="muted"></div>
+    <div id="ds_tin" class="grid"></div>
+  </section>
+
+  <section id="tab_dexuat" class="tab">
+    <div class="toolbar"><select id="file_dx"></select><span class="muted" id="dx_note"></span></div>
+    <article id="dx" class="md card"></article>
+  </section>
+
+  <section id="tab_video" class="tab">
+    <div class="board">
+      <div class="col" data-tt="moi"><h3>Mới tạo</h3><div class="list"></div></div>
+      <div class="col" data-tt="cho_duyet"><h3>Kịch bản chờ duyệt</h3><div class="list"></div></div>
+      <div class="col" data-tt="dang_dung"><h3>Đang dựng</h3><div class="list"></div></div>
+      <div class="col" data-tt="xong"><h3>Xong</h3><div class="list"></div></div>
+    </div>
+  </section>
+
+  <section id="tab_hangdoi" class="tab">
+    <p class="muted">Yêu cầu bấm trên trang được ghi vào <code>yeu_cau/cho/</code>. Claude chỉ xử lý khi bạn nhắn <code>làm việc trên web</code> trong chat.</p>
+    <h3>Đang chờ</h3><div id="hd_cho" class="stack"></div>
+    <h3>Đã xử lý</h3><div id="hd_xong" class="stack"></div>
+  </section>
+</main>
+
+<dialog id="dlg">
+  <form method="dialog" class="dlg-head"><h2 id="dlg_title"></h2><button class="ghost" value="x">✕</button></form>
+  <div id="dlg_body"></div>
+</dialog>
+
+<div id="toast" class="toast" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

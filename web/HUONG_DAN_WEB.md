@@ -1,0 +1,24 @@
+# Bảng điều khiển web
+
+- **Trên máy:** http://127.0.0.1:8765
+- **Từ xa:** https://shorts.zkd.id.vn. Phải đăng nhập Cloudflare Access (ứng dụng `science-shorts`, chính sách `science-shorts-owner`, mã một lần gửi qua email).
+
+## Thành phần
+| Phần | Ở đâu | Tự bật |
+|---|---|---|
+| Server (`web/may_chu.py`, chỉ nghe 127.0.0.1) | project | Task `ScienceShorts-Web`, 30 s sau đăng nhập |
+| Cloudflare Tunnel `science-shorts` (id 545e1fe1-…) | `%USERPROFILE%\.cloudflared\science-shorts.yml` + file khoá `.json` (KHÔNG đưa lên git) | Task `ScienceShorts-Tunnel`, 45 s sau đăng nhập |
+| DNS | CNAME `shorts.zkd.id.vn` → tunnel (do `cloudflared tunnel route dns` tạo) | — |
+| Khoá đăng nhập | Cloudflare Zero Trust → Access → Applications → `science-shorts` | — |
+
+Đặt lại cả hai task: `powershell -ExecutionPolicy Bypass -File web\dat_lich_web.ps1`.
+Server chạy ẩn mà dừng: xem lỗi ở `web/loi_web.txt`.
+
+## Dùng
+1. Bấm trên trang: chọn tin, chấm điểm, chọn đề xuất, duyệt kịch bản, góp ý từng khung, thêm cách đọc. Mỗi lần bấm ghi một file vào `yeu_cau/cho/`.
+2. Nhắn Claude **"làm việc trên web"**. Claude xử lý hàng đợi theo `quy_trinh/hang_doi_web.md` rồi chuyển file sang `yeu_cau/xong/`, kèm kết quả.
+3. Video xong hiện ở tab Video → Xem video, kèm tiêu đề để chép.
+
+## Gỡ bỏ
+- `Unregister-ScheduledTask -TaskName ScienceShorts-Web,ScienceShorts-Tunnel -Confirm:$false`
+- `cloudflared tunnel delete science-shorts`, rồi xoá CNAME `shorts` trên Cloudflare.
