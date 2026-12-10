@@ -1,0 +1,211 @@
+# Điện mặt trời trên mái: vì sao được hỗ trợ tiền? — kịch bản (bản 2, đã duyệt 10/12 — bỏ khung 7 giá điện)
+
+**Thời lượng:** khoảng 108 giây (1:48) · 6 khung · 367 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python cong_cu/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình, không đọc. "El Niño" viết thẳng "Eo Ni-nô" trong câu Voice.
+**Ranh giới nội dung:**
+- Không nói về giá điện (đã bỏ khung 7).
+- Không khuyên ai nên hay không nên lắp.
+- Không đổ một đợt nắng nóng cụ thể cho El Niño, chỉ nói "góp phần".
+- Không bình luận chính sách.
+**Tin gốc (móc):** https://vnexpress.net/nguoi-dan-hai-phong-quang-ninh-duoc-cap-tien-khi-lap-dien-mat-troi-5154085.html
+
+## Bố cục
+- Phần 1 — Móc (khung 1): tiền hỗ trợ cho nhà lắp điện mặt trời → hỏi vì sao điện trên mái quan trọng.
+- Phần 2 — Cơ chế (khung 2–6):
+  - Khung 2: điện được làm ra thế nào (máy phát).
+  - Khung 3: Việt Nam làm điện từ những nguồn nào, tỉ lệ ra sao.
+  - Khung 4: pin mặt trời là ngoại lệ, không quay gì cả.
+  - Khung 5: El Niño, nắng nóng, hồ thủy điện cạn.
+  - Khung 6: vì sao điện trên mái và pin lưu trữ giúp lưới điện.
+- Phần 3 — Kết: khung 6 (trữ nắng trưa cho buổi tối) là khung kết. Khung giá điện đã bỏ theo yêu cầu.
+- **Màu cố định:**
+  - than: xám đen
+  - thủy điện, nước: xanh dương
+  - gió: xanh ngọc
+  - mặt trời: vàng
+  - khí: cam
+  - nhập khẩu: tím nhạt
+  - lưới điện: trắng xanh
+- **Phong cách camera:** mái nhà cận → kéo xa ra cả lưới điện → vào trong từng nhà máy → quay lại mái nhà.
+
+---
+
+### Khung 01 — Tiền cho mái nhà   `[48 tiếng · ~14,2 s]`
+
+**Voice:** Từ đầu năm hai nghìn không trăm hai mươi bảy, nhà nào ở Hải Phòng hay Quảng Ninh lắp điện mặt trời trên mái để tự dùng sẽ được hỗ trợ từ hai đến sáu triệu đồng. Vì sao điện trên mái nhà lại quan trọng đến vậy?
+
+**Kiến thức:** Theo tin, từ 1/1/2027 hai thành phố hỗ trợ 2–6 triệu đồng/hộ cho điện mặt trời mái nhà tự dùng, với mục tiêu giảm áp lực cho lưới điện mùa nắng nóng.
+**Hình ảnh & chuyển động:**
+- Một dãy nhà phố 3D dưới nắng.
+- Các tấm pin xanh đậm lần lượt "lật" lên mái từng nhà.
+- Đồng xu vàng (3D) rơi xuống mái, đếm lên.
+- Mặt trời có tia sáng chiếu vào tấm pin, tấm pin lóe sáng.
+**Góc máy:** cận một mái nhà, dolly lùi lên cao thấy cả dãy phố.
+**Chữ trên hình:**
+- ribbon "SOLAR ON YOUR ROOF"
+- chip "HAI PHONG · QUANG NINH"
+- count "2 → 6 MILLION VND / HOME"
+- chip "FROM JAN 1, 2027"
+- cuối khung, ribbon câu hỏi "WHY THE ROOF?"
+**Công thức:** —
+**Âm thanh:** whoosh, card_flip (tấm pin lật), ding + count_up (tiền), question.
+**Tham chiếu engine:** Mesh3D, box_mesh (nhà, tấm pin), cylinder_mesh (đồng xu), s3.glow / beam (nắng), count, ribbon, chip.
+
+---
+
+### Khung 02 — Mọi nhà máy đều quay   `[64 tiếng · ~18,8 s]`
+
+**Voice:** Muốn hiểu, hãy xem nước ta làm ra điện thế nào. Gần như mọi nhà máy đều có một máy phát: nam châm quay bên trong cuộn dây là sinh ra dòng điện. Chỉ khác ở thứ làm nó quay: dòng nước ở thủy điện, hơi nước hay khí nóng khi đốt than, khí, sinh khối và rác, còn ở điện gió là gió.
+
+**Kiến thức:**
+- Cảm ứng điện từ (Faraday): từ thông qua cuộn dây biến thiên thì sinh ra suất điện động.
+- Turbine biến dòng chất lỏng hoặc khí thành chuyển động quay.
+- Nhiệt điện đun nước thành hơi để quay turbine. Turbine khí quay trực tiếp bằng khí cháy nóng; chu trình hỗn hợp dùng thêm hơi nước.
+- Nguồn: Britannica (generator, turbine), U.S. EIA (How electricity is generated).
+**Hình ảnh & chuyển động:**
+- Cận một máy phát cắt ngang: rotor nam châm (đỏ/xanh hai cực) quay trong stato cuộn đồng.
+- Hạt điện chạy ra dây dẫn và bóng đèn sáng dần.
+- Máy kéo ra để thấy trục máy phát nối với turbine.
+- Turbine lần lượt được "thay động lực":
+  - nước xanh chảy xiết
+  - hơi trắng phụt từ nồi hơi có lửa (than xám, khí cam)
+  - cánh quạt gió xanh ngọc
+**Góc máy:** orbit quanh máy phát; mỗi lần đổi động lực, camera dịch ngang (cam_dolly) sang turbine.
+**Chữ trên hình:**
+- ribbon "EVERY PLANT SPINS A GENERATOR"
+- nhãn "MAGNET", "COPPER COIL"
+- chip lần lượt "WATER", "STEAM / HOT GAS", "WIND"
+**Công thức:** —
+**Âm thanh:** electric_hum (rất nhỏ), whoosh khi đổi động lực, zap khi đèn sáng.
+**Tham chiếu engine:** cylinder_mesh, helix_tube (cuộn dây), lathe (vỏ turbine), Mesh3D, Scene3 strip (dòng nước, hơi), callout.
+
+---
+
+### Khung 03 — Điện Việt Nam từ đâu   `[68 tiếng · ~19,9 s]`
+
+**Voice:** Mười tháng đầu năm hai nghìn không trăm hai mươi lăm, nhiệt điện than làm ra gần một nửa lượng điện, thủy điện khoảng một phần ba. Điện gió, mặt trời và tái tạo khác khoảng mười hai phần trăm, điện khí khoảng sáu phần trăm, phần nhỏ còn lại là điện nhập khẩu. Điện hạt nhân thì vẫn đang chuẩn bị, chưa có nhà máy nào chạy.
+
+**Kiến thức:** Theo EVN, 10 tháng đầu năm 2025, cơ cấu huy động như sau:
+| Nguồn | Tỉ lệ |
+|---|---|
+| Than | 46,2 % |
+| Thủy điện | 32,6 % |
+| Tái tạo (mặt trời 20,6 tỷ kWh, gió 11,0 tỷ kWh) | 12,1 % |
+| Tua bin khí | 6,2 % |
+| Nhập khẩu | 2,7 % |
+
+Điện hạt nhân Ninh Thuận 1 và 2 đang trong giai đoạn chuẩn bị, chưa vận hành.
+**Hình ảnh & chuyển động:**
+- Một "thanh pin" 3D khổng lồ được chia thành các khối màu, mỗi khối mọc lên theo đúng tỉ lệ: than xám đen gần nửa, nước xanh một phần ba, gió và mặt trời vàng/xanh ngọc, khí cam, nhập khẩu tím.
+- Trên mỗi khối có biểu tượng 3D nhỏ: ống khói, đập nước, cánh quạt, tấm pin, ngọn lửa khí, cột điện.
+- Cuối khung, một ô trống viền nét đứt có biểu tượng nguyên tử mờ.
+**Góc máy:** đi dọc thanh từ trái sang phải (cam_dolly), cuối khung lùi ra toàn cảnh.
+**Chữ trên hình:**
+- ribbon "VIETNAM'S ELECTRICITY · JAN–OCT 2025"
+- nhãn trên từng khối: "COAL 46%", "HYDRO 33%", "SOLAR + WIND 12%", "GAS 6%", "IMPORTS 3%"
+- chip "NUCLEAR: NOT YET"
+- chip nguồn nhỏ "SOURCE: EVN"
+**Công thức:** —
+**Âm thanh:** pop theo từng khối, tick, reveal ở ô hạt nhân.
+**Tham chiếu engine:** box_mesh bevel, Mesh3D, chip_at, stagger.
+
+---
+
+### Khung 04 — Pin mặt trời không quay   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Riêng tấm pin mặt trời thì không quay gì cả. Ánh sáng chiếu vào lớp silic, giải phóng các electron. Lớp tiếp giáp bên trong đẩy chúng đi theo một chiều, thành dòng điện một chiều. Bộ biến tần đổi nó thành điện xoay chiều, đưa vào ổ cắm trong nhà là dùng được.
+
+**Kiến thức:**
+- Hiệu ứng quang điện trong: photon đủ năng lượng đưa electron trong silic lên vùng dẫn, tạo cặp electron–lỗ trống.
+- Điện trường ở lớp tiếp giáp p–n tách chúng ra, nên dòng ra mạch ngoài là dòng một chiều.
+- Inverter (bộ biến tần, bộ nghịch lưu) chuyển dòng một chiều thành xoay chiều 220 V, 50 Hz.
+- Nguồn: NREL / U.S. DOE (How does solar work), Britannica (solar cell).
+**Hình ảnh & chuyển động:**
+- Phóng to một tấm pin, rồi cắt lớp: lớp n (xanh) trên, lớp p (đỏ nhạt) dưới, vạch tiếp giáp sáng.
+- Photon vàng (hạt sáng có đuôi) rơi vào, electron xanh bật ra và trôi lên trên, lỗ trống đỏ trôi xuống.
+- Electron chạy vòng qua dây ngoài, đi qua hộp biến tần: đường thẳng (DC) biến thành sóng sin (AC).
+- Cuối khung, quạt và đèn trong nhà sáng.
+**Góc máy:** dolly xuyên vào tấm pin (cắt lớp), rồi pan theo dây sang hộp biến tần.
+**Chữ trên hình:**
+- ribbon "NO SPINNING PARTS"
+- nhãn "SILICON", "P–N JUNCTION", "ELECTRON"
+- chip "DC → AC" ở hộp biến tần
+- nhãn nhỏ "INVERTER"
+**Công thức:** formula_card("E = hf", 56, "photon energy"), chỉ hiện lúc photon rơi vào, đặt dưới, không chồng chip.
+**Âm thanh:** sparkle khi photon chạm, laser nhẹ, electric_hum khi điện chạy, click khi quạt bật.
+**Tham chiếu engine:** box_mesh lớp, sphere_mesh (electron, lỗ trống), Scene3 strip (sóng DC/AC), s3.glow (photon), formula_card.
+
+---
+
+### Khung 05 — Nóng hơn, ít nước hơn   `[64 tiếng · ~18,8 s]`
+
+**Voice:** Năm nay Eo Ni-nô rất mạnh, góp phần làm thời tiết nóng hơn và ít mưa hơn. Nóng thì điều hòa chạy nhiều, ít mưa thì hồ thủy điện vơi nước. Hè năm hai nghìn không trăm hai mươi ba, hạn hán và nắng nóng làm nhiều hồ lớn ở miền Bắc về mực nước chết, nhiều nơi phải cắt điện luân phiên.
+
+**Kiến thức:**
+- El Niño 2026–2027 đang mạnh đến rất mạnh. NOAA dự báo kéo dài ít nhất tới tháng 1–3/2027.
+- Cơ quan khí tượng Việt Nam cảnh báo nắng nóng 2027 đến sớm, mưa ít hơn trung bình, dòng chảy về hồ có thể thiếu hụt.
+- Tháng 6/2023: các hồ Lai Châu, Sơn La, Tuyên Quang, Bản Chát, Hủa Na, Thác Bà về hoặc dưới mực nước chết. Thủy điện miền Bắc hụt khoảng 5.000 MW; EVN tiết giảm khoảng 30 % công suất.
+- Mực nước chết: mức thấp nhất mà nhà máy còn vận hành được; dưới mức này không thể phát điện an toàn.
+**Hình ảnh & chuyển động:**
+- Cảnh 1: quả cầu Trái Đất, vùng Thái Bình Dương xích đạo ửng cam (giống video trước).
+- Cảnh 2: cắt sang một hồ thủy điện 3D. Mực nước xanh hạ dần, lộ ra vách đá khô có các vệt nước cũ. Vạch đỏ "dead level" dâng lên chạm mặt nước. Turbine trong đập quay chậm dần rồi dừng.
+- Song song, góc phải: nhiệt kế đỏ dâng và cục nóng điều hòa quay nhanh.
+- Cuối khung: một khu phố tắt đèn từng khối (cắt điện luân phiên).
+**Góc máy:** từ quỹ đạo Trái Đất zoom vào; ở hồ, máy hạ thấp ngang mặt nước để thấy mực nước tụt.
+**Chữ trên hình:**
+- chip "EL NIÑO: HOTTER, DRIER"
+- ribbon "SUMMER 2023"
+- vạch nhãn "DEAD LEVEL"
+- chip "NORTHERN HYDRO SHORT ~5,000 MW"
+- chip "ROLLING BLACKOUTS"
+**Công thức:** —
+**Âm thanh:** drone nhỏ, downlifter khi nước tụt, tape_stop khi turbine dừng, thud khi khu phố tắt.
+**Tham chiếu engine:** planet (lấy từ the_gioi video trước), heightfield hồ (terrain kiểu video_ret_sau_mot_dem), box_mesh mặt nước, thermo (tái dùng draw_thermo).
+
+---
+
+### Khung 06 — Trữ nắng trưa cho buổi tối   `[67 tiếng · ~19,6 s]`
+
+**Voice:** Điện mặt trời mạnh nhất vào buổi trưa, đúng lúc nắng gắt và điều hòa chạy nhiều. Điện làm trên mái được dùng ngay tại nhà, lưới điện bớt phải gánh. Nhưng hè vừa rồi, đỉnh tiêu thụ đã dời sang buổi tối, khi mặt trời tắt. Vì vậy lắp thêm pin lưu trữ còn được hỗ trợ thêm: trữ nắng buổi trưa, dùng cho buổi tối.
+
+**Kiến thức:**
+- Sản lượng điện mặt trời theo hình chuông, cao nhất quanh giữa trưa.
+- Dùng tại chỗ thì giảm lượng điện truyền qua lưới và giảm tổn thất truyền tải.
+- Mùa hè 2026, đỉnh phụ tải chuyển sang khung giờ tối, khi điện mặt trời ngừng phát. Đỉnh toàn hệ thống khoảng 58.456 MW, miền Bắc khoảng 30.209 MW (24/6/2026, NSMO).
+- Hải Phòng hỗ trợ 2 triệu đồng/hộ, lên 4 triệu nếu có lưu trữ ≥ 2 kWh. Quảng Ninh hỗ trợ 1 triệu/kWp (tối đa 3 triệu) và 1 triệu/kWh lưu trữ (tối đa 3 triệu), tổng tối đa 6 triệu.
+**Hình ảnh & chuyển động:**
+- Nửa trên: đồ thị 24 giờ (dạng 3D phẳng). Đường cầu tiêu thụ màu trắng, và quả đồi vàng của điện mặt trời mọc lên lúc trưa.
+- Mặt trời chạy theo trục giờ. Phần đồi vàng "ăn" vào đường cầu buổi trưa.
+- Khi trời tối, đường cầu vọt lên đỉnh buổi tối, có chip đỏ.
+- Nửa dưới: ngôi nhà. Ban ngày dòng điện vàng chạy từ mái vào nhà và một phần vào khối pin lưu trữ (thanh pin đầy dần). Ban đêm dòng chảy ngược từ pin ra đèn và điều hòa, lưới điện ngoài phố chỉ mờ nhẹ.
+**Góc máy:** cố định hơi nghiêng; chuyển ngày sang đêm bằng màu trời (như khung 4 video trước); cuối khung lia nhẹ vào khối pin.
+**Chữ trên hình:**
+- chip "NOON: SOLAR PEAK"
+- chip "EVENING: DEMAND PEAK"
+- ribbon "STORE NOON SUN FOR THE NIGHT"
+- chip nhỏ "+ BATTERY = MORE SUPPORT"
+**Công thức:** —
+**Âm thanh:** swish, count_up khi pin đầy, sonar nhẹ khi đỉnh buổi tối, success khi đèn đêm bật bằng pin.
+**Tham chiếu engine:** Scene3 strip (đường đồ thị), box_mesh (nhà, pin), sky box ngày/đêm (tái dùng khung 4 video_ret_sau_mot_dem), Mesh3D stars/windows.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Hỗ trợ HP, QN | 2–6 triệu đồng/hộ, từ 1/1/2027; HP tới 31/12/2027, QN tới 31/12/2030 | VnExpress 09/12/2026 | chắc (1 báo; cần thêm 1 báo khớp, chưa thấy số nghị quyết) |
+| Chi tiết HP | 2 triệu; có lưu trữ ≥ 2 kWh → tối đa 4 triệu | VnExpress | chắc |
+| Chi tiết QN | 1 triệu/kWp (≤ 3 triệu) + 1 triệu/kWh lưu trữ (≤ 3 triệu) | VnExpress | chắc |
+| Cơ cấu huy động 10T/2025 | than 46,2 %, thủy 32,6 %, tái tạo 12,1 %, khí 6,2 %, nhập 2,7 % | EVN, thông cáo tháng 10/2025 | chắc |
+| Điện LNG đầu tiên | Nhơn Trạch 3 & 4 (1.624 MW) vận hành thương mại cuối 2025 | VnEconomy, Nhân Dân | chắc (chỉ dùng trong chat, không lên video) |
+| Hạt nhân | Ninh Thuận 1 & 2 chưa vận hành; Bộ Công Thương đề xuất lùi tới 2037–2040 | Nhân Dân, Người Quan Sát | chắc là chưa vận hành |
+| El Niño | mạnh đến rất mạnh, kéo dài ít nhất tới tháng 1–3/2027 | NOAA CPC 11/2026 | chắc |
+| Hè 2023 | hồ lớn miền Bắc về mực nước chết, hụt ~5.000 MW thủy điện | Bộ Công Thương, VnExpress 6/2023 | chắc |
+| Đỉnh phụ tải 2026 | 58.456 MW toàn quốc, miền Bắc 30.209 MW (24/6/2026); đỉnh dời sang tối | VnEconomy (theo NSMO), Nông nghiệp & Môi trường, VnEconomy "phụ tải tối" | chắc (≥ 2 nguồn: đỉnh tối 20–22 h) |
+
+## Hiểu sai phổ biến đã tránh
+- "El Niño gây ra đợt nóng X": chỉ nói "góp phần".
+- "Pin mặt trời làm ra điện xoay chiều": thật ra pin ra điện một chiều, cần biến tần.
+- "Việt Nam đã có điện hạt nhân": chưa có, Ninh Thuận đang ở giai đoạn chuẩn bị.
+- "Electron bị ánh sáng bắn ra khỏi tấm pin": không bay ra ngoài. Electron được giải phóng khỏi liên kết và chạy trong mạch, đó là hiệu ứng quang điện trong.
