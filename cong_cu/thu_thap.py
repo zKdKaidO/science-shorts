@@ -12,6 +12,9 @@ Chạy:  python cong_cu/thu_thap.py                 (chạy ngay, ghi đè bản
        python cong_cu/thu_thap.py --mo             (mở bản tổng hợp khi xong)
 Lịch tự chạy: cong_cu/dat_lich_thu_thap.ps1 (Task Scheduler, lúc đăng nhập).
 """
+import itertools
+import urllib.error
+import urllib.parse
 import argparse
 import datetime as dt
 import html
@@ -50,17 +53,23 @@ def tai(url, timeout=20):
         return r.read()
 
 
-def cho_mang(url, toi_da=180):
-    """Lúc vừa đăng nhập mạng có thể chưa lên: thử lại tới `toi_da` giây."""
+def cho_mang(urls, toi_da=180):
+    """Lúc vừa đăng nhập mạng có thể chưa lên: thử lại tới `toi_da` giây.
+
+    Mỗi lần thử một nguồn khác nhau, để một trang hỏng không chặn cả buổi thu thập.
+    """
+    urls = itertools.cycle(urls)
     t0 = time.time()
     while True:
         try:
-            tai(url, timeout=10)
+            tai(next(urls), timeout=10)
             return True
+        except urllib.error.HTTPError:
+            return True  # Máy chủ có trả lời (dù báo lỗi) nghĩa là đã có mạng.
         except Exception:
             if time.time() - t0 > toi_da:
                 return False
-            time.sleep(15)
+            time.sleep(5)
 
 
 def sach(s, n=280):
@@ -159,7 +168,9 @@ def main(argv=None):
     loai = bo_khop(cfg.get("loc", {}).get("loai_bo", []))
     uu = bo_khop(cfg.get("loc", {}).get("uu_tien", []))
 
-    if not cho_mang(nguon[0]["url"]):
+    # Một địa chỉ cho mỗi trang web, để thử mạng không gõ mãi một máy chủ.
+    khac_trang = list({urllib.parse.urlsplit(n["url"]).netloc: n["url"] for n in nguon}.values())
+    if not cho_mang(khac_trang):
         log("Không có mạng sau 3 phút, dừng.")
         return 2
 
