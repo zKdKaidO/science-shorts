@@ -12,7 +12,7 @@
 | Khoá đăng nhập | Cloudflare Zero Trust → Access → Applications → `science-shorts` | — |
 
 Đặt lại cả hai task: `powershell -ExecutionPolicy Bypass -File web\dat_lich_web.ps1`.
-Server chạy ẩn mà dừng: xem lỗi ở `web/loi_web.txt`.
+Server chạy ẩn mà dừng: xem lỗi ở `web/loi_web.txt`. Tunnel chạy ẩn qua `web/chay_tunnel.py` (tự bật lại khi dừng): xem `%USERPROFILE%\.cloudflared\science-shorts.log`.
 
 ## Dùng
 1. Bấm trên trang: chọn tin, chấm điểm, chọn đề xuất, duyệt kịch bản, góp ý từng khung, thêm cách đọc. Mỗi lần bấm ghi một file vào `yeu_cau/cho/`.

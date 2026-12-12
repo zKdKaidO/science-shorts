@@ -23,7 +23,7 @@ Write-Output "Đã đặt ScienceShorts-Web"
 $cfg = Join-Path $env:USERPROFILE ".cloudflared\science-shorts.yml"
 $cf = "C:\Program Files (x86)\cloudflared\cloudflared.exe"
 if ((Test-Path $cfg) -and (Test-Path $cf)) {
-    $tun = New-ScheduledTaskAction -Execute $cf -Argument ('tunnel --config "{0}" run' -f $cfg) -WorkingDirectory $root
+    $tun = New-ScheduledTaskAction -Execute $pyw -Argument ('"{0}"' -f (Join-Path $root "web\chay_tunnel.py")) -WorkingDirectory $root
     $logon2 = New-ScheduledTaskTrigger -AtLogOn -User $user
     $logon2.Delay = "PT45S"
     Register-ScheduledTask -TaskName "ScienceShorts-Tunnel" -Action $tun -Trigger $logon2 -Settings $settings `
