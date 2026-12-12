@@ -549,3 +549,74 @@ def _auto_event(t,name):
 for _name in ("frame_box", "ribbon", "extrude", "note", "zigzag", "chip", "step"):
     globals()[_name] = _fallback(globals()[_name])
 del _name
+
+
+# ======================================================================  phụ đề kiểu TikTok (2026-12-11)
+VANG = (255, 214, 10)
+
+
+@lru_cache(maxsize=256)
+def phu_de(text, size=78, width=900, color=WHITE, nhan=VANG, font=BV_BLACK, stroke=7, upper=True):
+    """Phụ đề đậm, viền tối + bóng, IN HOA; từ trong [ngoặc vuông] đổi màu nhấn.
+    Ví dụ: phu_de("Không phải là [kiến thức] của ai đúng hơn"). Tự xuống dòng theo width (px khung)."""
+    if upper:
+        text = text.upper()
+    face = _f(font, size)
+    toks = []                                     # (chữ, nhấn?)
+    hot = False
+    for part in text.replace("[", "\x00[").replace("]", "]\x00").split("\x00"):
+        if not part:
+            continue
+        hot_part = part.startswith("[")
+        for w in part.strip("[]").split():
+            if toks and all(ch in ",.;:!?…" for ch in w):
+                toks[-1] = (toks[-1][0] + w, toks[-1][1])     # dấu câu dính vào chữ trước
+            else:
+                toks.append((w, hot_part))
+    sp = face.getlength(" ")
+    lines, cur, cur_w = [], [], 0.0
+    for w, h_ in toks:
+        lw = face.getlength(w)
+        if cur and cur_w + sp + lw > width * RS:
+            lines.append(cur); cur, cur_w = [], 0.0
+        cur.append((w, h_, lw)); cur_w += (sp if len(cur) > 1 else 0) + lw
+    if cur:
+        lines.append(cur)
+    asc, desc = face.getmetrics()
+    lh = int((asc + desc) * 1.18)          # giãn dòng (góp ý 11/12)
+    st = stroke * RS
+    widths = [sum(t[2] for t in ln) + sp * (len(ln) - 1) for ln in lines]
+    Wd, Hd = int(max(widths)) + 2 * st + 4, lh * len(lines) + 2 * st
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for i, ln in enumerate(lines):
+        x = (Wd - widths[i]) / 2
+        y = st + i * lh
+        for w, h_, lw in ln:
+            d.text((x, y), w, font=face, fill=tuple(nhan if h_ else color) + (255,),
+                   stroke_width=st, stroke_fill=(12, 12, 16, 255))
+            x += lw + sp
+    return _finish(_shadow(im, 10, (0, 8), 0.7, pad=24))
+
+
+def phu_de_in(layer, im, x, y, u, t0, t1=None, dur=0.22, a=1.0):
+    """Phụ đề bật nhanh (phóng 1.12 → 1) và tắt gọn ở t1 — nhịp kiểu Shorts/TikTok."""
+    # không gắn âm tự động: phụ đề đổi liên tục, gắn tiếng sẽ ồn
+    if u < t0 or (t1 is not None and u >= t1):
+        return
+    _trace(im, x, y)
+    p = seg(u, t0, t0 + dur)
+    sc = 1.12 - 0.12 * (1 - (1 - p) ** 3)
+    blit(layer, im, x, y, a * min(1.0, p * 3), sc)
+
+
+@lru_cache(maxsize=64)
+def ghi_nguon(text, size=28):
+    """Dòng ghi nguồn nhỏ cho cảnh thật (vd "Ảnh: NASA/JPL-Caltech"), đặt góc dưới trái."""
+    face = _f(BV_XBOLD, size)
+    l, t, r, b = face.getbbox(text)
+    st = 3 * RS
+    im = Image.new("RGBA", (r - l + 2 * st + 4, b - t + 2 * st + 4), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((st - l, st - t), text, font=face, fill=(255, 255, 255, 230),
+                            stroke_width=st, stroke_fill=(0, 0, 0, 170))
+    return _finish(im)

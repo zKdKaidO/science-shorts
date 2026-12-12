@@ -1,0 +1,190 @@
+# Nổ khí gas liên tiếp: vì sao một bình gas làm sập nhà, và máy báo gas hoạt động ra sao? — kịch bản (bản 1, đã duyệt 11/12)
+
+**Thời lượng:** khoảng 151 giây (2:31) · 9 khung · 514 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
+**Đọc:** công thức chỉ hiện trên hình, không đọc. "SnO₂" chỉ hiện trên hình; voice nói "thiếc đi-ô-xít". "114" đọc "một một bốn".
+**Ranh giới nội dung:**
+- Không nói nguyên nhân cụ thể của từng vụ ngoài điều cơ quan chức năng đã công bố. Vụ Hà Nội: Công an Hà Nội kết luận ngày 7/12 là rò rỉ khí gas gặp nguồn nhiệt; nguồn cung gas còn đang điều tra, nên KHÔNG gắn vụ này với chuyện gas sang chiết.
+- Phần "người bán tiết kiệm" chỉ dùng chuyện đã được công an hoặc báo chí ghi nhận (29 bình không rõ nguồn gốc ngày 7/12; sang chiết trái phép bằng dụng cụ tự chế), nói chung, không nêu tên cơ sở.
+- Giá máy báo gas là giá rao bán lẻ tham khảo tháng 12/2026, không nêu tên hãng trên hình hay trong voice (không quảng cáo).
+- Không dùng video hay ảnh của báo, đài Việt Nam (có bản quyền, chưa xin phép). Cảnh thật chỉ lấy từ nguồn có giấy phép tự do (Wikimedia Commons CC BY / CC BY-SA, Pexels), ghi rõ là "ảnh minh hoạ" và ghi đúng nơi xảy ra, để không ai tưởng đó là các vụ ở Việt Nam.
+**Tin gốc (móc):**
+- https://tuoitre.vn/vi-sao-nen-lap-thiet-bi-canh-bao-ro-ri-khi-gas-100261210132213073.htm
+- https://anninhthudo.vn/ro-nguyen-nhan-vu-no-xay-ra-tren-pho-nguyen-van-tuyet-post678452.antd
+- https://tienphong.vn/vien-kiem-sat-thong-tin-nguyen-nhan-vu-chay-no-nghi-do-khi-gas-o-tphcm-post1900453.tpo
+- https://e.vnexpress.net/news/news/2-dead-12-injured-as-gas-shop-explosion-destroys-houses-in-ho-chi-minh-city-5144404.html
+
+## Phong cách hình và chữ
+- Giống video Odyssey: xen cảnh thật (đoạn đầu, khung 1 và 7) với cảnh code 3D cho cơ chế. Ảnh tĩnh chạy Ken Burns, lớp tối phía dưới cho phụ đề.
+- Phụ đề kiểu Shorts (`phu_de`), IN HOA tiếng Việt, từ nhấn màu vàng, phụ đề khớp lời đọc (`moc_phu_de.py`).
+- Mỗi cảnh thật có dòng ghi nguồn nhỏ góc dưới trái lúc hiện, ví dụ "Ảnh minh hoạ: vụ nổ gas ở Tbilisi, Georgia, AlexandreAssatiani, CC BY 4.0". Không có thẻ ghi nguồn ở cuối video (theo góp ý 11/12); danh sách đủ nằm trong `tieu_de.txt` và `assets/CREDIT.txt`.
+- **Màu cố định:** khí gas: tím nhạt mờ (như sương); vùng nồng độ nổ: cam; tia lửa: vàng trắng; bình gas: đỏ (vỏ thép sơn); không khí/ô-xi: xanh nhạt; electron: xanh lam sáng; cảnh báo: đỏ nhấp nháy.
+- **Camera:** từ ngoài phố (cảnh thật) → vào căn bếp 3D cắt ngang → cận van và dây → xuyên vào bên trong máy báo gas → kéo ra căn bếp an toàn lúc kết.
+
+## Ảnh/video thật dự kiến (tải sau khi duyệt; đều kiểm giấy phép trên trang file)
+| File | Nguồn | Giấy phép | Dùng ở |
+|---|---|---|---|
+| Gas Explosion Site (Tbilisi, Georgia).jpg | Wikimedia Commons, AlexandreAssatiani | CC BY 4.0 | khung 1 |
+| Explosion of gas in the flat AOSS.jpg (nhà ở bị nổ khí gas, Nga) | Wikimedia Commons, Demien arh | CC BY-SA 3.0 | khung 1 |
+| Backyard of Xiaohuzi Restaurant after Gas Explosion, March 2019.jpg (quán ăn, Diên Cát, Trung Quốc) | Wikimedia Commons, Theodore Xu | CC BY-SA 4.0 | khung 1 |
+| Gas cylinder blast in dharti-3 at new ranip.webm (640×352, 2:50, Ấn Độ) | Wikimedia Commons, clash with Amish | CC BY 3.0 | khung 1, nếu tải về xem thấy dùng được (đoạn 2–3 s) |
+| Korea Liquefied petroleum gas cylinders.jpg | Wikimedia Commons, Mykim5902 | CC BY-SA 4.0 | khung 7 |
+| Video lửa bếp gas / bình gas (tìm thêm) | Pexels | Pexels License | khung 2, 6 |
+
+## Bố cục
+- Phần 1 — Móc (khung 1): ba vụ nổ trong ba tuần ở Hà Nội và TP.HCM → vì sao một bình gas làm sập nhà?
+- Phần 2 — Cơ chế (khung 2–4): gas nặng hơn không khí, đọng sát sàn → chỉ nổ trong khoảng 2–10 %, một tia lửa nhỏ là đủ → cháy lan cùng lúc, áp suất xô đổ tường.
+- Phần 3 — Vì sao rò (khung 5–7): thời tiết → thói quen người dùng → chuyện tiết kiệm phía người bán.
+- Phần 4 — Máy báo gas (khung 8–9): cảm biến hoạt động ra sao → lắp ở đâu, giá bao nhiêu, và việc cần làm khi ngửi thấy mùi gas.
+
+---
+
+### Khung 01 — Ba vụ nổ trong ba tuần   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Chỉ trong ba tuần, ba vụ nổ khí gas ở Hà Nội và Thành phố Hồ Chí Minh làm sập nhà, nhiều người thương vong. Riêng vụ trên phố Nguyễn Văn Tuyết, Hà Nội, bảy người đã chết. Vậy vì sao khí gas trong một căn bếp lại có thể làm sập cả một ngôi nhà?
+
+**Kiến thức:**
+- 13/11/2026: nổ cửa hàng gas ở phường Tân Thuận, TP.HCM, sập nhà, 2 người chết, 12 người bị thương (VnExpress International).
+- 24/11/2026, khoảng 8h: nổ tại quán ăn ở khu tập thể E4, phố Nguyễn Văn Tuyết, phường Đống Đa, Hà Nội: 7 người chết, 9 người bị thương, hơn 100 hộ phải di dời. Ngày 7/12, Công an Hà Nội kết luận: khí gas rò rỉ, hoà trộn với ô-xi, gặp nguồn nhiệt, gây cháy nổ hỗn hợp khí (An ninh Thủ đô, Báo Văn hoá).
+- 5/12/2026, rạng sáng: nổ ở khu bếp một hộ kinh doanh trên đường Xô Viết Nghệ Tĩnh, TP.HCM, 5–6 người bị thương, 4–5 nhà hư hỏng; Viện Kiểm sát cho biết nguyên nhân do nổ khí gas (Tiền Phong).
+**Cảnh thật:** mở bằng ảnh minh hoạ hiện trường nổ gas (Tbilisi, rồi Nga, rồi quán ăn ở Trung Quốc), mỗi ảnh ~2,5 s, Ken Burns, rung nhẹ lúc chuyển; nếu clip Ấn Độ dùng được thì chèn 2 s đầu. Dòng ghi nguồn ghi rõ nơi chụp.
+**Hình ảnh & chuyển động (theo góp ý khi duyệt):** cả khung 1 chỉ dùng ảnh/video thật, chi tiết, không dùng cảnh code. Các mốc 13/11, 24/11, 5/12 hiện bằng phụ đề trên ảnh thật.
+**Chữ trên hình:**
+- "[3 VỤ NỔ] TRONG 3 TUẦN"
+- nhãn ngày cạnh từng chấm: "13/11 TP.HCM", "24/11 HÀ NỘI", "5/12 TP.HCM"
+- "HÀ NỘI: [7 NGƯỜI CHẾT]"
+- cuối khung: "VÌ SAO [MỘT CĂN BẾP] LÀM SẬP NHÀ?"
+**Công thức:** —
+**Âm thanh:** impact (khi ảnh đầu hiện), sub_drop, blip (mỗi chấm bản đồ), question.
+
+---
+
+### Khung 02 — Vũng nước vô hình   `[57 tiếng · ~16,8 s]`
+
+**Voice:** Gas trong bình là propan và butan, bị nén thành chất lỏng. Một lít gas lỏng thoát ra sẽ bung thành khoảng hai trăm năm mươi lít khí. Khí này nặng hơn không khí, nên nó không bay lên mà tràn xuống sàn, đọng ở góc bếp, gầm tủ, như một vũng nước vô hình.
+
+**Kiến thức:** LPG dân dụng là hỗn hợp propan + butan hoá lỏng bằng áp suất (UK HSE). 1 L lỏng → khoảng 235–270 L khí ở 15 °C, 1 atm (tính từ khối lượng riêng; đã kiểm ở video cũ). Propan nặng ~1,5 lần, butan ~2 lần không khí (NIOSH 1,45–2,00).
+**Hình ảnh & chuyển động:** bình gas 3D cắt đôi: phần lỏng dưới, hơi phía trên. Van hở, hơi tím phun ra, chảy xuống sàn thành lớp sương tím, lan ra gầm tủ, dâng dần. Bên cạnh có cân thăng bằng: một khối gas tím chìm xuống so với khối không khí xanh.
+**Chữ trên hình:** "1 LÍT LỎNG ≈ [250 LÍT KHÍ]"; nhãn "PROPAN [×1,5]", "BUTAN [×2]" (nặng hơn không khí); "[NẶNG HƠN] KHÔNG KHÍ".
+**Công thức:** —
+**Âm thanh:** whoosh (hơi xì), suck nhỏ, bubble.
+
+---
+
+### Khung 03 — Từ 2 đến 10 phần trăm   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Gas chỉ nổ khi trộn với không khí trong khoảng từ hai đến mười phần trăm. Một bình mười hai ký nếu xì hết có thể tạo ra hàng trăm mét khối hỗn hợp như vậy. Lúc đó chỉ cần một tia lửa rất nhỏ, như tia lửa trong công tắc điện, là đủ châm ngòi.
+
+**Kiến thức:** giới hạn cháy nổ: propan ~2,1–9,5 %, butan ~1,8–8,4 % (NIOSH/OSHA, NOAA CAMEO). 12 kg LPG ≈ 5–6,5 m³ khí ở 15 °C → ở 2 % tạo ~250–300 m³ hỗn hợp cháy được (tự tính, ghi "hàng trăm"). Năng lượng đánh lửa tối thiểu của propan ~0,25 mJ, cỡ tia lửa ở tiếp điểm công tắc (NFPA 77).
+**Hình ảnh & chuyển động:** thước nồng độ dọc 0–20 %: dưới 2 % "QUÁ LOÃNG" (xám), 2–10 % dải cam "VÙNG NỔ", trên 10 % "THIẾU Ô-XI" (tím đậm). Kim chỉ của lớp gas sát sàn trượt từ 0 vào dải cam. Rồi cận tay ai đó bật công tắc: tia lửa nhỏ loé trong công tắc (mô hình 3D trong suốt).
+**Chữ trên hình:** "CHỈ NỔ TRONG KHOẢNG [2–10%]"; "12 KG GAS → [HÀNG TRĂM m³] HỖN HỢP NỔ"; "1 TIA LỬA [CÔNG TẮC] LÀ ĐỦ".
+**Công thức:** —
+**Âm thanh:** count_up (kim), riser, click (công tắc), zap.
+
+---
+
+### Khung 04 — Vì sao sập cả căn nhà   `[45 tiếng · ~13,4 s]`
+
+**Voice:** Đám hỗn hợp bùng cháy gần như cùng một lúc. Khí nóng giãn nở đột ngột, trong phòng kín không kịp thoát ra, áp suất dồn lên đẩy bật cửa, xô đổ tường. Vì thế một căn bếp có thể làm sập cả ngôi nhà.
+
+**Kiến thức:** cháy hỗn hợp khí trong không gian kín làm áp suất tăng nhanh hơn tốc độ khí thoát qua khe cửa; tường và cửa chịu áp suất kém hơn nhiều so với áp suất cháy trong phòng kín (nguyên lý nổ hỗn hợp khí, UK HSE / NFPA 68). Không nêu số bar.
+**Hình ảnh & chuyển động:** căn bếp 3D cắt ngang, lớp sương tím bén lửa từ công tắc, mặt lửa cam lan khắp phòng trong ~0,5 s (chạy chậm), các mũi tên áp suất đẩy ra tường; cửa bật, mảng tường nghiêng đổ (mô phỏng gọn). Rung màn hình.
+**Chữ trên hình:** "KHÍ NÓNG [GIÃN NỞ ĐỘT NGỘT]"; "ÁP SUẤT [XÔ ĐỔ TƯỜNG]".
+**Công thức:** —
+**Âm thanh:** impact, sub_drop, crackle, thud.
+
+---
+
+### Khung 05 — Thời tiết cũng góp tay   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Thời tiết cũng góp tay. Trời lạnh, nhà đóng kín cửa, gas rò ra khó thoát đi và tích tụ dần. Trời nóng, hay bình đặt sát bếp, dưới nắng, thì từ hai mươi lên bốn mươi độ, áp suất trong bình tăng hơn một nửa, chỗ hở ở van và dây dẫn xì mạnh hơn.
+
+**Kiến thức:** áp suất hơi bão hoà tăng theo nhiệt độ: propan ~8,4 → ~13,7 bar tuyệt đối, butan ~2,1 → ~3,8 bar khi từ 20 °C lên 40 °C (bảng NIST WebBook) → tăng ~60–80 %. Lưu lượng rò qua một khe hở tăng khi chênh áp tăng. Phòng kín ít trao đổi khí → nồng độ dâng nhanh hơn. (Không nói tháng lạnh làm tăng số vụ nổ: không có thống kê.)
+**Hình ảnh & chuyển động:** chia đôi màn hình: trái "TRỜI LẠNH" căn bếp cửa sổ đóng, sương tím dâng dần; phải "TRỜI NÓNG" bình gas dưới nắng/cạnh bếp, nhiệt kế 20 → 40 °C, đồng hồ áp suất trên bình quay lên, tia xì ở khớp nối to dần.
+**Chữ trên hình:** "TRỜI LẠNH: [ĐÓNG KÍN CỬA]"; "TRỜI NÓNG: [ÁP SUẤT TĂNG]"; "20°C → 40°C: ÁP SUẤT [+60–80%]".
+**Công thức:** —
+**Âm thanh:** drone nhỏ, tick, whoosh.
+
+---
+
+### Khung 06 — Thói quen nhỏ, hậu quả lớn   `[44 tiếng · ~13,1 s]`
+
+**Voice:** Nhiều vụ bắt đầu từ thói quen nhỏ: nấu xong không khoá van bình, dây dẫn cao su dùng lâu bị nứt hay bị chuột cắn, đặt bình nằm hoặc nghiêng, và bật đèn khi đã ngửi thấy mùi gas.
+
+**Kiến thức:** khuyến cáo của công an PCCC và doanh nghiệp gas: khoá van sau khi nấu, kiểm tra và thay dây dẫn định kỳ, đặt bình đứng, không bật tắt thiết bị điện khi có mùi gas (Báo Lào Cai dẫn Công an; Tuổi Trẻ 10/12; VnExpress "Cách sử dụng gas an toàn"). Đặt bình đứng, không nằm ngang hay nghiêng (Báo Mới: "Đặt bình gas trong bếp thế nào mới đúng?"); bỏ ý "lật ngược để vét gas" vì không tìm thấy khuyến cáo chính thức.
+**Hình ảnh & chuyển động:** 4 thẻ cảnh nhỏ nối tiếp trong căn bếp 3D: van bình để mở (vòng van xoay, chấm đỏ); cận dây dẫn có vết nứt, rò tím; bình đổ nghiêng; ngón tay bật công tắc, có dấu X đỏ. Có thể dùng 1 đoạn video lửa bếp gas thật (Pexels) ở đầu khung.
+**Chữ trên hình:** đếm từng thói quen: "[1] QUÊN KHOÁ VAN", "[2] DÂY DẪN [NỨT]", "[3] ĐẶT BÌNH [NẰM, NGHIÊNG]", "[4] [BẬT ĐÈN] KHI CÓ MÙI GAS".
+**Công thức:** —
+**Âm thanh:** click, error_buzz (mỗi thói quen), stamp.
+
+---
+
+### Khung 07 — Tiết kiệm từ phía người bán   `[64 tiếng · ~18,8 s]`
+
+**Voice:** Phía người bán cũng có những kiểu tiết kiệm nguy hiểm: sang chiết gas trái phép bằng dụng cụ tự chế, dùng bình không rõ nguồn gốc, van kém chất lượng. Ngày bảy tháng mười hai, ở Thành phố Hồ Chí Minh, công an tạm giữ hai mươi chín bình gas không rõ nguồn gốc, kho chứa không có cả máy báo rò rỉ.
+
+**Kiến thức:**
+- Sang chiết trái phép: dụng cụ tự chế đấu nối bình lớn sang bình nhỏ; bình bị mài nhãn, làm giả; van, dây kém chất lượng là nguyên nhân thường gặp của các vụ nổ bình gas (SGGP, VTC News, Nhân Dân).
+- 7/12/2026, phường Tam Thắng: Đội 24 (PC07, Công an TP.HCM) phát hiện 29 bình 12 kg không rõ nhãn mác, nguồn gốc (13 còn gas, 16 hết), kho không có bình chữa cháy, không có thiết bị cảnh báo rò rỉ; công an phường tạm giữ toàn bộ (Tuổi Trẻ 10/12).
+**Cảnh thật:** ảnh dãy bình gas (CC BY-SA 4.0, Hàn Quốc), ghi rõ "Ảnh minh hoạ".
+**Hình ảnh & chuyển động:** sơ đồ 3D: bình lớn nối ống tự chế sang bình nhỏ, khớp nối rò tím; một van bị phóng to có ren mòn. Sau đó 29 biểu tượng bình gas xếp lưới, đếm lên 29, 16 bình mờ đi ("HẾT GAS"), 13 bình đỏ ("CÒN GAS"); dấu tạm giữ.
+**Chữ trên hình:** "[SANG CHIẾT] TRÁI PHÉP"; "BÌNH [KHÔNG RÕ NGUỒN GỐC]"; "7/12: TẠM GIỮ [29 BÌNH]"; "KHÔNG CÓ [MÁY BÁO GAS]".
+**Công thức:** —
+**Âm thanh:** typewriter, stamp, count_up.
+
+---
+
+### Khung 08 — Bên trong máy báo gas   `[67 tiếng · ~19,6 s]`
+
+**Voice:** Máy báo gas phổ biến dùng một viên cảm biến thiếc đi-ô-xít được nung nóng tới vài trăm độ. Trong không khí sạch, ô-xi bám trên bề mặt giữ electron lại, nên điện trở rất cao. Khi gas tới, gas phản ứng với lớp ô-xi đó, trả electron về, điện trở tụt mạnh, mạch điện lập tức hú còi.
+
+**Kiến thức:** cảm biến bán dẫn ô-xít kim loại (SnO₂, kiểu Taguchi/Figaro, MQ-6 cho LPG): phần tử được dây đốt nung khoảng 200–400 °C; ô-xi hấp phụ bắt electron, tạo vùng nghèo electron → điện trở cao; khí khử (propan, butan) phản ứng với ô-xi hấp phụ, trả electron → điện trở giảm; mạch so sánh (vd LM393) vượt ngưỡng → còi ~85 dB, đèn (datasheet MQ-6, Figaro TGS2610, EN 50194). Ngưỡng báo thường đặt khoảng 10–20 % giới hạn nổ dưới → **cần kiểm** với tiêu chuẩn EN 50194 trước khi đưa số lên hình; nếu chưa chắc, hình chỉ ghi "báo khi gas còn rất loãng".
+**Hình ảnh & chuyển động:** camera xuyên vào máy báo gas 3D: lưới chắn lửa kim loại, viên gốm có dây đốt đỏ cam. Phóng vào bề mặt hạt SnO₂: chấm ô-xi xanh nhạt bám, giữ các chấm electron xanh lam; đồng hồ "ĐIỆN TRỞ" cao. Phân tử gas tím bay tới, kéo ô-xi đi, electron chảy lại tự do; đồng hồ điện trở rơi xuống, đèn đỏ bật, sóng âm còi lan ra.
+**Chữ trên hình:** nhãn "THIẾC ĐIOXIT [SnO₂]", "NUNG [VÀI TRĂM °C]"; "KHÔNG KHÍ SẠCH: [ĐIỆN TRỞ CAO]"; "CÓ GAS: [ĐIỆN TRỞ TỤT]"; "BÁO KHI GAS [CÒN RẤT LOÃNG]".
+**Công thức:** —
+**Âm thanh:** electric_hum nhỏ, sparkle (electron), monitor_beep → error_buzz (còi).
+
+---
+
+### Khung 09 — Lắp ở đâu, giá bao nhiêu   `[69 tiếng · ~20,2 s]`
+
+**Voice:** Với gas bình, máy nên đặt thấp, cách sàn ba mươi đến năm mươi phân, cách bình chừng mét rưỡi đến hai mét. Loại gắn tường giá khoảng hai trăm đến bảy trăm rưỡi nghìn đồng, có loại nối được van tự ngắt gas. Nhưng máy chỉ báo động. Khi ngửi thấy mùi gas: khoá van, mở cửa, không bật tắt điện, ra ngoài rồi gọi một một bốn.
+
+**Kiến thức:**
+- Vị trí: cách bình gas khoảng 1,5–2 m, cách mặt đất khoảng 30–50 cm (lực lượng PCCC TP.HCM, Tuổi Trẻ 10/12). Gas LPG nặng nên đặt thấp; khí thiên nhiên (nhẹ) thì đặt cao (hướng dẫn nhà sản xuất).
+- Giá rao bán lẻ (12/2026): máy báo gas gắn tường dùng điện 220 V khoảng 180.000–750.000 đ; loại 12 V có ngõ ra nối van điện từ tự ngắt (dungcusangtao.vn, phongchaygiare.com, kawasan.vn, anninhngaydem.com, banoitro.com). Không nêu tên hãng.
+- Khi có mùi gas: khoá van, mở cửa, không bật tắt điện, không lửa, ra xa rồi gọi 114 (Tuổi Trẻ 10/12; Công an, Báo Lào Cai).
+**Hình ảnh & chuyển động:** căn bếp 3D sáng sủa: máy báo gas gắn thấp, thước đo hiện "30–50 cm" từ sàn và "1,5–2 m" tới bình. Thẻ giá bật lên. Van điện từ trên ống tự xoay đóng khi máy hú. Cuối: 4 biểu tượng việc cần làm hiện lần lượt, kết ở số 114 to.
+**Chữ trên hình:** "CÁCH SÀN [30–50 cm]"; "CÁCH BÌNH [1,5–2 m]"; "GIÁ ≈ [200.000–750.000 đ]" (dòng nhỏ: "giá rao bán lẻ tham khảo, 12/2026"); "CÓ LOẠI [TỰ NGẮT VAN]"; "KHOÁ VAN, MỞ CỬA, [KHÔNG BẬT TẮT ĐIỆN]"; "GỌI [114]".
+**Công thức:** —
+**Âm thanh:** ding (thước), pop (giá), success, countdown_beep nhỏ ở 114.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Nổ ở phường Tân Thuận, TP.HCM | 13/11/2026; 2 chết, 12 bị thương | VnExpress International | chắc (voice chỉ nói "ba vụ") |
+| Nổ phố Nguyễn Văn Tuyết, Hà Nội | 24/11/2026; 7 chết, 9 bị thương; >100 hộ di dời | An ninh Thủ đô, Báo Văn hoá, Người Quan sát | chắc |
+| Kết luận nguyên nhân vụ Hà Nội | 7/12: khí gas rò rỉ + ô-xi + nguồn nhiệt; nguồn cung gas còn điều tra | An ninh Thủ đô | chắc |
+| Nổ đường Xô Viết Nghệ Tĩnh, TP.HCM | 5/12/2026; 5–6 bị thương; 4–5 nhà hư hỏng; nguyên nhân nổ khí gas (Viện Kiểm sát) | Tiền Phong, Dân Việt, CAND | chắc (voice không nêu số) |
+| LPG = propan + butan hoá lỏng | đúng | UK HSE | chắc |
+| 1 L lỏng → khí | ~235–270 L (15 °C, 1 atm) | tính từ NIST | chắc ("khoảng 250") |
+| Tỉ khối so với không khí | propan ~1,5; butan ~2 | NIOSH (1,45–2,00) | chắc |
+| Giới hạn nổ | propan 2,1–9,5 %; butan 1,8–8,4 % | NIOSH/OSHA, NOAA CAMEO | chắc ("hai đến mười") |
+| Khí từ 12 kg LPG | ~5–6,5 m³ → ~250–300 m³ hỗn hợp ở 2 % | tự tính | chắc ("hàng trăm m³") |
+| Năng lượng đánh lửa tối thiểu propan | ~0,25 mJ | NFPA 77 | chắc (voice không nêu số) |
+| Áp suất hơi 20 → 40 °C | propan ~8,4 → 13,7 bar; butan ~2,1 → 3,8 bar (tuyệt đối) | NIST WebBook (phương trình Antoine của NIST: propan 8,38 → 13,71 bar; butan 2,08 → 3,77 bar) | chắc |
+| Cảm biến SnO₂ nung 200–400 °C, điện trở giảm khi có gas | đúng | datasheet MQ-6, Figaro | chắc |
+| Ngưỡng báo của máy báo gas | 3–20 % giới hạn nổ dưới, thường 10–20 % | EN 50194-1 (qua tài liệu ngành, chưa đọc bản gốc) | không đưa số lên hình/voice; chỉ ghi "báo khi gas còn rất loãng" |
+| Vị trí lắp | cách bình 1,5–2 m, cách sàn 30–50 cm | PCCC TP.HCM qua Tuổi Trẻ 10/12 | chắc |
+| 29 bình không rõ nguồn gốc | 7/12/2026, phường Tam Thắng; 13 còn gas, 16 hết; không có thiết bị báo rò rỉ | Tuổi Trẻ 10/12 | chắc |
+| Giá máy báo gas gia đình | ~180.000–750.000 đ (rao bán lẻ) | các trang bán lẻ nêu ở khung 9 | chắc ở mức "tham khảo" |
+| Số cứu hoả | 114 | quy định VN | chắc |
+
+## Hiểu sai phổ biến đã tránh
+- "Gas bay lên trần": sai với LPG (nặng hơn không khí); chỉ khí thiên nhiên (metan) mới nhẹ hơn.
+- "Càng nhiều gas càng dễ nổ": sai, trên ~10 % lại thiếu ô-xi; nhưng khi gas loãng dần khi mở cửa, nó lại đi qua vùng nổ, nên vẫn cấm lửa và điện.
+- "Có máy báo là an toàn": máy chỉ báo; vẫn phải khoá van, mở cửa, không bật tắt điện.
+- "Bình gas tự nổ vì nóng": bình có hệ số an toàn và van an toàn; nguy hiểm chính là rò rỉ rồi nổ hỗn hợp khí trong phòng, không nói bình "tự nổ".
+- Không nói điện thoại di động gây nổ gas (chưa được chứng minh).

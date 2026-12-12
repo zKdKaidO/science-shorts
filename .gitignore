@@ -21,3 +21,6 @@ du_lieu/
 *.token
 yeu_cau/
 web/loi_web.txt
+
+# Khung hình cắt sẵn từ cảnh thật (sinh lại bằng video_*/chuan_bi_canh_that.py)
+video_*/assets/clip_*/

@@ -1,0 +1,25 @@
+Nguồn ảnh và video thật dùng trong video_tau_odyssey (tải ngày 11/12/2026 từ NASA Image and Video Library, images.nasa.gov)
+
+Hướng dẫn dùng media của NASA: ảnh/video NASA nói chung không có bản quyền, được dùng cho mục đích giáo dục và thông tin, cần ghi nguồn. Không dùng logo NASA, không gợi ý NASA bảo trợ.
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+Ảnh do NASA đồng tạo với bên khác (MSSS, ASU, Los Alamos...) phải ghi đủ tên ghi trong dòng "Credit".
+
+| File | NASA ID | Nội dung | Ghi nguồn trên hình |
+|---|---|---|---|
+| odyssey_minh_hoa.jpg | PIA04244 | Ảnh minh hoạ tàu Odyssey trên Sao Hỏa (2002) | Ảnh minh hoạ: NASA/JPL |
+| odyssey_ham_khi_quyen.jpg | PIA04246 | Ảnh minh hoạ Odyssey hãm phanh khí quyển (2002) | Ảnh minh hoạ: NASA/JPL |
+| phong_tau_2001.jpg | 01PADIG-180 | Tên lửa Delta II mang Odyssey cất cánh 7/4/2001 | Ảnh: NASA |
+| phong_tau_2001_khoi.jpg | 01PADIG-184 | Cất cánh, khói và hơi nước 7/4/2001 | Ảnh: NASA |
+| ban_do_nuoc_PIA04907.jpg | PIA04907 | Bản đồ khối lượng nước từ phổ kế nơtron của Odyssey (2003) | Ảnh: NASA/JPL/Los Alamos National Laboratory |
+| curiosity_tu_chup.jpg | PIA23240 | Xe Curiosity tự chụp (2019) | Ảnh: NASA/JPL-Caltech/MSSS |
+| odyssey_mars_report_2023.mp4 | JPL-20231122-MARSODf-0001 | "Mars Report" tháng 11/2023 về Odyssey (1920×1080, 128 s) | Video: NASA/JPL-Caltech |
+
+Đoạn sạch trong odyssey_mars_report_2023.mp4 (không người dẫn, không chữ in sẵn; giây tính từ đầu file, đã xem tờ ảnh 1 hình/giây):
+- 29–34 s: đường chân trời Sao Hỏa do Odyssey chụp (ảnh thật THEMIS) → khung 6 hoặc nền khung 1.
+- 38–39 s: mô hình Odyssey trên nền đen, cận thân vàng → khung 3 (mở câu hỏi).
+- 43–44 s, 56–58 s: Odyssey bay trên miệng hố → khung 1, khung 2.
+- 60–63 s: Odyssey trên rìa Sao Hỏa → khung 1 hoặc khung 6.
+- 74–78 s: Odyssey quét bằng chùm thiết bị (vàng) → khung 2.
+- 83–86 s: phóng tên lửa 7/4/2001 (có chữ "APRIL 7, 2001" in sẵn góc trái dưới → cắt khung dọc ở giữa để bỏ chữ, hoặc che) → khung 1, khung 6.
+- 126 s trở đi: có logo NASA → KHÔNG dùng.
+Đoạn có chữ "100,000 ORBITS", "THEMIS", "CO2/WATER/DUST CLOUDS" in sẵn → không dùng (chữ tiếng Anh, khác kiểu phụ đề kênh).

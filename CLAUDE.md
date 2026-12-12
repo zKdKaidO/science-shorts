@@ -6,7 +6,8 @@
 - Render CHỈ bằng GPU (RTX 5060 Ti 16GB, ModernGL + NVENC), cấm render CPU. Windows, Python 3.9.13.
 - Claude là người dựng video hoàn chỉnh trên GPU của người dùng: sinh voice bản D (`python cong_cu/sinh_voice.py <ten>`) → render (`python render.py video_<ten>`) → kiểm tra file ra → xoá `out/khung_NN.mp4` và `out/am_khung_NN.wav` (chỉ giữ `out/video_<ten>.mp4`). Giọng thu thật của người dùng (nếu có) luôn được ưu tiên.
 - Kiến thức phải chính xác, đã kiểm chứng: chỉ dùng kiến thức khoa học tự nhiên (vật lí, hoá, sinh, địa, thiên văn…) được giới khoa học toàn cầu công nhận là đúng, không giới hạn trong SGK; số liệu theo nguồn chuẩn quốc tế (CODATA, SI, IUPAC, NASA/ESA, WHO/IAEA…). CẤM nội dung gây tranh cãi hay chưa được giới khoa học thống nhất (giả thuyết, giả khoa học, "nghe nói", lịch sử ai phát minh trước đang tranh cãi, chính trị/tôn giáo, lời khuyên y tế cá nhân). Không chắc → bỏ, hoặc nói đúng mức ("khoảng", "thường"), không thổi phồng. Mỗi số liệu/tên/năm trong kịch bản phải kiểm lại trước khi người dùng duyệt; đơn giản hoá cho dễ hiểu nhưng không được sai.
-- Chữ trên hình tiếng Anh; voice tiếng Việt, tự nhiên. Chỉ nêu tên nhà khoa học chính.
+- Chữ trên hình tiếng Việt (từ 11/12/2026; trước đó là tiếng Anh), voice tiếng Việt, tự nhiên. Chỉ nêu tên nhà khoa học chính. Ký hiệu, công thức, đơn vị giữ dạng quốc tế.
+- Phụ đề kiểu Shorts: `the_chu.phu_de` + `phu_de_in` (IN HOA, trắng, viền tối, bóng; từ trong `[ngoặc]` đổi vàng). Không dùng dấu "·" ngăn chữ. Xen cảnh thật (ảnh/video NASA, ESA… phạm vi công cộng hoặc giấy phép cho phép) với cảnh code: thật cho "chuyện có thật", code cho "cơ chế bên trong". Mọi cảnh thật phải có dòng ghi nguồn nhỏ trên hình lúc hiện (vd "Ảnh: NASA/JPL-Caltech") và trong `tieu_de.txt`; giữ `assets/CREDIT.txt`.
 - Voice không bao giờ đọc công thức; công thức chỉ hiện trên hình, mỗi khung ≤ 1 thẻ công thức, không rối.
 - Nhịp đọc đều 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
 - Hình đẹp, có chuyển động, nhiều góc máy, có SFX; không dùng người que (dùng mô hình 3D mượt).
@@ -126,6 +127,7 @@ Ma trận `T(v)`, `S(k)`, `Rz(t)` tự định nghĩa trong canh_a.py / the_gioi
 - Ra `video_<ten>/voice/khung_NN.wav` (48 kHz mono, RMS −20 dBFS, peak ≤ −1), `khung_NN_take_K.wav`, `van_ban_da_doc.txt` (soát), `.cache_voice.json` (khung không đổi không sinh lại). Giữ `voice/` để render lại. Báo cáo tiếng/s, đánh dấu ngoài 3,2–3,8.
 - Giọng thu thật luôn thắng: `voice/khung_NN.{m4a,mp3,aac,flac,ogg}` hoặc `.wav` không do script sinh thì không bị ghi đè; bản AI `.wav` cùng khung bị gỡ (core ưu tiên .wav).
 - Phiên âm: `phien_am.txt` (gốc project), dòng `từ gốc = cách đọc`. Số/đơn vị/kí hiệu tự đổi chữ (`cong_cu/chuan_hoa_vb.py`, thử: `python cong_cu/chuan_hoa_vb.py "2,45 kV"`).
+- Phụ đề khớp lời: sau khi sinh voice chạy `python cong_cu/moc_phu_de.py <ten>` (faster-whisper large-v3, GPU) → `voice/moc_chu.json`; trong `video.py` đặt `CUES = cues_tu_moc(voice, {khung: danh_sách_cụm})` (mẫu: `video_tau_odyssey/video.py`). Bản chép lời này cũng dùng để soát đọc sai (vd lặp chữ) — sinh `--takes 3 --ra <thư mục tạm>` rồi chọn bản khớp nhất.
 - Sửa khung đọc sai: thêm dòng phiên âm hoặc sửa câu Voice trong `kich_ban.txt` → chạy lại `--khung N` (văn bản đổi nên tự sinh lại); cùng văn bản mà muốn bản khác → `--khung N --takes 3 --force`. "Tia X" đôi khi đọc ngắn — nghe lại khung có chữ này.
 
 ## 6. Kiểm tra trước khi bàn giao

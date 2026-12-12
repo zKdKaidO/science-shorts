@@ -1,0 +1,129 @@
+# Cháy nhà khi sạc xe điện qua đêm: bên trong cục pin xảy ra chuyện gì? — kịch bản (bản 1, đã duyệt 11/12)
+
+**Thời lượng:** khoảng 122 giây (2:02) · 7 khung · 413 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
+**Đọc:** "lithium-ion" đọc "li-thi-um i-on"; "114" đọc "một một bốn".
+**Ranh giới nội dung:**
+- Các vụ cháy ở TP.HCM (9/10) và Hải Phòng (cuối 10/2026) chưa có kết luận: chỉ nói "nghi liên quan sạc xe điện" như báo đưa, không đoán nguyên nhân.
+- Không nói "xe điện dễ cháy hơn xe xăng" (số liệu còn tranh cãi); không nêu tên hãng xe/pin.
+- Không dùng ảnh/video báo, đài Việt Nam. Cảnh thật: video thử nghiệm cháy pin của cơ quan nhà nước Mỹ (phạm vi công cộng) hoặc Commons, ghi "Video minh hoạ".
+**Tin gốc (móc):**
+- https://www.sggp.org.vn/chay-nha-nghi-sac-xe-dien-qua-dem-mot-cu-ba-tu-vong-post875696.html (TP.HCM, 9/10/2026)
+- https://congluan.vn/vu-chay-nha-nghi-lien-quan-sac-xe-dien-be-16-thang-tuoi-tu-vong-nguoi-chong-van-phai-tho-may-post365324.html (Hải Phòng)
+- https://24hmoney.vn/news/chung-cu-de-chung-xe-dien-vi-rui-ro-chay-no-c3a2699829.html (HH Linh Đàm, cuối 11/2026)
+
+## Phong cách hình và chữ
+- Khung 1 chỉ ảnh/video thật: thử nghiệm pin bốc cháy, phun lửa (US CPSC / NIST / FAA, phạm vi công cộng), dãy xe máy điện để trong nhà. Phần cơ chế dựng 3D. Phụ đề như bản gas đã sửa.
+- **Màu cố định:** ion lithium: vàng chanh; electron: xanh lam; cực âm graphit: xám đen; cực dương ô-xít: tím than; màng ngăn: trắng mờ; nhiệt: cam → đỏ; khí độc: xám xanh.
+- **Camera:** ảnh thật → tầng trệt nhà ống 3D, xe đang sạc → xuyên vào khối pin → vào một cell → kéo ra cả khối pin cháy lan → ra lại nhà ống.
+
+## Ảnh/video thật dự kiến (tìm sau khi duyệt)
+- Video thử nghiệm cháy pin e-bike/hoverboard (US CPSC, FDNY, NIST: tác phẩm của chính phủ Mỹ, phạm vi công cộng; kiểm từng file).
+- Ảnh khối pin xe điện, cell 18650 (Commons).
+- Ảnh xe máy điện đỗ trong nhà/hầm (Commons/Pexels).
+
+## Bố cục
+- Phần 1 — Móc (khung 1).
+- Phần 2 — Cơ chế (khung 2–4): bên trong cell → điều gì làm nó chập → thoát nhiệt dây chuyền.
+- Phần 3 — Vì sao chết người (khung 5) và thói quen (khung 6).
+- Phần 4 — Thiết bị và việc cần làm (khung 7).
+
+---
+
+### Khung 01 — Cháy lúc nửa đêm   `[64 tiếng · ~18,8 s]`
+
+**Voice:** Đêm chín tháng mười, ở Thành phố Hồ Chí Minh, một cụ bà tử vong trong vụ cháy mà người nhà nghi bắt đầu từ chiếc xe điện đang sạc. Vài tuần sau, ở Hải Phòng, một bé mười sáu tháng tuổi mất trong vụ cháy cũng nghi liên quan sạc xe. Vì sao một cục pin có thể thiêu rụi cả căn nhà?
+
+**Kiến thức:** 9/10/2026, đường Đoàn Văn Bơ, TP.HCM: cụ bà 81 tuổi tử vong; người nhà nghi lửa từ xe điện đang sạc qua đêm; đang điều tra (SGGP, VOH). Hải Phòng cuối 10/2026: bé 16 tháng tử vong, nghi liên quan sạc xe điện ở tầng 1 (Công Luận). Chung cư HH Linh Đàm ngừng nhận xe điện cuối 11/2026 (24hmoney).
+**Cảnh thật:** video thử nghiệm pin xe đạp điện bốc cháy, phun lửa (minh hoạ, Mỹ); ảnh dãy xe máy điện trong nhà xe. Dòng nguồn ghi rõ nơi chụp.
+**Chữ trên hình:** "9/10 TP.HCM: [NGHI DO SẠC XE ĐIỆN]"; "HẢI PHÒNG: [BÉ 16 THÁNG] TỬ VONG"; "VÌ SAO [1 CỤC PIN] THIÊU RỤI CẢ NHÀ?".
+**Âm thanh:** crackle, impact, sub_drop, question.
+
+---
+
+### Khung 02 — Bên trong một viên pin   `[57 tiếng · ~16,8 s]`
+
+**Voice:** Pin xe điện gồm hàng chục, có khi hàng trăm viên pin lithium-ion nhỏ ghép lại. Mỗi viên có hai cực, ngăn cách bởi một màng nhựa mỏng hơn sợi tóc, ngâm trong dung dịch dễ cháy. Khi sạc, ion lithium chạy qua màng, chất dồn vào cực âm, giống như nén một chiếc lò xo.
+
+**Kiến thức:** cell lithium-ion: cực âm graphit, cực dương ô-xít kim loại (NMC, LCO) hoặc LFP; màng ngăn polyme xốp ~10–25 µm (sợi tóc ~50–100 µm); chất điện phân là muối lithium trong dung môi hữu cơ cacbonat, dễ cháy (tài liệu ngành pin; NREL). Khối pin xe máy/xe đạp điện ghép nhiều cell 18650/21700 (thường vài chục; ô tô hàng nghìn).
+**Hình ảnh & chuyển động:** từ khối pin 3D trên xe, các cell trụ xếp hàng; một cell tách ra, bóc lớp vỏ: cuộn mỏng 3 lớp (cực âm xám đen, màng trắng, cực dương tím). Phóng vào: ion vàng di chuyển qua màng sang cực âm khi cắm sạc; thanh năng lượng đầy dần, biểu tượng lò xo nén.
+**Chữ trên hình:** "[HÀNG CHỤC] VIÊN PIN GHÉP LẠI"; "MÀNG NGĂN [MỎNG HƠN SỢI TÓC]"; "DUNG DỊCH [DỄ CHÁY]".
+**Công thức:** —
+**Âm thanh:** whoosh, click, electric_hum.
+
+---
+
+### Khung 03 — Khi màng ngăn bị thủng   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Nếu màng ngăn bị thủng, hai cực chạm nhau ngay trong viên pin. Nguyên nhân có thể là pin từng bị va đập, ngấm nước, sạc quá đầy bằng bộ sạc không đúng loại, hay lỗi từ lúc sản xuất. Toàn bộ năng lượng tích trữ xả ra ở một điểm nhỏ, nóng lên rất nhanh.
+
+**Kiến thức:** chập mạch trong do màng ngăn hỏng: hư hại cơ học (va đập, đâm, nén), lạm dụng điện (sạc quá áp, bộ sạc không tương thích), lạm dụng nhiệt, lỗi sản xuất (tạp chất kim loại) (các tổng quan về an toàn pin lithium-ion; US CPSC cảnh báo dùng đúng bộ sạc của nhà sản xuất). Nước (đặc biệt nước ngập) gây ăn mòn, chập (cảnh báo sau ngập lụt của cơ quan PCCC Mỹ).
+**Hình ảnh & chuyển động:** 4 biểu tượng nguyên nhân hiện quanh cell (búa va đập, giọt nước, phích sạc lạ, dấu lỗi nhà máy). Rồi cận màng ngăn: một lỗ thủng, hai cực chạm; dòng electron xanh dồn qua một điểm, điểm đó đỏ rực, nhiệt kế vọt lên.
+**Chữ trên hình:** "VA ĐẬP, [NGẤM NƯỚC]"; "[SẠC KHÔNG ĐÚNG LOẠI]"; "[CHẬP NGAY TRONG] VIÊN PIN".
+**Công thức:** —
+**Âm thanh:** thud, zap, riser.
+
+---
+
+### Khung 04 — Thoát nhiệt dây chuyền   `[61 tiếng · ~17,9 s]`
+
+**Voice:** Khi nóng quá khoảng một trăm rưỡi đến hai trăm độ, bên trong viên pin bắt đầu những phản ứng tự sinh ra nhiệt: càng nóng, phản ứng càng nhanh, lại càng nóng hơn. Dung dịch hoá hơi, phun thành lửa và khói độc. Viên bên cạnh bị nung theo, rồi viên tiếp theo, như những quân cờ đô-mi-nô.
+
+**Kiến thức:** thoát nhiệt (thermal runaway) khởi phát khoảng 150–220 °C tuỳ hoá chất (NREL/JES); phân huỷ lớp SEI, chất điện phân, cực dương; cực dương ô-xít (NMC/LCO) có thể giải phóng ô-xi nên lửa khó dập; khí cháy được và độc (có cả HF, CO) phun ra (các tổng quan; NREL). Lan truyền cell sang cell (UCL; RSC Energy Advances 2026).
+**Hình ảnh & chuyển động:** biểu đồ vòng lặp "NÓNG → PHẢN ỨNG NHANH → NÓNG HƠN" quay nhanh dần. Cell đỏ phồng, van an toàn trên đầu bật, phun tia lửa và khói xám xanh. Camera lùi ra cả khối: nhiệt lan từ cell này sang cell kế bên, từng cell chuyển cam rồi đỏ, đếm 1, 2, 3, …
+**Chữ trên hình:** "TRÊN [150–200°C]"; "[CÀNG NÓNG] CÀNG NÓNG HƠN"; "LAN [TỪNG VIÊN MỘT]".
+**Công thức:** —
+**Âm thanh:** riser, crackle, whoosh (phun), impact.
+
+---
+
+### Khung 05 — Vì sao chết người   `[55 tiếng · ~16,2 s]`
+
+**Voice:** Đám cháy pin rất khó dập, dập rồi vẫn có thể bùng lại. Nguy hiểm hơn, xe thường được sạc ở tầng trệt, ngay lối ra duy nhất của nhà ống, vào ban đêm khi mọi người đang ngủ. Khói độc bốc lên cầu thang rất nhanh, chặn đường thoát của người ở tầng trên.
+
+**Kiến thức:** cháy pin lithium-ion kéo dài, khó dập bằng cách thông thường, có thể bùng lại (VOV, các khuyến cáo PCCC; FDNY). Nhà ống thường có một lối ra ở tầng trệt, nơi để xe; khói theo cầu thang bốc lên (hiệu ứng ống khói — kiến thức PCCC chung; Công an PCCC khuyến cáo không để xe ở lối thoát nạn).
+**Hình ảnh & chuyển động:** nhà ống 3D cắt dọc 3 tầng: xe điện ở tầng trệt cạnh cửa cuốn, đang sạc (đèn nhỏ). Lửa bùng, khói xám đen theo cầu thang lên các tầng (mũi tên), cửa cuốn bị lửa chặn; các tầng trên chuyển tối.
+**Chữ trên hình:** "[KHÓ DẬP], DỄ BÙNG LẠI"; "XE CHẶN [LỐI RA DUY NHẤT]"; "KHÓI [LÊN CẦU THANG]".
+**Công thức:** —
+**Âm thanh:** crackle, drone, wind (khói).
+
+---
+
+### Khung 06 — Những thói quen nguy hiểm   `[47 tiếng · ~13,9 s]`
+
+**Voice:** Nhiều thói quen làm nguy cơ tăng lên: cắm sạc rồi đi ngủ, dùng bộ sạc trôi nổi không đúng loại, xe từng ngập nước hay bị va đập vẫn sạc tiếp, độ thêm pin không rõ nguồn gốc, và để xe chắn ngay lối thoát hiểm.
+
+**Kiến thức:** khuyến cáo của Công an PCCC và chuyên gia: không sạc qua đêm khi không có người trông, dùng sạc và pin chính hãng/đạt chuẩn, không để xe ở lối thoát nạn, kiểm tra pin sau va chạm, ngập nước (SGGP, Báo Lào Cai, Báo Vĩnh Long 04/2026; US CPSC, FDNY).
+**Hình ảnh & chuyển động:** 5 cảnh nhỏ 3D nối tiếp, mỗi cảnh có dấu X đỏ: đồng hồ 0h + phích cắm; bộ sạc lạ; bánh xe ngập nước; khối pin độ buộc dây; xe chắn cửa.
+**Chữ trên hình:** "[1] SẠC RỒI [ĐI NGỦ]", "[2] SẠC [KHÔNG ĐÚNG LOẠI]", "[3] XE [TỪNG NGẬP, VA ĐẬP]", "[4] [ĐỘ PIN] TRÔI NỔI", "[5] XE [CHẮN LỐI THOÁT]".
+**Công thức:** —
+**Âm thanh:** click, error_buzz mỗi ý, stamp.
+
+---
+
+### Khung 07 — Sạc sao cho an toàn   `[73 tiếng · ~21,4 s]`
+
+**Voice:** Một ổ cắm hẹn giờ giá khoảng một trăm nghìn sẽ tự ngắt điện sau số giờ bạn đặt. Một đầu báo khói giá vài trăm nghìn gắn trên trần chỗ để xe sẽ đánh thức cả nhà từ những giây đầu. Sạc khi có người ở nhà, để xe xa lối thoát. Nếu pin phồng, nóng, có mùi lạ: ngừng sạc ngay. Khi cháy: thoát ra trước, rồi gọi một một bốn.
+
+**Kiến thức:** ổ cắm hẹn giờ cơ/điện tử, đầu báo khói độc lập (giá rao bán lẻ 12/2026 — **cần kiểm** trước khi chốt số); dấu hiệu pin hỏng: phồng, nóng bất thường, mùi lạ, tiếng xì (US CPSC, FDNY); khi cháy ưu tiên thoát nạn, gọi 114.
+**Hình ảnh & chuyển động:** tầng trệt 3D an toàn: ổ cắm hẹn giờ (đồng hồ quay, tự tắt); đầu báo khói trên trần nhấp nháy, sóng âm lan lên các tầng. Thẻ giá bật lên. Cuối: dấu hiệu pin hỏng (cell phồng), rồi số 114 to.
+**Chữ trên hình:** "Ổ CẮM HẸN GIỜ ≈ [100.000 Đ]"; "ĐẦU BÁO KHÓI ≈ [300.000–450.000 Đ]" (dòng nhỏ: "giá rao bán lẻ tham khảo, 12/2026"); "PIN [PHỒNG, NÓNG, MÙI LẠ]: NGỪNG SẠC"; "THOÁT RA, GỌI [114]".
+**Công thức:** —
+**Âm thanh:** tick, pop (giá), monitor_beep, success.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Vụ TP.HCM 9/10/2026 | cụ bà 81 tuổi tử vong; nghi do xe điện đang sạc; đang điều tra | SGGP, VOH | chắc ("nghi") |
+| Vụ Hải Phòng cuối 10/2026 | bé 16 tháng tử vong; nghi liên quan sạc xe điện | Công Luận | chắc ("nghi"); **cần kiểm** ngày chính xác |
+| Màng ngăn | ~10–25 µm, mỏng hơn sợi tóc | tài liệu ngành pin | chắc |
+| Ngưỡng thoát nhiệt | ~150–220 °C tuỳ hoá chất | NREL | chắc ("một trăm rưỡi đến hai trăm") |
+| Lan cell sang cell | đúng | UCL, RSC 2026 | chắc |
+| Giá ổ cắm hẹn giờ, đầu báo khói | ~89.000 đ (bộ hẹn giờ, Lazada); đầu báo khói độc lập 299.000–449.000 đ (hacom.vn) | các trang bán lẻ 12/2026 | chắc ở mức tham khảo |
+
+## Hiểu sai phổ biến đã tránh
+- "Pin cháy là do sạc lâu": nguyên nhân là hư hỏng/lỗi bên trong cell; sạc đêm nguy hiểm vì không ai phát hiện kịp.
+- "Dội nước là tắt": cháy pin có thể bùng lại; ưu tiên thoát nạn.
+- "Xe điện dễ cháy hơn xe xăng": không nói (chưa có số liệu thống nhất).

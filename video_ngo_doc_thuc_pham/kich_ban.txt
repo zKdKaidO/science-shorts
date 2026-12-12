@@ -1,0 +1,128 @@
+# Ngộ độc thực phẩm tăng 182%: vi khuẩn sinh sôi nhanh cỡ nào, vì sao đun lại vẫn ngộ độc? — kịch bản (bản 1, chờ duyệt)
+
+**Thời lượng:** khoảng 119 giây (1:59) · 7 khung · 403 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
+**Đọc:** tên vi khuẩn chỉ hiện trên hình; voice nói "tụ cầu vàng", "vi khuẩn trong cơm nguội".
+**Ranh giới nội dung:**
+- Không nêu tên cơ sở, trường học, quán ăn trong các vụ ngộ độc; không đoán nguyên nhân vụ cụ thể.
+- Không hướng dẫn tự điều trị (thuốc, men…); chỉ nói đến cơ sở y tế và báo cho y tế khi nhiều người cùng bị.
+- Số "nhân đôi 20 phút" là trong điều kiện thuận lợi; nói rõ "có loài", "trong điều kiện ấm và ẩm".
+**Tin gốc (móc):**
+- https://vnexpress.net/so-nguoi-ngo-doc-thuc-pham-tang-182-trong-10-thang-dau-nam-5154526.html (Cục ATTP, họp báo 9/12/2026)
+- https://anninhthudo.vn/bo-y-te-thong-tin-ve-viec-sap-xep-to-chuc-lai-mo-hinh-quan-ly-an-toan-thuc-pham-tren-ca-nuoc-post678909.antd
+- https://www.vietnamplus.vn/siet-chat-quan-ly-de-ngan-chan-cac-vu-ngo-doc-thuc-pham-tap-the-va-duong-pho-post1153658.vnp
+
+## Phong cách hình và chữ
+- Khung 1 chỉ ảnh/video thật: bếp ăn tập thể, hàng thức ăn đường phố, khay cơm hộp bày sẵn, ảnh hiển vi vi khuẩn (CDC PHIL / NIAID trên Commons, phạm vi công cộng hoặc CC BY). Phần cơ chế dựng 3D. Phụ đề như bản gas đã sửa.
+- **Màu cố định:** vi khuẩn: xanh lá; độc tố: tím; nhiệt độ an toàn lạnh: xanh dương; vùng nguy hiểm: cam; nhiệt độ nấu an toàn: đỏ; thực phẩm sống: hồng; thực phẩm chín: vàng nâu.
+- **Camera:** ảnh thật → hộp cơm 3D trên bàn → phóng vào hạt cơm → vi khuẩn nhân lên → kéo ra căn bếp.
+
+## Ảnh/video thật dự kiến (tìm sau khi duyệt)
+- Ảnh hiển vi điện tử tụ cầu vàng, Bacillus cereus, Salmonella (CDC PHIL / NIAID, phạm vi công cộng hoặc CC BY 2.0).
+- Hàng thức ăn đường phố, cơm hộp, bếp ăn đông người (Commons/Pexels; tránh ảnh nhận diện được người).
+
+## Bố cục
+- Phần 1 — Móc (khung 1).
+- Phần 2 — Cơ chế (khung 2–4): vi khuẩn nhân đôi → vùng nhiệt nguy hiểm → độc tố không bị phá khi đun lại.
+- Phần 3 — Vì sao bữa ăn đông người dễ ngộ độc (khung 5) và lây chéo (khung 6).
+- Phần 4 — 5 chìa khoá của WHO (khung 7).
+
+---
+
+### Khung 01 — Tăng 182%   `[61 tiếng · ~17,9 s]`
+
+**Voice:** Mười tháng đầu năm nay, cả nước có gần bốn nghìn người bị ngộ độc thực phẩm, tăng một trăm tám mươi hai phần trăm so với cùng kỳ, mười bốn người đã chết. Phần lớn đến từ bếp ăn tập thể và thức ăn đường phố. Một hộp cơm trông vẫn ngon lành, bên trong đang xảy ra chuyện gì?
+
+**Kiến thức:** 10 tháng 2026: 102 vụ, 3.956 người mắc, 14 tử vong; số vụ +45 %, số người mắc +182 % so với cùng kỳ; tăng chủ yếu ở ngộ độc tập thể và thức ăn đường phố phục vụ nhiều người (Cục ATTP, họp báo 9/12/2026; VnExpress, An ninh Thủ đô, VietnamPlus).
+**Cảnh thật:** bếp ăn đông người, hàng thức ăn đường phố, khay cơm hộp; ảnh hiển vi vi khuẩn. Dòng nguồn ghi "Ảnh minh hoạ".
+**Chữ trên hình:** "10 THÁNG: [3.956 NGƯỜI] NGỘ ĐỘC"; "[TĂNG 182%]"; "[14 NGƯỜI] TỬ VONG"; "BẾP TẬP THỂ, [THỨC ĂN ĐƯỜNG PHỐ]".
+**Âm thanh:** count_up (số 3.956 — dùng `dem_so` có ô chữ số cố định), sub_drop, question.
+
+---
+
+### Khung 02 — Cứ 20 phút gấp đôi   `[55 tiếng · ~16,2 s]`
+
+**Voice:** Trong điều kiện ấm và ẩm, có những loài vi khuẩn cứ khoảng hai mươi phút lại phân đôi một lần. Một con thành hai, hai thành bốn. Sau hai giờ là sáu mươi tư con. Sau sáu giờ, đã hơn hai trăm nghìn con. Và đồ ăn trông, ngửi vẫn hoàn toàn bình thường.
+
+**Kiến thức:** thời gian thế hệ của nhiều vi khuẩn gây bệnh trong điều kiện tối ưu ~20 phút (E. coli ~20 phút; Clostridium perfringens có thể ~10 phút) (giáo trình vi sinh; FDA Bad Bug Book). 2^6 = 64 (2 giờ); 2^18 = 262.144 (6 giờ). Thực phẩm nhiễm khuẩn gây bệnh thường không đổi mùi vị (WHO Five Keys manual).
+**Hình ảnh & chuyển động:** phóng vào hạt cơm: 1 vi khuẩn xanh lá hình que, thắt eo, tách đôi; đồng hồ chạy 0:20, 0:40…; số lượng nhân đôi lan khắp bề mặt; bộ đếm số (dem_so) chạy 1 → 64 → 262.144. Kéo ra: hộp cơm vẫn trông ngon lành.
+**Chữ trên hình:** "[20 PHÚT] GẤP ĐÔI"; "2 GIỜ: [64]"; "6 GIỜ: [262.144]"; "[VẪN THƠM, VẪN NGON]".
+**Công thức:** —
+**Âm thanh:** pop (mỗi lần phân đôi), tick, count_up.
+
+---
+
+### Khung 03 — Vùng nhiệt nguy hiểm   `[58 tiếng · ~17,1 s]`
+
+**Voice:** Vi khuẩn sinh sôi mạnh nhất trong khoảng từ năm đến sáu mươi độ, đúng bằng nhiệt độ phòng ở nước ta. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu chín ở nhiệt độ phòng quá hai giờ. Dưới năm độ, chúng chậm lại. Trên sáu mươi độ, chúng không sinh sôi được.
+
+**Kiến thức:** "vùng nhiệt độ nguy hiểm" 5–60 °C; không để thức ăn chín ở nhiệt độ phòng quá 2 giờ; giữ nóng trên 60 °C, giữ lạnh dưới 5 °C (WHO "Five Keys to Safer Food", chìa khoá 4). Tủ lạnh làm chậm chứ không giết vi khuẩn (WHO).
+**Hình ảnh & chuyển động:** nhiệt kế 3D lớn: dải xanh dương dưới 5 °C, dải cam 5–60 °C ghi "VÙNG NGUY HIỂM", dải đỏ trên 60 °C. Kim chỉ ở 30 °C (biểu tượng mặt trời). Đồng hồ "2 GIỜ" đếm ngược bên cạnh hộp cơm. Ba ô nhỏ: lạnh — vi khuẩn bất động; cam — nhân lên rộn ràng; đỏ — vi khuẩn mờ đi.
+**Chữ trên hình:** "VÙNG NGUY HIỂM: [5–60°C]"; "ĐỒ CHÍN ĐỂ NGOÀI [TỐI ĐA 2 GIỜ]"; "DƯỚI 5°C: [CHẬM LẠI]".
+**Công thức:** —
+**Âm thanh:** tick, riser, ding.
+
+---
+
+### Khung 04 — Vì sao đun lại vẫn ngộ độc   `[58 tiếng · ~17,1 s]`
+
+**Voice:** Nhiều người nghĩ cứ đun sôi lại là an toàn. Nhưng vài loại vi khuẩn, như tụ cầu vàng, hay vi khuẩn hay gặp trong cơm để nguội lâu, tiết ra độc tố chịu được nhiệt. Đun sôi có thể giết vi khuẩn, nhưng độc tố chúng để lại vẫn còn nguyên, và vẫn khiến bạn ngộ độc.
+
+**Kiến thức:** độc tố ruột của Staphylococcus aureus bền nhiệt, không bị phá huỷ khi đun nấu thông thường; Bacillus cereus (thường gặp ở cơm, tinh bột để nguội ở nhiệt độ phòng) tạo độc tố gây nôn (cereulide) bền nhiệt (FDA Bad Bug Book; WHO). Bào tử B. cereus sống sót khi nấu, nảy mầm khi cơm nguội dần.
+**Hình ảnh & chuyển động:** nồi 3D đun sôi (bọt), vi khuẩn xanh lá mờ đi và tan — nhưng các chấm độc tố tím (hình lục giác nhỏ) vẫn trôi nguyên vẹn, phát sáng. Nhãn "S. AUREUS", "B. CEREUS" nhỏ. Kết: muỗng cơm vẫn có chấm tím.
+**Chữ trên hình:** "ĐUN SÔI: [VI KHUẨN CHẾT]"; "NHƯNG [ĐỘC TỐ VẪN CÒN]"; "[CƠM NGUỘI] ĐỂ LÂU".
+**Công thức:** —
+**Âm thanh:** bubble, sparkle (độc tố), error_buzz.
+
+---
+
+### Khung 05 — Vì sao bữa ăn đông người dễ ngộ độc   `[54 tiếng · ~15,9 s]`
+
+**Voice:** Đó là lý do bếp tập thể và hàng quán đông khách dễ xảy ra ngộ độc. Để kịp giờ, đồ ăn được nấu từ rất sớm, bày ra nhiệt độ phòng hàng giờ liền, chia ra hàng trăm phần. Chỉ một nồi bị nhiễm, hàng trăm người cùng bị ngộ độc một lúc.
+
+**Kiến thức:** các yếu tố thường gặp trong ngộ độc tập thể: nấu quá sớm trước khi ăn, giữ ở nhiệt độ phòng quá lâu, làm nguội chậm, nhiễm chéo (WHO; Cục ATTP nêu tăng ở bếp tập thể và thức ăn đường phố phục vụ nhiều người). Nói ở mức chung, không gắn vào vụ cụ thể.
+**Hình ảnh & chuyển động:** đồng hồ 5:00 sáng: nồi lớn nấu xong. Đồng hồ quay nhanh tới 11:00, thanh vi khuẩn trong nồi dâng lên (vùng cam). Nồi chia thành hàng trăm hộp nhỏ bay ra thành lưới, mỗi hộp có chấm xanh; bộ đếm "HÀNG TRĂM PHẦN".
+**Chữ trên hình:** "NẤU [TỪ RẤT SỚM]"; "BÀY [HÀNG GIỜ LIỀN]"; "1 NỒI NHIỄM: [HÀNG TRĂM NGƯỜI]".
+**Công thức:** —
+**Âm thanh:** tick nhanh, whoosh, count_up.
+
+---
+
+### Khung 06 — Lây chéo từ thớt và tay   `[48 tiếng · ~14,2 s]`
+
+**Voice:** Ở nhà, đường lây hay gặp nhất là lây chéo: cùng một con dao, một cái thớt vừa thái thịt sống, lại thái tiếp đồ chín ăn ngay. Vi khuẩn trên thịt sống, đáng lẽ sẽ chết khi nấu, nay chuyển thẳng sang món không cần nấu nữa.
+
+**Kiến thức:** tách riêng thực phẩm sống và chín; dùng dao thớt riêng (WHO Five Keys, chìa khoá 2). Thịt sống, hải sản có thể mang vi khuẩn gây bệnh (Salmonella, Campylobacter) (WHO).
+**Hình ảnh & chuyển động:** thớt 3D: miếng thịt hồng có chấm xanh; dao thái, chấm xanh dính lên dao và thớt; tiếp theo thái dưa chuột/thịt luộc vàng nâu: chấm xanh nhảy sang. Mũi tên "SỐNG → CHÍN" kèm dấu X. Kết: hai thớt khác màu, dấu tích xanh.
+**Chữ trên hình:** "[LÂY CHÉO]"; "DAO THỚT [DÙNG CHUNG]"; "SỐNG, CHÍN [TÁCH RIÊNG]".
+**Công thức:** —
+**Âm thanh:** chop (dao), pop, error_buzz, ding.
+
+---
+
+### Khung 07 — Năm chìa khoá   `[69 tiếng · ~20,2 s]`
+
+**Voice:** Tổ chức Y tế Thế giới tóm lại năm chìa khoá: giữ sạch, tách riêng sống và chín, nấu chín kỹ, giữ đồ ăn ở nhiệt độ an toàn, và dùng nước, nguyên liệu an toàn. Hâm lại thì đun cho nóng đều tới sôi. Nếu nhiều người cùng nôn, đau bụng sau một bữa ăn, hãy đến cơ sở y tế và báo cho y tế địa phương.
+
+**Kiến thức:** WHO "Five Keys to Safer Food": keep clean; separate raw and cooked; cook thoroughly; keep food at safe temperatures; use safe water and raw materials. Hâm lại kỹ, nóng đều (WHO: tới ≥ 70 °C/sôi đối với súp, món hầm). Khi nghi ngộ độc tập thể: đến cơ sở y tế, báo cơ quan y tế (khuyến cáo Cục ATTP).
+**Hình ảnh & chuyển động:** 5 chiếc chìa khoá 3D xoay lần lượt hiện ra, mỗi chìa có biểu tượng (bàn tay, 2 thớt, ngọn lửa, nhiệt kế, giọt nước). Cuối: nồi canh sôi; biểu tượng chữ thập y tế.
+**Chữ trên hình:** "[1] GIỮ SẠCH"; "[2] TÁCH SỐNG, CHÍN"; "[3] NẤU CHÍN KỸ"; "[4] [NHIỆT ĐỘ AN TOÀN]"; "[5] NƯỚC, NGUYÊN LIỆU AN TOÀN"; "NHIỀU NGƯỜI CÙNG BỊ: [ĐẾN CƠ SỞ Y TẾ]".
+**Công thức:** —
+**Âm thanh:** ding (mỗi chìa), success.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Ngộ độc 10 tháng 2026 | 102 vụ; 3.956 người; 14 chết; người mắc +182 % so với cùng kỳ | Cục ATTP 9/12/2026 (VnExpress, ANTĐ, VietnamPlus) | chắc |
+| Thời gian nhân đôi | ~20 phút ở điều kiện tối ưu (một số loài) | giáo trình vi sinh, FDA Bad Bug Book | chắc ("có những loài") |
+| 2 giờ → 64; 6 giờ → 262.144 | 2^6, 2^18 | tự tính | chắc |
+| Vùng nhiệt nguy hiểm | 5–60 °C; tối đa 2 giờ ở nhiệt độ phòng | WHO Five Keys | chắc |
+| Độc tố bền nhiệt | tụ cầu vàng; B. cereus (cereulide) | FDA Bad Bug Book, WHO | chắc |
+| 5 chìa khoá | như trên | WHO | chắc |
+
+## Hiểu sai phổ biến đã tránh
+- "Đun sôi lại là an toàn": không phá được độc tố bền nhiệt.
+- "Đồ ăn hỏng thì sẽ có mùi": vi khuẩn gây bệnh thường không làm đổi mùi vị.
+- "Tủ lạnh giết vi khuẩn": chỉ làm chậm lại.

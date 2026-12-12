@@ -1,0 +1,22 @@
+Tiêu đề: Sạc xe điện qua đêm: bên trong cục pin xảy ra chuyện gì mà có thể thiêu rụi cả nhà? 🔋🔥
+
+Mô tả:
+Những tuần qua có nhiều vụ cháy nhà nghi liên quan đến sạc xe điện (TP.HCM 9/10/2026, Hải Phòng cuối 10/2026; các vụ đang được điều tra). Video giải thích: một khối pin gồm nhiều viên pin lithium-ion; màng ngăn mỏng hơn sợi tóc giữ hai cực tách nhau; khi màng thủng (va đập, ngấm nước, sạc không đúng loại, lỗi sản xuất) pin chập ngay bên trong; trên khoảng 150–200°C xảy ra "thoát nhiệt" lan từng viên; vì sao cháy ở tầng trệt nhà ống lại nguy hiểm đến tính mạng.
+Nên: dùng đúng bộ sạc, sạc khi có người thức, để xe xa lối thoát, lắp đầu báo khói, dùng ổ cắm hẹn giờ. Pin phồng, nóng, mùi lạ: ngừng sạc. Khi cháy: thoát ra trước, gọi 114.
+
+Nguồn tin và kiến thức:
+- SGGP: Cháy nhà nghi do sạc xe điện qua đêm, một cụ bà tử vong (9/10/2026)
+- Công Luận: Vụ cháy nhà nghi liên quan sạc xe điện ở Hải Phòng
+- 24hmoney: Chung cư dè chừng xe điện vì rủi ro cháy nổ (11/2026)
+- NREL, các tổng quan khoa học về thoát nhiệt pin lithium-ion; Finegan và cộng sự, Nature Communications 6:6924 (2015)
+- Khuyến cáo của Cảnh sát PCCC, US CPSC, FDNY về sạc pin lithium-ion
+- Giá ổ cắm hẹn giờ, đầu báo khói: giá rao bán lẻ tham khảo, 12/2026 (không quảng cáo hãng nào)
+
+Ảnh/video minh hoạ (Wikimedia Commons):
+- Video cháy pin xe đạp điện trong nhà ở Mỹ: KSL News Utah, CC BY 3.0
+- Ảnh nhiệt viên pin lúc thoát nhiệt: Finegan D. và cộng sự, Nature Communications 2015, CC BY 4.0
+- Khối pin lithium-ion sau khi cháy (Boston, 2013): NTSB, phạm vi công cộng
+- Pin 18650 hỏng sau 5 năm: Retired electrician, CC0
+Trang gốc từng file: assets/CREDIT.txt
+
+#khoahoc #xedien #pinlithium #chaynha #antoan #shorts
