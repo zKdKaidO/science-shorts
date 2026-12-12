@@ -6,6 +6,7 @@
   du_lieu/tin_<ngày>.jsonl  — dữ liệu thô
   du_lieu/da_thay.json      — link đã thấy (giữ 21 ngày) để hôm sau chỉ còn tin mới
   du_lieu/nhat_ky.txt       — nhật ký mỗi lần chạy
+Có tin mới rồi thì xoá tin_<ngày> của các ngày trước (bản đề xuất trong de_xuat/ vẫn giữ).
 
 Chạy:  python cong_cu/thu_thap.py                 (chạy ngay, ghi đè bản hôm nay)
        python cong_cu/thu_thap.py --neu-chua-chay  (bỏ qua nếu hôm nay đã chạy — dùng cho lịch mở máy)
@@ -51,6 +52,34 @@ def tai(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
+
+
+def don_ngay_cu(hom_nay, thu_muc=OUT, cho=ROOT / "yeu_cau" / "cho"):
+    """Xoá tin các ngày trước. Giữ ngày đang có yêu cầu chấm điểm chờ xử lí trên web.
+
+    Không đụng da_thay.json: file này chỉ chứa link, để hôm sau không lấy lại tin cũ.
+    """
+    giu = {hom_nay}
+    for f in cho.glob("*.json"):
+        try:
+            giu.add(json.loads(f.read_text(encoding="utf-8")).get("ngay"))
+        except (OSError, ValueError, AttributeError):
+            pass
+    da_xoa = []
+    for f in sorted(thu_muc.glob("tin_*")):
+        m = re.fullmatch(r"tin_(\d{4}-\d{2}-\d{2})\.(md|jsonl)", f.name)
+        if m and m.group(1) < hom_nay and m.group(1) not in giu:
+            try:
+                f.unlink()
+                da_xoa.append(f.name)
+            except OSError:
+                pass  # Đang mở ở chương trình khác: hôm sau xoá tiếp.
+    nk = thu_muc / "nhat_ky.txt"
+    if nk.exists():
+        dong = nk.read_text(encoding="utf-8").splitlines()
+        if len(dong) > 200:
+            nk.write_text("\n".join(dong[-200:]) + "\n", encoding="utf-8")
+    return da_xoa
 
 
 def cho_mang(urls, toi_da=180):
@@ -239,6 +268,10 @@ def main(argv=None):
         L += ["_Mỗi mục chỉ hiện {} tin đầu; đủ cả ở tin_{}.jsonl._".format(N, hom_nay), ""]
     md.write_text("\n".join(L), encoding="utf-8")
     log("Xong: {} tin mới ({} ưu tiên), {} nguồn lỗi → {}".format(len(tat_ca), len(uu_tien), len(loi), md.name))
+    if tat_ca:  # Chỉ xoá tin cũ khi đã có tin mới thay thế.
+        cu = don_ngay_cu(hom_nay)
+        if cu:
+            log("Đã xoá {} file tin ngày cũ.".format(len(cu)))
     if a.mo:
         os.startfile(str(md))
     return 0
