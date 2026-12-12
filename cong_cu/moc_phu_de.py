@@ -83,7 +83,7 @@ def main():
     if Path(sys.executable).resolve() != VENV_PY.resolve() and VENV_PY.exists():
         sys.exit(subprocess.call([str(VENV_PY), __file__, *sys.argv[1:]]))
     ten = sys.argv[1]
-    vd = ROOT / ("video_" + ten) / "voice"
+    vd = ROOT / "du_an" / ("video_" + ten) / "voice"
     _nap_dll()
     from faster_whisper import WhisperModel
     model = WhisperModel("large-v3", device="cuda", compute_type="float16")

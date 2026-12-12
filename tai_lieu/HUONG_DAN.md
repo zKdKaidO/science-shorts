@@ -26,7 +26,7 @@ python render.py video_demo --draft
 python render.py video_demo
 ```
 
-Bản `--preview` cần GPU để tạo ảnh, không phải chế độ CPU fallback. Kết quả nằm trong `video_demo/out/`.
+Bản `--preview` cần GPU để tạo ảnh, không phải chế độ CPU fallback. Kết quả nằm trong `thanh_pham/` (bản nháp và ảnh xem trước: `du_an/video_demo/out/`).
 
 ## 4. Tạo video riêng
 
@@ -34,7 +34,7 @@ Bản `--preview` cần GPU để tạo ảnh, không phải chế độ CPU fal
 python tao_video_moi.py con_lac_lo_xo
 ```
 
-Sau đó chỉnh `video_con_lac_lo_xo/video.py`, `canh_a.py`, `kich_ban.txt` và `tieu_de.txt`. Thêm file ghi âm vào `video_con_lac_lo_xo/voice/khung_01.m4a`, v.v.
+Sau đó chỉnh `du_an/video_con_lac_lo_xo/video.py`, `canh_a.py`, `kich_ban.txt` và `tieu_de.txt`. Thêm file ghi âm vào `du_an/video_con_lac_lo_xo/voice/khung_01.m4a`, v.v.
 
 ```powershell
 python render.py video_con_lac_lo_xo --preview
@@ -47,7 +47,7 @@ python render.py video_con_lac_lo_xo --profile
 python render.py video_con_lac_lo_xo
 ```
 
-Kết quả cuối: `video_con_lac_lo_xo/out/video_con_lac_lo_xo.mp4`. Clip lẻ: `out/khung_XX.mp4`; hình xem trước: `out/xem_truoc/` và `contact.jpg`.
+Kết quả cuối: `thanh_pham/video_con_lac_lo_xo.mp4`. Trong `du_an/video_con_lac_lo_xo/`: clip lẻ `out/khung_XX.mp4`; hình xem trước: `out/xem_truoc/` và `contact.jpg`.
 
 ## 5. Giọng đọc và nhịp video
 

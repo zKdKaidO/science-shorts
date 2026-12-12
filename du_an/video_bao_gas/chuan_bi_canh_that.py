@@ -1,5 +1,5 @@
 """Cắt sẵn clip thật (Wikimedia Commons, CC BY 3.0) thành chuỗi ảnh dọc 1080×1920 cho the_gioi.clip.
-Chạy 1 lần:  python video_bao_gas/chuan_bi_canh_that.py
+Chạy 1 lần:  python du_an/video_bao_gas/chuan_bi_canh_that.py
 Clip gốc 640×352: đặt hình gốc phóng 2× ở giữa, nền là chính hình đó phóng kín khung và làm mờ.
 Nguồn: assets/CREDIT.txt."""
 import shutil

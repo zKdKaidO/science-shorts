@@ -24,6 +24,7 @@ from am_thanh import am_thanh
 from .design_tokens import DUCK, PAD_GAIN, SFX_GAIN, SFX_LEAD, SFX_LEVEL
 
 ROOT = CORE_ROOT
+THANH_PHAM = CORE_ROOT / "thanh_pham"   # mp4 hoàn chỉnh của mọi video nằm chung ở đây
 KHUNG = []
 SFX = {}
 VIDEO_NAME = "video_demo"
@@ -435,8 +436,13 @@ def main(argv=None):
                 if r["k"] in ids or not reusable(out, r):
                     render_clip(renderer, r, out)
             if not args.only:
-                name = VIDEO_NAME + ".mp4" if len(part) == len(KHUNG) else f"video_khung_{ids[0]}-{ids[-1]}.mp4"
-                join(out, part, out / name)
+                if len(part) != len(KHUNG):
+                    dich = out / f"video_khung_{ids[0]}-{ids[-1]}.mp4"
+                elif args.draft or root != ROOT.resolve():
+                    dich = out / (VIDEO_NAME + ".mp4")   # bản nháp không đè lên bản hoàn chỉnh
+                else:
+                    dich = THANH_PHAM / (VIDEO_NAME + ".mp4")
+                join(out, part, dich)
         if args.profile:
             print("Profile seconds:", renderer.times)
     print(f"Total wall {time.perf_counter() - start:.2f}s | Python CPU {time.process_time() - cpu:.2f}s")

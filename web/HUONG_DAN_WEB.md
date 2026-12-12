@@ -17,7 +17,8 @@ Server chạy ẩn mà dừng: xem lỗi ở `web/loi_web.txt`. Tunnel chạy �
 ## Dùng
 1. Bấm trên trang: chọn tin, chấm điểm, chọn đề xuất, duyệt kịch bản, góp ý từng khung, thêm cách đọc. Mỗi lần bấm ghi một file vào `yeu_cau/cho/`.
 2. Nhắn Claude **"làm việc trên web"**. Claude xử lý hàng đợi theo `quy_trinh/hang_doi_web.md` rồi chuyển file sang `yeu_cau/xong/`, kèm kết quả.
-3. Video xong hiện ở tab Video → Xem video, kèm tiêu đề để chép.
+3. Video xong hiện ở tab Video, cột "Xong, chờ đăng": xem, tải về, chép tiêu đề.
+4. Đăng xong bấm **Đánh dấu đã đăng**, chọn giữ file 1/3/7 ngày hoặc không tự xoá. Tới hẹn, server (`web/da_dang.py`, kiểm tra mỗi 10 phút) xoá `thanh_pham/video_<ten>.mp4`; kịch bản, code, giọng trong `du_an/` giữ nguyên. Trước giờ đó bấm **Bỏ đánh dấu** để huỷ. Dựng lại video thì phải đánh dấu lại.
 
 ## Gỡ bỏ
 - `Unregister-ScheduledTask -TaskName ScienceShorts-Web,ScienceShorts-Tunnel -Confirm:$false`

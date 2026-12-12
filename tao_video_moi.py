@@ -7,9 +7,9 @@ ROOT=Path(__file__).resolve().parent
 
 def create(name):
     if not name or not name.replace('_','').isalnum():raise ValueError('Tên chỉ gồm chữ, số, dấu gạch dưới')
-    target=ROOT/('video_'+name)
+    target=ROOT/'du_an'/('video_'+name)
     if target.exists():raise FileExistsError('Thư mục đã tồn tại: {}'.format(target))
-    shutil.copytree(ROOT/'video_mau',target,ignore=shutil.ignore_patterns('out','__pycache__','*.pyc'))
+    shutil.copytree(ROOT/'du_an'/'video_mau',target,ignore=shutil.ignore_patterns('out','__pycache__','*.pyc'))
     v=target/'video.py'
     s=v.read_text(encoding='utf-8').replace('TÊN VIDEO MẪU',name.replace('_',' ').capitalize())
     v.write_text(s,encoding='utf-8')

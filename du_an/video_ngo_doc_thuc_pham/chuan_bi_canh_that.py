@@ -1,5 +1,5 @@
 """Cắt sẵn clip thật thành chuỗi ảnh dọc 1080×1920 (30 hình/giây) cho the_gioi.clip.
-Chạy 1 lần:  python video_ngo_doc_thuc_pham/chuan_bi_canh_that.py
+Chạy 1 lần:  python du_an/video_ngo_doc_thuc_pham/chuan_bi_canh_that.py
 Hình gốc đặt ở giữa, nền là chính hình đó phóng kín khung và làm mờ. Timelapse B. cereus: mỗi hình cách 5 phút, khoảng 87 giờ.
 Nguồn: assets/CREDIT.txt."""
 import shutil

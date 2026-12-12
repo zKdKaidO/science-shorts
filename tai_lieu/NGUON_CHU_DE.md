@@ -88,7 +88,7 @@ Luật kênh trong CLAUDE.md vẫn giữ nguyên: không chính trị, không tr
 ```
 
 1. **Thu thập:** một script đọc danh sách nguồn trong `nguon_chu_de/nguon.yaml` (tầng 1), lưu tiêu đề, link, ngày vào một file theo tuần. Không cần đăng nhập, chỉ RSS/JSON công khai.
-2. **Lọc và chấm điểm:** mỗi tin được hỏi: (a) có cơ chế vật lí/hoá/sinh giải thích được không; (b) có đụng chính trị, tôn giáo, chuyện đang tranh cãi không (có thì loại); (c) bao nhiêu nguồn cùng đưa tin (độ nóng); (d) đã làm chủ đề này chưa (so với các thư mục `video_*`); (e) có ích cho an toàn hay đời sống người xem không.
+2. **Lọc và chấm điểm:** mỗi tin được hỏi: (a) có cơ chế vật lí/hoá/sinh giải thích được không; (b) có đụng chính trị, tôn giáo, chuyện đang tranh cãi không (có thì loại); (c) bao nhiêu nguồn cùng đưa tin (độ nóng); (d) đã làm chủ đề này chưa (so với các thư mục `du_an/video_*`); (e) có ích cho an toàn hay đời sống người xem không.
 3. **Gói nghiên cứu:** với 3–5 chủ đề điểm cao nhất, soạn sẵn: câu móc, 3–5 ý cơ chế, bảng số liệu kèm nguồn tầng 2–3, các điểm dễ hiểu sai cần tránh. Đây chính là phần "Ghi chú" và "Số liệu" trong kịch bản E10.
 4. **Người dùng duyệt:** giữ đúng luật kênh, người dùng chọn chủ đề và duyệt kịch bản trước khi viết code.
 5. **Phần còn lại:** như CLAUDE.md mục 2.

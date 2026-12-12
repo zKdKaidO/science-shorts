@@ -1,5 +1,5 @@
 """Cắt sẵn clip thật thành chuỗi ảnh dọc 1080×1920 (30 hình/giây) cho the_gioi.clip.
-Chạy 1 lần:  python video_chay_pin_xe_dien/chuan_bi_canh_that.py
+Chạy 1 lần:  python du_an/video_chay_pin_xe_dien/chuan_bi_canh_that.py
 Hình gốc đặt ở giữa, nền là chính hình đó phóng kín khung và làm mờ. Clip KSL: cắt bỏ dải chữ của đài phía dưới.
 Nguồn: assets/CREDIT.txt."""
 import shutil

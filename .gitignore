@@ -6,10 +6,11 @@ __pycache__/
 
 # Dữ liệu cá nhân: giọng mẫu và voice AI clone giọng người dùng
 giong_mau/
-video_*/voice/
+voice/
 
-# Kết quả dựng (nặng, sinh lại được)
+# Kết quả dựng (nặng, sinh lại được) và sổ đã đăng
 out/
+thanh_pham/
 *.mp4
 *.zip
 
@@ -22,5 +23,5 @@ du_lieu/
 yeu_cau/
 web/loi_web.txt
 
-# Khung hình cắt sẵn từ cảnh thật (sinh lại bằng video_*/chuan_bi_canh_that.py)
-video_*/assets/clip_*/
+# Khung hình cắt sẵn từ cảnh thật (sinh lại bằng du_an/video_*/chuan_bi_canh_that.py)
+**/assets/clip_*/

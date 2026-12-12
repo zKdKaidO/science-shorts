@@ -16,7 +16,7 @@ Khi người dùng nhắn **"làm việc trên web"** (hoặc tương tự), Cla
 | loai | Trường | Claude làm |
 |---|---|---|
 | `cham_diem` | `ngay` | Chấm `du_lieu/tin_<ngay>.md` theo `quy_trinh/cham_diem.md` → `de_xuat/de_xuat_chu_de_<ngay>.md` |
-| `chon_tin` | `tieu_de`, `link`, `ghi_chu` | Coi như người dùng chọn chủ đề này: nghiên cứu, kiểm chứng, tạo `video_<ten>/`, viết kịch bản **chờ duyệt** theo `quy_trinh/khuon_kich_ban.md`. Dòng đầu `kich_ban.txt` phải có "(bản N, chờ duyệt)". |
+| `chon_tin` | `tieu_de`, `link`, `ghi_chu` | Coi như người dùng chọn chủ đề này: nghiên cứu, kiểm chứng, tạo `du_an/video_<ten>/`, viết kịch bản **chờ duyệt** theo `quy_trinh/khuon_kich_ban.md`. Dòng đầu `kich_ban.txt` phải có "(bản N, chờ duyệt)". |
 | `chon_de_xuat` | `file`, `so`, `ghi_chu` | Như `chon_tin`, lấy đề xuất số `so` trong `de_xuat/<file>` |
 | `duyet_kich_ban` | `ten` | Người dùng đã duyệt: đổi dòng đầu thành "(bản N, đã duyệt <ngày>)", viết code → kiểm tra → sinh voice D → render GPU → dọn clip lẻ → commit (không voice/out) |
 | `gop_y` | `ten`, `khung`, `ghi_chu` | Sửa khung đó trong `kich_ban.txt`. Nếu kịch bản đã duyệt và video đã dựng: sửa code/voice khung đó rồi render lại. Nếu góp ý đụng tới số liệu, kiểm chứng lại. |

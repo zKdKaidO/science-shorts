@@ -1,5 +1,5 @@
 # Danh sách nguồn cho quy trình đề xuất chủ đề (tầng 1 = phát hiện; tầng 2–3 = kiểm chứng).
-# Đọc bởi cong_cu/thu_thap.py (tự chạy lần đầu mở máy mỗi ngày). Xem NGUON_CHU_DE.md.
+# Đọc bởi cong_cu/thu_thap.py (tự chạy lần đầu mở máy mỗi ngày). Xem tai_lieu/NGUON_CHU_DE.md.
 # kiem_tra: ngày kiểm tra gần nhất là địa chỉ còn trả về dữ liệu.
 
 phat_hien:

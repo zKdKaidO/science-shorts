@@ -18,7 +18,7 @@
 
 ## Dựng video
 
-`video_<ten>/video.py`:
+`du_an/video_<ten>/video.py`:
 
 ```python
 from canh_a import khung1, khung2

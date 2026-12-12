@@ -3,7 +3,8 @@
 Chạy:   py -3.9 web/may_chu.py            → http://127.0.0.1:8765
 Từ xa:  Cloudflare Tunnel trỏ shorts.zkd.id.vn → 127.0.0.1:8765, khoá bằng Cloudflare Access (xem web/HUONG_DAN_WEB.md).
 
-Trang chỉ ĐỌC dữ liệu project (tin, đề xuất, kịch bản, video) và GHI yêu cầu vào hàng đợi `yeu_cau/cho/`.
+Trang ĐỌC dữ liệu project (tin, đề xuất, kịch bản, video), GHI yêu cầu vào hàng đợi `yeu_cau/cho/`,
+và ghi dấu "đã đăng" (web/da_dang.py); mp4 đã đăng được tự xoá khi tới hẹn.
 Không chạy lệnh, không gọi AI. Claude xử lý hàng đợi khi người dùng nhắn "làm việc trên web"
 (quy trình: quy_trinh/hang_doi_web.md).
 Chỉ dùng thư viện chuẩn Python 3.9.
@@ -21,8 +22,11 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
+import da_dang
+
 GOC = Path(__file__).resolve().parent.parent
 WEB = Path(__file__).resolve().parent
+DU_AN = GOC / "du_an"
 TIN = GOC / "du_lieu"
 DE_XUAT = GOC / "de_xuat"
 HANG = GOC / "yeu_cau"
@@ -82,16 +86,20 @@ def yeu_cau(thu_muc, n=200):
     return out
 
 
-def thong_tin_video(d):
+def thong_tin_video(d, so):
     ten = d.name[6:]
     kb = doc(d / "kich_ban.txt")
     dong1 = kb.splitlines()[0] if kb else ""
     tieu_de = re.sub(r"^#\s*", "", dong1).split("—")[0].strip() or ten
     co_khung = "### Khung" in kb
-    mp4 = d / "out" / ("video_%s.mp4" % ten)
+    mp4 = da_dang.THANH_PHAM / (d.name + ".mp4")
+    muc = so.get(d.name) or {}
+    dang = da_dang.con_hieu_luc(muc, mp4)
     so_voice = len(list((d / "voice").glob("khung_[0-9][0-9].*"))) if (d / "voice").exists() else 0
     cho_duyet = any(y.get("loai") == "duyet_kich_ban" and y.get("ten") == d.name for y in yeu_cau(CHO))
-    if mp4.exists():
+    if dang:
+        tt = "da_dang"
+    elif mp4.exists():
         tt = "xong"
     elif not co_khung:
         tt = "moi"
@@ -108,12 +116,16 @@ def thong_tin_video(d):
         "sua_luc": datetime.fromtimestamp((d / "kich_ban.txt").stat().st_mtime).strftime("%d/%m %H:%M")
         if (d / "kich_ban.txt").exists() else "",
         "tieu_de_dang": doc(d / "tieu_de.txt"),
+        "dang_luc": muc.get("dang_luc", "") if dang else "",
+        "xoa_luc": (muc.get("xoa_luc") or "") if dang else "",
+        "da_xoa": (muc.get("da_xoa") or "") if dang else "",
         "_moc": max([q.stat().st_mtime for q in (d / "kich_ban.txt", mp4) if q.exists()] or [0]),
     }
 
 
 def ds_video():
-    out = [thong_tin_video(d) for d in sorted(GOC.glob("video_*")) if d.is_dir() and d.name not in BO_QUA_VIDEO]
+    so = da_dang.doc_so()
+    out = [thong_tin_video(d, so) for d in sorted(DU_AN.glob("video_*")) if d.is_dir() and d.name not in BO_QUA_VIDEO]
     out.sort(key=lambda v: v["_moc"], reverse=True)
     return out
 
@@ -231,8 +243,8 @@ class XuLy(BaseHTTPRequestHandler):
             if path == "/api/video":
                 return self._json(ds_video())
             m = re.match(r"^/api/kich_ban/([^/]+)$", path)
-            if m and TEN_HOP_LE.match(m.group(1)) and (GOC / m.group(1)).is_dir():
-                d = GOC / m.group(1)
+            if m and TEN_HOP_LE.match(m.group(1)) and (DU_AN / m.group(1)).is_dir():
+                d = DU_AN / m.group(1)
                 return self._json({"ten": d.name, "noi_dung": doc(d / "kich_ban.txt"),
                                    "tieu_de_dang": doc(d / "tieu_de.txt")})
             if path == "/api/yeu_cau":
@@ -241,8 +253,7 @@ class XuLy(BaseHTTPRequestHandler):
                 return self._json({"noi_dung": doc(GOC / "phien_am.txt")})
             m = re.match(r"^/media/([^/]+)\.mp4$", path)
             if m and TEN_HOP_LE.match(m.group(1)):
-                ten = m.group(1)
-                return self._file(GOC / ten / "out" / ("video_%s.mp4" % ten[6:]), "video/mp4")
+                return self._file(da_dang.mp4_cua(m.group(1)), "video/mp4")
             return self._loi(404, "không có")
         except (BrokenPipeError, ConnectionResetError):
             pass
@@ -262,12 +273,31 @@ class XuLy(BaseHTTPRequestHandler):
         try:
             if path == "/api/yeu_cau":
                 return self._json({"ok": True, "file": ghi_yeu_cau(d)})
+            if path == "/api/da_dang":
+                ngay = d.get("giu_ngay")
+                if type(ngay) is not int:
+                    raise ValueError("thời gian giữ không hợp lệ")
+                da_dang.danh_dau(str(d.get("ten", "")), ngay)
+                return self._json({"ok": True})
+            if path == "/api/bo_da_dang":
+                da_dang.bo_danh_dau(str(d.get("ten", "")))
+                return self._json({"ok": True})
             if path == "/api/huy":
                 huy_yeu_cau(str(d.get("file", "")))
                 return self._json({"ok": True})
         except ValueError as e:
             return self._loi(400, str(e))
         return self._loi(404, "không có")
+
+
+def tu_don():
+    """Mỗi 10 phút: xoá mp4 đã đăng và đã tới hẹn."""
+    while True:
+        try:
+            da_dang.don()
+        except Exception as e:                  # ổ đĩa lỗi tạm thời: lần sau thử lại
+            print("tu_don:", repr(e), file=sys.stderr, flush=True)
+        time.sleep(600)
 
 
 def main():
@@ -282,6 +312,7 @@ def main():
     else:
         raise SystemExit("Cổng %d đang bận" % CONG)
     srv.daemon_threads = True
+    threading.Thread(target=tu_don, daemon=True).start()
     print("science-shorts dashboard: http://127.0.0.1:%d" % CONG, flush=True)   # ASCII: stdout ẩn có thể là cp1252
     srv.serve_forever()
 

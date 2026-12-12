@@ -1,5 +1,5 @@
 """Cắt sẵn cảnh thật (NASA) thành chuỗi ảnh để the_gioi.py đọc theo thời gian.
-Chạy 1 lần:  python video_tau_odyssey/chuan_bi_canh_that.py
+Chạy 1 lần:  python du_an/video_tau_odyssey/chuan_bi_canh_that.py
 Ra: assets/clip_<ten>/NNNN.jpg (dọc 1080×1920) và assets/clip_chan_troi/NNNN.jpg (dải ngang 1920×450).
 Nguồn từng file: assets/CREDIT.txt."""
 import shutil

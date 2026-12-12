@@ -5,14 +5,16 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
+DU_AN = ROOT / 'du_an'            # mỗi video một thư mục nguồn
+THANH_PHAM = ROOT / 'thanh_pham'  # mp4 hoàn chỉnh của mọi video
 
 
 def projects():
-    return sorted(p for p in ROOT.iterdir() if p.is_dir() and p.name.startswith('video_') and (p/'video.py').is_file())
+    return sorted(p for p in DU_AN.iterdir() if p.is_dir() and p.name.startswith('video_') and (p/'video.py').is_file())
 
 
 def load_project(name):
-    directory = ROOT / name
+    directory = DU_AN / name
     if name not in [p.name for p in projects()]:
         raise ValueError('Không tìm thấy video {}. Chạy: python render.py --list'.format(name))
     if str(directory) not in sys.path:
@@ -40,7 +42,7 @@ def main(args=None):
         print('Các project hiện có:')
         for p in projects():
             voices=list((p/'voice').glob('khung_*')) if (p/'voice').exists() else []
-            ready=(p/'out'/(p.name+'.mp4')).exists()
+            ready=(THANH_PHAM/(p.name+'.mp4')).exists()
             print('  {} | {} file giọng | {}'.format(p.name,len(voices),'đã dựng' if ready else 'chưa dựng'))
         return 0
     name=args.pop(0)

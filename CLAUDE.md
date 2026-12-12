@@ -4,31 +4,32 @@
 - Kênh Shorts/TikTok/Reels **khoa học dễ hiểu** tiếng Việt (không còn giới hạn Vật lí): giải thích nhanh, rõ chuyện đời sống và tin đang được quan tâm bằng kiến thức khoa học đã kiểm chứng. Khung 1080×1920 (`engine.W, H`), 60 fps.
 - Tên thư mục trên máy giữ `vatly_shorts` (đổi tên sẽ làm hỏng `tts_env`); repo GitHub private `science-shorts`.
 - Render CHỈ bằng GPU (RTX 5060 Ti 16GB, ModernGL + NVENC), cấm render CPU. Windows, Python 3.9.13.
-- Claude là người dựng video hoàn chỉnh trên GPU của người dùng: sinh voice bản D (`python cong_cu/sinh_voice.py <ten>`) → render (`python render.py video_<ten>`) → kiểm tra file ra → xoá `out/khung_NN.mp4` và `out/am_khung_NN.wav` (chỉ giữ `out/video_<ten>.mp4`). Giọng thu thật của người dùng (nếu có) luôn được ưu tiên.
+- Claude là người dựng video hoàn chỉnh trên GPU của người dùng: sinh voice bản D (`python cong_cu/sinh_voice.py <ten>`) → render (`python render.py video_<ten>`) → kiểm tra file ra → xoá `du_an/video_<ten>/out/` (clip lẻ, bản nháp); bản hoàn chỉnh tự nằm ở `thanh_pham/video_<ten>.mp4`. Giọng thu thật của người dùng (nếu có) luôn được ưu tiên.
 - Kiến thức phải chính xác, đã kiểm chứng: chỉ dùng kiến thức khoa học tự nhiên (vật lí, hoá, sinh, địa, thiên văn…) được giới khoa học toàn cầu công nhận là đúng, không giới hạn trong SGK; số liệu theo nguồn chuẩn quốc tế (CODATA, SI, IUPAC, NASA/ESA, WHO/IAEA…). CẤM nội dung gây tranh cãi hay chưa được giới khoa học thống nhất (giả thuyết, giả khoa học, "nghe nói", lịch sử ai phát minh trước đang tranh cãi, chính trị/tôn giáo, lời khuyên y tế cá nhân). Không chắc → bỏ, hoặc nói đúng mức ("khoảng", "thường"), không thổi phồng. Mỗi số liệu/tên/năm trong kịch bản phải kiểm lại trước khi người dùng duyệt; đơn giản hoá cho dễ hiểu nhưng không được sai.
 - Chữ trên hình tiếng Việt (từ 11/12/2026; trước đó là tiếng Anh), voice tiếng Việt, tự nhiên. Chỉ nêu tên nhà khoa học chính. Ký hiệu, công thức, đơn vị giữ dạng quốc tế.
 - Phụ đề kiểu Shorts: `the_chu.phu_de` + `phu_de_in` (IN HOA, trắng, viền tối, bóng; từ trong `[ngoặc]` đổi vàng). Không dùng dấu "·" ngăn chữ. Xen cảnh thật (ảnh/video NASA, ESA… phạm vi công cộng hoặc giấy phép cho phép) với cảnh code: thật cho "chuyện có thật", code cho "cơ chế bên trong". Mọi cảnh thật phải có dòng ghi nguồn nhỏ trên hình lúc hiện (vd "Ảnh: NASA/JPL-Caltech") và trong `tieu_de.txt`; giữ `assets/CREDIT.txt`.
 - Voice không bao giờ đọc công thức; công thức chỉ hiện trên hình, mỗi khung ≤ 1 thẻ công thức, không rối.
 - Nhịp đọc đều 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
 - Hình đẹp, có chuyển động, nhiều góc máy, có SFX; không dùng người que (dùng mô hình 3D mượt).
-- Chủ đề: bất kỳ chủ đề khoa học nào (vật lí, hoá, sinh, địa, thiên văn, công nghệ, an toàn đời sống), ưu tiên móc từ tin đang nóng (xem `NGUON_CHU_DE.md`), theo luật kiến thức ở trên. Người dùng chọn chủ đề và duyệt kịch bản TRƯỚC khi viết code.
+- Chủ đề: bất kỳ chủ đề khoa học nào (vật lí, hoá, sinh, địa, thiên văn, công nghệ, an toàn đời sống), ưu tiên móc từ tin đang nóng (xem `tai_lieu/NGUON_CHU_DE.md`), theo luật kiến thức ở trên. Người dùng chọn chủ đề và duyệt kịch bản TRƯỚC khi viết code.
 
 ## 2. Cấu trúc thư mục và quy trình
 - `core/` — engine 2D (Layer), easing, thẻ chữ, typography, camera/Scene3, Mesh3D, gpu_renderer, pipeline (CLI thật), timeline.
 - `am_thanh/` — tổng hợp 46 âm (`am_thanh.py` + `bo_sung.py`), tự gắn âm (`tu_dong.py`), `thay_the/<ten>.wav` để thay âm, `python -m am_thanh.nghe_thu`.
 - `thu_vien_3d/` — `hinh_hoc` (lưới tam giác), `vat_ly` (hàm SI theo SGK), `hat_nhan`, `y_khoa`.
 - `fonts/` — BeVietnamPro, Inter, PatrickHand, DejaVuSansMono. `shaders/` — GLSL. `assets_chung/` — ảnh dùng chung cho `photo_card`.
-- `video_*/` — mỗi video một thư mục; `video_mau/` là khuôn (`python tao_video_moi.py <ten>`), `video_demo/` là mẫu nhỏ. Các video cũ đầy đủ (lò phản ứng, sóng điện từ, tia X, E10, bình gas, Lorentz) đã xoá khỏi thư mục nhưng còn trong git ở tag `luu-chu-de-cu`: xem bằng `git show luu-chu-de-cu:video_song_dien_tu/canh_a.py`.
+- `thanh_pham/` — mp4 hoàn chỉnh của MỌI video (không lên git) + `da_dang.json` (sổ đã đăng). Người dùng bấm "Đánh dấu đã đăng" trên web; tới hẹn (mặc định 1 ngày) `web/da_dang.py` xoá đúng file mp4, giữ nguyên `du_an/`. Không tự xoá mp4 chưa đánh dấu.
+- `du_an/video_*/` — mỗi video một thư mục nguồn; `video_mau/` là khuôn (`python tao_video_moi.py <ten>`), `video_demo/` là mẫu nhỏ. Các video cũ đầy đủ (lò phản ứng, sóng điện từ, tia X, E10, bình gas, Lorentz) đã xoá khỏi thư mục nhưng còn trong git ở tag `luu-chu-de-cu`: xem bằng `git show luu-chu-de-cu:video_song_dien_tu/canh_a.py`.
 - `cong_cu/thu_thap.py` — quét tin theo `nguon_chu_de/nguon.yaml` → `du_lieu/tin_<ngày>.md`; tự chạy lần đầu mở máy mỗi ngày (Task Scheduler `ScienceShorts-ThuThapTin`, đặt bằng `cong_cu/dat_lich_thu_thap.ps1`).
 - `quy_trinh/cham_diem.md` — người dùng nói "chấm điểm tin hôm nay" → lọc + chấm 6 tiêu chí → `de_xuat/de_xuat_chu_de_<ngày>.md`. `quy_trinh/khuon_kich_ban.md` — gói nghiên cứu → kịch bản có kế hoạch hình từng khung.
 - `web/may_chu.py` — bảng điều khiển web (127.0.0.1:8765, từ xa: https://shorts.zkd.id.vn qua Cloudflare Tunnel + Access). Người dùng nhắn "làm việc trên web" → xử lý `yeu_cau/cho/` theo `quy_trinh/hang_doi_web.md`.
-- `render.py` — lệnh dựng; `kiem_tra.py` — kiểm tra môi trường + logic; `tests/` — unittest; `SO_TAY_API.md`, `PHIEN_BAN.txt`, `BAO_CAO.md` — tài liệu.
-- Mỗi video `video_<ten>/`: `video.py`, `the_gioi.py` (helper riêng), `canh_a.py`, `canh_b.py`, `kich_ban.txt` (nội dung markdown), `tieu_de.txt`, `assets/` (tuỳ chọn), `voice/khung_NN.{wav,mp3,m4a,aac,flac,ogg}`. Bàn giao = zip đúng thư mục đó, không kèm `out/`, `__pycache__`.
+- `render.py` — lệnh dựng; `kiem_tra.py` — kiểm tra môi trường + logic; `tests/` — unittest; `tai_lieu/` — `SO_TAY_API.md`, `HUONG_DAN.md`, `NGUON_CHU_DE.md`, `PHIEN_BAN.txt`, `BAO_CAO.md`.
+- Mỗi video `du_an/video_<ten>/`: `video.py`, `the_gioi.py` (helper riêng), `canh_a.py`, `canh_b.py`, `kich_ban.txt` (nội dung markdown), `tieu_de.txt`, `assets/` (tuỳ chọn), `voice/khung_NN.{wav,mp3,m4a,aac,flac,ogg}`. Bàn giao = zip đúng thư mục đó, không kèm `out/`, `__pycache__`.
 - Lệnh (cờ thật, parse ở `core/pipeline.py:main`; `render.py` chỉ tự xử lý `--list`, `--draft`):
   - `python render.py --list` · `python render.py <video>` · `python render.py <video> 3` · `<video> 1-3` · `<video> 1-3 --only` (chỉ clip lẻ)
   - `--preview` (4 PNG/khung ở 15/45/75/97 % + `contact.jpg` vào `out/xem_truoc/`), `--draft` (30 fps, RS=1, không motion blur), `--mb N` (0–8, mặc định 3), `--no-sfx`, `--profile`, `--output-root PATH`.
 - Thời lượng thật = độ dài voice + 0,35 s (`pipeline.PAD`); thiếu voice → dùng thời lượng trong KHUNG. Hoạt hình tự co giãn theo voice.
-- Quy trình: kịch bản (markdown, kiến thức đã kiểm chứng) → người dùng duyệt → code → kiểm tra (mục 6) → Claude sinh voice D + render GPU → dọn clip lẻ → bàn giao `out/video_<ten>.mp4` + `tieu_de.txt`.
+- Quy trình: kịch bản (markdown, kiến thức đã kiểm chứng) → người dùng duyệt → code → kiểm tra (mục 6) → Claude sinh voice D + render GPU → dọn clip lẻ → bàn giao `thanh_pham/video_<ten>.mp4` + `tieu_de.txt`.
 
 ## 3. Hợp đồng video.py
 ```python
@@ -121,13 +122,13 @@ Ma trận `T(v)`, `S(k)`, `Rz(t)` tự định nghĩa trong canh_a.py / the_gioi
 ## Voice AI — bản D (G-OmniVoice clone giọng người dùng, chốt 2026-12-08)
 - Một môi trường riêng `tts_env/omnivoice/.venv` (uv, Python 3.12, torch 2.8.0+cu128; omnivoice, faster-whisper, librosa, soxr), không đụng Python 3.9 render; script tự chạy lại bằng Python đúng. VieNeu và mọi bản thử khác đã xoá — không dùng lại.
 - Cấm CPU: script dừng nếu không có CUDA hoặc mô hình không nằm trên GPU. Tốc độ đọc chỉ báo, người dùng chỉnh trong Camtasia.
-- Một lệnh, từ `video_<ten>/kich_ban.txt` (`### Khung NN` + `**Voice:**`): `python cong_cu/sinh_voice.py <ten> [--khung 1-3] [--takes 2] [--giong <wav>] [--num-step 32] [--ra <thư mục>] [--force]`.
+- Một lệnh, từ `du_an/video_<ten>/kich_ban.txt` (`### Khung NN` + `**Voice:**`): `python cong_cu/sinh_voice.py <ten> [--khung 1-3] [--takes 2] [--giong <wav>] [--num-step 32] [--ra <thư mục>] [--force]`.
 - Mô hình `g-group-ai-lab/g-omnivoice`, num_step=32, tham chiếu `giong_mau/da_xu_ly/giong_chon.txt` (hiện `mau_06.wav`) + `.txt` cùng tên làm ref_text; ~3,5 tiếng/s, RTF ~0,17. Cần `hf auth login` (người dùng tự nhập token, không ghi token vào project) và `USE_HUB_KERNELS=NO` (script tự đặt). Giấy phép chưa rõ: card ghi Apache-2.0 nhưng gốc k2-fsa/OmniVoice là CC-BY-NC; tokenizer theo Boson Higgs Audio 2 Community License.
 - Mẫu giọng: `giong_mau/mau_XX.{wav,m4a}` + `.txt` → `python cong_cu/kiem_tra_mau.py`; chép lời kiểm tra: `python cong_cu/chep_loi_mau.py`. Không xoá `giong_mau/`.
-- Ra `video_<ten>/voice/khung_NN.wav` (48 kHz mono, RMS −20 dBFS, peak ≤ −1), `khung_NN_take_K.wav`, `van_ban_da_doc.txt` (soát), `.cache_voice.json` (khung không đổi không sinh lại). Giữ `voice/` để render lại. Báo cáo tiếng/s, đánh dấu ngoài 3,2–3,8.
+- Ra `du_an/video_<ten>/voice/khung_NN.wav` (48 kHz mono, RMS −20 dBFS, peak ≤ −1), `khung_NN_take_K.wav`, `van_ban_da_doc.txt` (soát), `.cache_voice.json` (khung không đổi không sinh lại). Giữ `voice/` để render lại. Báo cáo tiếng/s, đánh dấu ngoài 3,2–3,8.
 - Giọng thu thật luôn thắng: `voice/khung_NN.{m4a,mp3,aac,flac,ogg}` hoặc `.wav` không do script sinh thì không bị ghi đè; bản AI `.wav` cùng khung bị gỡ (core ưu tiên .wav).
 - Phiên âm: `phien_am.txt` (gốc project), dòng `từ gốc = cách đọc`. Số/đơn vị/kí hiệu tự đổi chữ (`cong_cu/chuan_hoa_vb.py`, thử: `python cong_cu/chuan_hoa_vb.py "2,45 kV"`).
-- Phụ đề khớp lời: sau khi sinh voice chạy `python cong_cu/moc_phu_de.py <ten>` (faster-whisper large-v3, GPU) → `voice/moc_chu.json`; trong `video.py` đặt `CUES = cues_tu_moc(voice, {khung: danh_sách_cụm})` (mẫu: `video_tau_odyssey/video.py`). Bản chép lời này cũng dùng để soát đọc sai (vd lặp chữ) — sinh `--takes 3 --ra <thư mục tạm>` rồi chọn bản khớp nhất.
+- Phụ đề khớp lời: sau khi sinh voice chạy `python cong_cu/moc_phu_de.py <ten>` (faster-whisper large-v3, GPU) → `voice/moc_chu.json`; trong `video.py` đặt `CUES = cues_tu_moc(voice, {khung: danh_sách_cụm})` (mẫu: `du_an/video_tau_odyssey/video.py`). Bản chép lời này cũng dùng để soát đọc sai (vd lặp chữ) — sinh `--takes 3 --ra <thư mục tạm>` rồi chọn bản khớp nhất.
 - Sửa khung đọc sai: thêm dòng phiên âm hoặc sửa câu Voice trong `kich_ban.txt` → chạy lại `--khung N` (văn bản đổi nên tự sinh lại); cùng văn bản mà muốn bản khác → `--khung N --takes 3 --force`. "Tia X" đôi khi đọc ngắn — nghe lại khung có chữ này.
 
 ## 6. Kiểm tra trước khi bàn giao

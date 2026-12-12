@@ -121,19 +121,42 @@ async function loadDX() {
 $("#file_dx").onchange = loadDX;
 
 // ---------------------------------------------------------------- VIDEO
-const TT = { moi: "Mới tạo", cho_duyet: "Chờ duyệt", dang_dung: "Đang dựng", xong: "Xong" };
+const TT = { moi: "Mới tạo", cho_duyet: "Chờ duyệt", dang_dung: "Đang dựng", xong: "Xong, chờ đăng", da_dang: "Đã đăng" };
+const gio = (s) => (s ? `${s.slice(11, 16)} ${s.slice(8, 10)}/${s.slice(5, 7)}` : "");
 async function loadVideo() {
   const ds = await api("/api/video");
+  const dem = (tt) => ds.filter((v) => v.trang_thai === tt).length;
+  $("#dem_video").textContent = `${dem("xong")} video chờ đăng · ${dem("da_dang")} đã đăng · file mp4 đang chiếm ${(ds.reduce((s, v) => s + v.mp4_mb, 0) / 1000).toFixed(2)} GB`;
   $$(".col .list").forEach((l) => (l.innerHTML = ""));
   ds.forEach((v) => {
     const c = document.createElement("div"); c.className = "card vcard";
     c.innerHTML = `<h4>${esc(v.tieu_de)}${v.da_bam_duyet ? '<span class="pill">đã bấm duyệt</span>' : ""}</h4>
-      <div class="meta">${esc(v.ten)} · ${v.so_khung} khung · voice ${v.so_voice}/${v.so_khung}${v.mp4 ? ` · ${v.mp4_mb} MB (${esc(v.mp4_luc)})` : ""}<br>sửa kịch bản ${esc(v.sua_luc)}</div>
-      <div class="btns"><button class="nho" data-a="kb">Kịch bản</button>${v.mp4 ? '<button class="nho ok" data-a="xem">Xem video</button>' : ""}</div>`;
+      <div class="meta">${esc(v.ten)} · ${v.so_khung} khung · voice ${v.so_voice}/${v.so_khung}${v.mp4 ? ` · ${v.mp4_mb} MB (${esc(v.mp4_luc)})` : ""}<br>sửa kịch bản ${esc(v.sua_luc)}${hen(v)}</div>
+      <div class="btns"><button class="nho" data-a="kb">Kịch bản</button>${v.mp4 ? `<button class="nho ok" data-a="xem">Xem video</button><a class="nut" href="/media/${encodeURIComponent(v.ten)}.mp4" download>Tải về</a>` : ""}
+      ${v.trang_thai === "xong" ? '<button class="nho primary" data-a="dang">Đánh dấu đã đăng</button>' : ""}${v.trang_thai === "da_dang" && !v.da_xoa ? '<button class="nho ghost" data-a="bo">Bỏ đánh dấu</button>' : ""}</div>`;
     $("[data-a=kb]", c).onclick = () => openKB(v);
     if (v.mp4) $("[data-a=xem]", c).onclick = () => openVid(v);
+    const dang = $("[data-a=dang]", c), bo = $("[data-a=bo]", c);
+    if (dang) dang.onclick = () => danhDauDang(v);
+    if (bo) bo.onclick = () => doiDauDang("/api/bo_da_dang", { ten: v.ten }, "Đã bỏ đánh dấu, video sẽ không bị xoá");
     ($(`.col[data-tt=${v.trang_thai}] .list`) || $(`.col[data-tt=moi] .list`)).appendChild(c);
   });
+}
+function hen(v) {
+  if (v.trang_thai !== "da_dang") return "";
+  const x = v.da_xoa ? `Đã xoá file lúc ${gio(v.da_xoa)}` : !v.mp4 ? "Không còn file video" : v.xoa_luc ? `Tự xoá file lúc ${gio(v.xoa_luc)}` : "Không tự xoá";
+  return `<br>đánh dấu đã đăng ${esc(gio(v.dang_luc))}<br><span class="hen">${esc(x)}</span>`;
+}
+async function doiDauDang(path, body, msg) {
+  try { await api(path, body); toast(msg); } catch (e) { toast("Lỗi: " + e.message, true); }
+  loadVideo();
+}
+function danhDauDang(v) {
+  const body = openDlg("Đánh dấu đã đăng", `<p><b>${esc(v.tieu_de)}</b></p>
+    <div class="row"><label for="giu">File video trên máy:</label><select id="giu"><option value="1">xoá sau 1 ngày</option><option value="3">xoá sau 3 ngày</option><option value="7">xoá sau 7 ngày</option><option value="0">không tự xoá</option></select></div>
+    <p class="muted">Trước giờ xoá, bạn vẫn bỏ đánh dấu được. Chỉ xoá file mp4; kịch bản, code và giọng đọc được giữ để dựng lại khi cần.</p>
+    <div class="row"><button class="primary" id="ok">Đã đăng</button></div>`);
+  $("#ok", body).onclick = () => { const n = +$("#giu", body).value; $("#dlg").close(); doiDauDang("/api/da_dang", { ten: v.ten, giu_ngay: n }, "Đã đánh dấu đã đăng"); };
 }
 function splitKhung(src) {
   const parts = src.replace(/\r/g, "").split(/\n(?=### Khung )/);

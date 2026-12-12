@@ -68,11 +68,11 @@ KHUNG_RE = re.compile(r"\(\s*(\d+)\s*,\s*(['\"]).*?\2\s*,\s*\w+\s*,\s*([\d.]+)")
 
 # ── đọc kịch bản / video.py ──────────────────────────────────────────────────
 def tim_video(ten):
-    for p in (Path(ten), GOC / ten, GOC / f"video_{ten}"):
+    for p in (Path(ten), GOC / "du_an" / ten, GOC / "du_an" / f"video_{ten}"):
         p = p if p.is_absolute() else GOC / p
         if (p / "kich_ban.txt").is_file():
             return p
-    sys.exit(f"Không thấy kich_ban.txt cho '{ten}' (thử video_{ten}/kich_ban.txt).")
+    sys.exit(f"Không thấy kich_ban.txt cho '{ten}' (thử du_an/video_{ten}/kich_ban.txt).")
 
 
 def doc_kich_ban(path):

@@ -1,11 +1,11 @@
 # Giai đoạn 3 — Gói nghiên cứu → kịch bản → kế hoạch hình từng khung
 
-Đầu ra: `video_<ten>/kich_ban.txt` (markdown, đúng khuôn dưới; `cong_cu/sinh_voice.py` đọc các dòng `### Khung NN` + `**Voice:**`).
+Đầu ra: `du_an/video_<ten>/kich_ban.txt` (markdown, đúng khuôn dưới; `cong_cu/sinh_voice.py` đọc các dòng `### Khung NN` + `**Voice:**`).
 Người dùng duyệt kịch bản TRƯỚC khi viết code (cổng 2).
 
 ## Bước 1 — Gói nghiên cứu (trước khi viết chữ nào của voice)
 - Đọc tin gốc chỉ để lấy sự kiện/mốc thời gian (≥ 2 báo khớp nhau).
-- Tra cơ chế và số liệu ở nguồn tầng 2–3 (`NGUON_CHU_DE.md`), ghi vào bảng "Số liệu" với trạng thái `chắc` / `cần kiểm`.
+- Tra cơ chế và số liệu ở nguồn tầng 2–3 (`tai_lieu/NGUON_CHU_DE.md`), ghi vào bảng "Số liệu" với trạng thái `chắc` / `cần kiểm`.
 - Liệt kê "hiểu sai phổ biến" cần tránh hoặc cần đính chính.
 
 ## Bước 2 — Bố cục (video 60–90 s, 6–8 khung; tối đa 2:30 nếu chủ đề cần)
