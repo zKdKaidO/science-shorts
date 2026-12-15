@@ -6,7 +6,10 @@ flat in vec4 ink;
 flat in vec4 mode;
 uniform sampler2D nuclei;
 uniform sampler2D artwork;
+uniform int cong;   // 0: pha alpha (tuyến tính) | 1: cộng sáng | 2: ghi giá trị hiển thị (ảnh lưu trữ sau hậu kỳ)
+#include "mau.glsl"
 out vec4 frag;
+vec4 ra(vec3 rgb, float a) { return cong == 0 ? vec4(lin(rgb) * a, a) : (cong == 1 ? vec4(lin(rgb * a), a) : vec4(rgb * a, a)); }
 float coverage(float d) { return clamp(0.5-d,0.0,1.0); }
 // ---- nhiễu 3D cho hành tinh thủ tục
 float h3(vec3 p){ p = fract(p*0.3183099+0.1); p *= 17.0; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
@@ -33,7 +36,7 @@ void main() {
         float taper = w < 0.0 ? mix(0.18,1.0,t) : 1.0;
         a *= coverage(length(vec2(max(abs(local.x)-halfLine,0.0),local.y))-abs(w)*taper)*taper;
     } else if (kind == 3) {
-        a *= exp(-6.1*dot(local/extent,local/extent));
+        a *= max(exp(-6.1*dot(local/extent,local/extent))-0.00224,0.0)/0.99776;   // về đúng 0 ở mép quad (tuyến tính lộ mép)
     } else if (kind == 4) {
         vec2 tile = vec2(mod(mode.z,3.0), floor(mode.z/3.0));
         frag = texture(nuclei,(tile+uv)/3.0)*a; // premultiplied MSAA edges
@@ -42,8 +45,9 @@ void main() {
         vec2 st = uv;
         if (mode.w > 0.0) st.y = mix(mode.z, mode.w, uv.y);   // dải cắt dọc [v0, v1] (mặt nạ chữ)
         if (mode.w < 0.0) st.x = mix(mode.z, -mode.w, uv.x);  // dải cắt ngang [u0, u1] (quét chữ)
-        vec4 tex = texture(artwork,st);              // alpha đã nhân trước (gpu_renderer._nhan_alpha)
-        frag = vec4(rgb*tex.rgb*a, tex.a*a);
+        vec4 tex = texture(artwork,st);              // tuyến tính, alpha đã nhân trước (gpu_renderer._nhan_alpha)
+        if (cong == 2) frag = vec4(srgb(tex.rgb/max(tex.a,1e-6))*rgb*tex.a*a, tex.a*a);
+        else frag = vec4(lin(rgb)*tex.rgb*a, tex.a*a);
         return;
     } else if (kind == 14) { // HÀNH TINH (Trái Đất): ảnh thật equirect nếu có (mode.w>0.5), không thì thủ tục
         float R = extent.x / 1.10;                        // quad rộng hơn đĩa 10% cho quầng khí quyển
@@ -63,7 +67,7 @@ void main() {
             vec3 sp = vec3(cos(lat)*sin(lon), sin(lat), cos(lat)*cos(lon));
             vec3 col; float ocean;
             if (mode.w > 0.5) {
-                col = texture(artwork, vec2(fract(lon/6.2831853+0.5), 0.5 - lat/3.1415926)).rgb;
+                col = srgb(texture(artwork, vec2(fract(lon/6.2831853+0.5), 0.5 - lat/3.1415926)).rgb);
                 ocean = smoothstep(0.04, 0.15, col.b - col.r);
             } else {
                 float h = fbm(sp*2.2 + 4.0);
@@ -138,5 +142,5 @@ void main() {
         vec2 p = local/extent;
         a *= exp(-3.2*p.y*p.y) * smoothstep(1.0, 0.82, abs(p.x));
     }
-    frag = vec4(rgb*a,a);
+    frag = ra(rgb, a);
 }

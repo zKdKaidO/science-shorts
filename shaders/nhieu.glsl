@@ -3,9 +3,7 @@ uniform sampler2D xanh;   // nhiễu xanh 64x64 (cong_cu/tao_nhieu_xanh.py), R =
 uniform int khung;        // số khung: nhiễu xê dịch mỗi khung, không đứng yên
 uniform float hat;        // cường độ hạt phim (design_tokens.GRAIN), 0 = tắt
 
-// sRGB mở rộng: giữ nguyên giá trị > 1 (màu phát sáng) theo cùng đường cong
-vec3 lin(vec3 c) { vec3 a = abs(c); return sign(c) * mix(a / 12.92, pow((a + 0.055) / 1.055, vec3(2.4)), step(0.04045, a)); }
-vec3 srgb(vec3 c) { vec3 a = abs(c); return sign(c) * mix(a * 12.92, 1.055 * pow(a, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, a)); }
+// cần mau.glsl (lin, srgb) đứng trước
 
 float nhieu_xanh(ivec2 p, int kenh) {
     int k = khung * 3 + kenh;

@@ -9,6 +9,7 @@ uniform float glow;
 uniform float alpha;
 uniform float fog0;
 uniform float fog1;
+#include "mau.glsl"
 out vec4 frag;
 void main() {
     vec3 n=normalize(v_normal);
@@ -24,5 +25,5 @@ void main() {
     rgb+=color*fres*0.16;
     float fog=clamp((v_depth-fog0)/max(.001,fog1-fog0),0.0,1.0)*0.6;
     rgb=mix(rgb,vec3(.03,.04,.09),fog);
-    frag=vec4(rgb*alpha,alpha);
+    frag=vec4(lin(rgb)*alpha,alpha);      // ánh sáng tính như cũ, pha màu (MSAA, trong suốt) trong tuyến tính
 }

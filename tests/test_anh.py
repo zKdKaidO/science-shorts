@@ -57,7 +57,7 @@ def hang_cua_video(thu_muc):
 @pytest.fixture(scope="module")
 def anh(tmp_path_factory):
     """Render mọi khung một lần bằng GPU."""
-    from core import timeline
+    from core import design_tokens, timeline
     from core.engine import H, W
     from core.gpu_renderer import Renderer
     tf = _nap("test_frame", ROOT / "kiem_tra_tham_my" / "test_frame.py")
@@ -66,6 +66,7 @@ def anh(tmp_path_factory):
     except RuntimeError as e:
         pytest.skip("Cần GPU NVIDIA: {}".format(e))
     ra = {}
+    hat, design_tokens.GRAIN = getattr(design_tokens, "GRAIN", 0.0), 0.0   # hạt phim ngẫu nhiên theo thiết kế: tắt khi so ảnh
     with r:
         timeline.CUES = {}
         ra["khung_thu"] = tf.chup(r, tf.khung_tong)
@@ -74,6 +75,7 @@ def anh(tmp_path_factory):
             b = bytes(r.frame(rows[k], rows[k]["frames"] // 2))
             ra["song_dien_tu_%02d" % k] = np.frombuffer(b, np.uint8).reshape(H, W, 4)[:, :, :3].copy()
     timeline.CUES = {}
+    design_tokens.GRAIN = hat
     return ra
 
 

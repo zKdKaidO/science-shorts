@@ -19,6 +19,7 @@ from core.luoi_3d import Mesh3D
 from core.the_chu import chip, formula_card, phu_de, ribbon
 from thu_vien_3d.hinh_hoc import arrow3d, box_mesh, sphere_mesh
 
+TUYEN_TINH = (HERE.parent / "shaders" / "mau.glsl").exists()   # core sau đợt 1.4
 TRANG = (0.78, 0.78, 0.78)          # dưới ngưỡng nén mềm 0.78 nên đo được độ phủ tuyến tính
 GOC = (7, 30, 45)
 
@@ -124,6 +125,9 @@ def chup_tb(r, fn, n=16):
 def do_canh(a, goc, x0=480, x1=600):
     """Vị trí mép trên dưới-điểm-ảnh ở mỗi cột (tích phân độ phủ), so với đường thẳng khớp nhất."""
     g = a.astype(float).mean(2)
+    if TUYEN_TINH:      # core pha màu trong tuyến tính: độ phủ tỉ lệ với ánh sáng, đổi ngược trước khi tích phân
+        g = (g / 255) ** 1.04
+        g = np.where(g <= 0.04045, g / 12.92, ((g + 0.055) / 1.055) ** 2.4)
     ys = []
     for x in range(x0, x1):
         cot = g[:, x]
@@ -191,11 +195,11 @@ def main():
         vao = (0.2, 0.5, 0.78, 0.9, 1.0, 1.25, 1.5, 2.0)
         cong = {}
         for v in vao:
-            p = chup(r, lambda img, add, u, D: nen_phang(img, (v, 0.32, 0.30)))[960, 540]
-            cong[str(v)] = [int(c) for c in p]
+            p = chup_tb(r, lambda img, add, u, D: nen_phang(img, (v, 0.32, 0.30)))[900:1000, 500:600].reshape(-1, 3).mean(0)
+            cong[str(v)] = [round(float(c), 1) for c in p]
         kq["do_ra_theo_kenh_R"] = cong
-        b = chup(r, lambda img, add, u, D: (nen_phang(img), img.put(RECT, 540, 960, 540, 960, (1, 1, 1), 0.5, z=1))[1])
-        kq["trang_alpha_0.5_tren_den"] = [int(c) for c in b[960, 540]]
+        b = chup_tb(r, lambda img, add, u, D: (nen_phang(img), img.put(RECT, 540, 960, 540, 960, (1, 1, 1), 0.5, z=1))[1])
+        kq["trang_alpha_0.5_tren_den"] = [round(float(c), 1) for c in b[900:1000, 500:600].reshape(-1, 3).mean(0)]
         # viền chữ: chữ trắng trên nền trắng phải vô hình; nếu tối đi là do rìa chữ bị nhân alpha hai lần
         t = chup_tb(r, lambda img, add, u, D: (nen_phang(img, TRANG), blit(img, text("Ngưỡng", E.F_B, 90, (199, 199, 199)), 540, 960))[1])
         kq["chu_cung_mau_nen"] = dict(nen=round(float(t[500, 540, 0]), 1), toi_nhat=round(float(t[860:1060, 200:880, 0].min()), 1), sang_nhat=round(float(t[860:1060, 200:880, 0].max()), 1))

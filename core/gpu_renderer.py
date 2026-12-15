@@ -24,7 +24,9 @@ void main() { uv=corner*0.5+0.5; gl_Position=vec4(corner,0.0,1.0); }
 
 def shader(name):
     src = (SHADERS / name).read_text(encoding="utf8")
-    return src.replace('#include "nhieu.glsl"', (SHADERS / "nhieu.glsl").read_text(encoding="utf8"))
+    for lib in ("mau.glsl", "nhieu.glsl"):
+        src = src.replace('#include "{}"'.format(lib), (SHADERS / lib).read_text(encoding="utf8"))
+    return src
 
 
 def sphere_mesh(stacks=18, slices=32):
@@ -181,8 +183,8 @@ class Renderer:
         ctx = self.ctx
         tile = 416
         size = (tile * 3, tile * 3)
-        ms = ctx.simple_framebuffer(size, components=4, samples=4)
-        atlas_fb, atlas = self._target(*size, "f1")
+        ms = ctx.simple_framebuffer(size, components=4, samples=4, dtype="f2")
+        atlas_fb, atlas = self._target(*size, "f2")
         program = ctx.program(vertex_shader=shader("nucleus.vert"), fragment_shader=shader("nucleus.frag"))
         verts, indices = sphere_mesh()
         vbo, ibo = ctx.buffer(verts), ctx.buffer(indices)
@@ -375,9 +377,12 @@ class Renderer:
             self._draw_mesh(img)
         ctx.enable(gl.BLEND)
         ctx.blend_func = (gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
+        self._cong(0)
         self._draw(img)
         ctx.blend_func = (gl.ONE, gl.ONE)
+        self._cong(1)
         self._draw(add)
+        self._cong(0)
         ctx.disable(gl.BLEND)
         self.scene_tex.use(2)
         self._pass(self.bright, 1)
@@ -403,7 +408,13 @@ class Renderer:
             )
             ctx.enable(gl.BLEND)
             ctx.blend_func = (gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
+            self._cong(2)               # ghi thẳng giá trị hiển thị: ảnh này dán SAU hậu kỳ
             self._draw(layer)
+            self._cong(0)
+
+    def _cong(self, mode):
+        self.shape["cong"] = mode
+        self.quadprog["cong"] = mode
 
     def _scene(self, row, seconds):
         img, add = Layer(), Layer()
@@ -458,7 +469,9 @@ class Renderer:
                 self.ctx.blend_func=(gl.ONE,gl.ONE)
                 self.accum_quad.render(gl.TRIANGLE_STRIP)
                 self.ctx.disable(gl.BLEND)
-            self.final,self.final_tex=self.accum,self.accum_tex
+            self.accum_tex.use(5)
+            self._pass(self.output, 4)      # tổng tuyến tính -> giá trị hiển thị
+            self.final,self.final_tex=self.output,self.output_tex
         if self.timer:
             self.timer.__exit__(None,None,None)
             self.times["gpu"] += self.timer.elapsed * 1e-9

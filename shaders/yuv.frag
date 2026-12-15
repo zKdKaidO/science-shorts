@@ -5,6 +5,7 @@
 in vec2 uv;
 uniform sampler2D picture;
 uniform int plane;
+#include "mau.glsl"
 #include "nhieu.glsl"
 out vec4 frag;
 void main(){
