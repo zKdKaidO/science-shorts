@@ -14,6 +14,7 @@ from .khong_gian import CY3
 from .engine import H, W, RS, ROOT, FPS, ease_io, PALETTES, NUCLEONS, QUADS, Layer, IMAGE, WHITE, load_archive
 
 SHADERS = ROOT / "shaders"
+MSAA = 4            # số mẫu khử răng cưa cho Mesh3D (giới hạn bởi GL_MAX_SAMPLES)
 FULL_VERTEX = """#version 330
 in vec2 corner;
 out vec2 uv;
@@ -132,6 +133,14 @@ class Renderer:
         self.post["xanh"] = 8
         # Cảnh vẽ ở RS lần độ phân giải; bước hậu kỳ lấy mẫu tuyến tính đúng tâm khối RS×RS -> khử răng cưa.
         self.scene, self.scene_tex = self._target(W * RS, H * RS, "f2", depth=True)
+        # Mesh3D vẽ vào FBO đa mẫu (MSAA) rồi resolve (glBlitFramebuffer) vào cảnh RS: 4 mẫu x RS^2.
+        self.msaa = min(MSAA, int(ctx.max_samples))
+        self.ms = None
+        if self.msaa >= 2:
+            size = (W * RS, H * RS)
+            self.ms = ctx.framebuffer(
+                [ctx.renderbuffer(size, 4, samples=self.msaa, dtype="f2")],
+                ctx.depth_renderbuffer(size, samples=self.msaa))
         self.bright, self.bright_tex = self._target(W // 4, H // 4, "f2")
         # Giữ 16 bit tới bước cuối; chỉ lượng tử hoá 8 bit một lần, có dither (post.frag pass 3, yuv.frag).
         self.output, self.output_tex = self._target(W, H, "f2")
@@ -334,9 +343,17 @@ class Renderer:
         self.atlas.use(2)
         self.atlas.use(3)
         self.post["warm"] = img.warm
-        self.scene.clear(depth=1.0)
-        self._pass(self.scene, 0)
-        self._draw_mesh(img)
+        if self.ms is not None and getattr(img, "mesh_jobs", ()):
+            # nền + Mesh3D trong FBO đa mẫu, resolve sang cảnh; Scene3 và 2D vẽ đè sau như cũ
+            self.ms.clear(depth=1.0)
+            self._pass(self.ms, 0)
+            self._draw_mesh(img)
+            ctx.copy_framebuffer(self.scene, self.ms)
+            self.scene.use()
+        else:
+            self.scene.clear(depth=1.0)
+            self._pass(self.scene, 0)
+            self._draw_mesh(img)
         ctx.enable(gl.BLEND)
         ctx.blend_func = (gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
         self._draw(img)

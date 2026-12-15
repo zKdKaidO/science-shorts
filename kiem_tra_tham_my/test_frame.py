@@ -112,6 +112,15 @@ def chup(r, fn, i=30):
     return np.frombuffer(bytes(r.frame(hang(fn), i)), np.uint8).reshape(H, W, 4)[:, :, :3].copy()
 
 
+def chup_tb(r, fn, n=16):
+    """Trung bình n khung của cảnh đứng yên, tắt hạt phim: khử nhiễu dither để đo hình học mép."""
+    from core import design_tokens
+    hat, design_tokens.GRAIN = getattr(design_tokens, "GRAIN", 0.0), 0.0
+    a = np.mean([chup(r, fn, i).astype(float) for i in range(n)], axis=0)
+    design_tokens.GRAIN = hat
+    return a
+
+
 def do_canh(a, goc, x0=480, x1=600):
     """Vị trí mép trên dưới-điểm-ảnh ở mỗi cột (tích phân độ phủ), so với đường thẳng khớp nhất."""
     g = a.astype(float).mean(2)
@@ -170,7 +179,7 @@ def main():
         crop8(a, X, Y, "mui_ten_mesh")
         kq["canh"] = {}
         for loai in ("line", "quad", "mesh"):
-            kq["canh"][loai] = [do_canh(chup(r, khung_canh(loai, g)), g) for g in GOC]
+            kq["canh"][loai] = [do_canh(chup_tb(r, khung_canh(loai, g)), g) for g in GOC]
         g = chup(r, lambda img, add, u, D: nen_gradient(img))
         kq["gradient_de_bai"] = dem_muc(g)
         n = chup(r, lambda img, add, u, D: None)
