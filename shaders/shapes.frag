@@ -42,9 +42,9 @@ void main() {
         vec2 st = uv;
         if (mode.w > 0.0) st.y = mix(mode.z, mode.w, uv.y);   // dải cắt dọc [v0, v1] (mặt nạ chữ)
         if (mode.w < 0.0) st.x = mix(mode.z, -mode.w, uv.x);  // dải cắt ngang [u0, u1] (quét chữ)
-        vec4 tex = texture(artwork,st);
-        rgb *= tex.rgb;
-        a *= tex.a;
+        vec4 tex = texture(artwork,st);              // alpha đã nhân trước (gpu_renderer._nhan_alpha)
+        frag = vec4(rgb*tex.rgb*a, tex.a*a);
+        return;
     } else if (kind == 14) { // HÀNH TINH (Trái Đất): ảnh thật equirect nếu có (mode.w>0.5), không thì thủ tục
         float R = extent.x / 1.10;                        // quad rộng hơn đĩa 10% cho quầng khí quyển
         vec2 p = local / R; p.y = -p.y;

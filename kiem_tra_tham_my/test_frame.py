@@ -197,8 +197,9 @@ def main():
         b = chup(r, lambda img, add, u, D: (nen_phang(img), img.put(RECT, 540, 960, 540, 960, (1, 1, 1), 0.5, z=1))[1])
         kq["trang_alpha_0.5_tren_den"] = [int(c) for c in b[960, 540]]
         # viền chữ: chữ trắng trên nền trắng phải vô hình; nếu tối đi là do rìa chữ bị nhân alpha hai lần
-        t = chup(r, lambda img, add, u, D: (nen_phang(img, TRANG), blit(img, text("Ngưỡng", E.F_B, 90, (199, 199, 199)), 540, 960))[1])
-        kq["chu_cung_mau_nen"] = dict(nen=int(t[500, 540, 0]), toi_nhat=int(t[860:1060, 200:880, 0].min()))
+        t = chup_tb(r, lambda img, add, u, D: (nen_phang(img, TRANG), blit(img, text("Ngưỡng", E.F_B, 90, (199, 199, 199)), 540, 960))[1])
+        kq["chu_cung_mau_nen"] = dict(nen=round(float(t[500, 540, 0]), 1), toi_nhat=round(float(t[860:1060, 200:880, 0].min()), 1), sang_nhat=round(float(t[860:1060, 200:880, 0].max()), 1))
+        t = t.round().astype(np.uint8)
         vung = t[860:1060, 200:880, 0].astype(int)
         cy, cx = np.unravel_index(vung.argmin(), vung.shape)
         crop8(np.clip((t.astype(int) - 150) * 4, 0, 255).astype(np.uint8), cx + 200, cy + 860, "vien_chu_cung_mau_nen_x4")

@@ -119,6 +119,9 @@ class Renderer:
         self.quad_vao = ctx.vertex_array(self.quadprog, [(self.instances, "4f 4f 4f /i", "pa", "pb", "color")])
         self.quadprog["canvas"] = (W, H)
         self.quadprog["pixscale"] = float(RS)
+        self.premul = ctx.program(vertex_shader=FULL_VERTEX, fragment_shader=shader("nhan_alpha.frag"))
+        self.premul_quad = ctx.vertex_array(self.premul, [(self.quad, "2f", "corner")])
+        self.premul["goc"] = 9
         self.shape["nuclei"] = 0
         self.shape["artwork"] = 1
         self.post = ctx.program(vertex_shader=FULL_VERTEX, fragment_shader=shader("post.frag"))
@@ -217,12 +220,28 @@ class Renderer:
             resource.release()
         return atlas
 
+    def _nhan_alpha(self, im):
+        """Tải ảnh lên GPU và nhân trước alpha trên GPU (texture f2). Giữ nguyên framebuffer và blend đang dùng."""
+        ctx = self.ctx
+        goc = ctx.texture(im.size, 4, im.tobytes())
+        tex = ctx.texture(im.size, 4, dtype="f2")
+        fbo = ctx.framebuffer([tex])
+        dang_dung = ctx.fbo
+        ctx.disable(gl.BLEND)
+        goc.use(9)
+        fbo.use()
+        self.premul_quad.render(gl.TRIANGLE_STRIP)
+        dang_dung.use()
+        ctx.enable(gl.BLEND)          # _texture chỉ được gọi trong _draw, nơi blend luôn bật
+        fbo.release(); goc.release()
+        return tex
+
     def _texture(self, im):
         key = id(im)
         if key in self.textures:
             self.textures.move_to_end(key)
             return self.textures[key][1]
-        tex = self.ctx.texture(im.size, 4, im.tobytes())
+        tex = self._nhan_alpha(im)
         tex.repeat_x = tex.repeat_y = False
         tex.build_mipmaps()
         tex.filter = (gl.LINEAR_MIPMAP_LINEAR, gl.LINEAR)
