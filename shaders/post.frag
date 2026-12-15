@@ -5,6 +5,8 @@ uniform sampler2D highlights;
 uniform int pass;
 uniform float warm, fade;
 uniform vec2 shake;
+uniform sampler2D picture;
+#include "nhieu.glsl"
 out vec4 frag;
 void main(){
     if(pass==0){
@@ -19,6 +21,11 @@ void main(){
         for(int y=-1;y<=1;y++) for(int x=-1;x<=1;x++)
             bright+=max(texture(scene,uv+vec2(x,y)*stepUV*2.0).rgb-0.72,0.0);
         frag=vec4(bright/9.0,1.0);
+    } else if(pass==3){
+        // Bước cuối trước khi lượng tử hoá 8 bit (ảnh RGBA): hạt phim + dither ±1 LSB nhiễu xanh
+        ivec2 q=ivec2(gl_FragCoord.xy);
+        vec3 c=hat_phim(texture(picture,uv).rgb,q);
+        frag=vec4(c+vec3(dither(q,0),dither(q,1),dither(q,2)),1.0);
     } else {
         vec2 p=uv-shake/vec2(textureSize(scene,0));
         vec2 stepUV=1.0/vec2(textureSize(highlights,0));

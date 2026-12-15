@@ -8,6 +8,7 @@ import moderngl as gl
 import numpy as np
 from PIL import ImageColor
 from .timeline import scene_time
+from . import design_tokens
 from .khong_gian import CY3
 
 from .engine import H, W, RS, ROOT, FPS, ease_io, PALETTES, NUCLEONS, QUADS, Layer, IMAGE, WHITE, load_archive
@@ -21,7 +22,8 @@ void main() { uv=corner*0.5+0.5; gl_Position=vec4(corner,0.0,1.0); }
 
 
 def shader(name):
-    return (SHADERS / name).read_text(encoding="utf8")
+    src = (SHADERS / name).read_text(encoding="utf8")
+    return src.replace('#include "nhieu.glsl"', (SHADERS / "nhieu.glsl").read_text(encoding="utf8"))
 
 
 def sphere_mesh(stacks=18, slices=32):
@@ -122,13 +124,21 @@ class Renderer:
         self.screen = ctx.vertex_array(self.post, [(self.quad, "2f", "corner")])
         self.post["scene"] = 2
         self.post["highlights"] = 3
+        self.post["picture"] = 5
+        xanh = np.load(SHADERS / "nhieu_xanh_64.npy").astype("f4")
+        self.xanh = ctx.texture((64, 64), 1, ((xanh + 0.5) / xanh.size).tobytes(), dtype="f4")
+        self.xanh.filter = (gl.NEAREST, gl.NEAREST)
+        self.xanh.use(8)
+        self.post["xanh"] = 8
         # Cảnh vẽ ở RS lần độ phân giải; bước hậu kỳ lấy mẫu tuyến tính đúng tâm khối RS×RS -> khử răng cưa.
         self.scene, self.scene_tex = self._target(W * RS, H * RS, "f2", depth=True)
         self.bright, self.bright_tex = self._target(W // 4, H // 4, "f2")
-        self.output, self.output_tex = self._target(W, H, "f1")
+        # Giữ 16 bit tới bước cuối; chỉ lượng tử hoá 8 bit một lần, có dither (post.frag pass 3, yuv.frag).
+        self.output, self.output_tex = self._target(W, H, "f2")
+        self.rgba8, self.rgba8_tex = self._target(W, H, "f1")
         # Chuyển cảnh hoà tan (cross-dissolve) giữa hai khung: trộn trên GPU
-        self.prev_out, self.prev_tex = self._target(W, H, "f1")
-        self.mixed, self.mixed_tex = self._target(W, H, "f1")
+        self.prev_out, self.prev_tex = self._target(W, H, "f2")
+        self.mixed, self.mixed_tex = self._target(W, H, "f2")
         self.mixer = ctx.program(vertex_shader=FULL_VERTEX, fragment_shader=shader("mix.frag"))
         self.mix_quad = ctx.vertex_array(self.mixer, [(self.quad, "2f", "corner")])
         self.mixer["a"] = 6
@@ -144,6 +154,7 @@ class Renderer:
         self.yuv = ctx.program(vertex_shader=FULL_VERTEX, fragment_shader=shader("yuv.frag"))
         self.yuv_quad = ctx.vertex_array(self.yuv, [(self.quad, "2f", "corner")])
         self.yuv["picture"] = 5
+        self.yuv["xanh"] = 8
         self.planes = []
         for w, h in ((W, H), (W // 2, H // 2), (W // 2, H // 2)):
             tex = ctx.texture((w, h), 1, dtype="f1")
@@ -420,11 +431,21 @@ class Renderer:
         self.times["frames"]+=1
         if index%30==0:glfw.poll_events()
 
+    def _hoan_thien(self, program, index):
+        """Tham số bước cuối: số khung (nhiễu xanh xê dịch) và cường độ hạt phim."""
+        self.xanh.use(8)
+        program["khung"] = int(index)
+        program["hat"] = float(getattr(design_tokens, "GRAIN", 0.0))
+
     def frame(self, row, index):
         """Ảnh RGBA (dùng cho preview PNG). Bộ nhớ trả về được dùng lại ở lần gọi sau."""
         self._compose(row, index)
         read_start = perf_counter()
-        self.final.read_into(self.pixels, components=4, alignment=1)
+        self._hoan_thien(self.post, index)
+        self.final_tex.use(5)
+        self.ctx.disable(gl.BLEND)
+        self._pass(self.rgba8, 3)
+        self.rgba8.read_into(self.pixels, components=4, alignment=1)
         self.times["read"] += perf_counter() - read_start
         return self.pixels
 
@@ -432,6 +453,7 @@ class Renderer:
         """Khung YUV420p (Y, rồi U, rồi V) đã đổi màu trên GPU, gửi thẳng cho NVENC."""
         self._compose(row, index)
         read_start = perf_counter()
+        self._hoan_thien(self.yuv, index if getattr(design_tokens, "HAT_DONG", False) else 0)
         self.final_tex.use(5)
         offset = 0
         for plane, (fbo, _, size) in enumerate(self.planes):

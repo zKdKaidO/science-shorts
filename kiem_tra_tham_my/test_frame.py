@@ -9,6 +9,7 @@ import numpy as np
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
+RA = Path(sys.argv[1]).resolve() if __name__ == "__main__" and len(sys.argv) > 1 else HERE   # thư mục ghi kết quả
 sys.path.insert(0, str(HERE.parent))
 from core import engine as E
 from core.engine import W, H, RS, RECT, add_glow, circle, line, planet, polyline, text, blit, wave
@@ -145,16 +146,17 @@ def dem_muc(a, x=540, y0=0, y1=H):
 
 def crop8(a, cx, cy, ten, n=48):
     x, y = max(0, int(cx - n / 2)), max(0, int(cy - n / 2))
-    Image.fromarray(a[y:y + n, x:x + n]).resize((n * 8, n * 8), Image.NEAREST).save(HERE / ("crop_%s.png" % ten))
+    Image.fromarray(a[y:y + n, x:x + n]).resize((n * 8, n * 8), Image.NEAREST).save(RA / ("crop_%s.png" % ten))
 
 
 def main():
+    RA.mkdir(exist_ok=True)
     kq = dict(RS=RS)
     with Renderer(motion_samples=3) as r:
         kq["GL_RENDERER"] = r.device
         assert "nvidia" in r.device.lower() or "geforce" in r.device.lower()
         a = chup(r, khung_tong)
-        Image.fromarray(a).save(HERE / "test_frame.png")
+        Image.fromarray(a).save(RA / "test_frame.png")
         for ten, x, y in (("day_7do", 185, 285), ("day_30do", 500, 235), ("day_45do", 830, 195), ("song_ngan", 200, 520),
                           ("vong_tron_20", 90, 420), ("scene3_cau", 0, 0), ("chu_chip", 190, 1440), ("chu_ribbon", 300, 1590),
                           ("chu_tran", 330, 1855), ("phu_de", 260, 1740)):
@@ -173,8 +175,8 @@ def main():
         kq["gradient_de_bai"] = dem_muc(g)
         n = chup(r, lambda img, add, u, D: None)
         kq["nen_mac_dinh"] = dem_muc(n)
-        Image.fromarray(np.clip((n.astype(int) - n.min((0, 1))) * 9, 0, 255).astype(np.uint8)).save(HERE / "nen_mac_dinh_x9.png")
-        Image.fromarray(np.clip((g.astype(int) - g.min((0, 1))) * 9, 0, 255).astype(np.uint8)).save(HERE / "gradient_x9.png")
+        Image.fromarray(np.clip((n.astype(int) - n.min((0, 1))) * 9, 0, 255).astype(np.uint8)).save(RA / "nen_mac_dinh_x9.png")
+        Image.fromarray(np.clip((g.astype(int) - g.min((0, 1))) * 9, 0, 255).astype(np.uint8)).save(RA / "gradient_x9.png")
 
         # đường cong màu ra / màu vào
         vao = (0.2, 0.5, 0.78, 0.9, 1.0, 1.25, 1.5, 2.0)
@@ -200,7 +202,7 @@ def main():
                 for i in range(30):
                     ham(hang(khung_tong), i)
                 kq["ms_khung_mb%d_%s" % (mau, ten)] = round((time.perf_counter() - t0) / 30 * 1000, 2)
-    (HERE / "so_lieu.json").write_text(json.dumps(kq, ensure_ascii=False, indent=1), encoding="utf-8")
+    (RA / "so_lieu.json").write_text(json.dumps(kq, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(kq, ensure_ascii=False, indent=1))
 
 

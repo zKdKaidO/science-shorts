@@ -31,6 +31,7 @@ VIDEO_NAME = "video_demo"
 AUTO_SFX = True
 AUTO_EVENTS = {}
 ARCHIVE = None
+from .design_tokens import GRAIN as GRAIN_MAC_DINH
 
 def configure(config, directory):
     """Cấu hình video riêng, lõi không bị phụ thuộc video.py."""
@@ -47,6 +48,8 @@ def configure(config, directory):
     archive = getattr(config, "ARCHIVE", None)
     ARCHIVE = (directory / archive) if archive else None
     am_thanh.set_video(directory.name, getattr(config, "BANG_AM", "dien_anh"))
+    from . import design_tokens
+    design_tokens.GRAIN = getattr(config, "GRAIN", GRAIN_MAC_DINH)   # video.py có thể đặt GRAIN = 0 để tắt hạt
 
 PAD = 0.35
 EXTENSIONS = ("wav", "mp3", "m4a", "aac", "flac", "ogg")

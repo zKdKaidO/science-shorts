@@ -58,6 +58,12 @@ ENTER = 0.55                          # thời gian chữ trượt ra khỏi m�
 EXIT = 0.38                           # thời gian chữ rời khung
 XFADE = 0.6                           # hoà tan giữa hai khung
 
+# ---------------------------------------------------------------- hậu kỳ
+GRAIN = 0.015          # hạt phim (tuyến tính, ~1-2/255 độ lệch chuẩn); 0 = tắt. video.py có thể đặt GRAIN riêng
+# Hạt + dither đổi mỗi khung trong MP4? Đo 15/12/2026 (h264_nvenc CQ 18): đổi mỗi khung đẩy bitrate ~7 lần (≈42 Mbit/s);
+# mẫu cố định giữ được gradient (dải ≤ 6 px) với bitrate ~1,6-2,4 lần. Ảnh PNG (frame) luôn đổi theo khung.
+HAT_DONG = False
+
 # ---------------------------------------------------------------- âm thanh (am_thanh.py, make_video.py)
 SFX_GAIN = 0.55        # âm lượng chung của hiệu ứng (0 = tắt)
 PAD_GAIN = 0.05        # nền trầm rất nhỏ suốt video (0 = tắt)
