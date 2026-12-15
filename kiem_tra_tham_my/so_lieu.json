@@ -1,0 +1,152 @@
+{
+ "RS": 2,
+ "GL_RENDERER": "NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2",
+ "canh": {
+  "line": [
+   {
+    "goc": 7,
+    "lech_max_px": 0.011,
+    "lech_rms_px": 0.004,
+    "bac_thang_dai_nhat_px": 1,
+    "so_nac_phu": 77
+   },
+   {
+    "goc": 30,
+    "lech_max_px": 0.016,
+    "lech_rms_px": 0.006,
+    "bac_thang_dai_nhat_px": 1,
+    "so_nac_phu": 85
+   },
+   {
+    "goc": 45,
+    "lech_max_px": 0.004,
+    "lech_rms_px": 0.002,
+    "bac_thang_dai_nhat_px": 1,
+    "so_nac_phu": 2
+   }
+  ],
+  "quad": [
+   {
+    "goc": 7,
+    "lech_max_px": 0.014,
+    "lech_rms_px": 0.005,
+    "bac_thang_dai_nhat_px": 1,
+    "so_nac_phu": 76
+   },
+   {
+    "goc": 30,
+    "lech_max_px": 0.018,
+    "lech_rms_px": 0.007,
+    "bac_thang_dai_nhat_px": 1,
+    "so_nac_phu": 86
+   },
+   {
+    "goc": 45,
+    "lech_max_px": 0.0,
+    "lech_rms_px": 0.0,
+    "bac_thang_dai_nhat_px": 1,
+    "so_nac_phu": 1
+   }
+  ],
+  "mesh": [
+   {
+    "goc": 7,
+    "lech_max_px": 0.224,
+    "lech_rms_px": 0.118,
+    "bac_thang_dai_nhat_px": 4,
+    "so_nac_phu": 18
+   },
+   {
+    "goc": 30,
+    "lech_max_px": 0.154,
+    "lech_rms_px": 0.076,
+    "bac_thang_dai_nhat_px": 1,
+    "so_nac_phu": 22
+   },
+   {
+    "goc": 45,
+    "lech_max_px": 0.041,
+    "lech_rms_px": 0.014,
+    "bac_thang_dai_nhat_px": 1,
+    "so_nac_phu": 7
+   }
+  ]
+ },
+ "gradient_de_bai": {
+  "mau_khac_nhau": 56,
+  "muc_xam": 18,
+  "muc_moi_kenh": [
+   14,
+   18,
+   26
+  ],
+  "dai_mau_rong_nhat_px": 138,
+  "dai_mau_trung_binh_px": 32.0
+ },
+ "nen_mac_dinh": {
+  "mau_khac_nhau": 80,
+  "muc_xam": 24,
+  "muc_moi_kenh": [
+   18,
+   24,
+   42
+  ],
+  "dai_mau_rong_nhat_px": 76,
+  "dai_mau_trung_binh_px": 12.3
+ },
+ "do_ra_theo_kenh_R": {
+  "0.2": [
+   54,
+   85,
+   80
+  ],
+  "0.5": [
+   131,
+   85,
+   80
+  ],
+  "0.78": [
+   204,
+   85,
+   80
+  ],
+  "0.9": [
+   228,
+   85,
+   80
+  ],
+  "1.0": [
+   240,
+   85,
+   80
+  ],
+  "1.25": [
+   251,
+   85,
+   80
+  ],
+  "1.5": [
+   254,
+   85,
+   80
+  ],
+  "2.0": [
+   255,
+   85,
+   80
+  ]
+ },
+ "trang_alpha_0.5_tren_den": [
+  131,
+  131,
+  131
+ ],
+ "chu_cung_mau_nen": {
+  "nen": 204,
+  "toi_nhat": 179
+ },
+ "ms_khung_mb3_rgba": 21.87,
+ "ms_khung_mb3_yuv": 12.81,
+ "ms_khung_mb1_rgba": 5.46,
+ "ms_khung_mb1_yuv": 5.12
+}
