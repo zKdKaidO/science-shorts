@@ -4,10 +4,10 @@
 Người dùng duyệt kịch bản TRƯỚC khi viết code (cổng 2).
 
 ## Bước 1 — Gói nghiên cứu (trước khi viết chữ nào của voice)
-- Đọc tin gốc chỉ để lấy sự kiện/mốc thời gian (≥ 2 báo khớp nhau).
+- Nếu cần bối cảnh, kiểm tra nguồn gốc và mốc thời gian. Chủ đề khoa học lâu dài không cần tin mới.
 - Tra cơ chế và số liệu ở nguồn tầng 2–3 (`docs/workflow/sources.md`), ghi vào bảng "Số liệu" với trạng thái `chắc` / `cần kiểm`.
 - Liệt kê "hiểu sai phổ biến" cần tránh hoặc cần đính chính.
-- Chính trị/thời sự: chỉ nêu sự kiện và bối cảnh có nguồn chính thống; mỗi phía liên quan được trình bày đúng lời nguồn gốc; không tính từ đánh giá, không kêu gọi.
+- Phân biệt phép đo, giả thuyết và kết luận. Ghi rõ điều kiện thí nghiệm và giới hạn áp dụng.
 
 ## Bước 2 — Bố cục (video 60–90 s, 6–8 khung; tối đa 2:30 nếu chủ đề cần)
 1. **Móc** (1 khung): chuyện đang xảy ra + câu hỏi "vì sao".
@@ -66,4 +66,4 @@ Người dùng duyệt kịch bản TRƯỚC khi viết code (cổng 2).
 - Không câu Voice nào đọc công thức hay ký hiệu; ≤ 1 công thức/khung; chữ trên hình là tiếng Việt.
 - Mọi số liệu có dòng trong bảng; dòng `cần kiểm` được nêu rõ khi gửi duyệt.
 - Không nêu tên nạn nhân, không quy trách nhiệm, không đoán nguyên nhân một vụ cụ thể.
-- Có bảng nguồn ở cuối; chính trị/thời sự: đọc lại toàn bộ Voice và chữ trên hình để chắc trung lập, không xúc phạm tôn giáo, dân tộc, cá nhân.
+- Có bảng nguồn ở cuối. Đối chiếu từng lời khẳng định và chữ trên hình với tài liệu khoa học.

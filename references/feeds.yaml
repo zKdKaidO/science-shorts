@@ -1,33 +1,11 @@
-# Danh sách nguồn cho quy trình đề xuất chủ đề (tầng 1 = phát hiện; tầng 2–3 = kiểm chứng).
-# Đọc bởi cong_cu/thu_thap.py (tự chạy lần đầu mở máy mỗi ngày). Xem tai_lieu/NGUON_CHU_DE.md.
-# kiem_tra: ngày kiểm tra gần nhất là địa chỉ còn trả về dữ liệu.
-
+# RSS đã đọc và kiểm tra item, link và ngày trên máy production 17/12/2026.
 phat_hien:
-  - {ten: VnExpress Thời sự,  loai: rss, url: "https://vnexpress.net/rss/thoi-su.rss",    vung: vn, kiem_tra: 2026-12-08}
-  - {ten: VnExpress Khoa học, loai: rss, url: "https://vnexpress.net/rss/khoa-hoc.rss",   vung: vn, kiem_tra: 2026-12-08}
-  - {ten: VnExpress Xe,       loai: rss, url: "https://vnexpress.net/rss/oto-xe-may.rss", vung: vn, kiem_tra: 2026-12-08}
-  - {ten: VnExpress Sức khoẻ, loai: rss, url: "https://vnexpress.net/rss/suc-khoe.rss",   vung: vn, kiem_tra: 2026-12-08}
-  - {ten: Tuổi Trẻ Thời sự,   loai: rss, url: "https://tuoitre.vn/rss/thoi-su.rss",       vung: vn, kiem_tra: 2026-12-08}
-  - {ten: Thanh Niên Thời sự, loai: rss, url: "https://thanhnien.vn/rss/thoi-su.rss",     vung: vn, kiem_tra: 2026-12-08}
-  - {ten: Dân trí Khoa học,   loai: rss, url: "https://dantri.com.vn/rss/khoa-hoc.rss",   vung: vn, kiem_tra: 2026-12-08}
-  - {ten: Google Trends VN,   loai: rss, url: "https://trends.google.com/trending/rss?geo=VN", vung: vn, kiem_tra: 2026-12-08}
-  - {ten: Google Trends US,   loai: rss, url: "https://trends.google.com/trending/rss?geo=US", vung: world}
-  - {ten: USGS động đất tuần, loai: geojson, url: "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson", vung: world, kiem_tra: 2026-12-08}
-  - {ten: NASA tin mới,       loai: rss, url: "https://www.nasa.gov/news-release/feed/", vung: world, kiem_tra: 2026-12-08}
-  - {ten: ScienceDaily,       loai: rss, url: "https://www.sciencedaily.com/rss/top/science.xml", vung: world, kiem_tra: 2026-12-08}
-  - {ten: Phys.org,           loai: rss, url: "https://phys.org/rss-feed/", vung: world, kiem_tra: 2026-12-08}
-
-kiem_chung:
-  co_quan_vn: [canhsatpccc.gov.vn, moit.gov.vn, nchmf.gov.vn, igp-vast.vn, varans.vn, moh.gov.vn, vfa.gov.vn, baochinhphu.vn]
-  co_quan_qt: [nfpa.org, csb.gov, hse.gov.uk, afdc.energy.gov, iea.org, noaa.gov, swpc.noaa.gov, wmo.int, iaea.org, who.int, cdc.gov, epa.gov]
-  so_lieu_goc: [physics.nist.gov, webbook.nist.gov, pubchem.ncbi.nlm.nih.gov, goldbook.iupac.org, britannica.com, ourworldindata.org]
-
-loc:
-  # 15/12/2026: chính trị/thời sự quốc tế được làm (xem CLAUDE.md mục 1) nên không loại ở bước thu thập;
-  # chính trị trong nước được lọc ở bước chấm điểm (quy_trinh/cham_diem.md), tôn giáo vẫn loại sớm.
-  loai_bo: [tôn giáo, xổ số, giải trí, tranh chấp pháp lý]
-  uu_tien: [cháy nổ, gas, điện, nhiên liệu, thiên tai, thời tiết cực đoan, động đất, vũ trụ, pin, xe, an toàn gia đình,
-            khoa học, nghiên cứu, phát hiện, công nghệ, AI, robot, vệ tinh, tên lửa, khí hậu, môi trường, ô nhiễm, bụi mịn,
-            nắng nóng, bão, lũ, sét, núi lửa, sóng thần, virus, vaccine, dinh dưỡng, ngộ độc, hoá chất, nhựa, pin mặt trời,
-            điện hạt nhân, sao băng, nhật thực, nguyệt thực, thiên văn, CO2, giếng khoan, bức xạ, ánh sáng, âm thanh, cơ thể, não, giấc ngủ, động vật, thực vật, đại dương, khủng long,
-            earthquake, NASA, space, meteor, eclipse, climate, battery, quantum, physics, chemistry, biology, discovery, study]
+  - {ten: VnExpress Khoa học, url: "https://vnexpress.net/rss/khoa-hoc.rss", vung: vn, nhom: Khoa học}
+  - {ten: NASA tin mới, url: "https://www.nasa.gov/feed/", vung: world, nhom: Vũ trụ}
+  - {ten: Phys.org, url: "https://phys.org/rss-feed/", vung: world, nhom: Nghiên cứu}
+  - {ten: ScienceDaily, url: "https://www.sciencedaily.com/rss/top/science.xml", vung: world, nhom: Nghiên cứu}
+  - {ten: Dân trí Khoa học, url: "https://dantri.com.vn/rss/khoa-hoc.rss", vung: vn, nhom: Khoa học}
+  - {ten: ESA Science, url: "https://www.esa.int/rssfeed/Our_Activities/Space_Science", vung: world, nhom: Vũ trụ}
+  - {ten: MIT Research, url: "https://news.mit.edu/rss/research", vung: world, nhom: Nghiên cứu}
+  - {ten: Physics World, url: "https://physicsworld.com/feed/", vung: world, nhom: Vật lý}
+  - {ten: ScienceDaily Earth, url: "https://www.sciencedaily.com/rss/earth_climate.xml", vung: world, nhom: Trái Đất}

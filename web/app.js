@@ -16,7 +16,7 @@ function toast(msg, loi) {
   clearTimeout(toast._t); toast._t = setTimeout(() => (t.hidden = true), 3200);
 }
 async function gui(body, msg) {
-  try { await api("/api/yeu_cau", body); toast(msg || "Đã ghi yêu cầu. Nhắn Claude: làm việc trên web"); refreshQueue(); }
+  try { await api("/api/yeu_cau", body); toast(msg || "Đã ghi yêu cầu. Nhắn Claude hoặc Codex: làm việc trên web"); refreshQueue(); }
   catch (e) { toast("Lỗi: " + e.message, true); }
 }
 
@@ -74,8 +74,8 @@ async function loadTin() {
   TIN = await api("/api/tin/" + d); renderTin();
 }
 function renderTin() {
-  const q = $("#tim").value.trim().toLowerCase(), v = $("#vung").value, kw = $("#chi_tu_khoa").checked;
-  const ds = TIN.filter((t) => (!v || t.vung === v) && (!kw || (t.tu_khoa || []).length) &&
+  const q = $("#tim").value.trim().toLowerCase(), v = $("#vung").value;
+  const ds = TIN.filter((t) => (!v || (v === "vn" ? t.vung === "vn" : t.vung !== "vn")) &&
     (!q || (t.tieu_de + " " + (t.tom_tat || "")).toLowerCase().includes(q)));
   $("#dem_tin").textContent = `${ds.length} / ${TIN.length} tin`;
   $("#ds_tin").innerHTML = ds.map((t, k) => `
@@ -93,32 +93,107 @@ function chonTin(t) {
     <p><b>${esc(t.tieu_de)}</b><br><span class="muted">${esc(t.nguon)} · ${esc(t.ngay)}</span></p>
     <p class="muted">Muốn video tập trung vào gì? Liên hệ kiến thức nào? (không bắt buộc)</p>
     <textarea id="gc" placeholder="Ví dụ: liên hệ El Niño, giải thích cách làm ra điện…"></textarea>
-    <div class="row"><button class="primary" id="ok">Gửi cho Claude</button></div>`);
+    <div class="row"><button class="primary" id="ok">Gửi vào hàng đợi</button></div>`);
   $("#ok", body).onclick = () => { gui({ loai: "chon_tin", link: t.link, tieu_de: t.tieu_de, nguon: t.nguon, ngay: t.ngay, ghi_chu: $("#gc", body).value }); $("#dlg").close(); };
 }
-["#tim", "#vung", "#chi_tu_khoa"].forEach((s) => $(s).addEventListener("input", renderTin));
+["#tim", "#vung"].forEach((s) => $(s).addEventListener("input", renderTin));
 $("#ngay").onchange = loadTin;
-$("#btn_cham").onclick = () => gui({ loai: "cham_diem", ngay: $("#ngay").value }, "Đã yêu cầu chấm điểm. Nhắn Claude: làm việc trên web");
+$("#btn_cham").onclick = () => gui({ loai: "cham_diem", ngay: $("#ngay").value }, "Đã yêu cầu chấm điểm. Nhắn Claude hoặc Codex: làm việc trên web");
 
 // ---------------------------------------------------------------- ĐỀ XUẤT
-async function loadDX() {
-  const f = $("#file_dx").value;
-  if (!f) { $("#dx").innerHTML = `<p class="muted">Chưa có file đề xuất. Bấm "Chấm điểm tin ngày này" ở tab Tin.</p>`; return; }
-  const d = await api("/api/de_xuat/" + encodeURIComponent(f));
-  const el = $("#dx"); el.innerHTML = md(d.noi_dung);
-  $$("h2", el).forEach((h) => {
-    const m = h.textContent.match(/^(\d+)\.\s*(.+?)(\s·|$)/); if (!m) return;
-    const b = document.createElement("button"); b.className = "nho dxbtn"; b.textContent = `Chọn số ${m[1]}`;
-    b.onclick = () => {
-      const body = openDlg(`Chọn đề xuất số ${m[1]}`, `<p><b>${esc(m[2])}</b></p>
-        <p class="muted">Ghi chú cho Claude (cách đọc từ khó, ý muốn nhấn mạnh…)</p><textarea id="gc"></textarea>
-        <div class="row"><button class="primary" id="ok">Gửi cho Claude</button></div>`);
-      $("#ok", body).onclick = () => { gui({ loai: "chon_de_xuat", file: f, so: m[1], tieu_de: m[2], ghi_chu: $("#gc", body).value }); $("#dlg").close(); };
-    };
-    h.after(b);
-  });
+// Mỗi file do tools.ranking sinh ra đã qua kiểm tra điểm, nguồn và lịch sử.
+let activeDay = "", viewed = "", lastResult = "";
+function chooseIdea(file, number, title) {
+  const body = openDlg("Chọn làm video", `<p><b>${esc(title)}</b></p>
+    <textarea id="gc" placeholder="Ghi chú về góc giải thích (không bắt buộc)"></textarea>
+    <div class="row"><button class="primary" id="ok">Gửi vào hàng đợi</button></div>`);
+  $("#ok", body).onclick = () => {
+    gui({ loai: "chon_de_xuat", file, so: String(number), tieu_de: title, ghi_chu: $("#gc", body).value });
+    $("#dlg").close();
+  };
 }
-$("#file_dx").onchange = loadDX;
+
+function showIdeas(file, text) {
+  const target = $("#ideas");
+  const [header, ...blocks] = text.replace(/\r/g, "").split(/^## /m);
+  const info = header.split("\n").filter(Boolean);
+  $("#daily_status").textContent = info.slice(1).join(" · ");
+  target.innerHTML = "";
+  for (const block of blocks.slice(0, 3)) {
+    const [heading, group, question, ...lines] = block.split("\n").map(s => s.trim()).filter(Boolean);
+    const title = heading.replace(/^\d+\. /, "");
+    const rank = Number.parseInt(heading, 10);
+    const [field, score] = group.split(" · ");
+    const refs = lines.filter(x => /^(Nguồn khoa học|Bài gốc) https?:\/\//.test(x));
+    const details = lines.filter(x => !refs.includes(x));
+    const points = details.pop();
+    const card = document.createElement("article");
+    card.className = "card idea";
+    card.innerHTML = `<div class="idea-meta"><b>#${rank}</b> ${esc(field)} <strong>${esc(score)}</strong></div>
+      <h2>${esc(title)}</h2><p class="question">${esc(question)}</p>
+      <p>${esc(details.shift().replace("**Cơ chế** — ", ""))}</p>
+      <details><summary>Điểm và cách minh họa</summary>
+        <ul class="points">${points.split(" · ").map(p => "<li>" + esc(p) + "</li>").join("")}</ul>${details.map(s => "<p>" + inline(s) + "</p>").join("")}
+      </details>
+      <div class="actions"><button class="ghost source">Xem nguồn</button><button class="primary select">Chọn làm video</button></div>`;
+    $(".source", card).onclick = () => openDlg("Nguồn kiểm chứng", refs.map(s => {
+      const idx = s.indexOf(" http"), url = s.slice(idx + 1);
+      return `<p><b>${esc(s.slice(0, idx))}</b><br><a style="overflow-wrap:anywhere" href="${esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${esc(url)}</a></p>`;
+    }).join(""));
+    $(".select", card).onclick = () => chooseIdea(file, rank, title);
+    target.append(card);
+  }
+}
+async function loadDX(data) {
+  const t = data || await api("/api/tong_quan");
+  const day = t.bay_gio.slice(0, 10);
+  const picker = $("#file_dx");
+  if (activeDay !== day || t.de_xuat.join("|") !== lastResult) {
+    const current = activeDay === day && picker.value;
+    const today = "de_xuat_chu_de_" + day + ".md";
+    picker.innerHTML = '<option value="">Hôm nay</option>' + t.de_xuat.filter(f => f !== today).map(f =>
+      `<option value="${esc(f)}">${esc(f.slice(-13,-3))}</option>`).join("");
+    if (current) picker.value = current;
+    lastResult = t.de_xuat.join("|");
+    activeDay = day;
+    const selected = $("#ngay").value;
+    $("#ngay").innerHTML = t.ngay_tin.map(d => `<option>${esc(d)}</option>`).join("");
+    if (t.ngay_tin.includes(selected)) $("#ngay").value = selected;
+  }
+  const f = picker.value || "de_xuat_chu_de_" + day + ".md";
+  $("#daily_title").textContent = picker.value ? "Đề xuất ngày " + f.slice(-13,-3) : "3 đề xuất khoa học hôm nay";
+  $("#now").textContent = "Cập nhật " + t.bay_gio;
+  const exists = t.de_xuat.includes(f);
+  const scanned = t.ngay_tin.includes(day);
+  $("#rank_today").hidden = exists || !scanned;
+  $("#rank_today").onclick = () => gui({loai:"cham_diem", ngay:day});
+  if (viewed === f && exists) return;
+  $("#dx").hidden = true;
+  $("#ideas").innerHTML = "";
+  if (!exists) {
+    viewed = "";
+    $("#daily_status").textContent = scanned
+      ? `${t.so_tin_moi_nhat} tin RSS · Chờ AI chấm điểm. Nếu cần, gửi yêu cầu rồi nhắn “làm việc trên web”.`
+      : "Chưa có lượt thu thập hôm nay. Đang chờ dữ liệu.";
+    return;
+  }
+  const d = await api("/api/de_xuat/" + encodeURIComponent(f));
+  if (f !== (picker.value || "de_xuat_chu_de_" + activeDay + ".md")) return;
+  if (d.noi_dung.startsWith("# Science Shorts V2 · ")) {
+    showIdeas(f, d.noi_dung);
+  } else {
+    $("#daily_status").textContent = "Lưu trữ theo thang điểm cũ";
+    const el = $("#dx"); el.hidden = false; el.innerHTML = md(d.noi_dung);
+    $$("h2", el).forEach(h => {
+      const m = h.textContent.match(/^(\d+)\.\s*(.+?)(\s·|$)/);
+      if (!m) return;
+      const b = document.createElement("button"); b.className = "nho dxbtn"; b.textContent = "Chọn làm video";
+      b.onclick = () => chooseIdea(f, m[1], m[2]); h.after(b);
+    });
+  }
+  viewed = f;
+}
+$("#file_dx").onchange = () => loadDX();
 
 // ---------------------------------------------------------------- VIDEO
 const TT = { moi: "Mới tạo", cho_duyet: "Chờ duyệt", dang_dung: "Đang dựng", xong: "Đã dựng", da_dang: "Đã đăng" };
@@ -185,12 +260,12 @@ async function openKB(v) {
     <div class="row"><button class="primary" id="gopy">Gửi góp ý các khung</button></div>`;
   const body = openDlg(v.tieu_de, html);
   const btn = $("#duyet", body);
-  if (btn) btn.onclick = () => { gui({ loai: "duyet_kich_ban", ten: v.ten }, "Đã duyệt. Nhắn Claude: làm việc trên web"); $("#dlg").close(); loadVideo(); };
+  if (btn) btn.onclick = () => { gui({ loai: "duyet_kich_ban", ten: v.ten }, "Đã duyệt. Nhắn Claude hoặc Codex: làm việc trên web"); $("#dlg").close(); loadVideo(); };
   $("#gopy", body).onclick = async () => {
     const ds = $$("textarea[data-khung]", body).filter((t) => t.value.trim());
     if (!ds.length) return toast("Chưa có góp ý nào", true);
     for (const t of ds) await api("/api/yeu_cau", { loai: "gop_y", ten: v.ten, khung: t.dataset.khung, ghi_chu: t.value.trim() });
-    toast(`Đã gửi ${ds.length} góp ý. Nhắn Claude: làm việc trên web`); $("#dlg").close(); refreshQueue();
+    toast(`Đã gửi ${ds.length} góp ý. Nhắn Claude hoặc Codex: làm việc trên web`); $("#dlg").close(); refreshQueue();
   };
   $("#pa_ok", body).onclick = () => {
     const tu = $("#pa_tu", body).value.trim(), cd = $("#pa_doc", body).value.trim();
@@ -226,10 +301,9 @@ $("#chep_lenh").onclick = () => navigator.clipboard.writeText("làm việc trên
 // ---------------------------------------------------------------- khởi động
 (async function init() {
   const t = await api("/api/tong_quan");
-  $("#now").textContent = "Cập nhật " + t.bay_gio;
-  $("#ngay").innerHTML = t.ngay_tin.map((d) => `<option>${esc(d)}</option>`).join("");
-  $("#file_dx").innerHTML = t.de_xuat.map((f) => `<option value="${esc(f)}">${esc(f.replace("de_xuat_chu_de_", "").replace(".md", ""))}</option>`).join("");
-  $("#dx_note").textContent = t.de_xuat.length ? "" : "chưa có";
-  await Promise.all([loadTin(), refreshQueue()]);
-  setInterval(refreshQueue, 20000);
+  await Promise.all([loadDX(t), refreshQueue()]);
+  setInterval(() => {
+    refreshQueue();
+    if ($("#tab_dexuat").classList.contains("on")) loadDX().catch(e => toast(e.message, true));
+  }, 30000);
 })().catch((e) => toast("Không tải được dữ liệu: " + e.message, true));

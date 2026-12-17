@@ -1,21 +1,7 @@
-"""Thu thập tin mỗi ngày cho quy trình đề xuất chủ đề (giai đoạn 1, chỉ script, không gọi Claude).
-
-Đọc nguồn tầng 1 trong references/feeds.yaml (RSS/Atom/GeoJSON công khai), lọc thô bằng từ khoá
-(loai_bo / uu_tien), bỏ tin đã thấy những ngày trước, rồi ghi:
-  data/news/tin_<ngày>.md     — bản tổng hợp để đọc nhanh và làm đầu vào cho bước chấm điểm (giai đoạn 2)
-  data/news/tin_<ngày>.jsonl  — dữ liệu thô
-  data/news/da_thay.json      — link đã thấy (giữ 21 ngày) để hôm sau chỉ còn tin mới
-  data/news/nhat_ky.txt       — nhật ký mỗi lần chạy
-Có tin mới rồi thì xoá tin_<ngày> của các ngày trước (bản đề xuất trong data/proposals/ vẫn giữ).
-
-Chạy:  python tools/thu_thap.py                 (chạy ngay, ghi đè bản hôm nay)
-       python tools/thu_thap.py --neu-chua-chay  (bỏ qua nếu hôm nay đã chạy — dùng cho lịch mở máy)
-       python tools/thu_thap.py --mo             (mở bản tổng hợp khi xong)
-Lịch tự chạy: tools/dat_lich_thu_thap.ps1 (Task Scheduler, lúc đăng nhập).
-"""
+"""Thu RSS, rút gọn ứng viên và yêu cầu Codex chấm đề xuất khoa học trong ngày."""
+from concurrent.futures import ThreadPoolExecutor
 import itertools
 import urllib.error
-import urllib.parse
 import argparse
 import datetime as dt
 import html
@@ -31,13 +17,16 @@ from pathlib import Path
 
 import yaml
 
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tools.discovery import candidates, canonical, summary, write
+from tools.ranking import publish
+
 ROOT = Path(__file__).resolve().parent.parent
 NGUON = ROOT / "references" / "feeds.yaml"
 OUT = ROOT / "data/news"
 UA = "science-shorts-reader/1.0 (+rss)"
 GIU_NGAY = 21
-TOI_DA_TUOI = 3      # chỉ lấy tin trong 3 ngày gần nhất
-TOI_DA_DONG = 40     # mỗi mục trong bản tổng hợp hiện tối đa ngần này tin (jsonl giữ đủ)
 
 
 def log(msg):
@@ -113,7 +102,10 @@ def ngay(s):
     try:
         return parsedate_to_datetime(s).strftime("%Y-%m-%d %H:%M")
     except Exception:
-        return s[:16].replace("T", " ")
+        try:
+            return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).strftime("%Y-%m-%d %H:%M")
+        except ValueError:
+            return ""
 
 
 def tag(el):
@@ -139,141 +131,99 @@ def doc_rss(data):
         if not link and con(it, "link") is not None:
             link = con(it, "link").get("href", "")
         tom = g("description") or g("summary") or g("content")
-        # Google Trends: tóm tắt nằm trong ht:news_item
-        if not tom:
-            tin = [sach(x.text) for x in it.iter() if tag(x) == "news_item_title" and x.text]
-            tom = " · ".join(tin[:2])
         out.append({"tieu_de": sach(g("title"), 200), "link": link.strip(),
-                     "ngay": ngay(g("pubDate") or g("published") or g("updated")),
+                     "ngay": ngay(g("pubDate") or g("published") or g("updated") or g("date")),
                      "tom_tat": sach(tom)})
     return out
 
 
-def doc_geojson(data):
-    out = []
-    for f in json.loads(data).get("features", []):
-        p = f.get("properties", {})
-        t = dt.datetime.utcfromtimestamp((p.get("time") or 0) / 1000).strftime("%Y-%m-%d %H:%M")
-        out.append({"tieu_de": p.get("title", ""), "link": p.get("url", ""), "ngay": t + " UTC",
-                    "tom_tat": "M{} · {} · sóng thần: {}".format(p.get("mag"), p.get("place"),
-                                                                    "có cảnh báo" if p.get("tsunami") else "không")})
-    return out
+def collect(day, feeds, seen):
+    """Lấy bài mới. Lỗi một nguồn không làm mất kết quả từ các nguồn khác."""
+    earliest = (day - dt.timedelta(days=13)).isoformat()
+    today = day.isoformat()
+    found, errors, scanned = {}, [], 0
 
+    def fetch(feed):
+        try:
+            return doc_rss(tai(feed["url"], timeout=12)), None
+        except (OSError, ValueError, ET.ParseError, LookupError) as e:
+            return [], type(e).__name__
 
-def bo_khop(tu):
-    """Từ viết HOA toàn bộ (AI, NASA) khớp phân biệt hoa thường để 'AI' không khớp chữ 'ai' tiếng Việt."""
-    mau = []
-    for w in tu:
-        w = str(w).strip()
-        if not w:
-            continue
-        flags = 0 if (w.isascii() and w.isupper()) else re.IGNORECASE
-        mau.append((w, re.compile(r"(?<!\w)" + re.escape(w) + r"(?!\w)", flags)))
-    return mau
-
-
-def khop(mau, s):
-    return [w for w, r in mau if r.search(s)]
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        for feed, (batch, error) in zip(feeds, pool.map(fetch, feeds)):
+            if not batch:
+                errors.append(feed["ten"] + " " + (error or "RSS rỗng"))
+            for item in batch:
+                scanned += 1
+                url = canonical(item["link"])
+                published = item["ngay"][:10]
+                if not url or not item["tieu_de"] or url in found:
+                    continue
+                if published and not earliest <= published <= today:
+                    continue
+                if url in seen and seen[url] < today:
+                    continue
+                found[url] = dict(item, link=url, nguon=feed["ten"], nhom=feed["nhom"], vung=feed["vung"])
+    return list(found.values()), errors, scanned
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--neu-chua-chay", action="store_true")
-    ap.add_argument("--mo", action="store_true")
+    ap.add_argument("--mo", action="store_true", help="mở dashboard sau khi chạy")
+    ap.add_argument("--chi-loc", action="store_true", help="không gọi Codex")
     a = ap.parse_args(argv)
-    if sys.stdout is None:  # chạy bằng pythonw (lịch, không cửa sổ)
+    if sys.stdout is None:
         sys.stdout = sys.stderr = open(os.devnull, "w", encoding="utf-8")
     sys.stdout.reconfigure(encoding="utf-8")
-
-    hom_nay = dt.date.today().isoformat()
+    today = dt.date.today()
+    day = today.isoformat()
     OUT.mkdir(parents=True, exist_ok=True)
-    md = OUT / "tin_{}.md".format(hom_nay)
+    md = OUT / f"tin_{day}.md"
     if a.neu_chua_chay and md.exists():
         print("Hôm nay đã thu thập:", md)
         return 0
-
-    cfg = yaml.safe_load(NGUON.read_text(encoding="utf-8"))
-    nguon = cfg.get("phat_hien", [])
-    loai = bo_khop(cfg.get("loc", {}).get("loai_bo", []))
-    uu = bo_khop(cfg.get("loc", {}).get("uu_tien", []))
-
-    # Một địa chỉ cho mỗi trang web, để thử mạng không gõ mãi một máy chủ.
-    khac_trang = list({urllib.parse.urlsplit(n["url"]).netloc: n["url"] for n in nguon}.values())
-    if not cho_mang(khac_trang):
-        log("Không có mạng sau 3 phút, dừng.")
+    feeds = yaml.safe_load(NGUON.read_text(encoding="utf-8"))["phat_hien"]
+    if not cho_mang([n["url"] for n in feeds]):
+        log("Không có mạng, chưa quét.")
+        return 2
+    seen_path = OUT / "da_thay.json"
+    seen = json.loads(seen_path.read_text(encoding="utf-8")) if seen_path.exists() else {}
+    limit = (today - dt.timedelta(days=GIU_NGAY)).isoformat()
+    seen = {k: v for k, v in seen.items() if v >= limit}
+    batch, errors, scanned = collect(today, feeds, seen)
+    for error in errors:
+        log("RSS: " + error)
+    if not scanned:
+        log("Không đọc được nguồn nào, giữ nguyên dữ liệu và chờ thử lại.")
         return 2
 
-    seen_path = OUT / "da_thay.json"
-    try:
-        seen = json.loads(seen_path.read_text(encoding="utf-8"))
-    except Exception:
-        seen = {}
-    han = (dt.date.today() - dt.timedelta(days=GIU_NGAY)).isoformat()
-    seen = {k: v for k, v in seen.items() if v >= han}
-
-    moc_tuoi = (dt.date.today() - dt.timedelta(days=TOI_DA_TUOI)).isoformat()
-    tat_ca, loi, so_cu, so_loai = [], [], 0, 0
-    for n in nguon:
+    raw = md.with_suffix(".jsonl")
+    combined = {}
+    if raw.exists():
+        for line in raw.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                old = json.loads(line)
+                combined[canonical(old["link"])] = old
+    for item in batch:
+        combined[item["link"]] = item
+        seen[item["link"]] = day
+    write(raw, "".join(json.dumps(item, ensure_ascii=False) + "\n" for item in combined.values()))
+    write(seen_path, json.dumps(seen, ensure_ascii=False))
+    _, items = candidates(day, OUT)
+    write(md, summary(day, scanned, items))
+    log(f"{scanned} mục RSS, {len(combined)} bài mới, {len(items)} ứng viên, {len(errors)} nguồn lỗi.")
+    if batch:
+        # Chừa 14 ngày để tìm lại bài tốt, kể cả lúc hôm nay không có tin mới.
+        don_ngay_cu((today - dt.timedelta(days=13)).isoformat(), OUT)
+    if not a.chi_loc:
         try:
-            data = tai(n["url"])
-            items = doc_geojson(data) if n.get("loai") == "geojson" else doc_rss(data)
-        except Exception as e:
-            loi.append("{}: {}".format(n["ten"], str(e)[:120]))
-            continue
-        for it in items:
-            if not it["tieu_de"]:
-                continue
-            if re.match(r"\d{4}-\d{2}-\d{2}", it["ngay"]) and it["ngay"][:10] < moc_tuoi:
-                continue
-            key = it["link"] or it["tieu_de"]
-            if key in seen and seen[key] < hom_nay:
-                so_cu += 1
-                continue
-            seen[key] = seen.get(key, hom_nay)
-            s = it["tieu_de"] + " " + it["tom_tat"]
-            bi_loai = khop(loai, s)
-            if bi_loai:
-                so_loai += 1
-                continue
-            it.update(nguon=n["ten"], vung=n.get("vung", ""), tu_khoa=khop(uu, s))
-            tat_ca.append(it)
-
-    seen_path.write_text(json.dumps(seen, ensure_ascii=False, indent=0), encoding="utf-8")
-    with open(OUT / "tin_{}.jsonl".format(hom_nay), "w", encoding="utf-8") as f:
-        for it in tat_ca:
-            f.write(json.dumps(it, ensure_ascii=False) + "\n")
-
-    def dong(it):
-        kw = " `{}`".format(", ".join(it["tu_khoa"][:4])) if it["tu_khoa"] else ""
-        tom = "\n  {}".format(it["tom_tat"]) if it["tom_tat"] else ""
-        return "- **{}** — {} · {}{}\n  {}{}".format(it["tieu_de"], it["nguon"], it["ngay"], kw, it["link"], tom)
-
-    uu_tien = sorted([i for i in tat_ca if i["tu_khoa"]], key=lambda i: -len(i["tu_khoa"]))
-    khac = [i for i in tat_ca if not i["tu_khoa"]]
-    vn = [i for i in uu_tien if i["vung"] == "vn"]
-    tg = [i for i in uu_tien if i["vung"] != "vn"]
-
-    L = ["# Tin {} — đầu vào cho bước chấm điểm".format(hom_nay), "",
-         "Quét lúc {} · {} nguồn · {} tin mới · {} có từ khoá ưu tiên · {} bị loại (tôn giáo/giải trí…) · {} tin đã thấy hôm trước".format(
-             dt.datetime.now().strftime("%H:%M"), len(nguon) - len(loi), len(tat_ca), len(uu_tien), so_loai, so_cu), "",
-         "Bước tiếp: mở Claude và nói *\"chấm điểm tin hôm nay\"* → Claude đọc file này, chấm theo docs/workflow/ranking.md, ghi `data/proposals/de_xuat_chu_de_{}.md`.".format(hom_nay), ""]
-    if loi:
-        L += ["> Nguồn lỗi: " + " · ".join(loi), ""]
-    N = TOI_DA_DONG
-    L += ["## Việt Nam — có từ khoá ưu tiên ({})".format(len(vn)), ""] + [dong(i) for i in vn[:N]] + [""]
-    L += ["## Thế giới — có từ khoá ưu tiên ({})".format(len(tg)), ""] + [dong(i) for i in tg[:N]] + [""]
-    L += ["## Khác ({}) — không khớp từ khoá, lướt nhanh".format(len(khac)), ""]
-    L += ["- {} — {}".format(i["tieu_de"], i["nguon"]) for i in khac[:N]] + [""]
-    if max(len(vn), len(tg), len(khac)) > N:
-        L += ["_Mỗi mục chỉ hiện {} tin đầu; đủ cả ở tin_{}.jsonl._".format(N, hom_nay), ""]
-    md.write_text("\n".join(L), encoding="utf-8")
-    log("Xong: {} tin mới ({} ưu tiên), {} nguồn lỗi → {}".format(len(tat_ca), len(uu_tien), len(loi), md.name))
-    if tat_ca:  # Chỉ xoá tin cũ khi đã có tin mới thay thế.
-        cu = don_ngay_cu(hom_nay)
-        if cu:
-            log("Đã xoá {} file tin ngày cũ.".format(len(cu)))
+            log(publish(day))
+        except Exception as exc:
+            reason = str(exc) if isinstance(exc, RuntimeError) else type(exc).__name__
+            log("Chờ chấm điểm AI. " + reason[:120])
     if a.mo:
-        os.startfile(str(md))
+        os.startfile("http://127.0.0.1:8765/")
     return 0
 
 

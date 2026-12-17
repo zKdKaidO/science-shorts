@@ -4,7 +4,7 @@
 
 Chỉ có hai cổng của quy trình nội dung là người dùng chọn chủ đề và duyệt kịch bản. Nếu đã có lựa chọn hoặc duyệt trong phiên thì tiếp tục từ đó. Đọc từng `.claude/skills/<tên>/SKILL.md` đúng lúc, kể cả khi Claude Code chưa tự kích hoạt.
 
-1. **Đề xuất**. Đọc `docs/workflow/ranking.md`, đối chiếu nguồn và tin đã làm, trình danh sách đã xếp hạng để người dùng chọn. Không tự chọn thay.
+1. **Đề xuất**. Đọc `docs/workflow/ranking.md`, đối chiếu nguồn, cơ chế và lịch sử, trình tối đa 3 ý tưởng đã đạt ngưỡng để người dùng chọn. Không tự chọn thay.
 2. **Kịch bản**. Theo `docs/workflow/script.md`, kiểm nguồn, viết tiếng Việt và dự trù 3,5 tiếng/giây. Mỗi `### Khung NN` có một dòng `**Voice:**`. Giọng không đọc công thức.
 3. **Chờ duyệt kịch bản** trước khi viết scene, sinh voice hay dựng video.
 4. **Lập kế hoạch**. Nếu chưa có thư mục dự án, tạo bằng `python create_project.py <ten>`. Đọc [visual-planning](../../.claude/skills/visual-planning/SKILL.md) và `sound-design`, điền `shot_plan.md`. Trước khi viết cảnh, chủ động tìm ảnh hoặc clip thật khi giúp nhận diện đối tượng, thấy diễn biến hoặc hiểu bối cảnh. Chọn kỹ thuật, màu, camera, mood, nguồn và ý nghĩa từng cue. Đây là mốc dự kiến.
@@ -26,11 +26,8 @@ Chỉ có hai cổng của quy trình nội dung là người dùng chọn chủ
 
 ## Luật kênh và vận hành
 
-- Kênh Shorts/TikTok/Reels **giải thích dễ hiểu** tiếng Việt, đa chủ đề (từ 15/12/2026; trước đó chỉ khoa học): giải thích nhanh, rõ chuyện đời sống và tin đang được quan tâm bằng kiến thức, nguồn đã kiểm chứng. Khung 1080×1920 (`engine.W, H`), 60 fps.
-- Kiến thức phải chính xác, đã kiểm chứng: phần khoa học dùng điều được giới khoa học toàn cầu công nhận, số liệu theo nguồn chuẩn quốc tế (CODATA, SI, IUPAC, NASA/ESA, WHO/IAEA…). CẤM giả thuyết trình bày như sự thật, giả khoa học, "nghe nói", tranh cãi ai phát minh trước, lời khuyên y tế cá nhân. Không chắc → bỏ, hoặc nói đúng mức ("khoảng", "thường"), không thổi phồng. Mỗi số liệu/tên/năm trong kịch bản phải kiểm lại trước khi người dùng duyệt; đơn giản hoá cho dễ hiểu nhưng không được sai.
-- Được làm chủ đề xã hội, kinh tế, khoa học, thiên văn, tin tức, chính trị/thời sự quốc tế ở mức giải thích sự kiện.
-- Bắt buộc: dựa trên nguồn chính thống, ghi nguồn trong mô tả (`title.txt`); trình bày trung lập, không bày tỏ quan điểm đảng phái, không kêu gọi; không xúc phạm tôn giáo, dân tộc, cá nhân.
-- Chính trị trong nước và tôn giáo: chỉ làm khi người dùng yêu cầu rõ và duyệt kịch bản, kèm danh sách nguồn.
+- Science Shorts là kênh khoa học phổ thông tiếng Việt, giải thích bằng hình ảnh trực quan trên Shorts/TikTok/Reels 1080×1920, 60 fps. Chọn một cơ chế, nguyên lý, hiện tượng hoặc phát hiện có ích. Tin chỉ gợi câu hỏi. Không mặc định làm thời sự xã hội, kinh tế hay chính trị.
+- Đọc nguồn nghiên cứu gốc hoặc cơ quan chuyên môn. Nêu rõ giới hạn, phân biệt giả thuyết, bằng chứng sơ bộ và kiến thức đã xác lập. Không suy diễn nguyên nhân sự kiện, không giả khoa học hay tư vấn y tế cá nhân. Kiểm tra số liệu, tên và năm trước khi duyệt. Tôn trọng cá nhân và cộng đồng.
 - Mọi kịch bản có số liệu, sự kiện thời sự phải có bảng nguồn ở cuối file kịch bản (`script.txt`).
 - Chữ trên hình tiếng Việt (từ 11/12/2026; trước đó là tiếng Anh), voice tiếng Việt, tự nhiên. Chỉ nêu tên nhà khoa học chính. Ký hiệu, công thức, đơn vị giữ dạng quốc tế.
 - Phụ đề kiểu Shorts dùng `the_chu.phu_de` + `phu_de_in` (IN HOA, trắng, viền tối, bóng, từ trong `[ngoặc]` đổi vàng). Không dùng dấu "·" ngăn chữ.

@@ -15,8 +15,8 @@
 Server chạy ẩn mà dừng: xem lỗi ở `web/loi_web.txt`. Tunnel chạy ẩn qua `web/chay_tunnel.py` (tự bật lại khi dừng): xem `%USERPROFILE%\.cloudflared\science-shorts.log`.
 
 ## Dùng
-1. Bấm trên trang: chọn tin, chấm điểm, chọn đề xuất, duyệt kịch bản, góp ý từng khung, thêm cách đọc. Mỗi lần bấm ghi một file vào `data/requests/cho/`.
-2. Nhắn Claude **"làm việc trên web"**. Claude xử lý hàng đợi theo `docs/workflow/queue.md` rồi chuyển file sang `data/requests/xong/`, kèm kết quả.
+1. Trang chính có tối đa ba đề xuất đã chấm. Mở “Xem nguồn” để kiểm chứng. “Tin RSS” là dữ liệu thô. Khi AI chưa chấm, có thể bấm “Yêu cầu chấm điểm”. Khi chọn làm video, duyệt lời hoặc gửi yêu cầu, trang ghi vào `data/requests/cho/`.
+2. Nhắn Claude hoặc Codex **"làm việc trên web"**. AI xử lý hàng đợi theo `docs/workflow/queue.md` rồi chuyển file sang `data/requests/xong/`, kèm kết quả.
 3. Video xong hiện ở tab Video, cột "Xong, chờ đăng": xem, tải về, chép tiêu đề.
 4. Đăng xong bấm **Đánh dấu đã đăng** để ghi dấu nội bộ. Có thể bỏ dấu khi còn file. Dashboard không hẹn xóa MP4 và bỏ qua giờ xóa cũ. Dựng lại thì đánh dấu lại. Cập nhật [lịch sử và trạng thái](production.md#vòng-đời-project) riêng sau khi xác minh.
 
