@@ -136,9 +136,9 @@ def test_reference_is_read_only(tmp_path, monkeypatch):
     assert da_dang.mp4_cua(name) == output
     output.write_bytes(b"other")
     assert projects.viewing_path(output) == output
-    da_dang.danh_dau(name, 1, bay_gio=datetime.now())
-    da_dang.don(bay_gio=datetime(2099, 1, 1))
-    assert not output.exists() and reference.read_bytes() == b"reference"
+    da_dang.danh_dau(name, bay_gio=datetime.now())
+    assert output.read_bytes() == b"other" and reference.read_bytes() == b"reference"
+    output.rename(tmp_path / "other.mp4")
     assert projects.viewing_path(output) == reference
 
 

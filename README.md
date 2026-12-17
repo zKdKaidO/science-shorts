@@ -27,3 +27,7 @@ py -3.9 preflight.py template --mode preview
 ~~~
 
 Kiểm quyền tài nguyên và giấy phép riêng trước khi phân phối. Ảnh mẫu có [ghi công](examples/visual03b/CREDIT.txt). Bộ kiểm ảnh dùng [fixture nội bộ](tests/fixtures/README.md).
+
+## Quản lý project
+
+Chạy `py -3.9 tools/project_lifecycle.py` để xem các thư mục cần xác nhận và dung lượng. Công cụ không xóa file. Xem [cách cập nhật trạng thái và bảo vệ project](docs/workflow/production.md#vòng-đời-project).

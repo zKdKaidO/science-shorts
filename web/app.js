@@ -138,13 +138,13 @@ async function loadVideo() {
     if (v.mp4) $("[data-a=xem]", c).onclick = () => openVid(v);
     const dang = $("[data-a=dang]", c), bo = $("[data-a=bo]", c);
     if (dang) dang.onclick = () => danhDauDang(v);
-    if (bo) bo.onclick = () => doiDauDang("/api/bo_da_dang", { ten: v.ten }, "Đã bỏ đánh dấu, video sẽ không bị xoá");
+    if (bo) bo.onclick = () => doiDauDang("/api/bo_da_dang", { ten: v.ten }, "Đã bỏ đánh dấu");
     ($(`.col[data-tt=${v.trang_thai}] .list`) || $(`.col[data-tt=moi] .list`)).appendChild(c);
   });
 }
 function hen(v) {
   if (v.trang_thai !== "da_dang") return "";
-  const x = v.da_xoa ? `Đã xoá file lúc ${gio(v.da_xoa)}` : !v.mp4 ? "Không còn file video" : v.xoa_luc ? `Tự xoá file lúc ${gio(v.xoa_luc)}` : "Không tự xoá";
+  const x = v.da_xoa ? `Đã xoá file lúc ${gio(v.da_xoa)}` : !v.mp4 ? "Không còn file video" : "Giữ file trên máy";
   return `<br>đánh dấu đã đăng ${esc(gio(v.dang_luc))}<br><span class="hen">${esc(x)}</span>`;
 }
 async function doiDauDang(path, body, msg) {
@@ -153,10 +153,9 @@ async function doiDauDang(path, body, msg) {
 }
 function danhDauDang(v) {
   const body = openDlg("Đánh dấu đã đăng", `<p><b>${esc(v.tieu_de)}</b></p>
-    <div class="row"><label for="giu">File video trên máy:</label><select id="giu"><option value="1">xoá sau 1 ngày</option><option value="3">xoá sau 3 ngày</option><option value="7">xoá sau 7 ngày</option><option value="0">không tự xoá</option></select></div>
-    <p class="muted">Trước giờ xoá, bạn vẫn bỏ đánh dấu được. Chỉ xoá file mp4; kịch bản, code và giọng đọc được giữ để dựng lại khi cần.</p>
+    <p class="muted">Chỉ ghi dấu nội bộ. Giữ nguyên MP4 và source. Thao tác này không xác nhận dọn project.</p>
     <div class="row"><button class="primary" id="ok">Đã đăng</button></div>`);
-  $("#ok", body).onclick = () => { const n = +$("#giu", body).value; $("#dlg").close(); doiDauDang("/api/da_dang", { ten: v.ten, giu_ngay: n }, "Đã đánh dấu đã đăng"); };
+  $("#ok", body).onclick = () => { $("#dlg").close(); doiDauDang("/api/da_dang", { ten: v.ten, giu_ngay: 0 }, "Đã đánh dấu đã đăng"); };
 }
 function splitKhung(src) {
   const parts = src.replace(/\r/g, "").split(/\n(?=### Khung )/);

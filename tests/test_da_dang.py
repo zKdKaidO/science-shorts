@@ -18,30 +18,32 @@ def tao(tm, ten, luc=NAY - timedelta(hours=1)):
     return p
 
 
-def test_xoa_dung_hen(tmp_path):
-    a, b, c = (tao(tmp_path, "video_" + t) for t in "abc")
-    D.danh_dau("video_a", 1, tmp_path, NAY)
-    D.danh_dau("video_b", 0, tmp_path, NAY)           # giữ mãi; c chưa đánh dấu
-    assert D.don(tmp_path, NAY + timedelta(hours=23)) == []
-    assert D.don(tmp_path, NAY + timedelta(hours=25)) == ["video_a"]
-    assert not a.exists() and b.exists() and c.exists()
-    assert D.con_hieu_luc(D.doc_so(tmp_path)["video_a"], a)          # vẫn nhớ đã đăng
-    assert D.don(tmp_path, NAY + timedelta(days=99)) == []
+def test_danh_dau_khong_hen_xoa(tmp_path):
+    a = tao(tmp_path, "video_a")
+    for days in (1, 3, 7):
+        with pytest.raises(ValueError):
+            D.danh_dau("video_a", days, tmp_path, NAY)
+    D.danh_dau("video_a", 0, tmp_path, NAY)
+    mark = D.doc_so(tmp_path)["video_a"]
+    assert mark == {"dang_luc": NAY.strftime(D.DANG)}
+    assert D.con_hieu_luc(mark, a) and a.read_bytes() == b"x"
+    assert not hasattr(D, "don")
+
+
+def test_dau_cu_va_ban_dung_lai(tmp_path):
+    a = tao(tmp_path, "video_a")
+    old = {"dang_luc": NAY.strftime(D.DANG), "xoa_luc": "2026-12-13 10:00:00"}
+    D._ghi_so({"video_a": old}, tmp_path)
+    assert D.con_hieu_luc(D.doc_so(tmp_path)["video_a"], a)
+    tao(tmp_path, "video_a", NAY + timedelta(hours=2))
+    assert not D.con_hieu_luc(old, a)
+    D.bo_danh_dau("video_a", tmp_path)
+    assert not D.doc_so(tmp_path) and a.exists()
+    old["da_xoa"] = "2026-12-13 10:01:00"
+    D._ghi_so({"video_a": old}, tmp_path)
     with pytest.raises(ValueError):
         D.bo_danh_dau("video_a", tmp_path)
-    tao(tmp_path, "video_a", NAY + timedelta(days=2))                # dựng lại sau khi xoá
-    assert not D.con_hieu_luc(D.doc_so(tmp_path)["video_a"], a)
-    assert D.don(tmp_path, NAY + timedelta(days=99)) == [] and a.exists()
-
-
-def test_dung_lai_va_hoan_tac_thi_khong_xoa(tmp_path):
-    a, b = tao(tmp_path, "video_a"), tao(tmp_path, "video_b")
-    D.danh_dau("video_a", 1, tmp_path, NAY)
-    D.danh_dau("video_b", 1, tmp_path, NAY)
-    tao(tmp_path, "video_a", NAY + timedelta(hours=2))
-    D.bo_danh_dau("video_b", tmp_path)
-    assert D.don(tmp_path, NAY + timedelta(days=9)) == []
-    assert a.exists() and b.exists()
+    assert not D.con_hieu_luc(old, a)
 
 
 def test_tu_choi_dau_vao_sai(tmp_path):
@@ -50,4 +52,4 @@ def test_tu_choi_dau_vao_sai(tmp_path):
         with pytest.raises(ValueError):
             D.danh_dau(ten, ngay, tmp_path, NAY)
     (tmp_path / "da_dang.json").write_text("{hong", encoding="utf-8")
-    assert D.don(tmp_path, NAY) == []
+    assert D.doc_so(tmp_path) == {}

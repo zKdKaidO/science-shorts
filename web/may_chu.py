@@ -4,7 +4,7 @@ Chạy:   py -3.9 web/may_chu.py            → http://127.0.0.1:8765
 Từ xa:  Cloudflare Tunnel trỏ shorts.zkd.id.vn → 127.0.0.1:8765, khoá bằng Cloudflare Access (xem docs/workflow/dashboard.md).
 
 Trang ĐỌC dữ liệu project (tin, đề xuất, kịch bản, video), GHI yêu cầu vào hàng đợi `data/requests/cho/`,
-và ghi dấu "đã đăng" (web/da_dang.py); mp4 đã đăng được tự xoá khi tới hẹn.
+và ghi dấu "đã đăng" (web/da_dang.py). Không tự xoá MP4.
 Không chạy lệnh, không gọi AI. Claude xử lý hàng đợi khi người dùng nhắn "làm việc trên web"
 (quy trình: docs/workflow/queue.md).
 Chỉ dùng thư viện chuẩn Python 3.9.
@@ -125,7 +125,6 @@ def thong_tin_video(d, so):
         if (d / "script.txt").exists() else "",
         "tieu_de_dang": doc(d / "title.txt"),
         "dang_luc": muc.get("dang_luc", "") if dang else "",
-        "xoa_luc": (muc.get("xoa_luc") or "") if dang else "",
         "da_xoa": (muc.get("da_xoa") or "") if dang else "",
         "_moc": max([q.stat().st_mtime for q in (d / "script.txt", mp4) if q.exists()] or [0]),
     }
@@ -282,7 +281,7 @@ class XuLy(BaseHTTPRequestHandler):
             if path == "/api/yeu_cau":
                 return self._json({"ok": True, "file": ghi_yeu_cau(d)})
             if path == "/api/da_dang":
-                ngay = d.get("giu_ngay")
+                ngay = d.get("giu_ngay", 0)
                 if type(ngay) is not int:
                     raise ValueError("thời gian giữ không hợp lệ")
                 da_dang.danh_dau(str(d.get("ten", "")), ngay)
@@ -298,16 +297,6 @@ class XuLy(BaseHTTPRequestHandler):
         return self._loi(404, "không có")
 
 
-def tu_don():
-    """Mỗi 10 phút: xoá mp4 đã đăng và đã tới hẹn."""
-    while True:
-        try:
-            da_dang.don()
-        except Exception as e:                  # ổ đĩa lỗi tạm thời: lần sau thử lại
-            print("tu_don:", repr(e), file=sys.stderr, flush=True)
-        time.sleep(600)
-
-
 def main():
     CHO.mkdir(parents=True, exist_ok=True)
     XONG.mkdir(parents=True, exist_ok=True)
@@ -320,7 +309,6 @@ def main():
     else:
         raise SystemExit("Cổng %d đang bận" % CONG)
     srv.daemon_threads = True
-    threading.Thread(target=tu_don, daemon=True).start()
     print("science-shorts dashboard: http://127.0.0.1:%d" % CONG, flush=True)   # ASCII: stdout ẩn có thể là cp1252
     srv.serve_forever()
 

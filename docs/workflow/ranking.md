@@ -41,4 +41,4 @@ Gộp các tin cùng một hiện tượng thành một chủ đề (đếm số
 
 Trước khi chấm, đọc `data/history.csv` tại máy sản xuất. So cả tiêu đề, chủ đề và góc giải thích, kể cả các phiên bản có cùng nội dung. Đối chiếu thêm các kịch bản đang làm, đề xuất trong `data/proposals/` và mã đã đánh dấu ở `outputs/da_dang.json`. `data/news/da_thay.json` chỉ ghi bài đã quét. Nếu thiếu sổ trên máy mới, khôi phục dữ liệu riêng trước khi kết luận chủ đề chưa từng làm.
 
-Sau bàn giao, cập nhật đúng một dòng UTF-8 theo `project_id` trong sổ hiện có. Giữ các cột `project_id,title,angle,primary_source,completed_on,status,marked_at,youtube_url`. Chỉ ghi ngày hoàn thành khi có căn cứ. Dấu đăng trên dashboard là thao tác nội bộ. Chỉ điền URL YouTube khi xác minh được video trên kênh. Không đưa token hoặc đường dẫn riêng vào sổ.
+Đối chiếu mọi dòng, kể cả `cleaned` đã mất source. Không lọc theo thư mục còn tồn tại. Cập nhật một dòng UTF-8 theo `project_id` qua [công cụ vòng đời](production.md#vòng-đời-project). Giữ tên, góc giải thích, nguồn, ngày, trạng thái và URL YouTube nếu đã xác minh. Dấu đăng nội bộ không xác nhận xuất bản hay cho phép dọn. Không ghi token hoặc đường dẫn riêng.

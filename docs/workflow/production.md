@@ -37,7 +37,7 @@ Chỉ có hai cổng của quy trình nội dung là người dùng chọn chủ
 - Chọn ảnh, footage, diễn họa hoặc kết hợp theo giá trị giải thích, không mặc định 3D và không đặt chỉ tiêu cảnh thật. Với project đang làm, được tự tìm và tải tư liệu công khai có quyền sử dụng phù hợp đã xác minh, không cần hỏi từng file. Ưu tiên nguồn chính thức, tổ chức khoa học và kho mở. Không tải nếu quyền chưa rõ, phải trả phí, cần tài khoản riêng hoặc phải vượt hạn chế truy cập. Nếu không có tư liệu phù hợp, tiếp tục diễn họa bằng code.
 - Chỉ gọi là tư liệu sự kiện khi đã xác minh đúng sự kiện. Ghi “Ảnh minh họa” hoặc “Video minh họa” cho tư liệu thay thế. Giữ nguồn ngắn, rõ suốt lúc hiện ảnh hoặc clip, ghi công đầy đủ theo giấy phép trong `assets/CREDIT.txt` và `title.txt`.
 - Hình đẹp, có chuyển động, nhiều góc máy, có SFX; không dùng người que. Khi cần mô hình 3D, tạo hình mượt.
-- `outputs/` — mp4 hoàn chỉnh của MỌI video (không lên git) + `da_dang.json` (sổ đã đăng). Người dùng bấm "Đánh dấu đã đăng" trên web; tới hẹn (mặc định 1 ngày) `web/da_dang.py` xoá đúng file mp4, giữ nguyên `projects/`. Không tự xoá mp4 chưa đánh dấu.
+- `outputs/` giữ một MP4 cuối cho mỗi video và sổ `da_dang.json`. Nút “Đánh dấu đã đăng” chỉ ghi dấu nội bộ. Không tự xóa MP4, không dùng dấu này làm xác nhận hoàn thành.
 - `web/may_chu.py` — bảng điều khiển web (127.0.0.1:8765, từ xa: https://shorts.zkd.id.vn qua Cloudflare Tunnel + Access). Người dùng nhắn "làm việc trên web" → xử lý `data/requests/cho/` theo `docs/workflow/queue.md`.
 
 Xem [tra cứu dựng video](../api/video.md) cho hợp đồng cũ, API, giới hạn GPU, thư viện, bản quyền, lỗi thường gặp và công cụ. [Ví dụ vẽ tay](../../examples/doodle/README.md) là trợ giúp riêng khi dùng nét vẽ tay.
@@ -47,3 +47,24 @@ Xem [tra cứu dựng video](../api/video.md) cho hợp đồng cũ, API, giới
 Từ gốc repo, `py -3.9 create_project.py <ten>` sao khuôn sang `projects/video_<ten>/`. Có thể tạo khuôn khi viết bản nháp để dashboard đọc `script.txt`. Giữ nguyên cảnh mẫu đến khi có duyệt. Sau duyệt, thay từng `scenes/scene_NN.py` và danh sách `CANH` trong `video.py`. Dùng `from .scenes.scene_01 import khung1` và `from .common import ...` trong cảnh. Không thêm project vào `sys.path`. Trong cảnh, lấy gốc project bằng `Path(__file__).resolve().parents[1]` nếu file nằm trực tiếp trong `scenes/`.
 
 Đặt tư liệu gốc ở `assets/` của dự án, dùng chung qua `core.the_chu.find_asset`. Truyền `goc / "build" / "clip_ten"` cho cả `chuan_bi_clip` và `clip`. Sau khi thay nguồn, chuẩn bị lại clip trước khi dựng. Cất mốc giọng ở `voice/`. Xem `build/preview/`, giữ MP4 cuối ở `outputs/`. Sau bàn giao, ghi lịch sử theo [quy tắc chống trùng](ranking.md).
+
+## Vòng đời project
+
+Dùng một sổ `data/history.csv` trên máy. `create_project.py` ghi ID, ngày tạo, tên và chủ đề tạm từ tên thư mục, trạng thái `in_progress`. Không tái sử dụng ID cũ. Cập nhật tên thật, chủ đề và nguồn khi viết lời. Mỗi project dùng dữ liệu riêng, không nhập từ project khác. Chỉ render vào `build/` của chính nó và `outputs/`. Không tạo ZIP, workspace hoặc MP4 trùng.
+
+Chạy từ gốc repo. Các dòng sau minh họa từng mốc, không chạy cả khối. Thay `video_ten` bằng ID thực.
+
+~~~powershell
+py -3.9 tools/project_lifecycle.py update video_ten --status pending_review --title "Tiêu đề" --topic "Chủ đề và góc giải thích"
+py -3.9 tools/project_lifecycle.py update video_ten --status in_progress
+py -3.9 tools/project_lifecycle.py update video_ten --status completed
+py -3.9 tools/project_lifecycle.py update video_ten --confirm
+py -3.9 tools/project_lifecycle.py update video_ten --status published
+py -3.9 tools/project_lifecycle.py update video_ten --protect
+py -3.9 tools/project_lifecycle.py
+~~~
+
+- Chờ duyệt dùng `pending_review`. Khi duyệt, cập nhật dòng đầu kịch bản rồi ghi `in_progress`. Mở lại để sửa cũng dùng trạng thái này, xóa mốc hoàn thành và xác nhận cũ. Chưa rõ dùng `unknown`.
+- Bàn giao ghi `completed` vào ngày hoàn thành. Với dữ liệu cũ chỉ nhập `--created-on` và `--completed-on` khi biết ngày (YYYY-MM-DD). Ghi `--primary-source` nếu cần. Chỉ sau khi người dùng xác nhận hoàn thành mới dùng `--confirm`, ghi ngày hiện tại. Đã xác minh đăng mới ghi `published`, thêm `--youtube-url` nếu có. `--protect` giữ riêng, `--unprotect` chỉ khi được phép. Roman V2 luôn được bảo vệ.
+- Sau bàn giao chạy lệnh cuối, mặc định chỉ đọc. Chỉ xem xét `completed` hoặc `published` đã qua 7 ngày lịch kể từ xác nhận, với ngày hoàn thành không muộn hơn xác nhận. Không dùng mtime. Kiểm tra tên project trong tiến trình, hàng đợi, mã và cấu hình, cùng file đang mở trên Windows. Báo tổng byte trong thư mục source, không cộng MP4 ngoài thư mục. Không phát hiện chắc chắn đường dẫn tạo động hoặc phiên chỉnh sửa chưa lưu.
+- Trước khi dọn, người dùng kiểm tra lại phiên đang dùng và xác nhận từng mục. Chỉ sau khi người dùng đã chuyển source ra ngoài, ghi `py -3.9 tools/project_lifecycle.py update video_ten --status cleaned`. Sổ vẫn giữ chủ đề cho ranking. Không đánh dấu đã dọn chỉ vì thiếu thư mục.

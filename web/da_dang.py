@@ -1,9 +1,4 @@
-"""Sổ "đã đăng" và việc tự xoá mp4 sau khi đăng.
-
-Người dùng bấm "Đã đăng" trên web → ghi vào outputs/da_dang.json kèm giờ hẹn xoá.
-Tới giờ hẹn, chỉ xoá đúng file outputs/video_<ten>.mp4. Kịch bản, code và giọng trong projects/ giữ nguyên
-nên vẫn dựng lại được. Không bao giờ xoá video chưa đánh dấu, hoặc bản dựng lại sau khi đánh dấu.
-"""
+"""Sổ đánh dấu nội bộ. Giữ dấu cũ, không lập lịch hay xóa MP4."""
 import json
 import os
 import re
@@ -13,7 +8,6 @@ from pathlib import Path
 
 THANH_PHAM = Path(__file__).resolve().parent.parent / "outputs"
 TEN_HOP_LE = re.compile(r"^video_[a-z0-9_]{1,60}$")
-NGAY_GIU = (0, 1, 3, 7)       # 0 = không tự xoá
 KHOA = threading.Lock()
 DANG = "%Y-%m-%d %H:%M:%S"
 
@@ -52,17 +46,16 @@ def con_hieu_luc(muc, mp4):
     return sua <= datetime.strptime(muc["dang_luc"], DANG) + timedelta(seconds=1)
 
 
-def danh_dau(ten, giu_ngay, thu_muc=None, bay_gio=None):
+def danh_dau(ten, giu_ngay=0, thu_muc=None, bay_gio=None):
     mp4 = mp4_cua(ten, thu_muc)
-    if giu_ngay not in NGAY_GIU:
-        raise ValueError("thời gian giữ không hợp lệ")
+    if giu_ngay != 0:
+        raise ValueError("Đã ngừng hẹn xóa. Tải lại dashboard.")
     if not mp4.is_file():
         raise ValueError("không thấy file video")
     nay = bay_gio or datetime.now()
     with KHOA:
         so = doc_so(thu_muc)
-        so[ten] = {"dang_luc": nay.strftime(DANG),
-                   "xoa_luc": (nay + timedelta(days=giu_ngay)).strftime(DANG) if giu_ngay else None}
+        so[ten] = {"dang_luc": nay.strftime(DANG)}
         _ghi_so(so, thu_muc)
 
 
@@ -74,26 +67,3 @@ def bo_danh_dau(ten, thu_muc=None):
             raise ValueError("file đã xoá, không hoàn tác được")
         if so.pop(ten, None):
             _ghi_so(so, thu_muc)
-
-
-def don(thu_muc=None, bay_gio=None):
-    """Xoá mp4 đã tới hẹn. Trả về danh sách tên đã xoá."""
-    nay = bay_gio or datetime.now()
-    da_xoa = []
-    with KHOA:
-        so = doc_so(thu_muc)
-        for ten, muc in so.items():
-            try:
-                mp4 = mp4_cua(ten, thu_muc)
-                if muc.get("da_xoa") or not muc.get("xoa_luc") or not mp4.is_file():
-                    continue
-                if nay < datetime.strptime(muc["xoa_luc"], DANG) or not con_hieu_luc(muc, mp4):
-                    continue
-                mp4.unlink()
-            except (OSError, ValueError, KeyError, AttributeError):
-                continue          # file đang mở hoặc dòng hỏng: để lần sau, không đoán
-            muc["da_xoa"] = nay.strftime(DANG)
-            da_xoa.append(ten)
-        if da_xoa:
-            _ghi_so(so, thu_muc)
-    return da_xoa
