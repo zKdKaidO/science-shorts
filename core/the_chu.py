@@ -13,9 +13,10 @@ from functools import lru_cache
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
+from . import bang_mau
 from .engine import ROOT, RS, _font, blit, clamp, seg, size_of
 
-FONT = ROOT / "fonts"
+FONT = ROOT / "assets/fonts"
 BV_BLACK = str(FONT / "BeVietnamPro-Black.ttf")
 BV_XBOLD = str(FONT / "BeVietnamPro-ExtraBold.ttf")
 BV_LIGHT = str(FONT / "BeVietnamPro-Light.ttf")
@@ -28,6 +29,15 @@ PAPER = (246, 242, 232)
 INK_DARK = (38, 34, 34)
 WHITE = (255, 255, 255)
 GREEN = (24, 132, 74)
+
+
+def _m(khoa, cu):
+    """Màu của chủ đề đang dùng (video có CHU_DE); không có chủ đề -> màu cũ `cu` (video cũ không đổi)."""
+    return tuple(bang_mau.mau(khoa)) if bang_mau.dang_dung() else cu
+
+
+def _toi(c, k):
+    return tuple(int(v * k) for v in c)
 
 
 # ---------------------------------------------------------------- tự đổi font khi thiếu ký tự
@@ -118,7 +128,11 @@ def _two_lines(draw, x, y, w, l1, l2, s1, s2, c1, c2, gap):
 
 # ======================================================================  1. khung viền (ảnh mẫu "40 CHIẾC CONTAINER")
 @lru_cache(maxsize=64)
-def frame_box(l1, l2="", s1=64, s2=58, stroke=(70, 70, 76), fill=(0, 0, 0, 90), c1=WHITE, c2=WHITE):
+def frame_box(l1, l2="", s1=64, s2=58, stroke=None, fill=None, c1=None, c2=None):
+    stroke = _m("mo", (70, 70, 76)) if stroke is None else stroke
+    fill = (_m("nen_0", None) + (150,) if bang_mau.dang_dung() else (0, 0, 0, 90)) if fill is None else fill
+    c1 = _m("chu", WHITE) if c1 is None else c1
+    c2 = _m("chu", WHITE) if c2 is None else c2
     f1, f2 = _f(BV_BLACK, s1), _f(BV_LIGHT, s2)
     w = max(_text_size(f1, l1)[0], _text_size(f2, l2)[0] if l2 else 0) + 90 * RS
     h1 = _text_size(f1, "ÂÝg")[1]
@@ -133,7 +147,9 @@ def frame_box(l1, l2="", s1=64, s2=58, stroke=(70, 70, 76), fill=(0, 0, 0, 90), 
 
 # ======================================================================  2. băng đỏ (ảnh mẫu "THỰC HIỆN")
 @lru_cache(maxsize=64)
-def ribbon(text, size=60, color=RED, width=None, fg=WHITE):
+def ribbon(text, size=60, color=None, width=None, fg=None):
+    color = _m("nhan_chinh", RED) if color is None else color
+    fg = _m("chu_tren_nhan", WHITE) if fg is None else fg
     f = _f(BV_BLACK, size)
     tw, th, ox, oy = _text_size(f, text)
     w = int(width * RS) if width else tw + 120 * RS
@@ -152,7 +168,9 @@ def ribbon(text, size=60, color=RED, width=None, fg=WHITE):
 
 # ======================================================================  3. chữ nổi 3D (ảnh mẫu "SỰ THẬT")
 @lru_cache(maxsize=32)
-def extrude(text, size=120, color=(200, 28, 36), side=(105, 12, 18), depth=12):
+def extrude(text, size=120, color=None, side=None, depth=12):
+    color = _m("nhan_chinh", (200, 28, 36)) if color is None else color
+    side = (_toi(color, 0.52) if bang_mau.dang_dung() else (105, 12, 18)) if side is None else side
     f = _f(BV_BLACK, size)
     tw, th, ox, oy = _text_size(f, text)
     pad = 40 * RS
@@ -175,7 +193,9 @@ def extrude(text, size=120, color=(200, 28, 36), side=(105, 12, 18), depth=12):
 
 # ======================================================================  4. giấy note viết tay (ảnh mẫu "Dũng")
 @lru_cache(maxsize=64)
-def note(text, size=64, paper=PAPER, ink=INK_DARK, w=360, h=260, angle=0.0, tape=True):
+def note(text, size=64, paper=None, ink=None, w=360, h=260, angle=0.0, tape=True):
+    paper = _m("the_nen", PAPER) if paper is None else paper
+    ink = _m("the_chu", INK_DARK) if ink is None else ink
     f = _f(HAND, size)
     W_, H_ = int(w * RS), int(h * RS)
     arr = np.zeros((H_, W_, 4), np.uint8)
@@ -196,7 +216,10 @@ def note(text, size=64, paper=PAPER, ink=INK_DARK, w=360, h=260, angle=0.0, tape
 
 # ======================================================================  5. dải băng răng cưa (ảnh mẫu "Thành lập")
 @lru_cache(maxsize=32)
-def zigzag(l1, l2="", s1=60, s2=56, color=RED, width=880, teeth=9):
+def zigzag(l1, l2="", s1=60, s2=56, color=None, width=880, teeth=9, fg=None):
+    color = _m("nhan_chinh", RED) if color is None else color
+    fg = _m("chu_tren_nhan", WHITE) if fg is None else fg
+    fg2 = fg if bang_mau.dang_dung() or fg != WHITE else (255, 236, 236)
     f1 = _f(BV_BLACK, s1)
     h_text = _text_size(f1, "ÂÝg")[1] + (_text_size(_f(BV_LIGHT, s2), "ÂÝg")[1] + 12 * RS if l2 else 0)
     W_, H_ = int(width * RS), int(h_text + 110 * RS)
@@ -214,15 +237,17 @@ def zigzag(l1, l2="", s1=60, s2=56, color=RED, width=880, teeth=9):
     y0 = (H_ - h_text) / 2
     # chữ có bóng đổ riêng
     txt = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    _two_lines(ImageDraw.Draw(txt), 0, y0, W_, l1, l2, s1, s2, WHITE, (255, 236, 236), 12 * RS)
+    _two_lines(ImageDraw.Draw(txt), 0, y0, W_, l1, l2, s1, s2, fg, fg2, 12 * RS)
     im.alpha_composite(_shadow(txt, 6, (0, 4), 0.55, 0).crop((0, 0, W_, H_)))
     return _finish(_shadow(im, 16, (0, 10), 0.45))
 
 
 # ======================================================================  6. thẻ trắng chữ đỏ (ảnh mẫu "Hiền lành")
 @lru_cache(maxsize=64)
-def chip(text, size=48, bg=(250, 250, 250), fg=(176, 22, 30), angle=0.0, pad=(34, 26), font=None):
+def chip(text, size=48, bg=None, fg=None, angle=0.0, pad=(34, 26), font=None):
     """font=INTER cho chữ Hy Lạp (α β γ) — Be Vietnam Pro không có các ký tự này."""
+    bg = _m("the_nen", (250, 250, 250)) if bg is None else bg
+    fg = _m("nhan_dam", (176, 22, 30)) if fg is None else fg
     f = _f(font or BV_XBOLD, size)
     lines = text.split("\n")
     sizes = [_text_size(f, s) for s in lines]
@@ -327,27 +352,29 @@ def step(num, text, size=40, active=True):
     d = int(lh * 1.55)
     pad = 26 * RS
     W_, H_ = d + 18 * RS + tw + 2 * pad, d + 22 * RS
-    bg = (250, 250, 250, 255) if active else (40, 44, 58, 230)
-    fg = RED if active else (150, 156, 176)
+    bg = _m("the_nen", (250, 250, 250)) + (255,) if active else _m("nen_2", (40, 44, 58)) + (230,)
+    fg = _m("nhan_dam", RED) if active else _m("mo", (150, 156, 176))
+    tron = _m("nhan_chinh", RED) if active else _m("nen_1", (70, 76, 96))
+    so = _m("chu_tren_nhan", WHITE) if active else _m("chu_phu", WHITE)
     im = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
     dr = ImageDraw.Draw(im)
     dr.rounded_rectangle((0, 0, W_ - 1, H_ - 1), radius=H_ // 2, fill=bg)
     cy = H_ // 2
     x0 = 11 * RS
-    dr.ellipse((x0, cy - d // 2, x0 + d, cy + d // 2), fill=(RED if active else (70, 76, 96)) + (255,))
+    dr.ellipse((x0, cy - d // 2, x0 + d, cy + d // 2), fill=tron + (255,))
     nw, nh, nox, noy = _text_size(fn, str(num))
-    dr.text((x0 + (d - nw) / 2 - nox, cy - nh / 2 - noy), str(num), font=fn, fill=WHITE)
+    dr.text((x0 + (d - nw) / 2 - nox, cy - nh / 2 - noy), str(num), font=fn, fill=so)
     dr.text((x0 + d + 18 * RS - ox, cy - th / 2 - oy), text, font=f, fill=fg)
     return _finish(_shadow(im, 12, (0, 8), 0.45))
 
 
 # ======================================================================  8. ảnh thật (assets\)
-ASSETS = ROOT / "assets_chung"
+ASSETS = ROOT / "assets"
 VIDEO_DIR = None          # pipeline.configure() đặt = folder video đang dựng
 
 
 def find_asset(name):
-    """Tìm ảnh: <video>/assets/ trước, rồi assets_chung/."""
+    """Tìm ảnh: <video>/assets/ trước, rồi assets/."""
     folders = ([VIDEO_DIR / "assets"] if VIDEO_DIR is not None else []) + [ASSETS]
     for folder in folders:
         for ext in (".jpg", ".jpeg", ".png", ".webp", ".JPG", ".JPEG", ".PNG"):
@@ -418,8 +445,10 @@ def float_in(layer, im, x, y, u, t0, t1=None, frm=(0, 160), dur=0.7, push=0.05, 
 
 # ======================================================================  thẻ mới v1
 
-def _simple_card(contents, font_path=INTER, size=42, ink=INK_DARK, bg=PAPER, pad=18, radius=14):
+def _simple_card(contents, font_path=INTER, size=42, ink=None, bg=None, pad=18, radius=14):
     """Tạo ảnh chữ một lần trên CPU; texture được GPU cache giữa các frame."""
+    ink = _m("the_chu", INK_DARK) if ink is None else ink
+    bg = _m("the_nen", PAPER) if bg is None else bg
     face=_f(font_path,size)
     l,t,r,b=face.getbbox(contents)
     ww=max(1,r-l)+2*pad*RS;hh=max(1,b-t)+2*pad*RS
@@ -433,7 +462,7 @@ def _simple_card(contents, font_path=INTER, size=42, ink=INK_DARK, bg=PAPER, pad
 @lru_cache(maxsize=128)
 def highlight(text,size=45):
     """Chữ đậm trên nền vàng bút dạ; hoạt họa dùng wipe()."""
-    return _simple_card(text,font_path=INTER,size=size,ink=INK_DARK,bg=(250,224,112),radius=5)
+    return _simple_card(text,font_path=INTER,size=size,ink=_m("the_chu",INK_DARK),bg=_m("canh_bao",(250,224,112)),radius=5)
 
 
 @lru_cache(maxsize=128)
@@ -442,14 +471,15 @@ def strike(text,size=45):
     im=_simple_card(text,font_path=INTER,size=size)
     d=ImageDraw.Draw(im)
     y=im.height//2
-    d.line((15*RS,y,im.width-15*RS,y),fill=(212,43,61,244),width=4*RS)
+    d.line((15*RS,y,im.width-15*RS,y),fill=_m("nhan_dam",(212,43,61))+(244,),width=4*RS)
     return im
 
 
 @lru_cache(maxsize=128)
 def bubble(text,tail='left',size=40):
     """Bong bóng hội thoại, đuôi ở left/right/down."""
-    im=_simple_card(text,size=size,bg=(246,246,250))
+    nen_bong=_m("the_nen",(246,246,250))
+    im=_simple_card(text,size=size,bg=nen_bong)
     # Đuôi được trang trí trong khung trong suốt mở rộng.
     w,h=im.size
     result=Image.new('RGBA',(w+24*RS,h+24*RS),(0,0,0,0))
@@ -459,7 +489,7 @@ def bubble(text,tail='left',size=40):
     if tail=='right':p=[(w-3*RS,h//2),(w+22*RS,h//2+12*RS),(w-3*RS,h//2+18*RS)]
     elif tail=='down':p=[(w//2-15*RS,h-4*RS),(w//2,h+20*RS),(w//2+15*RS,h-4*RS)]
     else:p=[(24*RS,h//2),(0,h//2+12*RS),(24*RS,h//2+20*RS)]
-    d.polygon(p,fill=(246,246,250,255))
+    d.polygon(p,fill=nen_bong+(255,))
     return _finish(result)
 
 
@@ -469,10 +499,10 @@ def badge(number,size=56):
     r=int(size*RS*.65)
     im=Image.new('RGBA',(2*r+8*RS,2*r+8*RS),(0,0,0,0))
     d=ImageDraw.Draw(im)
-    d.ellipse((4*RS,4*RS,2*r+4*RS,2*r+4*RS),fill=RED)
+    d.ellipse((4*RS,4*RS,2*r+4*RS,2*r+4*RS),fill=_m("nhan_chinh",RED))
     txt=str(number);font=_f(BV_XBOLD,size)
     bb=d.textbbox((0,0),txt,font=font)
-    d.text(((im.width-(bb[2]-bb[0]))/2-bb[0],(im.height-(bb[3]-bb[1]))/2-bb[1]),txt,font=font,fill=WHITE)
+    d.text(((im.width-(bb[2]-bb[0]))/2-bb[0],(im.height-(bb[3]-bb[1]))/2-bb[1]),txt,font=font,fill=_m("chu_tren_nhan",WHITE))
     return _finish(im)
 
 
@@ -490,12 +520,13 @@ def _formula(text, size, label):
     ww=tw+2*pad+bar; hh=th+2*pad+lab_h
     im=Image.new('RGBA',(ww,hh),(0,0,0,0))
     d=ImageDraw.Draw(im)
-    d.rounded_rectangle((0,0,ww-1,hh-1),radius=16*RS,fill=(250,250,250,255))
-    d.rounded_rectangle((0,0,bar+16*RS,hh-1),radius=16*RS,fill=RED)
-    d.rectangle((bar,0,bar+16*RS,hh-1),fill=(250,250,250,255))
+    mat=_m("the_nen",(250,250,250))+(255,)
+    d.rounded_rectangle((0,0,ww-1,hh-1),radius=16*RS,fill=mat)
+    d.rounded_rectangle((0,0,bar+16*RS,hh-1),radius=16*RS,fill=_m("nhan_chinh",RED))
+    d.rectangle((bar,0,bar+16*RS,hh-1),fill=mat)
     if label:
-        d.text((bar+pad,pad*0.7),label.upper(),font=small,fill=(150,30,40))
-    d.text((bar+pad-l,pad+lab_h-t),text,font=face,fill=INK_DARK)
+        d.text((bar+pad,pad*0.7),label.upper(),font=small,fill=_m("nhan_dam",(150,30,40)))
+    d.text((bar+pad-l,pad+lab_h-t),text,font=face,fill=_m("the_chu",INK_DARK))
     return _finish(_shadow(im,16,(0,10),.5))
 
 
@@ -547,7 +578,10 @@ def _auto_event(t,name):
 
 # bọc mọi thẻ dùng font Be Vietnam Pro / Patrick Hand bằng cơ chế tự đổi font
 for _name in ("frame_box", "ribbon", "extrude", "note", "zigzag", "chip", "step"):
-    globals()[_name] = _fallback(globals()[_name])
+    _goc = globals()[_name]
+    globals()[_name] = _fallback(_goc)
+    globals()[_name].cache_clear = _goc.cache_clear      # đổi chủ đề màu (design_tokens.ap_dung_chu_de) xoá được cache
+del _goc
 del _name
 
 
@@ -620,3 +654,38 @@ def ghi_nguon(text, size=28):
     ImageDraw.Draw(im).text((st - l, st - t), text, font=face, fill=(255, 255, 255, 230),
                             stroke_width=st, stroke_fill=(0, 0, 0, 170))
     return _finish(im)
+
+
+def gauge(img, x, y, r, v, label=None, red_from=0.8, a=1.0):
+    """Đồng hồ kim 2D (v: 0..1) vẽ bằng Layer; vạch đỏ từ red_from."""
+    from core.engine import circle, line
+    circle(img, (x, y), r, (0.08, 0.08, 0.1), a=0.85 * a)
+    circle(img, (x, y), r, (0.85, 0.85, 0.9), width=6, a=a)
+    for i in range(11):
+        t = i / 10
+        ang = math.radians(225 - 270 * t)
+        c = (1.0, 0.3, 0.25) if t >= red_from else (0.9, 0.9, 0.9)
+        line(img, (x + math.cos(ang) * r * 0.78, y - math.sin(ang) * r * 0.78),
+             (x + math.cos(ang) * r * 0.92, y - math.sin(ang) * r * 0.92), c, width=5, a=a)
+    ang = math.radians(225 - 270 * min(1.0, max(0.0, v)))
+    line(img, (x, y), (x + math.cos(ang) * r * 0.75, y - math.sin(ang) * r * 0.75), (1.0, 0.25, 0.2), width=8, a=a)
+    circle(img, (x, y), 12, (0.9, 0.9, 0.9), a=a)
+    if label:
+        im = phu_de(label, 40)
+        phu_de_in(img, im, x, y + r + 50, 1.0, 0.0, a=a)
+
+
+def thanh_do(img, x, y0, y1, v, nhan_moc, a=1.0, mau=(0.62, 0.62, 0.66), w=56):
+    """Thanh đo dọc 2D (y0 đáy, y1 đỉnh), v 0..1; nhan_moc = [(v, chữ)] hiện khi v vượt mốc."""
+    from core.engine import RECT
+    h = y0 - y1
+    img.put(RECT, x, (y0 + y1) / 2, w / 2 + 6, h / 2 + 6, (0.05, 0.05, 0.07), 0.75 * a)
+    vv = min(1.0, max(0.0, v))
+    if vv > 0:
+        img.put(RECT, x, y0 - h * vv / 2, w / 2, h * vv / 2, mau, 0.95 * a)
+    for mv, txt in nhan_moc:
+        yy = y0 - h * mv
+        img.put(RECT, x, yy, w / 2 + 14, 3, (1, 1, 1), 0.8 * a)
+        if v >= mv:
+            im = phu_de(txt, 40, width=520)
+            phu_de_in(img, im, x + w / 2 + 30 + size_of(im)[0] / 2 - 24, yy, 1.0, 0.0, a=a)

@@ -20,25 +20,29 @@ import numpy as np
 from PIL import Image
 from .engine import ROOT as CORE_ROOT, W, H, FPS
 from .timeline import real_time
-from am_thanh import am_thanh
+from audio import am_thanh
 from .design_tokens import DUCK, PAD_GAIN, SFX_GAIN, SFX_LEAD, SFX_LEVEL
 
 ROOT = CORE_ROOT
-THANH_PHAM = CORE_ROOT / "thanh_pham"   # mp4 hoàn chỉnh của mọi video nằm chung ở đây
+THANH_PHAM = CORE_ROOT / "outputs"   # mp4 hoàn chỉnh của mọi video nằm chung ở đây
 KHUNG = []
 SFX = {}
-VIDEO_NAME = "video_demo"
+VIDEO_NAME = "demo"
 AUTO_SFX = True
 AUTO_EVENTS = {}
 ARCHIVE = None
+NHAC = None          # nhạc nền từ thư viện (video.py: NHAC = {...}), None = không có
+AM_THANH = None      # hệ âm thanh v2 (video.py: AM_THANH = {"phien_ban": 2, ...}), None = luồng cũ
 from .design_tokens import GRAIN as GRAIN_MAC_DINH
 
 def configure(config, directory):
     """Cấu hình video riêng, lõi không bị phụ thuộc video.py."""
-    global KHUNG, SFX, VIDEO_NAME, ROOT, AUTO_SFX, ARCHIVE
+    global KHUNG, SFX, VIDEO_NAME, ROOT, AUTO_SFX, ARCHIVE, NHAC, AM_THANH
     from . import timeline
     KHUNG = list(config.KHUNG)
     SFX = getattr(config, "SFX", {})
+    NHAC = getattr(config, "NHAC", None)
+    AM_THANH = getattr(config, "AM_THANH", None)
     AUTO_SFX = getattr(config, "TU_DONG_AM", True)
     timeline.CUES = getattr(config, "CUES", {})
     VIDEO_NAME = directory.name
@@ -50,6 +54,8 @@ def configure(config, directory):
     am_thanh.set_video(directory.name, getattr(config, "BANG_AM", "dien_anh"))
     from . import design_tokens
     design_tokens.GRAIN = getattr(config, "GRAIN", GRAIN_MAC_DINH)   # video.py có thể đặt GRAIN = 0 để tắt hạt
+    design_tokens.ap_dung_chu_de(getattr(config, "CHU_DE", None), getattr(config, "NEN", None))  # không có = bảng cũ
+    design_tokens.ANH_SANG = getattr(config, "ANH_SANG", None)      # không có = chiếu sáng cũ
 
 PAD = 0.35
 EXTENSIONS = ("wav", "mp3", "m4a", "aac", "flac", "ogg")
@@ -165,15 +171,29 @@ def clip_path(out, row):
 
 
 def prepare_audio(rows, out, use_sfx=True):
-    """Tạo out\\am_khung_XX.wav cho từng khung: giọng (nếu có) + SFX + nền, SFX tự hạ khi đang có giọng.
+    """Tạo build/am_khung_XX.wav cho từng khung: giọng (nếu có) + SFX + nền, SFX tự hạ khi đang có giọng.
     Mốc SFX ghi theo giây hoạt hình gốc, được đổi sang giây thực (khớp co giãn theo giọng)."""
     out.mkdir(parents=True, exist_ok=True)
     global AUTO_EVENTS
-    if use_sfx and AUTO_SFX:
-        from am_thanh import tu_dong
+    v2 = isinstance(AM_THANH, dict) and AM_THANH.get("phien_ban") == 2
+    if use_sfx and AUTO_SFX and (not v2 or (AM_THANH.get("sfx") or {}).get("tu_dong")):
+        from audio import tu_dong
         AUTO_EVENTS = tu_dong.collect(rows, SFX, enabled=True)
     else:
         AUTO_EVENTS = {}
+    if v2:
+        from audio.design import tron as tron_v2         # chỉ nạp khi video bật v2 (cần scipy)
+        tron_v2.prepare_audio_v2(rows, out, AM_THANH, VIDEO_NAME, ROOT / "voice", SFX, AUTO_EVENTS, real_time,
+                                 use_sfx, SFX_LEVEL, SFX_LEAD, SFX_GAIN, ROOT / "title.txt", FPS)
+        return
+    from audio import thu_vien_am
+    thu_vien_am.DA_DUNG.clear()
+    sizes = [row["frames"] * am_thanh.SR // FPS for row in rows]
+    bed = None
+    if use_sfx and NHAC:
+        # nhạc nền liền mạch cho cả video, fade đầu/cuối, hạ nhẹ ở chỗ đổi khung; ducking dưới giọng ở từng khung
+        bed, bai = thu_vien_am.nhac_nen(NHAC, [0] + list(np.cumsum(sizes)), VIDEO_NAME)
+        print("Nhạc nền: {} ({})".format(bai["file"], bai["nguon"]), flush=True)
     offset = 0
     for row in rows:
         n = row["frames"] * am_thanh.SR // FPS
@@ -187,12 +207,16 @@ def prepare_audio(rows, out, use_sfx=True):
             fx = am_thanh.build_track(SFX.get(row["k"], []) + AUTO_EVENTS.get(row["k"], []), n,
                                       lambda a, r=row: real_time(r, a), SFX_LEVEL, SFX_LEAD,
                                       seed_label=str(row["k"])) * SFX_GAIN
-            fx += am_thanh.pad(n, offset, PAD_GAIN)
+            if bed is None:                                    # có nhạc nền thì tắt nền trầm tổng hợp
+                fx += am_thanh.pad(n, offset, PAD_GAIN)
             last = row["k"] == KHUNG[-1][0]
             if last:                                           # nền tắt dần ở cuối video
                 fx *= np.clip(np.linspace(row["D"], 0, n) / 2.5, 0, 1)[:, None]
             g = am_thanh.duck(voice, DUCK)
             mix += fx * (g if g is not None else 1.0)
+            if bed is not None:
+                gm = am_thanh.duck(voice, thu_vien_am.do_duck(NHAC))
+                mix += bed[offset:offset + n] * (gm if gm is not None else 1.0)
         if voice is not None:
             mix += voice
         peak = float(np.abs(mix).max()) if n else 0.0
@@ -202,6 +226,14 @@ def prepare_audio(rows, out, use_sfx=True):
         am_thanh.write_wav(path, mix)
         row["audio"] = path
         offset += n
+    if thu_vien_am.DA_DUNG:
+        them = thu_vien_am.them_ghi_nguon(ROOT / "title.txt")
+        if them:
+            print("Đã thêm {} dòng ghi nguồn âm thanh vào title.txt".format(len(them)), flush=True)
+        yt = thu_vien_am.chi_youtube()
+        if yt:
+            print("CHÚ Ý: {} file chỉ được dùng trên YouTube (YouTube Audio Library): {}. Không đăng bản này lên TikTok/Reels."
+                  .format(len(yt), ", ".join(yt)), flush=True)
 
 
 def audio_input(row):
@@ -299,11 +331,13 @@ def signature(row, source_hash):
 
 def source_hash():
     h = hashlib.sha256()
-    sources = sorted(ROOT.glob("*.py")) + sorted((ROOT / "assets").glob("**/*")) + sorted((CORE_ROOT / "core").glob("*.py")) + sorted((CORE_ROOT / "thu_vien_3d").glob("*.py")) + sorted((CORE_ROOT / "am_thanh").glob("*.py"))
-    for path in sources + sorted((CORE_ROOT / "shaders").glob("*")) + sorted((CORE_ROOT / "fonts").glob("*")):
-        h.update(path.name.encode())
-        if path.is_file():
-            h.update(path.read_bytes())
+    from core.projects import inputs
+    for label, path in inputs(ROOT, CORE_ROOT):
+        h.update(label.encode("utf8") + b"\0")
+        h.update(path.stat().st_size.to_bytes(8, "big"))
+        with path.open("rb") as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                h.update(chunk)
     return h
 
 
@@ -373,7 +407,7 @@ def main(argv=None):
     parser.add_argument("--profile", action="store_true", help="Đo GPU bằng OpenGL timer query")
     parser.add_argument("--no-sfx", action="store_true", help="Không chèn hiệu ứng âm thanh (chỉ giọng)")
     parser.add_argument(
-        "--output-root", type=Path, default=ROOT, help="Thư mục cha cho out/, preview/ và MP4"
+        "--output-root", type=Path, default=ROOT, help="Thư mục cha cho build/, build/preview/ và MP4"
     )
     args = parser.parse_args(argv)
     try:
@@ -390,7 +424,7 @@ def main(argv=None):
     start = time.perf_counter()
     cpu = time.process_time()
     root = args.output_root.resolve()
-    out = root / "out"
+    out = root / "build"
     rows = plan()
     selected = [r for r in rows if r["k"] in ids]
     part = selected if any("-" in a for a in args.scenes) else rows
@@ -409,7 +443,7 @@ def main(argv=None):
         parser.error("Không thể khởi tạo GPU NVIDIA: {}".format(exc))
     with renderer_context as renderer:
         if args.preview:
-            directory = out / "xem_truoc"
+            directory = out / "preview"
             directory.mkdir(parents=True, exist_ok=True)
             for r in selected:
                 for pct in (15, 45, 75, 97):

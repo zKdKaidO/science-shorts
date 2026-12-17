@@ -13,7 +13,7 @@ W, H = 1080, 1920      # khung xuất (dọc 9:16)
 FPS = 60               # 60 hình/giây cho chuyển động mượt (đổi 30 nếu muốn dựng nhanh hơn)
 RS = 2                 # khử răng cưa siêu lấy mẫu: GPU vẽ ở (W·RS)×(H·RS) rồi thu về W×H
 F_UI, F_SB, F_B, F_MONO = (
-    str(ROOT / "fonts" / name)
+    str(ROOT / "assets/fonts" / name)
     for name in ("Inter-Medium.otf", "Inter-SemiBold.otf", "Inter-Bold.otf", "DejaVuSansMono.ttf")
 )
 ACC, MUTED = (255, 196, 120), (150, 160, 200)
@@ -119,6 +119,14 @@ class Layer:
         self.warm = 0.0
         self.photo_alpha = 0.0
         self.mesh_jobs = []
+        self.nen = None          # nền chủ đề (core/nen.py); None = nền cũ
+        self.mat_na = ([], [], [], [])   # nét mặt nạ vẽ tay (core/ve_tay): 4 kênh, mỗi kênh list mảng N×12
+
+    def ghi(self, arr, image=None):
+        """Thêm nhiều bản ghi một lúc (mảng numpy N×12 cùng ảnh) — nét vẽ tay, giữ đúng thứ tự vẽ."""
+        if len(arr):
+            self.groups.append((image, arr))
+            self.groups.append((image, []))
 
     def put(self, kind, x, y, rx, ry, color, a=1.0, angle=0.0, z=0.0, w=0.0, image=None):
         if a <= 0 or rx <= 0 or ry <= 0:

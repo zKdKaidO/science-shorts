@@ -1,15 +1,11 @@
-"""So ảnh render hiện tại với ảnh chuẩn trong tests/anh_chuan/.
+"""So ảnh render hiện tại với ảnh chuẩn trong tests/fixtures/images/.
 
-python -m pytest tests/test_anh.py -s             # in PSNR, % pixel lệch; ảnh khác biệt ở tests/out/
+python -m pytest tests/test_anh.py -s             # in PSNR, % pixel lệch; ảnh khác biệt ở tests/build/
 python -m pytest tests/test_anh.py -s --cap-nhat  # chấp nhận ảnh mới làm chuẩn
 
-Chỉ BÁO CÁO, không đánh trượt vì hình đổi (đợt 1 đổi hình có chủ đích). Muốn siết lại: đặt NGUONG_PSNR.
+Ngưỡng 32 dB từ phép đo trước migration.
 """
 import importlib.util
-import io
-import subprocess
-import sys
-import tarfile
 from pathlib import Path
 
 import numpy as np
@@ -17,11 +13,10 @@ import pytest
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-CHUAN = ROOT / "tests" / "anh_chuan"
-RA = ROOT / "tests" / "out"
-NGUONG_PSNR = None               # ví dụ 45.0 để đánh trượt khi hình lệch quá mức
-TAG, VIDEO, KHUNG = "luu-chu-de-cu", "video_song_dien_tu", (2, 5, 9)
-sys.path.insert(0, str(ROOT))
+CHUAN = ROOT / "tests" / "fixtures/images"
+RA = ROOT / "tests" / "build"
+NGUONG_PSNR = 32.0               # ví dụ 45.0 để đánh trượt khi hình lệch quá mức
+KHUNG = (2, 5, 9)
 
 
 def _nap(ten, path):
@@ -31,36 +26,21 @@ def _nap(ten, path):
     return mod
 
 
-def lay_video_cu(video, thu_muc):
-    """Giải nén nguồn video cũ từ tag git ra thư mục tạm (không đụng du_an/)."""
-    tar = subprocess.run(["git", "archive", TAG, video], cwd=str(ROOT), capture_output=True)
-    if tar.returncode:
-        pytest.skip("Không có tag {} trong repo này".format(TAG))
-    tarfile.open(fileobj=io.BytesIO(tar.stdout)).extractall(str(thu_muc))
-    return Path(thu_muc) / video
-
-
-def hang_cua_video(thu_muc):
-    """{số khung: row} đúng như pipeline thật; không cần file giọng."""
+def hang_cua_video():
     from core import pipeline
-    for m in ("canh_a", "canh_b", "the_gioi"):
-        sys.modules.pop(m, None)
-    sys.path.insert(0, str(thu_muc))
-    try:
-        mod = _nap("v_" + thu_muc.name, thu_muc / "video.py")
-        pipeline.configure(mod, thu_muc)
-        return {r["k"]: r for r in pipeline.plan()}
-    finally:
-        sys.path.remove(str(thu_muc))
+    from core.projects import load_video
+    folder = ROOT / "tests/fixtures/waves"
+    pipeline.configure(load_video(folder), folder)
+    return {r["k"]: r for r in pipeline.plan()}
 
 
 @pytest.fixture(scope="module")
-def anh(tmp_path_factory):
+def anh():
     """Render mọi khung một lần bằng GPU."""
     from core import design_tokens, timeline
     from core.engine import H, W
     from core.gpu_renderer import Renderer
-    tf = _nap("test_frame", ROOT / "kiem_tra_tham_my" / "test_frame.py")
+    tf = _nap("test_frame", ROOT / "tests" / "reference_frame.py")
     try:
         r = Renderer(motion_samples=3)
     except RuntimeError as e:
@@ -70,7 +50,7 @@ def anh(tmp_path_factory):
     with r:
         timeline.CUES = {}
         ra["khung_thu"] = tf.chup(r, tf.khung_tong)
-        rows = hang_cua_video(lay_video_cu(VIDEO, tmp_path_factory.mktemp("video_cu")))
+        rows = hang_cua_video()
         for k in KHUNG:
             b = bytes(r.frame(rows[k], rows[k]["frames"] // 2))
             ra["song_dien_tu_%02d" % k] = np.frombuffer(b, np.uint8).reshape(H, W, 4)[:, :, :3].copy()

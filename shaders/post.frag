@@ -8,6 +8,7 @@ uniform vec2 shake;
 uniform sampler2D picture;
 #include "mau.glsl"
 #include "nhieu.glsl"
+#include "nen.glsl"
 out vec4 frag;
 const float NGUONG_LIN=0.4793;   // lin(0.72)
 const float BLOOM_LIN=0.0086;    // = lin(0.20*(1-0.72)) / (1-NGUONG_LIN): quầng quanh vật trắng sáng như cũ
@@ -22,7 +23,9 @@ vec3 nen_sang(vec3 c){
     return mix(b,vec3(g),0.25*(1.0-exp(-1.6*(p-1.0))));
 }
 void main(){
-    if(pass==0){
+    if(pass==0 && nen_kieu>0){
+        frag=vec4(nen_moi(uv),1.0);                      // nền chủ đề (video mới), đã tuyến tính
+    } else if(pass==0){
         vec2 p=(uv-vec2(0.5,0.47))*vec2(1.125,2.0);
         float r=length(p);
         vec3 base=mix(vec3(0.021,0.032,0.080),vec3(0.051,0.029,0.035),warm);

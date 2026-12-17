@@ -1,12 +1,12 @@
 """Bảng điều khiển science-shorts: server nhỏ chạy trên máy (chỉ nghe 127.0.0.1).
 
 Chạy:   py -3.9 web/may_chu.py            → http://127.0.0.1:8765
-Từ xa:  Cloudflare Tunnel trỏ shorts.zkd.id.vn → 127.0.0.1:8765, khoá bằng Cloudflare Access (xem web/HUONG_DAN_WEB.md).
+Từ xa:  Cloudflare Tunnel trỏ shorts.zkd.id.vn → 127.0.0.1:8765, khoá bằng Cloudflare Access (xem docs/workflow/dashboard.md).
 
-Trang ĐỌC dữ liệu project (tin, đề xuất, kịch bản, video), GHI yêu cầu vào hàng đợi `yeu_cau/cho/`,
+Trang ĐỌC dữ liệu project (tin, đề xuất, kịch bản, video), GHI yêu cầu vào hàng đợi `data/requests/cho/`,
 và ghi dấu "đã đăng" (web/da_dang.py); mp4 đã đăng được tự xoá khi tới hẹn.
 Không chạy lệnh, không gọi AI. Claude xử lý hàng đợi khi người dùng nhắn "làm việc trên web"
-(quy trình: quy_trinh/hang_doi_web.md).
+(quy trình: docs/workflow/queue.md).
 Chỉ dùng thư viện chuẩn Python 3.9.
 """
 
@@ -22,17 +22,24 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
-import da_dang
+if __package__:
+    from . import da_dang
+else:
+    import da_dang
 
 GOC = Path(__file__).resolve().parent.parent
+if not __package__:
+    sys.path.insert(0, str(GOC))
+from core.projects import viewing_path
+
 WEB = Path(__file__).resolve().parent
-DU_AN = GOC / "du_an"
-TIN = GOC / "du_lieu"
-DE_XUAT = GOC / "de_xuat"
-HANG = GOC / "yeu_cau"
+DU_AN = GOC / "projects"
+TIN = GOC / "data/news"
+DE_XUAT = GOC / "data/proposals"
+HANG = GOC / "data/requests"
 CHO, XONG = HANG / "cho", HANG / "xong"
 CONG = int(os.environ.get("SHORTS_PORT", "8765"))
-BO_QUA_VIDEO = {"video_mau", "video_demo"}
+BO_QUA_VIDEO = {"template", "demo"}
 LOAI = {"cham_diem", "chon_tin", "chon_de_xuat", "duyet_kich_ban", "gop_y", "phien_am", "khac"}
 TEN_HOP_LE = re.compile(r"^video_[a-z0-9_]{1,60}$")
 NGAY_HOP_LE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -88,11 +95,12 @@ def yeu_cau(thu_muc, n=200):
 
 def thong_tin_video(d, so):
     ten = d.name[6:]
-    kb = doc(d / "kich_ban.txt")
+    kb = doc(d / "script.txt")
     dong1 = kb.splitlines()[0] if kb else ""
     tieu_de = re.sub(r"^#\s*", "", dong1).split("—")[0].strip() or ten
     co_khung = "### Khung" in kb
-    mp4 = da_dang.THANH_PHAM / (d.name + ".mp4")
+    output = da_dang.THANH_PHAM / (d.name + ".mp4")
+    mp4 = viewing_path(output)
     muc = so.get(d.name) or {}
     dang = da_dang.con_hieu_luc(muc, mp4)
     so_voice = len(list((d / "voice").glob("khung_[0-9][0-9].*"))) if (d / "voice").exists() else 0
@@ -111,15 +119,15 @@ def thong_tin_video(d, so):
     return {
         "ten": d.name, "tieu_de": tieu_de, "trang_thai": tt, "dong_dau": dong1,
         "so_khung": kb.count("### Khung"), "so_voice": so_voice, "da_bam_duyet": cho_duyet,
-        "mp4": bool(tt_mp4), "mp4_mb": round(tt_mp4.st_size / 1e6, 1) if tt_mp4 else 0,
+        "reference": mp4 != output, "mp4": bool(tt_mp4), "mp4_mb": round(tt_mp4.st_size / 1e6, 1) if tt_mp4 else 0,
         "mp4_luc": datetime.fromtimestamp(tt_mp4.st_mtime).strftime("%d/%m %H:%M") if tt_mp4 else "",
-        "sua_luc": datetime.fromtimestamp((d / "kich_ban.txt").stat().st_mtime).strftime("%d/%m %H:%M")
-        if (d / "kich_ban.txt").exists() else "",
-        "tieu_de_dang": doc(d / "tieu_de.txt"),
+        "sua_luc": datetime.fromtimestamp((d / "script.txt").stat().st_mtime).strftime("%d/%m %H:%M")
+        if (d / "script.txt").exists() else "",
+        "tieu_de_dang": doc(d / "title.txt"),
         "dang_luc": muc.get("dang_luc", "") if dang else "",
         "xoa_luc": (muc.get("xoa_luc") or "") if dang else "",
         "da_xoa": (muc.get("da_xoa") or "") if dang else "",
-        "_moc": max([q.stat().st_mtime for q in (d / "kich_ban.txt", mp4) if q.exists()] or [0]),
+        "_moc": max([q.stat().st_mtime for q in (d / "script.txt", mp4) if q.exists()] or [0]),
     }
 
 
@@ -245,15 +253,15 @@ class XuLy(BaseHTTPRequestHandler):
             m = re.match(r"^/api/kich_ban/([^/]+)$", path)
             if m and TEN_HOP_LE.match(m.group(1)) and (DU_AN / m.group(1)).is_dir():
                 d = DU_AN / m.group(1)
-                return self._json({"ten": d.name, "noi_dung": doc(d / "kich_ban.txt"),
-                                   "tieu_de_dang": doc(d / "tieu_de.txt")})
+                return self._json({"ten": d.name, "noi_dung": doc(d / "script.txt"),
+                                   "tieu_de_dang": doc(d / "title.txt")})
             if path == "/api/yeu_cau":
                 return self._json({"cho": yeu_cau(CHO), "xong": yeu_cau(XONG, 60)})
             if path == "/api/phien_am":
-                return self._json({"noi_dung": doc(GOC / "phien_am.txt")})
+                return self._json({"noi_dung": doc(GOC / "pronunciation.txt")})
             m = re.match(r"^/media/([^/]+)\.mp4$", path)
             if m and TEN_HOP_LE.match(m.group(1)):
-                return self._file(da_dang.mp4_cua(m.group(1)), "video/mp4")
+                return self._file(viewing_path(da_dang.mp4_cua(m.group(1))), "video/mp4")
             return self._loi(404, "không có")
         except (BrokenPipeError, ConnectionResetError):
             pass

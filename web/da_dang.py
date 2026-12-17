@@ -1,7 +1,7 @@
 """Sổ "đã đăng" và việc tự xoá mp4 sau khi đăng.
 
-Người dùng bấm "Đã đăng" trên web → ghi vào thanh_pham/da_dang.json kèm giờ hẹn xoá.
-Tới giờ hẹn, chỉ xoá đúng file thanh_pham/video_<ten>.mp4. Kịch bản, code và giọng trong du_an/ giữ nguyên
+Người dùng bấm "Đã đăng" trên web → ghi vào outputs/da_dang.json kèm giờ hẹn xoá.
+Tới giờ hẹn, chỉ xoá đúng file outputs/video_<ten>.mp4. Kịch bản, code và giọng trong projects/ giữ nguyên
 nên vẫn dựng lại được. Không bao giờ xoá video chưa đánh dấu, hoặc bản dựng lại sau khi đánh dấu.
 """
 import json
@@ -11,7 +11,7 @@ import threading
 from datetime import datetime, timedelta
 from pathlib import Path
 
-THANH_PHAM = Path(__file__).resolve().parent.parent / "thanh_pham"
+THANH_PHAM = Path(__file__).resolve().parent.parent / "outputs"
 TEN_HOP_LE = re.compile(r"^video_[a-z0-9_]{1,60}$")
 NGAY_GIU = (0, 1, 3, 7)       # 0 = không tự xoá
 KHOA = threading.Lock()

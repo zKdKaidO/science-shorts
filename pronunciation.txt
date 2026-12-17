@@ -1,0 +1,13 @@
+# Bảng phiên âm cho tools/sinh_voice.py — mỗi dòng: từ gốc = cách đọc
+# Khớp nguyên từ, phân biệt hoa thường; cụm dài được thay trước. Dòng bắt đầu bằng # bị bỏ qua.
+Lorentz = Lo-ren
+Röntgen = Rơn-ghen
+λ = lam-đa
+Tia X = Tia ích
+tia X = tia ích
+NASA = Na-sa
+CO = xê-ô
+hemoglobin = hê-mô-glô-bin
+lithium-ion = li-thi-um i-on
+lithium = li-thi-um
+test = tét

@@ -3,7 +3,7 @@ import unittest
 from core import the_chu
 from core.engine import Layer
 from core import hoat_hinh as h
-from am_thanh import tu_dong
+from audio import tu_dong
 
 class TestText(unittest.TestCase):
     def test_cards(self):

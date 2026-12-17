@@ -121,19 +121,19 @@ async function loadDX() {
 $("#file_dx").onchange = loadDX;
 
 // ---------------------------------------------------------------- VIDEO
-const TT = { moi: "Mới tạo", cho_duyet: "Chờ duyệt", dang_dung: "Đang dựng", xong: "Xong, chờ đăng", da_dang: "Đã đăng" };
+const TT = { moi: "Mới tạo", cho_duyet: "Chờ duyệt", dang_dung: "Đang dựng", xong: "Đã dựng", da_dang: "Đã đăng" };
 const gio = (s) => (s ? `${s.slice(11, 16)} ${s.slice(8, 10)}/${s.slice(5, 7)}` : "");
 async function loadVideo() {
   const ds = await api("/api/video");
   const dem = (tt) => ds.filter((v) => v.trang_thai === tt).length;
-  $("#dem_video").textContent = `${dem("xong")} video chờ đăng · ${dem("da_dang")} đã đăng · file mp4 đang chiếm ${(ds.reduce((s, v) => s + v.mp4_mb, 0) / 1000).toFixed(2)} GB`;
+  $("#dem_video").textContent = `${dem("xong")} video đã dựng · ${dem("da_dang")} đã đăng · file mp4 đang chiếm ${(ds.reduce((s, v) => s + v.mp4_mb, 0) / 1000).toFixed(2)} GB`;
   $$(".col .list").forEach((l) => (l.innerHTML = ""));
   ds.forEach((v) => {
     const c = document.createElement("div"); c.className = "card vcard";
     c.innerHTML = `<h4>${esc(v.tieu_de)}${v.da_bam_duyet ? '<span class="pill">đã bấm duyệt</span>' : ""}</h4>
-      <div class="meta">${esc(v.ten)} · ${v.so_khung} khung · voice ${v.so_voice}/${v.so_khung}${v.mp4 ? ` · ${v.mp4_mb} MB (${esc(v.mp4_luc)})` : ""}<br>sửa kịch bản ${esc(v.sua_luc)}${hen(v)}</div>
+      <div class="meta">${esc(v.ten)}${v.reference ? " · Bản tham chiếu" : ""} · ${v.so_khung} khung · voice ${v.so_voice}/${v.so_khung}${v.mp4 ? ` · ${v.mp4_mb} MB (${esc(v.mp4_luc)})` : ""}<br>sửa kịch bản ${esc(v.sua_luc)}${hen(v)}</div>
       <div class="btns"><button class="nho" data-a="kb">Kịch bản</button>${v.mp4 ? `<button class="nho ok" data-a="xem">Xem video</button><a class="nut" href="/media/${encodeURIComponent(v.ten)}.mp4" download>Tải về</a>` : ""}
-      ${v.trang_thai === "xong" ? '<button class="nho primary" data-a="dang">Đánh dấu đã đăng</button>' : ""}${v.trang_thai === "da_dang" && !v.da_xoa ? '<button class="nho ghost" data-a="bo">Bỏ đánh dấu</button>' : ""}</div>`;
+      ${v.trang_thai === "xong" && !v.reference ? '<button class="nho primary" data-a="dang">Đánh dấu đã đăng</button>' : ""}${v.trang_thai === "da_dang" && !v.da_xoa ? '<button class="nho ghost" data-a="bo">Bỏ đánh dấu</button>' : ""}</div>`;
     $("[data-a=kb]", c).onclick = () => openKB(v);
     if (v.mp4) $("[data-a=xem]", c).onclick = () => openVid(v);
     const dang = $("[data-a=dang]", c), bo = $("[data-a=bo]", c);
@@ -168,7 +168,7 @@ async function openKB(v) {
   let cuoi = "";
   if (khung.length) { const last = khung[khung.length - 1]; const k = last.search(/\n## /); if (k > 0) { cuoi = last.slice(k); khung[khung.length - 1] = last.slice(0, k); } }
   const html = `
-    <div class="row"><span class="muted">${esc(v.ten)} · ${esc(TT[v.trang_thai] || v.trang_thai)}</span><span class="spacer"></span>
+    <div class="row"><span class="muted">${esc(v.ten)} · ${esc(v.reference ? "Bản tham chiếu" : TT[v.trang_thai] || v.trang_thai)}</span><span class="spacer"></span>
       ${v.trang_thai === "cho_duyet" ? '<button class="primary" id="duyet">Duyệt kịch bản</button>' : ""}</div>
     <div class="md">${md(dau)}</div>
     ${khung.map((k, i) => {
@@ -202,7 +202,7 @@ async function openKB(v) {
 function openVid(v) {
   const body = openDlg(v.tieu_de, `<video controls preload="metadata" src="/media/${encodeURIComponent(v.ten)}.mp4"></video>
     <div class="row"><b>Tiêu đề & mô tả để đăng</b><span class="spacer"></span><button class="nho" id="chep">Chép</button></div>
-    <pre class="card" style="white-space:pre-wrap;margin:0">${esc(v.tieu_de_dang || "(chưa có tieu_de.txt)")}</pre>`);
+    <pre class="card" style="white-space:pre-wrap;margin:0">${esc(v.tieu_de_dang || "(chưa có title.txt)")}</pre>`);
   $("#chep", body).onclick = () => navigator.clipboard.writeText(v.tieu_de_dang || "").then(() => toast("Đã chép"));
   $("#dlg").addEventListener("close", () => { const vd = $("video", body); if (vd) vd.pause(); }, { once: true });
 }
