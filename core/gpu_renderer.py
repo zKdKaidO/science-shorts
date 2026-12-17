@@ -8,11 +8,13 @@ import moderngl as gl
 import numpy as np
 from PIL import ImageColor
 from .timeline import scene_time
+from . import design_tokens
 from .khong_gian import CY3
 
 from .engine import H, W, RS, ROOT, FPS, ease_io, PALETTES, NUCLEONS, QUADS, Layer, IMAGE, WHITE, load_archive
 
 SHADERS = ROOT / "shaders"
+MSAA = 4            # số mẫu khử răng cưa cho Mesh3D (giới hạn bởi GL_MAX_SAMPLES)
 FULL_VERTEX = """#version 330
 in vec2 corner;
 out vec2 uv;
@@ -21,7 +23,10 @@ void main() { uv=corner*0.5+0.5; gl_Position=vec4(corner,0.0,1.0); }
 
 
 def shader(name):
-    return (SHADERS / name).read_text(encoding="utf8")
+    src = (SHADERS / name).read_text(encoding="utf8")
+    for lib in ("mau.glsl", "nhieu.glsl", "nen.glsl"):
+        src = src.replace('#include "{}"'.format(lib), (SHADERS / lib).read_text(encoding="utf8"))
+    return src
 
 
 def sphere_mesh(stacks=18, slices=32):
@@ -116,19 +121,46 @@ class Renderer:
         self.quad_vao = ctx.vertex_array(self.quadprog, [(self.instances, "4f 4f 4f /i", "pa", "pb", "color")])
         self.quadprog["canvas"] = (W, H)
         self.quadprog["pixscale"] = float(RS)
+        self.premul = ctx.program(vertex_shader=FULL_VERTEX, fragment_shader=shader("nhan_alpha.frag"))
+        self.premul_quad = ctx.vertex_array(self.premul, [(self.quad, "2f", "corner")])
+        self.premul["goc"] = 9
         self.shape["nuclei"] = 0
         self.shape["artwork"] = 1
+        for prog in (self.shape, self.quadprog):
+            if "dich" in prog:
+                prog["dich"] = 10
+            if "mat_na" in prog:
+                prog["mat_na"] = 11
         self.post = ctx.program(vertex_shader=FULL_VERTEX, fragment_shader=shader("post.frag"))
         self.screen = ctx.vertex_array(self.post, [(self.quad, "2f", "corner")])
         self.post["scene"] = 2
         self.post["highlights"] = 3
+        self.post["picture"] = 5
+        xanh = np.load(SHADERS / "nhieu_xanh_64.npy").astype("f4")
+        self.xanh = ctx.texture((64, 64), 1, ((xanh + 0.5) / xanh.size).tobytes(), dtype="f4")
+        self.xanh.filter = (gl.NEAREST, gl.NEAREST)
+        self.xanh.use(8)
+        self.post["xanh"] = 8
         # Cảnh vẽ ở RS lần độ phân giải; bước hậu kỳ lấy mẫu tuyến tính đúng tâm khối RS×RS -> khử răng cưa.
         self.scene, self.scene_tex = self._target(W * RS, H * RS, "f2", depth=True)
+        self.dich, self.dich_tex = self._target(W * RS, H * RS, "f2")     # bản sao cảnh cho bien_the="blend_cu"
+        self.mn, self.mn_tex = self._target(W * RS, H * RS, "f2")        # mặt nạ nét vẽ tay (core/ve_tay)
+        self.bien_the = None      # móc thử đợt 3: None | "giam_alpha" | "blend_cu" (vật trong suốt ở lớp img)
+        # Mesh3D vẽ vào FBO đa mẫu (MSAA) rồi resolve (glBlitFramebuffer) vào cảnh RS: 4 mẫu x RS^2.
+        self.msaa = min(MSAA, int(ctx.max_samples))
+        self.ms = None
+        if self.msaa >= 2:
+            size = (W * RS, H * RS)
+            self.ms = ctx.framebuffer(
+                [ctx.renderbuffer(size, 4, samples=self.msaa, dtype="f2")],
+                ctx.depth_renderbuffer(size, samples=self.msaa))
         self.bright, self.bright_tex = self._target(W // 4, H // 4, "f2")
-        self.output, self.output_tex = self._target(W, H, "f1")
+        # Giữ 16 bit tới bước cuối; chỉ lượng tử hoá 8 bit một lần, có dither (post.frag pass 3, yuv.frag).
+        self.output, self.output_tex = self._target(W, H, "f2")
+        self.rgba8, self.rgba8_tex = self._target(W, H, "f1")
         # Chuyển cảnh hoà tan (cross-dissolve) giữa hai khung: trộn trên GPU
-        self.prev_out, self.prev_tex = self._target(W, H, "f1")
-        self.mixed, self.mixed_tex = self._target(W, H, "f1")
+        self.prev_out, self.prev_tex = self._target(W, H, "f2")
+        self.mixed, self.mixed_tex = self._target(W, H, "f2")
         self.mixer = ctx.program(vertex_shader=FULL_VERTEX, fragment_shader=shader("mix.frag"))
         self.mix_quad = ctx.vertex_array(self.mixer, [(self.quad, "2f", "corner")])
         self.mixer["a"] = 6
@@ -140,10 +172,13 @@ class Renderer:
         self.accum_quad = ctx.vertex_array(self.accum_program,[(self.quad,"2f","corner")])
         self.accum_program["picture"] = 5
         self.mesh_program = ctx.program(vertex_shader=shader("mesh.vert"),fragment_shader=shader("mesh.frag"))
+        # nhánh bộ đèn + vật liệu (core/anh_sang.py, core/vat_lieu.py): chương trình riêng, không đụng mesh.frag cũ
+        self.mesh_program_vl = ctx.program(vertex_shader=shader("mesh_vl.vert"),fragment_shader=shader("mesh_vl.frag"))
         # Đổi màu sang YUV420 (BT.709) trên GPU: FFmpeg không phải chuyển đổi bằng CPU.
         self.yuv = ctx.program(vertex_shader=FULL_VERTEX, fragment_shader=shader("yuv.frag"))
         self.yuv_quad = ctx.vertex_array(self.yuv, [(self.quad, "2f", "corner")])
         self.yuv["picture"] = 5
+        self.yuv["xanh"] = 8
         self.planes = []
         for w, h in ((W, H), (W // 2, H // 2), (W // 2, H // 2)):
             tex = ctx.texture((w, h), 1, dtype="f1")
@@ -158,8 +193,8 @@ class Renderer:
         ctx = self.ctx
         tile = 416
         size = (tile * 3, tile * 3)
-        ms = ctx.simple_framebuffer(size, components=4, samples=4)
-        atlas_fb, atlas = self._target(*size, "f1")
+        ms = ctx.simple_framebuffer(size, components=4, samples=4, dtype="f2")
+        atlas_fb, atlas = self._target(*size, "f2")
         program = ctx.program(vertex_shader=shader("nucleus.vert"), fragment_shader=shader("nucleus.frag"))
         verts, indices = sphere_mesh()
         vbo, ibo = ctx.buffer(verts), ctx.buffer(indices)
@@ -197,12 +232,28 @@ class Renderer:
             resource.release()
         return atlas
 
+    def _nhan_alpha(self, im):
+        """Tải ảnh lên GPU và nhân trước alpha trên GPU (texture f2). Giữ nguyên framebuffer và blend đang dùng."""
+        ctx = self.ctx
+        goc = ctx.texture(im.size, 4, im.tobytes())
+        tex = ctx.texture(im.size, 4, dtype="f2")
+        fbo = ctx.framebuffer([tex])
+        dang_dung = ctx.fbo
+        ctx.disable(gl.BLEND)
+        goc.use(9)
+        fbo.use()
+        self.premul_quad.render(gl.TRIANGLE_STRIP)
+        dang_dung.use()
+        ctx.enable(gl.BLEND)          # _texture chỉ được gọi trong _draw, nơi blend luôn bật
+        fbo.release(); goc.release()
+        return tex
+
     def _texture(self, im):
         key = id(im)
         if key in self.textures:
             self.textures.move_to_end(key)
             return self.textures[key][1]
-        tex = self.ctx.texture(im.size, 4, im.tobytes())
+        tex = self._nhan_alpha(im)
         tex.repeat_x = tex.repeat_y = False
         tex.build_mipmaps()
         tex.filter = (gl.LINEAR_MIPMAP_LINEAR, gl.LINEAR)
@@ -213,10 +264,10 @@ class Renderer:
             old.release()
         return tex
 
-    def _mesh_gpu(self, mesh):
+    def _mesh_gpu(self, mesh, vl=False):
         # Bộ nhớ đệm LRU: lưới tĩnh (lru_cache) dùng lại VBO; lưới động (mũi tên, ống đổi mỗi khung)
         # bị đẩy ra và giải phóng VRAM khi vượt 512 lưới -> không rò bộ nhớ GPU khi dựng video dài.
-        key=id(mesh)
+        key=id(mesh) if not vl else (id(mesh),"vl")
         hit=self.mesh_buffers.get(key)
         if hit is not None and hit[0] is mesh:
             self.mesh_buffers.move_to_end(key)
@@ -230,12 +281,28 @@ class Renderer:
         interleaved=np.column_stack((verts,norms)).astype("f4")
         vbo=self.ctx.buffer(interleaved.tobytes())
         ibo=self.ctx.buffer(indices.tobytes())
-        vao=self.ctx.vertex_array(self.mesh_program,[(vbo,"3f 3f","in_pos","in_normal")],ibo)
+        vao=self.ctx.vertex_array(self.mesh_program_vl if vl else self.mesh_program,[(vbo,"3f 3f","in_pos","in_normal")],ibo)
         self.mesh_buffers[key]=(mesh,vbo,ibo,vao)
         while len(self.mesh_buffers)>512:
             _,(_,v0,i0,a0)=self.mesh_buffers.popitem(last=False)
             a0.release();v0.release();i0.release()
         return self.mesh_buffers[key][3]
+
+    def _dat_vat_lieu(self,p,job):
+        """Uniform bộ đèn + vật liệu cho mesh_vl.frag (core/anh_sang.py, core/vat_lieu.py)."""
+        from .anh_sang import bo_den
+        from .vat_lieu import tu_mau
+        den=job.den if job.den is not None else bo_den(design_tokens.ANH_SANG or "studio")
+        vl=job.vl if job.vl is not None else tu_mau(job.color,job.metal)
+        for ten,gt in list(den.uniform().items())+list(vl.uniform().items()):
+            if p.get(ten,None) is None:
+                continue
+            if ten in ("den_vt","den_mau"):
+                p[ten].write(np.asarray(gt,dtype="f4").tobytes())
+            elif ten=="den_tam":
+                p[ten].write(np.asarray(gt,dtype="f4").tobytes())
+            else:
+                p[ten].value=gt
 
     def _draw_mesh(self, layer):
         jobs=getattr(layer,"mesh_jobs",())
@@ -257,6 +324,8 @@ class Renderer:
             for job in group:
                 if not np.asarray(job.mesh.indices).size:
                     continue
+                moi=getattr(job,"vl",None) is not None or getattr(job,"den",None) is not None
+                p=self.mesh_program_vl if moi else self.mesh_program
                 cam=job.camera
                 r,u,f=cam.r,cam.u,cam.f
                 eye=cam.eye
@@ -274,13 +343,14 @@ class Renderer:
                 p["mvp"].write(np.ascontiguousarray(mvp.T).tobytes())
                 p["eye"].value=tuple(float(v) for v in eye)
                 p["color"].value=tuple(float(v) for v in job.color)
-                p["metal"].value=float(job.metal)
+                if not moi: p["metal"].value=float(job.metal)
                 p["glow"].value=float(job.glow)
-                p["alpha"].value=float(job.alpha)
+                p["alpha"].value=float(job.alpha)*(0.7 if self.bien_the=="giam_alpha" and job.alpha<0.999 else 1.0)
                 p["fog0"].value=float(job.fog0)
                 p["fog1"].value=float(job.fog1)
+                if moi: self._dat_vat_lieu(p,job)
                 self.ctx.wireframe=bool(job.wire)
-                vao=self._mesh_gpu(job.mesh)
+                vao=self._mesh_gpu(job.mesh,moi)
                 if translucent:
                     # Vật trong suốt: vẽ mặt sau trước rồi mặt trước -> không lộ vệt răng cưa của mặt khuất.
                     self.ctx.front_face="cw"           # phép chiếu lật trục y nên chiều quấn trên màn hình đảo
@@ -297,9 +367,17 @@ class Renderer:
         self.ctx.disable(gl.DEPTH_TEST)
         self.ctx.disable(gl.BLEND)
 
-    def _draw(self, layer):
+    def _draw(self, layer, trong_suot=False):
+        if trong_suot and self.bien_the:
+            return self._draw_bien_the(layer)
         for image, records in layer.groups:
             if not len(records):
+                continue
+            if getattr(image, "_visual_batch", False):
+                if getattr(self, "_visual", None) is None:
+                    from .visual_gpu import VisualGPU
+                    self._visual = VisualGPU(self.ctx)
+                self._visual.draw(image, records, getattr(layer, "visual_neutral", False))
                 continue
             if image is not None and image is not QUADS:
                 self._texture(image).use(1)
@@ -312,6 +390,67 @@ class Renderer:
             else:
                 self.vao.render(gl.TRIANGLE_STRIP, vertices=4, instances=len(array))
 
+    def _draw_bien_the(self, layer):
+        """Vật trong suốt (alpha < 1) của lớp img: x0,7 alpha, hoặc pha kiểu cũ từng vật một (đọc lại đích mỗi lần)."""
+        for image, records in layer.groups:
+            if not len(records):
+                continue
+            if getattr(image, "_visual_batch", False):
+                raise ValueError("Visual batches do not support experimental alpha overrides")
+            if image is not None and image is not QUADS:
+                self._texture(image).use(1)
+            arr = np.asarray(records, dtype="f4")
+            ia = 11 if image is QUADS else 7
+            mo = arr[:, ia] < 0.999
+            if self.bien_the == "giam_alpha":
+                arr[mo, ia] *= 0.7
+                lo = [arr]
+            else:
+                lo, i = [], 0                       # giữ đúng thứ tự vẽ: cụm đục vẽ chung, vật trong suốt vẽ lẻ
+                while i < len(arr):
+                    j = i + 1
+                    while j < len(arr) and mo[j] == mo[i] and not mo[i]:
+                        j += 1
+                    lo.append(arr[i:j])
+                    i = j
+            for a in lo:
+                cu = self.bien_the == "blend_cu" and a[0, ia] < 0.999
+                if cu:
+                    self.ctx.copy_framebuffer(self.dich, self.scene)
+                    self.scene.use()
+                    self.dich_tex.use(10)
+                    self._cong(3)
+                if a.nbytes > self.instances.size:
+                    self.instances.orphan(a.nbytes)
+                self.instances.write(np.ascontiguousarray(a))
+                (self.quad_vao if image is QUADS else self.vao).render(gl.TRIANGLE_STRIP, vertices=4, instances=len(a))
+                if cu:
+                    self._cong(0)
+
+    def _ve_mat_na(self, kenh):
+        """Vẽ nét mặt nạ (vệt bút, con nhộng trắng) vào 4 kênh của self.mn, trộn MAX; ảnh kind 15 đọc lại."""
+        ctx = self.ctx
+        self.mn.use()
+        self.mn.clear(0.0, 0.0, 0.0, 0.0)
+        ctx.blend_func = (gl.ONE, gl.ONE)
+        ctx.blend_equation = gl.MAX
+        self._cong(2)
+        for i, ds in enumerate(kenh):
+            if not len(ds):
+                continue
+            self.mn.color_mask = tuple(j == i for j in range(4))
+            arr = np.ascontiguousarray(np.concatenate(ds).astype("f4"))
+            if arr.nbytes > self.instances.size:
+                self.instances.orphan(arr.nbytes)
+            self.instances.write(arr)
+            self.vao.render(gl.TRIANGLE_STRIP, vertices=4, instances=len(arr))
+        self.mn.color_mask = (True, True, True, True)
+        ctx.blend_equation = gl.FUNC_ADD
+        ctx.blend_func = (gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
+        self._cong(0)
+        self.scene.use()
+        self.mn_tex.use(11)
+
     def _pass(self, target, number):
         target.use()
         self.post["pass"] = number
@@ -320,17 +459,50 @@ class Renderer:
     def _render(self, img, add, shake, fade, target=None):
         ctx = self.ctx
         ctx.enable_only(0)
+        if getattr(img, "visual_neutral", False):
+            if (fade != 1 or any(shake) or img.mesh_jobs or img.photo_alpha or self.bien_the
+                    or any(len(k) for k in getattr(img, "mat_na", ()))
+                    or any(len(r) for _, r in add.groups)
+                    or any(len(r) and not getattr(im, "_visual_batch", False) for im, r in img.groups)):
+                raise ValueError("Display-space resolve requires a pure visual layer without fade or shake")
+            self.scene.use()
+            self.scene.clear()
+            ctx.enable(gl.BLEND)
+            ctx.blend_func = (gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
+            self._draw(img)
+            ctx.disable(gl.BLEND)
+            # Reuse production's linear sampler and crossfade pass at the first endpoint.
+            self.scene_tex.use(6)
+            self.scene_tex.use(7)
+            self.mixer["k"] = 0.0
+            (target or self.output).use()
+            self.mix_quad.render(gl.TRIANGLE_STRIP)
+            return
         self.atlas.use(2)
         self.atlas.use(3)
         self.post["warm"] = img.warm
-        self.scene.clear(depth=1.0)
-        self._pass(self.scene, 0)
-        self._draw_mesh(img)
+        self._dat_nen(getattr(img, "nen", None))
+        if self.ms is not None and getattr(img, "mesh_jobs", ()):
+            # nền + Mesh3D trong FBO đa mẫu, resolve sang cảnh; Scene3 và 2D vẽ đè sau như cũ
+            self.ms.clear(depth=1.0)
+            self._pass(self.ms, 0)
+            self._draw_mesh(img)
+            ctx.copy_framebuffer(self.scene, self.ms)
+            self.scene.use()
+        else:
+            self.scene.clear(depth=1.0)
+            self._pass(self.scene, 0)
+            self._draw_mesh(img)
         ctx.enable(gl.BLEND)
         ctx.blend_func = (gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
-        self._draw(img)
+        self._cong(0)
+        if any(len(k) for k in getattr(img, "mat_na", ())):
+            self._ve_mat_na(img.mat_na)
+        self._draw(img, trong_suot=True)
         ctx.blend_func = (gl.ONE, gl.ONE)
+        self._cong(1)
         self._draw(add)
+        self._cong(0)
         ctx.disable(gl.BLEND)
         self.scene_tex.use(2)
         self._pass(self.bright, 1)
@@ -356,11 +528,33 @@ class Renderer:
             )
             ctx.enable(gl.BLEND)
             ctx.blend_func = (gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
+            self._cong(2)               # ghi thẳng giá trị hiển thị: ảnh này dán SAU hậu kỳ
             self._draw(layer)
+            self._cong(0)
+
+    def _dat_nen(self, cfg):
+        """Uniform nền chủ đề (core/nen.py) cho post pass 0; cfg None -> nen_kieu = 0, nền cũ."""
+        if "nen_kieu" not in self.post:
+            return
+        if cfg is None:
+            self.post["nen_kieu"] = 0
+            return
+        kieu, n0, n1, n2, t, k, vig = cfg
+        self.post["nen_kieu"] = kieu
+        for ten, v in (("nen0", n0), ("nen1", n1), ("nen2", n2)):
+            self.post[ten] = tuple(v)
+        self.post["nen_t"], self.post["nen_k"], self.post["nen_vig"] = t, k, vig
+
+    def _cong(self, mode):
+        self.shape["cong"] = mode
+        self.quadprog["cong"] = mode
 
     def _scene(self, row, seconds):
         img, add = Layer(), Layer()
         animated, reference = scene_time(row, seconds)
+        if design_tokens.NEN and design_tokens.CHU_DE:      # video mới: nền chủ đề mặc định, khung có thể đổi
+            from .nen import nen
+            nen(img, None, design_tokens.NEN, animated)
         shake = row["fn"](img, add, animated, reference) or (0.0, 0.0)
         return img, add, shake
 
@@ -411,7 +605,9 @@ class Renderer:
                 self.ctx.blend_func=(gl.ONE,gl.ONE)
                 self.accum_quad.render(gl.TRIANGLE_STRIP)
                 self.ctx.disable(gl.BLEND)
-            self.final,self.final_tex=self.accum,self.accum_tex
+            self.accum_tex.use(5)
+            self._pass(self.output, 4)      # tổng tuyến tính -> giá trị hiển thị
+            self.final,self.final_tex=self.output,self.output_tex
         if self.timer:
             self.timer.__exit__(None,None,None)
             self.times["gpu"] += self.timer.elapsed * 1e-9
@@ -420,11 +616,21 @@ class Renderer:
         self.times["frames"]+=1
         if index%30==0:glfw.poll_events()
 
+    def _hoan_thien(self, program, index):
+        """Tham số bước cuối: số khung (nhiễu xanh xê dịch) và cường độ hạt phim."""
+        self.xanh.use(8)
+        program["khung"] = int(index)
+        program["hat"] = float(getattr(design_tokens, "GRAIN", 0.0))
+
     def frame(self, row, index):
         """Ảnh RGBA (dùng cho preview PNG). Bộ nhớ trả về được dùng lại ở lần gọi sau."""
         self._compose(row, index)
         read_start = perf_counter()
-        self.final.read_into(self.pixels, components=4, alignment=1)
+        self._hoan_thien(self.post, index)
+        self.final_tex.use(5)
+        self.ctx.disable(gl.BLEND)
+        self._pass(self.rgba8, 3)
+        self.rgba8.read_into(self.pixels, components=4, alignment=1)
         self.times["read"] += perf_counter() - read_start
         return self.pixels
 
@@ -432,6 +638,7 @@ class Renderer:
         """Khung YUV420p (Y, rồi U, rồi V) đã đổi màu trên GPU, gửi thẳng cho NVENC."""
         self._compose(row, index)
         read_start = perf_counter()
+        self._hoan_thien(self.yuv, index if getattr(design_tokens, "HAT_DONG", False) else 0)
         self.final_tex.use(5)
         offset = 0
         for plane, (fbo, _, size) in enumerate(self.planes):
@@ -451,6 +658,9 @@ class Renderer:
             for mesh,vbo,ibo,vao in self.mesh_buffers.values():
                 vao.release();vbo.release();ibo.release()
             self.mesh_buffers.clear()
+            if getattr(self, "_visual", None) is not None:
+                self._visual.close()
+                self._visual = None
             self.ctx.release()
             self.ctx = None
         if self.window:

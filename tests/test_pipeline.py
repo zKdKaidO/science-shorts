@@ -1,7 +1,6 @@
 """Kiểm thử thời lượng, CUES và GPU renderer có điều kiện."""
 import importlib.util
 import unittest
-from pathlib import Path
 from core.timeline import scene_time,real_time
 from core.engine import W,H,FPS
 import render
@@ -12,8 +11,8 @@ class TestTimeline(unittest.TestCase):
         self.assertEqual(scene_time(r,5),(4,8))
         self.assertAlmostEqual(real_time(r,4),5.)
     def test_project_listing(self):
-        self.assertIn('video_demo',[p.name for p in render.projects()])
-        self.assertIn('video_mau',[p.name for p in render.projects()])
+        self.assertIn('demo',[p.name for p in render.projects()])
+        self.assertIn('template',[p.name for p in render.projects()])
     def test_video_dung_xong_nam_o_thu_muc_chung(self):
         from core import pipeline
         self.assertEqual(pipeline.THANH_PHAM,render.THANH_PHAM)

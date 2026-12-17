@@ -2,7 +2,7 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cong_cu"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import thu_thap
 
 

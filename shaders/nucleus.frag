@@ -4,6 +4,7 @@ in vec3 albedo;
 in float depth;
 flat in int particle;
 uniform sampler2D neighbors;
+#include "mau.glsl"
 out vec4 frag;
 void main() {
     vec3 N = normalize(n);
@@ -20,5 +21,5 @@ void main() {
     }
     contact *= clamp(1.0-0.25*occlusion,0.58,1.0);
     vec3 c = albedo*(0.26+0.68*key+0.13*fill)*contact + vec3(0.11)*spec;
-    frag = vec4(c,1.0);
+    frag = vec4(lin(c),1.0);
 }

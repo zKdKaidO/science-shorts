@@ -1,7 +1,7 @@
 """Test lưới, pháp tuyến và hàm tạo đồ vật."""
 import unittest
 import numpy as np
-from thu_vien_3d import hinh_hoc as h
+from geometry import hinh_hoc as h
 
 class TestGeometry(unittest.TestCase):
     def test_mesh_integrity(self):

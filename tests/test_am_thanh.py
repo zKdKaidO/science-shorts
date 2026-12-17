@@ -1,8 +1,8 @@
 """Kiểm thử bộ 46 âm và biến tấu, không cần GPU."""
 import unittest
 import numpy as np
-from am_thanh import am_thanh as a
-from am_thanh import bo_sung as b
+from audio import am_thanh as a
+from audio import bo_sung as b
 
 class TestAudio(unittest.TestCase):
     def test_total_46(self):

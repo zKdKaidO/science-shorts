@@ -1,7 +1,7 @@
 """Test công thức phổ thông và tính xác định, không cần GPU."""
 import unittest,math
 import numpy as np
-from thu_vien_3d import vat_ly as v
+from geometry import vat_ly as v
 
 class TestPhysics(unittest.TestCase):
     def test_projectile(self):

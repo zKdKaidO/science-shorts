@@ -1,0 +1,23 @@
+{
+ "_ghi_chu": "Người dùng soát danh sách --thu ngày 2026-12-15. 'bo': id Freesound không tải (không bù âm khác vào chỗ trống). 'chuyen': id -> nhóm mới.",
+ "bo": {
+  "592388": "Car Crash (with Glass) - người dùng bỏ",
+  "151624": "Clank Car Crash Collision - cùng loại Car Crash",
+  "155790": "shipboard_railgun - người dùng bỏ",
+  "182474": "car horn - còi xe",
+  "349922": "Car Horn Honk - còi xe",
+  "456151": "Dolphin Noise - lạc nhóm",
+  "450751": "Sound of a Seal - lạc nhóm",
+  "74724": "space-effect1 - 3.0 sao",
+  "249605": "Noise.wav - 3.1 sao",
+  "250104": "Computer Beep - không phải tiền",
+  "350876": "Coin_C_09 - tiếng 8-bit trò chơi, không phải tiền",
+  "94120": "Mechanical1 - tiếng cần gạt, không nghe ra tiền"
+ },
+ "chuyen": {
+  "243400": "chuyen_canh",
+  "60026": "chuyen_canh",
+  "59988": "chuyen_canh",
+  "648729": "chuyen_canh"
+ }
+}

@@ -13,6 +13,8 @@ class MeshJob:
     wire: bool=False
     fog0: float=12.0
     fog1: float=60.0
+    vl: object=None        # VatLieu (core/vat_lieu.py) hoặc None
+    den: object=None       # BoDen (core/anh_sang.py) hoặc None; cả hai None -> công thức chiếu sáng cũ
 
 @dataclass
 class MeshCollector:

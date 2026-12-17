@@ -1,0 +1,11 @@
+# Khuôn minh họa kỹ thuật
+
+### Khung 01 — Sóng ngang
+**Voice:** Đây là sóng ngang. Điểm sáng chuyển động lên xuống.
+
+### Khung 02 — Hình khối
+**Voice:** Đây là một quả cầu. Mũi tên chỉ hướng lên.
+
+Thay toàn bộ ví dụ bằng lời đã duyệt. Một dòng Voice mỗi khung.
+Ước tính 3,5 tiếng mỗi giây. Sau khi có giọng, dùng thời lượng từ pipeline.plan().
+

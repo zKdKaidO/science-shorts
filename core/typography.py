@@ -24,9 +24,17 @@ import math
 from functools import lru_cache
 
 from .engine import _font, blit, blit_crop, circle, clamp, line as draw_line, panel, pill, seg, size_of, text_line as text
+from . import bang_mau
+from . import design_tokens as _dt
+from . import the_chu as _tc
 from .design_tokens import (
     ACCENT, COOL, CX, ENTER, EXIT, INK, LINE_STAGGER, MUTED, STAGGER, TYPE,
 )
+
+
+def _don(c, mac_dinh):
+    """Màu 0..1 theo chủ đề (từ khoá bang_mau) hoặc giá trị cũ khi video không có CHU_DE."""
+    return tuple(v / 255 for v in bang_mau.mau(c)) if bang_mau.dang_dung() else mac_dinh
 
 PAD = 14.0      # lề trong suốt quanh mỗi ảnh chữ (xem engine.text)
 
@@ -48,6 +56,12 @@ def ease_io_cubic(x):
 
 
 from .hoat_hinh import spring
+
+
+def _ghi_trace(x, y, w, h, nhan, u, t0, t1):
+    """Ghi hộp dòng chữ đang hiện vào the_chu.TRACE (kiểm chồng chữ/hình)."""
+    if _tc.TRACE is not None and u >= t0 + 0.3 and (t1 is None or u < t1):
+        _tc.TRACE.append((x, y, w, h, "chu:" + nhan))
 
 
 # ======================================================================  đo & bố cục chữ
@@ -83,15 +97,17 @@ def _mask(layer, im, x, y, off, a):
     blit_crop(layer, im, x, y + off / 2, v0, v1, a)
 
 
-def line(layer, s, x, y, u, t0, t1=None, style="h1", color=INK, align="center", stagger=STAGGER,
+def line(layer, s, x, y, u, t0, t1=None, style="h1", color=None, align="center", stagger=STAGGER,
          enter=ENTER, exit=EXIT, a=1.0, mode="mask"):
     """Một dòng chữ.
     mode="mask": từng từ trượt lên từ sau khe (sang, gọn) | "rise": nổi lên nhẹ + rõ dần (cho chữ nhỏ).
     t1: lúc bắt đầu rời khung (None = ở lại tới hết khung)."""
     if u < t0 or a <= 0:
         return
+    color = _dt.INK if color is None else color
     words, space, total = _words(s, style, tuple(color))
     x0 = x - total / 2 if align == "center" else (x if align == "left" else x - total)
+    _ghi_trace(x0 + total / 2, y, total, _style(style)[1] * 1.1, s, u, t0, t1)
     cur = x0
     for i, (im, iw, ih) in enumerate(words):
         cx = cur + iw / 2
@@ -121,9 +137,11 @@ def block(layer, lines, x, y, u, t0, t1=None, align="center", a=1.0, mode="mask"
 
 
 # ======================================================================  nhãn viên thuốc (spring)
-def tag(layer, s, x, y, u, t0, t1=None, bg=(46, 58, 92), size=34, fg=(255, 255, 255), a=1.0):
+def tag(layer, s, x, y, u, t0, t1=None, bg=None, size=34, fg=None, a=1.0):
     if u < t0:
         return
+    bg = (tuple(bang_mau.mau("nen_2")) if bang_mau.dang_dung() else (46, 58, 92)) if bg is None else bg
+    fg = (tuple(bang_mau.mau("chu")) if bang_mau.dang_dung() else (255, 255, 255)) if fg is None else fg
     sc = spring(seg(u, t0, t0 + 0.6))
     k = 0.0 if t1 is None else ease_in_cubic(seg(u, t1, t1 + EXIT))
     al = a * min(1.0, seg(u, t0, t0 + 0.15)) * (1 - k)
@@ -133,9 +151,12 @@ def tag(layer, s, x, y, u, t0, t1=None, bg=(46, 58, 92), size=34, fg=(255, 255, 
 
 
 # ======================================================================  chú thích có đường dẫn
-def callout(img, add, target, anchor, s, u, t0, t1=None, color=INK, line_col=(0.70, 0.76, 0.90),
-            style="label", sub=None, sub_color=MUTED, a=1.0, chip=True):
+def callout(img, add, target, anchor, s, u, t0, t1=None, color=None, line_col=None,
+            style="label", sub=None, sub_color=None, a=1.0, chip=True):
     """Chấm tại `target` -> đường gấp khúc tự vẽ tới `anchor` -> nhãn (và dòng phụ `sub`)."""
+    color = _dt.INK if color is None else color
+    sub_color = _dt.MUTED if sub_color is None else sub_color
+    line_col = _don("chu_phu", (0.70, 0.76, 0.90)) if line_col is None else line_col
     if u < t0 or a <= 0:
         return
     k = 0.0 if t1 is None else ease_in_cubic(seg(u, t1, t1 + EXIT))
@@ -169,14 +190,15 @@ def callout(img, add, target, anchor, s, u, t0, t1=None, color=INK, line_col=(0.
         cx = tx0 + w / 2 - 18 if left else tx0 - w / 2 + 18
         cyc = y_text + (size * 0.5 if sub else 0)
         e = seg(u, t0 + 0.4, t0 + 0.7)
-        img.put(0, cx, cyc, w / 2, h / 2, (0.03, 0.04, 0.08), al * 0.62 * e, z=14)
+        img.put(0, cx, cyc, w / 2, h / 2, _don("nen_0", (0.03, 0.04, 0.08)), al * 0.62 * e, z=14)
     line(img, s, tx0, y_text, u, t0 + 0.45, None, style, color, align, a=al, stagger=0.04)
     if sub:
         line(img, sub, tx0, y_text + size * 1.05, u, t0 + 0.6, None, "caption", sub_color, align, a=al, mode="rise")
 
 
 # ======================================================================  gạch chân tự vẽ
-def underline(img, x0, x1, y, u, t0, dur=0.45, color=(1.0, 0.75, 0.40), width=5, a=1.0):
+def underline(img, x0, x1, y, u, t0, dur=0.45, color=None, width=5, a=1.0):
+    color = _don("nhan_chinh", (1.0, 0.75, 0.40)) if color is None else color
     p = ease_io_cubic(seg(u, t0, t0 + dur))
     if p > 0:
         draw_line(img, (x0, y), (x0 + (x1 - x0) * p, y), color, width, a)
@@ -200,8 +222,9 @@ def number_width(s, style="number"):
     return sum(slot if ch.isdigit() else size_of(text(ch, font, size))[0] - 2 * PAD for ch in s)
 
 
-def number(layer, s, x, y, style="number", color=INK, align="center", a=1.0, off=0.0):
+def number(layer, s, x, y, style="number", color=None, align="center", a=1.0, off=0.0):
     """Chuỗi số với chữ số 'bảng' (mỗi chữ số cùng một ô rộng) -> số chạy không rung."""
+    color = _dt.INK if color is None else color
     font, size, _ = _style(style)
     slot = _digit_slot(style)
     cells = []
@@ -220,9 +243,11 @@ def number(layer, s, x, y, style="number", color=INK, align="center", a=1.0, off
     return total
 
 
-def count(layer, v0, v1, x, y, u, t0, dur=1.4, decimals=0, style="number", color=INK, unit=None,
-          unit_color=MUTED, align="center", t1=None, a=1.0, sep=","):
+def count(layer, v0, v1, x, y, u, t0, dur=1.4, decimals=0, style="number", color=None, unit=None,
+          unit_color=None, align="center", t1=None, a=1.0, sep=","):
     """Số chạy từ v0 tới v1 (chậm dần ở cuối), xuất hiện bằng mặt nạ, có đơn vị phía sau."""
+    color = _dt.INK if color is None else color
+    unit_color = _dt.MUTED if unit_color is None else unit_color
     if u < t0:
         return
     e = ease_out_expo(seg(u, t0, t0 + 0.5))
@@ -233,6 +258,10 @@ def count(layer, v0, v1, x, y, u, t0, dur=1.4, decimals=0, style="number", color
     off = ((1 - e) - k) * size * 1.2
     v = v0 + (v1 - v0) * ease_io_cubic(seg(u, t0 + 0.15, t0 + 0.15 + dur))
     s = fmt_num(v, decimals, sep)
+    if _tc.TRACE is not None:                        # hộp theo số cuối cùng (rộng nhất) để kiểm chồng
+        sw = number_width(fmt_num(v1, decimals, sep), style) + (size * 0.5 * (len(unit) + 1) * 0.55 if unit else 0)
+        cx = x if align == "center" else (x + sw / 2 if align == "left" else x - sw / 2)
+        _ghi_trace(cx, y, sw, size * 1.05, "count", u, t0, t1)
     if unit:
         uim = text(" " + unit, TYPE["h2"][0], int(size * 0.5), tuple(unit_color))
         uw = size_of(uim)[0] - 2 * PAD
@@ -254,7 +283,7 @@ def equation(layer, tokens, x, y, u, t0, step=0.32, style="eq", t1=None, a=1.0, 
     font, size, _ = _style(style)
     items = []
     for tk in tokens:
-        s, col = (tk, INK) if isinstance(tk, str) else tk
+        s, col = (tk, _dt.INK) if isinstance(tk, str) else tk
         im = text(s.strip() or "·", font, size, tuple(col))
         lead = size * 0.28 if s.startswith(" ") else 0.0
         trail = size * 0.28 if s.endswith(" ") else 0.0

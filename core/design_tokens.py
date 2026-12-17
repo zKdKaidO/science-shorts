@@ -58,7 +58,13 @@ ENTER = 0.55                          # thời gian chữ trượt ra khỏi m�
 EXIT = 0.38                           # thời gian chữ rời khung
 XFADE = 0.6                           # hoà tan giữa hai khung
 
-# ---------------------------------------------------------------- âm thanh (am_thanh.py, make_video.py)
+# ---------------------------------------------------------------- hậu kỳ
+GRAIN = 0.015          # hạt phim (tuyến tính, ~1-2/255 độ lệch chuẩn); 0 = tắt. video.py có thể đặt GRAIN riêng
+# Hạt + dither đổi mỗi khung trong MP4? Đo 15/12/2026 (h264_nvenc CQ 18): đổi mỗi khung đẩy bitrate ~7 lần (≈42 Mbit/s);
+# mẫu cố định giữ được gradient (dải ≤ 6 px) với bitrate ~1,6-2,4 lần. Ảnh PNG (frame) luôn đổi theo khung.
+HAT_DONG = False
+
+# ---------------------------------------------------------------- âm thanh (am_thanh.py, pipeline.py)
 SFX_GAIN = 0.55        # âm lượng chung của hiệu ứng (0 = tắt)
 PAD_GAIN = 0.05        # nền trầm rất nhỏ suốt video (0 = tắt)
 DUCK = 0.6             # khi đang có giọng, SFX + nền giảm 60%
@@ -75,5 +81,32 @@ SFX_LEVEL = {
     "glitch": 0.4, "success": 0.5, "error_buzz": 0.4, "question": 0.45, "reveal": 0.5,
     "geiger": 0.35, "laser": 0.4, "sparkle": 0.4, "bubble": 0.4, "sonar": 0.4, "monitor_beep": 0.3,
     "crackle": 0.4, "warp": 0.45, "clock_tick": 0.35, "countdown_beep": 0.35, "count_up": 0.35,
+    "lib": 0.5,        # mọi âm thật "lib:..."/"lib?:..." (thư viện chuẩn -14 LUFS); chỉnh riêng: (t, "lib:...", {"db": -3})
 }
 
+
+# ---------------------------------------------------------------- chủ đề màu (đợt 3, core/bang_mau.py)
+# video.py đặt CHU_DE = "tin_tuc" (8 chủ đề trong bang_mau.CHU_DE); không đặt = bảng cũ ở trên, video cũ không đổi.
+# NEN = "gradient" | "luoi" | "hat" | "giay": nền có chiều sâu tự vẽ mỗi khung (chỉ khi có CHU_DE); None = nền cũ.
+CHU_DE = None
+NEN = None
+ANH_SANG = None        # bộ đèn mặc định của video (core/anh_sang.py BO_DEN), video.py đặt ANH_SANG = "studio"…
+_GOC = dict(INK=INK, MUTED=MUTED, FAINT=FAINT, ACCENT=ACCENT, COOL=COOL, GOOD=GOOD, WARN=WARN)
+_THEO_CHU_DE = dict(INK="chu", MUTED="chu_phu", FAINT="mo", ACCENT="nhan_chinh", COOL="nhan_phu", GOOD="tot", WARN="xau")
+
+
+def ap_dung_chu_de(ten, nen=None):
+    """Đổi màu token theo chủ đề (None = trả về bảng cũ) và xoá cache ảnh thẻ chữ để thẻ vẽ lại đúng màu.
+    Code đọc `design_tokens.INK` lúc chạy sẽ thấy màu mới; tên đã `from ... import INK` trước đó giữ màu cũ,
+    nên video mới lấy màu bằng `bang_mau.mau("chu")`."""
+    global CHU_DE, NEN
+    from . import bang_mau, the_chu, typography
+    bang_mau.dat(ten)
+    CHU_DE, NEN = ten, (nen if ten else None)
+    g = globals()
+    for k, v in _GOC.items():
+        g[k] = tuple(bang_mau.mau(_THEO_CHU_DE[k])) if ten else v
+    for mod in (the_chu, typography):
+        for f in vars(mod).values():
+            if hasattr(f, "cache_clear"):
+                f.cache_clear()
