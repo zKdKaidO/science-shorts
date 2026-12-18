@@ -1,0 +1,43 @@
+# Hydrogen có còn xanh khi dùng điện than? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 122.4 giây · 6 khung
+
+Cường độ phát thải của điện làm thay đổi phát thải khi sản xuất hydrogen.
+
+**Giới hạn** Tỉ lệ giả định chỉ áp dụng cho phần điện. Chưa tính tổng vòng đời. Sơ đồ màng cho proton đi qua áp dụng cho máy PEM.
+
+### Khung 01 — Màu xanh nằm ở đâu?   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Có hai bình hydrogen đặt cạnh nhau. Một bình được giới thiệu là xanh, bình kia thì không. Bạn mang hai mẫu khí tinh khiết vào phòng thí nghiệm, đo khối lượng phân tử và quan sát phổ. Mọi dấu hiệu cơ bản đều giống nhau. Vậy cái màu xanh mà người ta sẵn lòng trả thêm tiền để mua nằm ở đâu?
+
+### Khung 02 — Tách nước bằng điện   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Hãy theo đường ống về chỗ sản xuất. Ở một nhà máy điện phân, nước đi vào, dòng điện chạy qua hệ thống, hai dòng khí ra riêng rẽ. Nếu đếm phân tử theo phản ứng tổng cộng, cứ hai phân tử nước được tách ra, ta thu được hai phân tử hydrogen và một phân tử oxygen. Carbon chẳng xuất hiện trong phép tính này.
+
+### Khung 03 — Qua màng hay theo dây?   `[89 tiếng · ~25.9 s]`
+
+**Voice:** Nhìn vào loại máy có màng trao đổi proton. Ở một phía của màng, nước nhường electron và tạo ra oxygen cùng các hạt mang điện dương. Những hạt này đi qua màng. Electron đi theo đường mạch điện bên ngoài. Khi chúng gặp nhau ở phía bên kia, các phân tử hydrogen hình thành. Màng còn giúp giữ hai dòng sản phẩm tách biệt. Nhờ vậy ta có thể thu riêng hydrogen để đưa tới nơi cần dùng làm nguyên liệu hay nhiên liệu.
+
+### Khung 04 — Điện gió hay điện than?   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Bây giờ ta chỉ đổi nguồn điện. Ở cảnh thứ nhất, máy nhận điện từ một trang trại gió. Ở cảnh thứ hai, lượng điện đó được cung cấp chủ yếu bằng cách đốt than. Đứng ngay sau máy, bạn vẫn chỉ thấy những bọt khí giống hệt nhau. Lùi máy quay về phía nhà máy điện, bức tranh phát thải mới bắt đầu khác.
+
+### Khung 05 — Cùng điện năng tiêu thụ   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Thử một phép tính giả định. Hai cơ sở dùng lượng điện bằng nhau cho mỗi kilôgam hydrogen. Nếu mỗi kilowatt giờ bên này gắn với lượng khí nhà kính cao gấp năm lần bên kia, phần phát thải do điện cũng cao gấp năm. Sau đó còn phải tính khâu xử lí nước, nén khí, lưu trữ và vận chuyển.
+
+### Khung 06 — Điện đến từ đâu?   `[74 tiếng · ~21.6 s]`
+
+**Voice:** Nếu trong tương lai một khu công nghiệp muốn thay nguồn hydrogen đang dùng, câu hỏi đáng tiền sẽ là điện bổ sung đến từ đâu vào đúng những giờ máy chạy. Một hợp đồng ghi tổng điện tái tạo cả năm chưa kể hết chuyện xảy ra từng giờ. Hai bình khí nhìn giống nhau đến tận cấp độ phân tử vẫn có thể mang theo hai lịch sử sản xuất rất khác.
+
+## Số liệu và điều kiện
+2H₂O → 2H₂ + O₂. Khi cùng tiêu thụ điện trên mỗi kg H₂, hệ số phát thải điện gấp 5 thì phát thải do điện gấp 5.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Điện phân · Bộ Năng lượng Hoa Kỳ | https://www.energy.gov/cmei/fuels/hydrogen-production-electrolysis |
+| Phát thải của điện · Bộ Năng lượng Hoa Kỳ, tr. 25 | https://www.energy.gov/sites/default/files/2025-01/45vh2-greet-manual_january-2025.pdf#page=25 |
+
+## Giới hạn diễn giải
+Tỉ lệ giả định chỉ áp dụng cho phần điện. Chưa tính tổng vòng đời. Sơ đồ màng cho proton đi qua áp dụng cho máy PEM.

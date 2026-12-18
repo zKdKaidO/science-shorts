@@ -1,0 +1,44 @@
+# Vì sao điện thoại có thể báo động đất trước khi bạn thấy rung? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 121.9 giây · 6 khung
+
+Độ trễ phát hiện và tốc độ truyền tin quyết định khoảng cảnh báo.
+
+**Giới hạn** Động đất đã bắt đầu. Không hứa thiết bị nào cũng nhận được cảnh báo hoặc cho người xem hiểu đây là dự báo động đất.
+
+### Khung 01 — Tin đến trước sóng   `[51 tiếng · ~15.1 s]`
+
+**Voice:** Điện thoại của bạn rung lên báo có động đất. Chiếc đèn trần vẫn đứng yên. Vài giây sau, nó mới bắt đầu đung đưa. Nếu điện thoại đã biết sớm như vậy, tại sao người ta chẳng báo từ tối hôm trước để mọi người có cả đêm chuẩn bị?
+
+### Khung 02 — Điểm khởi phát   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Cùng tua ngược về khoảnh khắc đầu tiên. Ở một đoạn đứt gãy cách thành phố khá xa, hai khối đá đã bắt đầu trượt. Năng lượng lan ra theo nhiều kiểu sóng khác nhau. Lúc chiếc đèn nhà bạn còn bất động, ở gần nơi phát sinh trận động đất, mặt đất đã rung rồi.
+
+### Khung 03 — Hai kiểu sóng địa chấn   `[112 tiếng · ~32.5 s]`
+
+**Voice:** Đây là một lò xo dài. Đẩy một đầu dọc theo thân lò xo, bạn tạo ra những vùng nén và giãn chạy đi. Sóng đầu tiên mà máy địa chấn thường ghi được có kiểu chuyển động như vậy, gọi là sóng P. Lắc đầu lò xo sang bên, bạn sẽ thấy một kiểu dao động ngang, gợi hình dung về sóng S, đi chậm hơn. Địa chấn kế ghi lại các rung động ấy thành những đường ngoằn ngoèo. Ghép thời điểm sóng đến ở nhiều trạm khác nhau, hệ thống có thêm manh mối để khoanh vùng nơi phát sinh sự kiện và ước tính quy mô của nó.
+
+### Khung 04 — Cuộc đua truyền tin   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Những trạm gần nguồn có thể ghi nhận đợt sóng đầu, chuyển dữ liệu cho hệ thống xử lí và gửi cảnh báo tới vùng có khả năng rung mạnh. Thông tin điện tử truyền đi nhanh hơn sóng địa chấn rất nhiều. Khoảng thời gian bạn nhận được là phần còn dư trong cuộc đua ấy.
+
+### Khung 05 — Khoảng thời gian còn lại   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Thử một ví dụ giả định. Nếu đợt rung mạnh cần hai mươi giây để tới một địa điểm, còn việc phát hiện, tính toán và chuyển tin mất tám giây, người ở đó có thể được báo trước khoảng mười hai giây. Chuyển căn nhà lại gần nguồn đến mức sóng chỉ mất năm giây, chính hệ thống ấy có thể báo muộn.
+
+### Khung 06 — Từng giây đều quý   `[76 tiếng · ~22.2 s]`
+
+**Voice:** Và đây là lí do các kĩ sư cân nhắc từng giây. Chờ thêm dữ liệu có thể giúp ước tính tốt hơn, nhưng cũng làm mất thời gian phản ứng. Có thể tận dụng một thông điệp sớm để tự động giảm tốc tàu hay tạm dừng máy móc. Chiếc điện thoại đã thắng cuộc đua với một đợt sóng đang trên đường tới. Còn trận động đất thì đã bắt đầu từ trước đó.
+
+## Số liệu và điều kiện
+Giả định tổng trễ 8 giây. Ở xa còn 20 − 8 = 12 giây. Ở gần, 5 − 8 = −3 giây, tin đến muộn 3 giây.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Cơ sở hạ tầng · ShakeAlert | https://www.shakealert.org/eew-research/caltech/infrastructure/ |
+| Sóng P và S · USGS | https://www.usgs.gov/media/images/earthquake-early-warning-basics-0 |
+| Cảnh báo sớm · ShakeAlert | https://www.shakealert.org/wp-content/uploads/2023/08/Education-and-Training-Guidelines_August-2022.pdf#page=5 |
+
+## Giới hạn diễn giải
+Động đất đã bắt đầu. Không hứa thiết bị nào cũng nhận được cảnh báo hoặc cho người xem hiểu đây là dự báo động đất.

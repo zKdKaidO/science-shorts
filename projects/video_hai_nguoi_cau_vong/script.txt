@@ -1,0 +1,43 @@
+# Hai người đứng cạnh nhau có nhìn cùng một cầu vồng? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 125.0 giây · 6 khung
+
+Vị trí quan sát quyết định các giọt nước gửi ánh sáng tới mắt.
+
+**Giới hạn** Các nhóm giọt có thể khác nhau, không nhất thiết rời nhau hoàn toàn. Cầu phụ có thứ tự màu đảo ngược.
+
+### Khung 01 — Cùng một cầu vồng?   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bạn và một người bạn đứng sát vai nhau, cùng nhìn lên một chiếc cầu vồng sau cơn mưa. Cả hai cùng chỉ vào một dải đỏ trên mái nhà phía xa. Nếu có thể đánh dấu từng giọt mưa đang gửi ánh sáng đỏ đến mắt mình, liệu hai người có đánh dấu trúng cùng một nhóm giọt nước không?
+
+### Khung 02 — Theo một tia sáng   `[95 tiếng · ~27.6 s]`
+
+**Voice:** Trước hết, hãy quay lưng về phía Mặt Trời. Ánh nắng từ sau vai bạn chiếu vào một giọt nước phía trước. Lúc đi từ không khí vào nước, tia sáng đổi hướng. Một phần ánh sáng phản xạ ở mặt sau giọt, rồi đổi hướng thêm lần nữa khi đi ra ngoài. Giọt nước nhỏ vừa làm công việc của cả gương lẫn lăng kính. Nếu bạn lần theo đường tia trên hình, bạn sẽ thấy vì sao ta phải nhìn về phía có mưa, trong khi Mặt Trời lại ở sau lưng mình.
+
+### Khung 03 — Góc của màu đỏ   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Ánh sáng trắng gồm nhiều màu, và nước làm các màu đổi hướng hơi khác nhau. Sau cả hành trình ấy, có những góc mà rất nhiều tia sáng đi ra gần nhau. Với màu đỏ của cầu vồng chính, hướng nhìn đến giọt nước tạo một góc khoảng bốn mươi hai độ so với đường kéo dài từ Mặt Trời qua đầu bạn về phía trước.
+
+### Khung 04 — Vòng tròn quanh trục bóng   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình buộc một sợi dây tưởng tượng theo hướng ấy rồi xoay quanh trục đi qua bóng đầu bạn. Đầu dây vẽ thành vòng tròn. Mỗi giọt nước nằm đúng hướng đều có thể gửi màu đỏ về mắt. Những giọt gửi màu tím lại nằm ở góc nhỏ hơn một chút. Vì vậy tím nằm phía trong, đỏ nằm phía ngoài.
+
+### Khung 05 — Bước sang bên   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Bây giờ bạn bước sang bên. Trục của chiếc nón tưởng tượng cũng đi cùng bạn. Những giọt vừa đúng góc lúc nãy có thể lệch khỏi vị trí cần thiết, trong khi nhóm giọt khác lại vừa khớp. Hai người nhìn thấy hai cung gần như chồng lên nhau trên nền trời, nhưng mỗi người nhận ánh sáng từ một tập hợp giọt có thể khác nhau.
+
+### Khung 06 — Vì sao cầu phụ đảo màu?   `[74 tiếng · ~21.6 s]`
+
+**Voice:** Và nếu trên cao còn một cung mờ thứ hai, hãy nhìn thử thứ tự màu. Ở đó, ánh sáng đã phản xạ hai lần bên trong giọt trước khi thoát ra, khiến thứ tự bị đảo. Bây giờ thử giơ điện thoại lên giữa hai bạn và bấm máy. Cầu vồng trong ảnh thuộc về ai? Nó được tạo ra bởi những giọt nước gửi ánh sáng tới đúng vị trí ống kính.
+
+## Số liệu và điều kiện
+Khoảng 42° cho mép đỏ của cầu chính so với trục đối Mặt Trời. Một lần phản xạ trong giọt ở cầu chính và hai lần ở cầu phụ.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Góc nhìn · NWS | https://www.weather.gov/fgz/Rainbow |
+| Cầu phụ · NWS, tr. 7 | https://www.weather.gov/media/chs/newsletters/StormCourier_2010.pdf#page=7 |
+
+## Giới hạn diễn giải
+Các nhóm giọt có thể khác nhau, không nhất thiết rời nhau hoàn toàn. Cầu phụ có thứ tự màu đảo ngược.

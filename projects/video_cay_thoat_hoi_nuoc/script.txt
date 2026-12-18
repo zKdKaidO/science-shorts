@@ -1,0 +1,44 @@
+# Nước đọng trong chiếc túi trùm cành cây từ đâu tới? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 122.4 giây · 6 khung
+
+Khí khổng, thoát hơi nước và sự ngưng tụ trong túi.
+
+**Giới hạn** Phân biệt hơi nước vô hình với giọt nước lỏng. Túi tự làm thay đổi điều kiện quanh lá.
+
+### Khung 01 — Nước ở đâu ra?   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Một chiếc túi nhựa trong hoàn toàn khô được trùm quanh cành cây vẫn còn gắn với thân. Chỉ một lúc sau, trên thành túi xuất hiện những hạt nước li ti. Chúng lớn dần, nhập vào nhau rồi chảy xuống đáy. Trời chẳng mưa, cũng không có ai cầm bình tưới. Nước đã đi vào túi từ ngả nào?
+
+### Khung 02 — Túi không có lá   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Có người đoán hơi ẩm trong không khí vốn đã bị nhốt sẵn từ lúc buộc túi. Để kiểm tra, mình treo bên cạnh một túi giống hệt, chứa không khí mà không có cành lá. Hai túi ở cùng chỗ sáng dịu, lá khô từ đầu, miệng túi cách xa đất ướt. Chờ đủ lâu trong điều kiện thích hợp, túi có lá thường đọng nhiều nước hơn hẳn.
+
+### Khung 03 — Cánh cửa trên lá   `[92 tiếng · ~26.8 s]`
+
+**Voice:** Chuyển sang góc nhìn từ dưới một chiếc lá. Xen giữa các tế bào bề mặt là những khe nhỏ có thể mở và khép, gọi là khí khổng. Khi các khe mở, khí carbon dioxide từ ngoài có đường đi vào bên trong lá, nơi cây cần nó để tạo chất hữu cơ nhờ ánh sáng. Hãy để ý hai tế bào có hình hơi giống hạt đậu bao quanh khe. Chúng thay đổi hình dạng, điều chỉnh độ rộng của lối đi chung giữa bên trong lá và khí trời.
+
+### Khung 04 — Hành trình của hơi nước   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Cũng qua những khe ấy, hơi nước có đường thoát ra ngoài. Nước ở các bề mặt ẩm bên trong lá bay hơi vào những khoảng chứa khí. Khi bên ngoài khô hơn, hơi nước khuếch tán ra. Bình thường gió đưa lượng hơi này đi mất nên bạn có đứng sát tán cây cũng khó nhìn thấy.
+
+### Khung 05 — Từ rễ tới giọt sương   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Trong túi thì khác. Hơi tích lại, độ ẩm tăng lên. Ở chỗ thành túi đủ mát, một phần hơi ngưng tụ thành những giọt mà bạn nhìn thấy lúc đầu. Nước lỏng bạn thấy trên nhựa đã trải qua một đoạn đường dưới dạng hơi vô hình. Trước đó, phần lớn nước được rễ lấy từ đất và đưa lên qua mạch gỗ.
+
+### Khung 06 — Chiếc túi làm thay đổi gì?   `[74 tiếng · ~21.6 s]`
+
+**Voice:** Đừng lấy lượng nước hứng được trong vài phút rồi nhân thẳng lên để đoán cả ngày cây mất bao nhiêu. Chính chiếc túi đã làm thay đổi độ ẩm, nhiệt độ và luồng gió quanh lá. Mình tháo túi ra khi quan sát xong. Chỉ cần nhìn vài giọt nhỏ cũng đủ thấy giữa luống đất dưới chân và đám mây trên đầu có một con đường chạy xuyên qua cả thân cây.
+
+## Số liệu và điều kiện
+Ảnh công khai của USGS cho thấy giọt nước trong túi. Túi không lá là đối chứng đề xuất. Không suy ra tốc độ thoát hơi theo ngày.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Vận chuyển nước · OpenStax | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants |
+| Thoát hơi nước · USGS | https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle |
+| Ảnh thí nghiệm · USGS | https://www.usgs.gov/media/images/experiment-shows-result-plant-transpiration |
+
+## Giới hạn diễn giải
+Phân biệt hơi nước vô hình với giọt nước lỏng. Túi tự làm thay đổi điều kiện quanh lá.

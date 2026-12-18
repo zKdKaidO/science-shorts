@@ -1,0 +1,46 @@
+# Trực thăng bay thế nào trong khí quyển loãng của Sao Hỏa? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 122.1 giây · 6 khung
+
+Lực nâng và hai rotor quay ngược chiều trong khí quyển Sao Hỏa.
+
+**Giới hạn** Khối lượng không đổi. Trọng lượng trên Sao Hỏa khoảng 38% so với trên Trái Đất. Chỉ dùng phim đúng chuyến bay khi giới thiệu lần đầu.
+
+### Khung 01 — Chuyến bay trên Sao Hỏa   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Có một đoạn phim quay chiếc trực thăng bé xíu nhấc mình lên khỏi mặt đất, đứng lơ lửng vài giây rồi hạ xuống gần đúng chỗ cũ. Chuyến bay ấy trông đơn giản đến mức một chiếc máy bay đồ chơi ngoài công viên cũng làm được. Chỉ có điều, dưới chân nó là đất Sao Hỏa.
+
+### Khung 02 — Trọng lực nhỏ hơn   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Chiếc trực thăng mang tên Ingenuity có khối lượng khoảng một phẩy tám kilôgam. Trên Sao Hỏa, trọng lực tác dụng lên nó chỉ bằng hơn một phần ba so với khi ở Trái Đất. Nghe vậy, có vẻ các kĩ sư đã được tặng một lợi thế rất lớn. Thế rồi họ phải tính đến thứ ngay bên trên cánh quạt.
+
+### Khung 03 — Không khí cực loãng   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Hãy lấy hai chiếc hộp trong suốt có cùng thể tích. Một hộp chứa không khí sát mặt đất ở đây, hộp còn lại chứa khí quyển gần bề mặt Sao Hỏa. Nếu mỗi chấm đại diện cho cùng một khối lượng khí, hộp thứ hai trông gần như trống rỗng. Mật độ khí ở đó chỉ cỡ một phần trăm ở Trái Đất.
+
+### Khung 04 — Lực nâng và mật độ khí   `[93 tiếng · ~27.1 s]`
+
+**Voice:** Muốn lơ lửng, cánh quạt phải liên tục làm một lượng khí chuyển động xuống dưới. Đổi lại, khí đẩy trực thăng lên. Khi mỗi vòng quay gặp quá ít khí, chỉ việc giảm nhẹ trọng lượng vẫn chưa đủ. Bạn có thể quét qua một vùng rộng hơn, hoặc khiến dòng khí đi xuống nhanh hơn. Ingenuity tận dụng cả hai cách. Hãy nhìn vệt màu theo đầu cánh. Nó quét qua cả một đĩa tròn rộng, trong khi thân máy bên dưới chỉ chiếm một góc nhỏ của chiếc đĩa đó.
+
+### Khung 05 — Hai tầng cánh quay ngược   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Nhìn từ trên cao, hai bộ cánh có đường kính hơn một mét quay ngược chiều nhau. Cách bố trí này còn giúp hạn chế xu hướng thân máy xoay ngược lại khi động cơ kéo cánh. Nhưng quay nhanh đến đâu cũng có giới hạn. Đầu cánh đi nhanh hơn phần sát trục và có thể gặp rắc rối khi tiến gần tốc độ âm thanh địa phương.
+
+### Khung 06 — Ba mét đầu tiên   `[71 tiếng · ~20.8 s]`
+
+**Voice:** Ngày {19.04.2021|mười chín tháng tư năm hai nghìn không trăm hai mươi mốt}, chiếc máy nhỏ ấy đã bay lên khoảng ba mét. Ở một hành tinh xa đến mức người dưới đất chẳng thể điều khiển từng nhịp nghiêng theo thời gian thực, nó còn phải tự giữ thăng bằng. Vài giây cái bóng tách khỏi những chân đáp chính là khoảnh khắc cả bài toán đã có lời giải.
+
+## Số liệu và điều kiện
+Khối lượng 1,8 kg. Đường kính mỗi rotor khoảng 1,2 m. Mật độ khí sát mặt đất cỡ 1% so với Trái Đất. Ngày 19/04/2021 bay lên khoảng 3 m.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Nhiệm vụ · NASA | https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/ |
+| Thông số kĩ thuật · NASA | https://www.nasa.gov/solar-system/6-things-to-know-about-nasas-ingenuity-mars-helicopter/ |
+| Phim chuyến bay đầu tiên · NASA/JPL-Caltech/ASU/MSSS | https://science.nasa.gov/resource/first-video-of-nasas-ingenuity-mars-helicopter-in-flight/ |
+| Rotor và khí quyển · JPL | https://www.jpl.nasa.gov/news/press_kits/ingenuity/landing/quick_facts/ |
+| Trọng lực trên Sao Hỏa · JPL | https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/quick_facts/ |
+
+## Giới hạn diễn giải
+Khối lượng không đổi. Trọng lượng trên Sao Hỏa khoảng 38% so với trên Trái Đất. Chỉ dùng phim đúng chuyến bay khi giới thiệu lần đầu.

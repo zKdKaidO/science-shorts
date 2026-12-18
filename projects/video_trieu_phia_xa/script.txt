@@ -1,0 +1,43 @@
+# Vì sao phía quay lưng với Mặt Trăng cũng có triều cao? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 123.0 giây · 6 khung
+
+Chênh lệch gia tốc hấp dẫn tạo hai phía triều cao trong mô hình cân bằng.
+
+**Giới hạn** Mặt Trăng vẫn hút cả ba điểm. Hai bầu triều là mô hình lý tưởng, không dùng để tính giờ tàu cập cảng.
+
+### Khung 01 — Triều cao ở phía xa   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Nếu Mặt Trăng kéo nước biển về phía nó, vùng biển ngay bên dưới có triều cao nghe rất hợp lí. Nhưng trong hình vẽ quen thuộc ở trường, phía bên kia Trái Đất cũng có một chỗ phình ra. Chẳng lẽ ở bên ấy, lực hút của Mặt Trăng bỗng biến thành lực đẩy?
+
+### Khung 02 — Đại dương lí tưởng   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Muốn gỡ nút thắt này, hãy tạm bỏ hết các lục địa và phủ lên Trái Đất một lớp đại dương đều. Đánh dấu ba điểm nằm trên một đường thẳng hướng về Mặt Trăng. Chấm xanh ở mặt biển gần nhất, chấm trắng tại tâm Trái Đất và chấm cam ở mặt biển xa nhất.
+
+### Khung 03 — Ba gia tốc cùng chiều   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bây giờ bật ba mũi tên thể hiện gia tốc do Mặt Trăng gây ra. Cả ba đều chỉ về một phía. Nhưng vì khoảng cách khác nhau, mũi tên xanh dài nhất, mũi tên trắng ngắn hơn một chút, còn mũi tên cam ngắn nhất. Hãy nhớ thật kĩ chi tiết này trước khi đổi góc máy.
+
+### Khung 04 — Lấy tâm Trái Đất làm mốc   `[114 tiếng · ~33.1 s]`
+
+**Voice:** Camera của chúng ta sẽ đi cùng tâm Trái Đất. Để biết mỗi điểm chuyển động ra sao so với camera, mình lấy gia tốc ở từng điểm trừ đi gia tốc ở tâm Trái Đất. Chấm xanh còn dư một đoạn hướng về Mặt Trăng. Ở tâm, kết quả bằng không. Chấm cam lại thiếu một đoạn. Trên màn hình, mũi tên còn lại của nó giờ hướng ra xa. Nếu thấy khó hình dung, hãy nhớ cảm giác ngồi trên xe đang tăng tốc, nhìn chiếc xe bên cạnh lùi dần trong cửa kính. Cả hai vẫn đang chạy về phía trước, chỉ có chiếc xe của bạn tăng tốc nhanh hơn.
+
+### Khung 05 — Hai vùng nước dâng   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Đó là tác dụng tạo triều của sự chênh lệch lực hấp dẫn trên một vật thể kích thước lớn. Ở hai bên sườn, tác dụng tương đối còn hướng nước về các vùng phình. Cả lớp đại dương lí tưởng có xu hướng bị kéo dài theo đường nối Trái Đất với Mặt Trăng.
+
+### Khung 06 — Ra cảng xem bảng triều   `[82 tiếng · ~23.9 s]`
+
+**Voice:** Ra đến cảng cá thật, bạn sẽ gặp một câu chuyện phức tạp hơn. Mặt Trời cũng tạo triều. Độ sâu, hình dạng vịnh và chuyển động quay của Trái Đất đều ảnh hưởng tới cách nước dao động. Có nơi hai lần nước lớn rất khác nhau, có nơi nổi bật một lần trong ngày. Bức hình hai chỗ phình giải thích được nguồn gốc của lực. Muốn biết mấy giờ tàu vào cảng, ta vẫn cần bảng triều địa phương.
+
+## Số liệu và điều kiện
+Cùng trừ gia tốc tại tâm. Phía gần còn hướng về Mặt Trăng, tâm bằng 0, phía xa còn hướng ngược lại.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Thủy triều thực tế · NOAA | https://www.noaa.gov/education/resource-collections/ocean-coasts/tides |
+| Lực tạo triều · NASA | https://science.nasa.gov/moon/tides/ |
+
+## Giới hạn diễn giải
+Mặt Trăng vẫn hút cả ba điểm. Hai bầu triều là mô hình lý tưởng, không dùng để tính giờ tàu cập cảng.

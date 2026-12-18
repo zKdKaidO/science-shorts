@@ -1,0 +1,44 @@
+# Hố sụt mở ra sau một đêm đã hình thành bao lâu? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 123.0 giây · 6 khung
+
+Đá vôi hòa tan và vòm đất phủ sập.
+
+**Giới hạn** Bãi cỏ là tình huống giả định. Phân biệt sụt do hòa tan đá với mất đất do hỏng đường ống.
+
+### Khung 01 — Bãi cỏ đổi khác   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Hãy hình dung chiều hôm qua, bãi cỏ này phẳng đến mức bạn có thể đặt một chiếc bàn ở bất cứ đâu. Sáng nay, giữa bãi cỏ xuất hiện một hố sâu gần tròn, thành dựng đứng. Nếu chỉ xem hai bức ảnh, bạn sẽ tưởng cả khối đất vừa bị ai mang đi trong đêm. Thật ra phần đầu của câu chuyện có thể dài hơn đời người.
+
+### Khung 02 — Nước mưa đi qua đất   `[90 tiếng · ~26.2 s]`
+
+**Voice:** Hãy cắt dọc bãi cỏ và lùi thời gian. Bên dưới lớp đất là đá vôi, trong đá có sẵn những khe nứt nhỏ. Nước mưa đi qua không khí rồi thấm vào đất, nơi rễ cây và sinh vật trong đất giải phóng carbon dioxide. Một phần khí hòa tan trong nước, tạo thành dung dịch có tính acid yếu. Đặt thêm một ống kính tí hon ngay ở đáy lớp đất, bạn sẽ thấy mỗi lần mưa lại có những giọt nước mới đi qua đúng lối cũ.
+
+### Khung 03 — Khe đá vôi rộng dần   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Dòng nước ấy len vào khe đá. Mỗi lần đi qua, nó có thể mang theo một lượng rất nhỏ vật chất hòa tan từ đá vôi. Điều đáng chú ý là nước lại thích đi theo những đường đã dễ đi. Khe rộng thêm cho phép nước chảy qua nhiều hơn, và qua thời gian một mạng lỗ rỗng có thể phát triển dưới chân ta.
+
+### Khung 04 — Một mái vòm ẩn dưới đất   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Nhưng nếu bên dưới đã có khoảng trống, vì sao bãi cỏ cứ nằm yên? Hãy nhìn lớp đất phủ. Ở nơi đất có độ kết dính, nó có thể tạm bắc thành một cái vòm. Các hạt đất ở mặt dưới dần rơi xuống lỗ trong đá và bị nước mang đi, khiến khoảng rỗng bò ngược lên phía mặt đất.
+
+### Khung 05 — Thời điểm sụt xuống   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Có lúc mái vòm còn lại quá mỏng để chịu tải phía trên. Một đợt mưa làm thay đổi lượng nước trong đất hoặc sự thay đổi của mực nước ngầm có thể góp phần đẩy hệ qua giới hạn. Phần đất còn treo phía trên đổ xuống. Đến đây người đứng ngoài vườn mới thấy mặt đất đột ngột sụp xuống.
+
+### Khung 06 — Không phải hố nào cũng vậy   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Đổi lớp đất phủ thành cát tơi, vật liệu có thể lọt xuống từ từ khiến mặt đất võng dần thay vì đột ngột thủng một lỗ lớn. Và một hố trên phố còn có thể do đường ống hỏng cuốn trôi đất. Hai bức ảnh đầu chỉ cho biết lúc bề mặt thay đổi. Muốn truy nguyên nhân, phải nhìn vào cả những lớp nằm sâu bên dưới.
+
+## Số liệu và điều kiện
+Quá trình mở rộng khe và mất đất bên dưới có thể diễn ra âm thầm. Không định tuổi hố từ hai tấm ảnh.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Địa hình karst · Kentucky Geological Survey | https://www.uky.edu/KGS/karst/karst_sinkhole.php |
+| Vòm đất và hố sụt · USGS | https://www.usgs.gov/water-science-school/science/sinkholes |
+| Ảnh Winter Park, Florida, năm 1981 · USGS | https://www.usgs.gov/media/images/winter-park-florida-sinkhole-1981-0 |
+
+## Giới hạn diễn giải
+Bãi cỏ là tình huống giả định. Phân biệt sụt do hòa tan đá với mất đất do hỏng đường ống.

@@ -1,0 +1,44 @@
+# Nước mát có giặt sạch vết trứng trên áo? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 121.3 giây · 6 khung
+
+Protease hỗ trợ tách vết bẩn protein khi giặt ở nhiệt độ thấp.
+
+**Giới hạn** Đây là nhiệt lượng nước nhận, không phải số điện tiết kiệm đo tại máy. Bốn ô vải là thiết kế thí nghiệm minh họa, không phải dữ liệu hiệu quả giặt.
+
+### Khung 01 — Hai mẻ giặt   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Tưởng tượng bạn làm đổ lòng trắng trứng lên hai chiếc áo. Một chiếc được giặt bằng nước ấm, chiếc kia dùng nước mát. Nếu cả hai đều sạch gần như nhau, bạn có thể kết luận rằng đun nước chỉ tổ tốn điện không? Khoan đã. Trong mẻ nước mát, mình đã bí mật thay một thành phần của bột giặt.
+
+### Khung 02 — Bốn ô thử có đối chứng   `[98 tiếng · ~28.5 s]`
+
+**Voice:** Muốn biết thành phần ấy giúp được bao nhiêu, hãy lấy bốn miếng vải trắng cùng loại, nhỏ lên mỗi miếng một lượng lòng trắng trứng như nhau rồi để khô. Hai miếng được giặt ở cùng nhiệt độ thấp, hai miếng ở nhiệt độ cao hơn. Trong mỗi cặp, có một miếng dùng công thức được bổ sung một loại enzyme chuyên cắt protein. Sau khi giặt trong cùng khoảng thời gian, ta để khô rồi chụp lại dưới cùng ánh đèn. Như vậy màu tối do vải còn ướt sẽ ít đánh lừa mắt mình hơn.
+
+### Khung 03 — Vết trứng bám sợi vải   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bây giờ hãy chui vào khe giữa hai sợi vải. Một phần vết trứng là những phân tử dài cuộn lại và bám vào sợi. Các mắt xích trong chuỗi nối với nhau rất chắc. Nếu chỉ nhúng vào nước mát rồi chờ nước tự cắt các liên kết này, có lẽ bạn sẽ phải đợi rất lâu.
+
+### Khung 04 — Enzyme cắt chuỗi protein   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Enzyme có một vùng nhỏ giữ được đoạn phân tử phù hợp và giúp phản ứng cắt diễn ra nhanh hơn. Khi chuỗi dài vỡ thành những mảnh nhỏ, nước và các chất giặt rửa khác có thể cuốn chúng đi dễ hơn. Sau mỗi lượt, một phân tử enzyme còn hoạt động có thể tiếp tục xử lí một đoạn khác.
+
+### Khung 05 — Mỗi vết bẩn một cách xử lí   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Cái khó của người làm bột giặt là tìm được enzyme vẫn hoạt động tốt trong nước mát, chịu được môi trường của sản phẩm và còn hiệu quả sau nhiều tháng nằm trên kệ. Chuyển sang một vết dầu ăn, loại chuyên cắt protein này có thể chẳng giúp được bao nhiêu. Dầu có cấu trúc hóa học khác hẳn.
+
+### Khung 06 — Đun nước tốn bao nhiêu?   `[73 tiếng · ~21.4 s]`
+
+**Voice:** Giờ quay lại chiếc máy giặt. Muốn tăng nhiệt độ mười lít nước thêm hai mươi độ, riêng nước đã cần nhận hơn {800 000 J|tám trăm nghìn jun}. Nếu công thức mới làm sạch tốt ở nhiệt độ thấp hơn, máy có thể bỏ qua một phần công đoạn đun ấy. Một phân tử nhỏ xíu trong bột giặt hóa ra có thể thay đổi cả con số trên đồng hồ điện nhà mình.
+
+## Số liệu và điều kiện
+Lấy 10 lít nước xấp xỉ 10 kg. Với c ≈ 4 184 J/(kg·K), tăng 20 °C cần 10 × 4 184 × 20 ≈ 836 800 J.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Protease trong nước mát · EPA, tr. 37 | https://www.epa.gov/sites/default/files/2016-07/documents/award_entries_and_recipients2016.pdf#page=37 |
+| Hồ sơ năm 2015 · EPA | https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100O2G7.TXT |
+| Nhiệt dung riêng của nước · USGS | https://www.usgs.gov/water-science-school/science/specific-heat-capacity-and-water?qt-science_center_objects=0 |
+
+## Giới hạn diễn giải
+Đây là nhiệt lượng nước nhận, không phải số điện tiết kiệm đo tại máy. Bốn ô vải là thiết kế thí nghiệm minh họa, không phải dữ liệu hiệu quả giặt.

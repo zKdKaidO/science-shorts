@@ -1,0 +1,43 @@
+# Vì sao dao cắt vào củ hành mà mắt bạn lại cay? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 120.7 giây · 6 khung
+
+Khi tế bào hành bị cắt, hai giai đoạn có enzyme tạo chất kích thích dễ bay hơi.
+
+**Giới hạn** Không quy cho axit sulfuric trong mắt. Luồng gió ảnh hưởng lượng chất tới mắt.
+
+### Khung 01 — Tại sao mắt cay?   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Bạn đứng cách thớt cả một cánh tay, con dao rõ ràng chỉ chạm vào củ hành. Vậy mà nơi phản ứng dữ dội nhất lại là đôi mắt. Nếu cầm nguyên củ hành chưa bóc và đưa đi ngang qua bếp, thường chẳng có chuyện gì. Nhát cắt đầu tiên đã thay đổi thứ gì nhanh đến vậy?
+
+### Khung 02 — Bên trong lát hành   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Hãy phóng lớn một lát hành cho tới khi những ô trong suốt xếp cạnh nhau hiện ra. Mỗi ô là một tế bào. Bên trong mô hành có những hợp chất chứa lưu huỳnh và các enzyme có thể biến đổi chúng. Khi cấu trúc tế bào còn nguyên, một phần các thành phần ấy được giữ ở những khu vực tách biệt.
+
+### Khung 03 — Màng tế bào bị phá vỡ   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Mỗi nhát dao xé rách vách và màng của hàng loạt tế bào cùng lúc. Dịch bên trong tràn ra, những chất trước đó ít gặp nhau giờ được trộn lại. Một enzyme bắt đầu biến đổi các hợp chất chứa lưu huỳnh, tạo ra những chất trung gian tồn tại rất ngắn.
+
+### Khung 04 — Chất gây cay hình thành   `[84 tiếng · ~24.5 s]`
+
+**Voice:** Từ đây có nhiều con đường phản ứng. Trên nhánh mà ta đang theo dõi, một enzyme khác giúp tạo ra một chất dễ bay hơi có khả năng kích thích mắt. Các phân tử rời khỏi mặt cắt ướt, đi cùng luồng không khí trong bếp. Vì vậy bạn đâu cần chạm tay dính hành vào mắt mới thấy cay. Vị trí mắt còn cách củ hành khá xa, nhưng khoảng trống giữa hai nơi lại liên tục có không khí chuyển động.
+
+### Khung 05 — Phản xạ tiết nước mắt   `[76 tiếng · ~22.2 s]`
+
+**Voice:** Ở mặt trước của mắt có những đầu dây thần kinh cảm giác nhạy với chất kích thích. Khi tín hiệu được truyền đi, một phản xạ khiến tuyến lệ tiết thêm nước mắt. Lớp nước ấy giúp pha loãng và cuốn bớt chất gây kích thích trên bề mặt. Cảm giác đang buồn đến phát khóc và chuyện vừa xảy ra trên thớt đi tới cùng một kết quả bằng những con đường khác nhau.
+
+### Khung 06 — Đổi hướng luồng khí   `[76 tiếng · ~22.2 s]`
+
+**Voice:** Thử theo dõi những mũi tên không khí trong hai căn bếp. Ở một bên, luồng khí mang hơi hành đi khỏi chỗ người đứng. Ở bên kia, nó lại đưa hơi ấy thẳng lên mặt. Cùng một củ hành, hai người đứng hai bên bàn có thể trải nghiệm rất khác nhau. Thứ nối nhát dao trên thớt với giọt nước mắt của bạn chính là luồng khí mang những phân tử vô hình ấy.
+
+## Số liệu và điều kiện
+Alliinase tạo chất trung gian. Lachrymatory factor synthase tham gia tạo chất gây cay mắt.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Tế bào hành · UW–Madison | https://news.wisc.edu/curiosities-why-do-onions-make-us-cry-when-we-cut-them/ |
+| Enzyme tạo chất gây cay · Nature | https://doi.org/10.1038/419685a |
+
+## Giới hạn diễn giải
+Không quy cho axit sulfuric trong mắt. Luồng gió ảnh hưởng lượng chất tới mắt.

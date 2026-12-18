@@ -1,0 +1,43 @@
+# Vì sao có lúc vành đai Sao Thổ gần như biến mất? — kịch bản đã duyệt
+
+**Thời lượng dự kiến** 123.9 giây · 6 khung
+
+Góc nhìn làm vành Sao Thổ gần như biến mất.
+
+**Giới hạn** Phân biệt bóng của vành với chính vành. Hai ảnh dùng kính lọc khác nhau. Trái sang phải là Tethys và Dione.
+
+### Khung 01 — Hubble nhìn thấy gì?   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Hai tấm ảnh này đều do kính thiên văn Hubble chụp, chỉ cách nhau chưa đầy sáu tháng. Trong tấm đầu, bạn nhận ra ngay Sao Thổ. Còn ở tấm sau, phần vành rộng hai bên gần như biến mất. Kính vẫn hoạt động tốt. Vậy cả một vành đai khổng lồ vừa đi đâu?
+
+### Khung 02 — Một chiếc đĩa xoay nghiêng   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình đặt một chiếc đĩa tròn trước ống kính. Nhìn thẳng từ trên xuống, nó che gần hết màn hình. Nghiêng dần, hình tròn biến thành một hình bầu dục. Đến lúc mép đĩa nằm ngang tầm mắt, thứ duy nhất còn hiện ra là một vạch cực mảnh. Chiếc đĩa vẫn ở đó và kích thước chẳng thay đổi chút nào.
+
+### Khung 03 — Vành băng mỏng đến đâu?   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Vành Sao Thổ cũng gặp trò đánh lừa thị giác tương tự. Nó gồm vô số mảnh vật chất, chủ yếu là băng nước, bay quanh hành tinh theo những quỹ đạo riêng. Cả đám trải ra rất rộng theo chiều ngang nhưng phần vành chính lại mỏng đến khó tin nếu so với bề rộng ấy.
+
+### Khung 04 — Khi góc nhìn đổi phía   `[120 tiếng · ~34.8 s]`
+
+**Voice:** Vấn đề là trong phòng, mình vừa xoay chiếc đĩa. Ngoài vũ trụ, ai xoay vành đai? Hãy nhìn từ xa. Mặt phẳng vành nghiêng so với mặt phẳng quỹ đạo Sao Thổ. Khi hành tinh đi quanh Mặt Trời, có lúc từ Trái Đất ta thấy một mặt vành, về sau lại nhìn thấy mặt bên kia. Sao Thổ mất gần ba mươi năm Trái Đất để đi hết một vòng quanh Mặt Trời. Cứ khoảng mười lăm năm, ta lại có dịp nhìn vành từ cạnh. Bởi thế, để thu được cả bộ ảnh cho thấy vành mở rộng rồi khép lại, người quan sát có khi phải đợi từ lúc đi học tới khi đã đi làm.
+
+### Khung 05 — Nhìn ngang mặt phẳng vành   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Ở giữa hai lần ấy, đường ngắm của ta đi ngang qua mặt phẳng vành. Diện tích hứng vào khung hình co lại đến mức ánh sáng từ vành dễ chìm trong ánh sáng của hành tinh. Trái Đất cũng đang di chuyển, nên trong một đợt như thế có thể có nhiều lần đường ngắm cắt qua mặt phẳng này.
+
+### Khung 06 — Hai vệ tinh lộ diện   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Thử nhìn kỹ tấm ảnh cuối. Khi dải băng sáng lóa mờ đi, vài chấm nhỏ sát hành tinh bỗng dễ nhận ra hơn. Hai chấm sáng ấy chính là hai mặt trăng băng giá của Sao Thổ. Với người săn ảnh, cảnh Sao Thổ thiếu vành có vẻ hơi hụt hẫng. Với người đang tìm một mặt trăng tí hon, chính lúc ấy lại là cơ hội.
+
+## Số liệu và điều kiện
+Ảnh Hubble ngày 01/12/1994 và 22/05/1995. Chu kì quỹ đạo khoảng 29,4 năm Trái Đất. Mốc nhìn ngang cách nhau khoảng 15 năm.
+
+## Bảng nguồn
+| Nội dung | Nguồn |
+|---|---|
+| Cặp ảnh Hubble · NASA | https://science.nasa.gov/asset/hubble/saturns-rings-edge-on/ |
+| Chu kì và thành phần vành · NASA | https://science.nasa.gov/saturn/facts/ |
+
+## Giới hạn diễn giải
+Phân biệt bóng của vành với chính vành. Hai ảnh dùng kính lọc khác nhau. Trái sang phải là Tethys và Dione.
