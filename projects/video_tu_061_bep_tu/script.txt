@@ -1,0 +1,121 @@
+# Bếp từ làm nóng đáy nồi qua tấm kính ra sao? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #061, Vật lí 12 / Bài 18. Ứng dụng hiện tượng cảm ứng điện từ (mở rộng). Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 122 giây · 6 khung · 415 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Không thử chạm mặt bếp. Không so điện năng tiêu thụ giữa các loại bếp.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Cắt dọc bếp, mô phỏng dòng xoáy trong đáy nồi tương thích. So ảnh nhiệt đáy nồi, vùng kính tiếp xúc và vành ngoài. Không thử chạm mặt bếp.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Bếp chọn nồi
+- Phần 2 — Cơ chế (khung 2–5): Dưới tấm kính; Dòng xoáy; Nóng ngay trong nồi; Đáy nồi quyết định
+- Phần 3 — Kết (khung 6): Camera nhiệt
+- **Màu cố định:** Cuộn dây bếp: cam. Mũi tên từ trường: xanh lam. Dòng xoáy trong đáy nồi: vàng. Nhiệt: đỏ cam. Kính: xanh xám mờ.
+- **Phong cách camera:** Nhìn ngang bếp → mặt cắt lớp → cận đáy nồi từ trên → ảnh nhiệt.
+
+---
+
+### Khung 01 — Bếp chọn nồi   `[66 tiếng · ~19 s]`
+
+**Voice:** Trên mặt bếp chỉ có một tấm kính tối màu, chẳng thấy ngọn lửa cũng chẳng có vòng dây đỏ rực. Đặt một chiếc nồi phù hợp lên, nước bên trong bắt đầu nóng. Đổi sang chiếc nồi khác cùng kích thước, bếp lại báo lỗi. Nếu bếp chỉ truyền nhiệt lên như một tấm sắt nóng, làm sao nó phân biệt được hai chiếc nồi?
+
+**Kiến thức:** Bếp từ chỉ làm nóng nồi có đáy phù hợp.
+**Hình ảnh & chuyển động:** Mặt kính tối, không lửa. Nồi A: hơi nước bốc lên. Nồi B cùng cỡ: đèn báo lỗi nhấp nháy.
+**Góc máy:** Nhìn ngang, hơi chếch từ trên.
+**Chữ trên hình:** Cùng cỡ, kết quả khác
+**Công thức:** —
+**Âm thanh:** ding báo lỗi
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Dưới tấm kính   `[82 tiếng · ~24 s]`
+
+**Voice:** Ta nhấc mặt kính lên trong hình cắt lớp. Ngay bên dưới là một cuộn dây dẹt, nhiều vòng xếp sát nhau. Mạch điện tử cho dòng điện đổi chiều rất nhanh chạy qua cuộn. Kết quả là một từ trường biến thiên có thể xuyên qua lớp kính và vươn tới phần đáy nồi phía trên. Mình cho thời gian chậm lại hàng chục nghìn lần để bạn thấy những mũi tên từ trường lần lượt đổi chiều qua đáy nồi.
+
+**Kiến thức:** Cuộn dây có dòng xoay chiều tần số cao tạo từ trường biến thiên xuyên qua kính.
+**Hình ảnh & chuyển động:** Nhấc kính trong hình cắt lớp: cuộn dây dẹt cam. Chấm dòng chạy qua lại. Chữ "chậm lại" ở góc; mũi tên xanh lam xuyên kính lên đáy nồi, đổi chiều từng nhịp.
+**Góc máy:** Mặt cắt lớp.
+**Chữ trên hình:** Thời gian chậm lại
+**Công thức:** —
+**Âm thanh:** whoosh khi nhấc kính, tick mỗi lần đổi chiều
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Dòng xoáy   `[66 tiếng · ~19 s]`
+
+**Voice:** Bây giờ tưởng tượng trên đáy nồi có rất nhiều đường vòng khép kín. Khi từ thông xuyên qua các đường vòng ấy thay đổi, điện trường cảm ứng có thể làm các điện tích chuyển động ngay trong kim loại. Thay vì bị giới hạn trong một sợi dây quấn sẵn, dòng điện có thể chạy thành những vòng xoáy phân bố trong vật liệu.
+
+**Kiến thức:** Từ thông biến thiên sinh điện trường cảm ứng, tạo dòng Foucault trong kim loại.
+**Hình ảnh & chuyển động:** Nhìn từ trên đáy nồi: vẽ nhiều đường vòng kín; khi mũi tên đổi chiều, các vòng vàng xoáy lên và đổi chiều theo.
+**Góc máy:** Từ trên xuống đáy nồi.
+**Chữ trên hình:** Dòng điện xoáy trong đáy nồi
+**Công thức:** —
+**Âm thanh:** shimmer
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Nóng ngay trong nồi   `[67 tiếng · ~20 s]`
+
+**Voice:** Vật liệu làm đáy nồi có điện trở. Khi dòng điện chạy, năng lượng điện chuyển thành nội năng, khiến đáy nồi nóng lên rồi truyền nhiệt cho nước. Tùy vật liệu, sự thay đổi trạng thái từ hóa cũng có thể góp thêm tổn hao. Điểm đặc biệt là phần tử được làm nóng trực tiếp lại nằm trong chính chiếc nồi có thể nhấc đi.
+
+**Kiến thức:** Tỏa nhiệt do điện trở; tổn hao từ hóa góp thêm với vật liệu sắt từ.
+**Hình ảnh & chuyển động:** Đáy nồi đổi dần sang đỏ cam, mũi tên nhiệt đi lên nước. Nhấc nồi lên: phần nóng đi theo nồi, cuộn dây bên dưới vẫn nguội.
+**Góc máy:** Nhìn ngang.
+**Chữ trên hình:** Phần nóng nằm trong nồi
+**Công thức:** —
+**Âm thanh:** pop khi nhấc nồi
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Đáy nồi quyết định   `[67 tiếng · ~20 s]`
+
+**Voice:** Phần lớn bếp từ gia đình được thiết kế để làm việc hiệu quả với đáy có lớp vật liệu nhiễm từ phù hợp. Một chiếc nồi nhôm có thể dùng được nếu bên dưới đã ghép thêm lớp tương thích. Bởi thế, chỉ nhìn màu kim loại hay đọc tên vật liệu làm thành nồi, bạn chưa chắc đoán được bếp có nhận nó hay không.
+
+**Kiến thức:** Bếp gia đình thường cần đáy có vật liệu nhiễm từ phù hợp.
+**Hình ảnh & chuyển động:** Ba đáy nồi cắt lớp: thép (nhận), nhôm trơn (không nhận), nhôm có đĩa thép ép dưới đáy (nhận). Tên vật liệu thân nồi mờ đi, lớp đáy được tô sáng.
+**Góc máy:** Ba nồi cạnh nhau.
+**Chữ trên hình:** Xem lớp đáy, không chỉ thân nồi
+**Công thức:** —
+**Âm thanh:** tick cho mỗi nồi
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Camera nhiệt   `[68 tiếng · ~20 s]`
+
+**Voice:** Nếu xem bằng camera nhiệt sau một lúc nấu, bạn vẫn thấy vùng kính dưới nồi nóng rõ rệt. Chiếc nồi vừa được làm nóng đã truyền ngược một phần nhiệt xuống kính. Thế nên đừng chạm tay để thử. Dù năng lượng ban đầu đi qua kính bằng trường điện từ, hành trình quay về của một phần năng lượng lại là dẫn nhiệt rất quen thuộc.
+
+**Kiến thức:** Kính nóng lên do dẫn nhiệt từ nồi xuống.
+**Hình ảnh & chuyển động:** Ảnh nhiệt mô phỏng: đáy nồi nóng nhất, kính ngay dưới nồi ấm rõ, vành ngoài mát. Mũi tên nhiệt đi ngược từ nồi xuống kính. Biểu tượng bàn tay gạch chéo.
+**Góc máy:** Từ trên, bảng màu nhiệt.
+**Chữ trên hình:** Đừng chạm mặt bếp
+**Công thức:** —
+**Âm thanh:** ding nhẹ khi hiện cảnh báo
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Tần số dòng trong cuộn bếp | Khoảng vài chục kHz (thường 20–100 kHz) | Cần nguồn kĩ thuật | cần kiểm |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 13-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/13-summary | 1–6 |
+| 2 | OpenStax, University Physics Volume 2, mục 13-5-eddy-currents | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents | 1–6 |
+| 3 | Making the Switch to Induction Stoves or Cooktops | U.S. Department of Energy | — | https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops | 1–6 |
+
+## Hiểu sai phổ biến đã tránh
+- Bếp từ làm nóng mặt kính: nồi nóng trước rồi truyền nhiệt xuống kính.
+- Nồi nhôm không bao giờ dùng được: được nếu đáy có lớp tương thích.
+
+## Cần bạn xem khi duyệt
+- Khung 02: đã đổi "hàng nghìn lần" thành "hàng chục nghìn lần" theo duyệt 18.12.2026.

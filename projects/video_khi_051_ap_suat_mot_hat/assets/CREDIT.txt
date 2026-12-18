@@ -1,0 +1,1 @@
+Hình, thí nghiệm và số đo là mô phỏng do nhóm tự dựng. Dự kiến dùng nhạc và hiệu ứng tổng hợp nội bộ.

@@ -1,0 +1,117 @@
+# Còn một phần tư carbon-14, mẩu gỗ này bao nhiêu tuổi? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 23 +. Bài tra cứu 023 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 122 giây · 6 khung · 417 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Không gọi phép nhân này là tuổi lịch đã hiệu chuẩn hay tuổi quy ước BP. Phân biệt vòng gỗ, lần đốt và thời điểm xây nhà.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Dưới nền nhà
+- Cơ chế — Carbon đi vào cây → Một vòng gỗ → Hai lần chia đôi → Hiệu chuẩn
+- Kết — Tuổi gỗ và tuổi nhà
+- **Màu cố định:** Gỗ hổ phách, carbon bền trắng, carbon-14 xanh ngọc.
+- **Phong cách camera:** Đi từ nền nhà vào vân gỗ, chuyển sang đồ thị rồi về mẫu.
+- **Trên hình:** 100% → 50% → 25%. Hai chu kì cho 2 × 5 730 = 11 460 năm theo mô hình. Tách tuổi vòng gỗ, lúc đốt và lúc xây nhà.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Dưới nền nhà   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Giả sử một nhà khảo cổ tìm được mẩu than củi dưới nền nhà cũ. Phòng thí nghiệm báo tỉ lệ carbon mười bốn còn khoảng một phần tư so với mức ban đầu ước tính. Một phép nhân rất ngắn cho ta ngay một con số. Nhưng con số đó là tuổi của ngôi nhà, của đám lửa hay của một vòng gỗ?
+
+**Kiến thức:** Tuổi của thứ gì? Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Zoom từ mặt cắt nền nhà tới mẩu than và vòng gỗ. Ba nhãn xuất hiện lần lượt cho vòng gỗ, đám lửa, ngôi nhà.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** Tuổi của thứ gì?
+**Công thức:** —
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 02 — Carbon đi vào cây   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Khi cái cây còn sống, nó liên tục lấy carbon dioxide từ không khí để tạo chất hữu cơ. Trong số rất nhiều nguyên tử carbon đi vào thân cây, có một lượng nhỏ carbon mười bốn mang hạt nhân không bền. Cây tiếp nhận thêm carbon mới trong khi một số hạt nhân cũ vẫn tiếp tục phân rã.
+
+**Kiến thức:** Trao đổi carbon. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Lá hấp thụ CO₂. Lần theo một chấm carbon vào thân cây, phân biệt hai đồng vị bằng màu và nhãn. Mật độ minh họa.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Trao đổi carbon
+**Công thức:** —
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 03 — Một vòng gỗ   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Hãy tập trung vào một vòng gỗ vừa hình thành. Khi phần gỗ ấy ngừng trao đổi carbon với môi trường, lượng carbon mười bốn trong đó tiếp tục giảm, còn carbon bền vẫn được giữ lại nếu mẫu được bảo quản tốt. So tỉ lệ hai loại với nhau, người ta có một chiếc đồng hồ nằm ngay bên trong thớ gỗ.
+
+**Kiến thức:** Dừng trao đổi carbon. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Tô đúng một vòng. Đóng dòng vào, giữ nhóm carbon bền để so sánh. Chấm ¹⁴C đổi trạng thái, vật chất không biến mất.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Dừng trao đổi carbon
+**Công thức:** —
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 04 — Hai lần chia đôi   `[79 tiếng · ~23.1 s]`
+
+**Voice:** Trên màn hình có một đám chấm sáng đại diện cho carbon mười bốn. Sau khoảng năm nghìn bảy trăm ba mươi năm, trung bình còn một nửa. Thêm từng ấy thời gian nữa, ta lại chia đôi phần còn lại. Một nửa của năm mươi phần trăm là hai mươi lăm phần trăm. Lúc này ta có một phần tư ban đầu, ứng với khoảng mười một nghìn bốn trăm sáu mươi năm trong mô hình đơn giản.
+
+**Kiến thức:** 100% → 50% → 25%. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Cột kì vọng chia đôi hai lần. Mỗi lần thêm 5 730 năm, cuối cùng ghép hai khoảng thời gian. Không gắn năm lịch.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** 100% → 50% → 25%
+**Công thức:** 2 × 5 730 = 11 460 năm
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 05 — Hiệu chuẩn   `[76 tiếng · ~22.2 s]`
+
+**Voice:** Đến đây, khoan ghi năm xây nhà lên biển bảo tàng. Khí quyển trong quá khứ đâu phải lúc nào cũng có cùng tỉ lệ carbon mười bốn. Các nhà khoa học dùng những mẫu có tuổi lịch đã biết, chẳng hạn các vòng cây đếm được, để xây dựng đường hiệu chuẩn. Một kết quả đo khi quy ra năm lịch có thể cho một khoảng tuổi, đôi lúc còn có nhiều khoảng phù hợp.
+
+**Kiến thức:** Khoảng tuổi theo lịch. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Chạy vạch từ trục tuổi đo tới đường hiệu chuẩn minh họa gợn sóng. Chiếu từng khoảng giao xuống trục năm lịch, không bịa mốc cụ thể.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Khoảng tuổi theo lịch
+**Công thức:** —
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 06 — Tuổi gỗ và tuổi nhà   `[75 tiếng · ~21.9 s]`
+
+**Voice:** Còn một cái bẫy cuối cùng nằm ngay dưới nền nhà. Nếu người xưa đem đốt một khúc gỗ lấy từ lõi cây đã sống hàng trăm năm, vòng gỗ đó có thể già hơn đám lửa rất nhiều. Đồng hồ này cho ta thông tin về lúc carbon được giữ lại trong mẫu. Muốn biết thời điểm dựng nhà, nhà khảo cổ còn phải đọc cả vị trí và câu chuyện của mẩu than.
+
+**Kiến thức:** Vòng gỗ có trước đám lửa. Đối chiếu nguồn 2.
+**Hình ảnh & chuyển động:** Trên trục thời gian đặt lúc vòng gỗ hình thành, lúc gỗ bị đốt và dấu hỏi ở lúc xây nhà. Kết ở đúng mẩu than ban đầu.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Vòng gỗ có trước đám lửa
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Đo tỉ lệ carbon-14 so với carbon bền và phân biệt mốc cần định tuổi. | T ≈ 5 730 năm. 1/4 = (1/2)². Hai chu kì ≈ 11 460 năm trong mô hình khép kín với tỉ lệ ban đầu đã biết. | 1, 2 | chắc trong ví dụ giả định |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Bán rã và hiệu chuẩn niên đại | Oxford | 18/12/2026 | https://c14.arch.ox.ac.uk/calibration.html | 1–5 |
+| 2 | Cách chọn và diễn giải mẫu than gỗ | Penn State | 18/12/2026 | https://iee.psu.edu/sites/default/files/document/Radiocarbon%20Sampling%20Pocket%20Guide%202024.pdf#page=4 | 5–6 |
+
+## Hiểu sai phổ biến đã tránh
+- Không gọi phép nhân này là tuổi lịch đã hiệu chuẩn hay tuổi quy ước BP. Phân biệt vòng gỗ, lần đốt và thời điểm xây nhà.

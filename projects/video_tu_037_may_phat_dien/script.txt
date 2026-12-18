@@ -1,0 +1,129 @@
+# Máy phát điện quay đến vị trí nào thì điện áp lớn nhất? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #037, Vật lí 12 / Bài 17. Máy phát điện xoay chiều. Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 122 giây · 7 khung · 414 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Mô hình lí tưởng: từ trường đều, quay đều, hở mạch.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Khung dây quay đều giữa hai cực. Chấm đỏ trên trục góc, hai đồ thị Φ và e có chung trục thời gian. Khoanh bốn vị trí cách nhau một phần tư vòng.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Bấm chụp lúc nào
+- Phần 2 — Cơ chế (khung 2–6): Sơn mặt cam; Thu thành một vạch; Đường sóng từ thông; Phẳng ở đỉnh, dốc ở số 0; Đồ thị điện áp
+- Phần 3 — Kết (khung 7): Quay gấp đôi
+- **Màu cố định:** Mặt trước khung: cam. Mặt sau: xám. Pháp tuyến: mũi tên trắng. Đồ thị từ thông: xanh lam. Đồ thị suất điện động: vàng. Đường sức: xanh lam nhạt.
+- **Phong cách camera:** Nhìn 3/4 máy phát; camera thứ hai đặt dọc đường sức; hai đồ thị chung trục thời gian ở nửa dưới màn hình.
+
+---
+
+### Khung 01 — Bấm chụp lúc nào   `[63 tiếng · ~18 s]`
+
+**Voice:** Mình có một khung dây đang quay đều giữa hai cực nam châm. Bạn được quyền bấm nút chụp đúng lúc điện áp giữa hai đầu dây có độ lớn cao nhất. Một bạn chọn khi khung mở rộng hết cỡ, đón được nhiều đường sức từ nhất. Kết quả chiếc đồng hồ trên bức ảnh lại hiện gần bằng không. Tại sao?
+
+**Kiến thức:** Suất điện động xoay chiều trong khung dây quay.
+**Hình ảnh & chuyển động:** Khung dây quay giữa hai cực. Nút chụp ảnh. Bấm khi khung mở hết cỡ đón đường sức: ảnh chụp hiện đồng hồ chỉ ≈ 0.
+**Góc máy:** 3/4.
+**Chữ trên hình:** Đón nhiều đường sức nhất…
+**Công thức:** —
+**Âm thanh:** tick tiếng chụp ảnh
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Sơn mặt cam   `[41 tiếng · ~12 s]`
+
+**Voice:** Đầu tiên, ta sơn một mặt khung màu cam để nhận biết nó đang quay về phía nào. Dọc theo hướng từ trường, đặt thêm một camera nhìn thẳng vào khung. Lúc đầu bạn nhìn thấy toàn bộ hình chữ nhật.
+
+**Kiến thức:** Đánh dấu hướng khung để phân biệt mặt trước, mặt sau.
+**Hình ảnh & chuyển động:** Một mặt khung đổi sang cam. Đặt camera nhỏ dọc theo hướng đường sức. Khung hình của camera ở góc phải: thấy trọn hình chữ nhật cam.
+**Góc máy:** 3/4, chèn khung nhìn của camera.
+**Chữ trên hình:** Camera dọc đường sức
+**Công thức:** —
+**Âm thanh:** pop
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Thu thành một vạch   `[49 tiếng · ~14 s]`
+
+**Voice:** Khi khung quay được một phần tư vòng, hình chữ nhật thu thành một vạch. Quay thêm chút nữa, mặt sau bắt đầu hiện ra. Ta còn gắn một mũi tên vuông góc với khung để không bị lẫn hai thời điểm cùng thấy hình chữ nhật lớn nhất.
+
+**Kiến thức:** Hình chiếu của khung lên mặt vuông góc với đường sức.
+**Hình ảnh & chuyển động:** Khung quay một phần tư vòng: hình chữ nhật trong khung nhìn co thành một vạch, rồi mặt xám hiện ra. Mũi tên pháp tuyến trắng gắn vào khung.
+**Góc máy:** Khung nhìn của camera phóng to.
+**Chữ trên hình:** Một phần tư vòng: chỉ thấy cạnh
+**Công thức:** —
+**Âm thanh:** whoosh nhẹ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Đường sóng từ thông   `[66 tiếng · ~19 s]`
+
+**Voice:** Diện tích mà camera nhìn thấy gợi cho ta cách theo dõi từ thông. Trong một từ trường đều, từ thông qua khung phụ thuộc vào diện tích hình chiếu vuông góc với đường sức. Mặt trước và mặt sau tương ứng hai dấu ngược nhau. Vẽ theo thời gian, ta có một đường sóng trơn, đi từ đỉnh dương xuống đáy âm rồi trở lên.
+
+**Kiến thức:** Từ thông Φ = BS cos α; mặt sau ứng với dấu âm.
+**Hình ảnh & chuyển động:** Diện tích nhìn thấy được vẽ thành điểm trên đồ thị Φ theo t; đường sóng xanh lam đi từ đỉnh dương xuống đáy âm rồi lên.
+**Góc máy:** Đồ thị nửa dưới, khung quay nửa trên.
+**Chữ trên hình:** Từ thông theo thời gian
+**Công thức:** Φ = BS cos α
+**Âm thanh:** tick nhỏ cho mỗi điểm
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Phẳng ở đỉnh, dốc ở số 0   `[60 tiếng · ~18 s]`
+
+**Voice:** Hãy chia vòng quay thành nhiều khoảng thời gian bằng nhau và nhìn độ cao thay đổi giữa hai chấm liên tiếp. Ngay sát đỉnh, đường biểu diễn khá phẳng. Từ thông lớn thật đấy, nhưng trong một khoảnh khắc ngắn nó thay đổi rất ít. Còn khi đường sóng cắt ngang vạch số không, nó lại đang dốc nhất.
+
+**Kiến thức:** Tốc độ biến thiên từ thông lớn nhất khi Φ đi qua 0.
+**Hình ảnh & chuyển động:** Chia trục thời gian thành khoảng đều, chấm vàng trên đường sóng. Cột độ chênh giữa hai chấm: thấp ở đỉnh, cao nhất ở chỗ cắt số 0.
+**Góc máy:** Cận đồ thị.
+**Chữ trên hình:** Đỉnh: phẳng   Số 0: dốc nhất
+**Công thức:** —
+**Âm thanh:** pop cho cột cao nhất
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Đồ thị điện áp   `[60 tiếng · ~18 s]`
+
+**Voice:** Theo định luật cảm ứng điện từ, độ lớn của suất điện động phụ thuộc vào tốc độ biến thiên từ thông. Đó là lí do đồ thị điện áp hở mạch đạt cực đại về độ lớn lúc camera chỉ nhìn thấy cạnh khung. Thêm nửa vòng nữa, ta lại có một đỉnh lớn tương tự nhưng ngược dấu.
+
+**Kiến thức:** e = −dΦ/dt: e lớn nhất khi Φ = 0, đổi dấu sau nửa vòng.
+**Hình ảnh & chuyển động:** Đồ thị e màu vàng xuất hiện dưới Φ, lệch một phần tư chu kì. Bốn vị trí cách nhau một phần tư vòng được khoanh; đỉnh e trùng lúc camera chỉ thấy cạnh khung.
+**Góc máy:** Hai đồ thị chung trục thời gian.
+**Chữ trên hình:** Chỉ thấy cạnh: điện áp lớn nhất
+**Công thức:** e = −ΔΦ/Δt
+**Âm thanh:** ding ở mỗi đỉnh
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Quay gấp đôi   `[75 tiếng · ~22 s]`
+
+**Voice:** Bây giờ cho khung quay nhanh gấp đôi mà vẫn giữ nguyên số vòng dây và nam châm. Trong mỗi giây, đồng hồ ghi được gấp đôi số chu kì, đồng thời các đỉnh điện áp cũng cao gấp đôi trong mô hình lí tưởng. Nếu được chụp lại, bạn cứ nhắm khoảnh khắc khung gần như biến mất. Đó chính là lúc đường biểu diễn từ thông đang lao nhanh nhất qua số không.
+
+**Kiến thức:** Tần số và biên độ đều tỉ lệ với tốc độ góc.
+**Hình ảnh & chuyển động:** Khung quay nhanh gấp đôi: trong một giây có gấp đôi chu kì, đỉnh vàng cao gấp đôi. Kết: ảnh chụp lúc khung gần như biến mất, đồng hồ chỉ cực đại.
+**Góc máy:** 3/4, rồi cận ảnh chụp.
+**Chữ trên hình:** Ngắm lúc khung gần như biến mất
+**Công thức:** E₀ = NBSω
+**Âm thanh:** shimmer khi kết
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Quay nhanh gấp đôi | Tần số × 2, biên độ suất điện động × 2 | e = NBSω sin ωt, OpenStax UP2 ch.13 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 13-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/13-summary | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Từ thông lớn nhất thì điện áp lớn nhất: điện áp lớn nhất khi từ thông thay đổi nhanh nhất.

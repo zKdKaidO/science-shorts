@@ -1,0 +1,10 @@
+Cân điện tử đo được lực lên sợi dây lơ lửng thế nào?
+
+Một khối nam châm nằm im trên mặt cân điện tử. Phía trên có một đoạn dây đồng luồn qua khe giữa hai cực, cách đều hai bên và hoàn toàn không chạm vào cân. Mình bật dòng điện. Số chỉ trên cân tăng lên. Đảo chiều dòng, số chỉ còn thấp hơn cả ban đầu. Bằng cách nào một sợi dây treo ngoài cân lại làm được chuyện ấy?
+
+Vật lí 12 • Bài 15 + • Từ trường
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/11-summary
+https://www.vietjack.com/vat-li-12-kn/hoat-dong-trang-61-vat-li-12.jsp

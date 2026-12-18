@@ -1,0 +1,140 @@
+[
+  [
+    [
+      0,
+      "discrepancy",
+      "Hai kết quả khác nhau",
+      "Đồng hồ đo và phép tính lí tưởng"
+    ],
+    [
+      3,
+      "check",
+      "Sai ở đâu?",
+      "Kiểm tra nhiệt độ, thể tích và áp suất"
+    ],
+    [
+      6,
+      "model",
+      "Giới hạn của mô hình",
+      "@p_{\\mathrm{lt}}=\\frac{nRT}{V}"
+    ]
+  ],
+  [
+    [
+      0,
+      "sparse",
+      "Những hạt cách xa nhau",
+      "Kích thước nhỏ so với khoảng cách"
+    ],
+    [
+      4,
+      "point",
+      "Bỏ qua thể tích riêng",
+      "Xem mỗi hạt như một điểm"
+    ],
+    [
+      6,
+      "ideal",
+      "Giữa hai lần va chạm",
+      "Bỏ qua lực tương tác"
+    ]
+  ],
+  [
+    [
+      0,
+      "compress",
+      "Nén chậm, giữ nhiệt độ",
+      "Cùng lượng khí và nhiệt độ"
+    ],
+    [
+      2,
+      "compare",
+      "So tại cùng thể tích",
+      "@p_{\\mathrm{lt}}=\\frac{nRT}{V}"
+    ],
+    [
+      5,
+      "z",
+      "Hệ số nén",
+      "@Z=\\frac{p}{p_{\\mathrm{lt}}}=\\frac{pV}{nRT}"
+    ],
+    [
+      7,
+      "line",
+      "Vạch chuẩn lí tưởng",
+      "Nếu p đo bằng p tính, Z = 1"
+    ]
+  ],
+  [
+    [
+      0,
+      "attract",
+      "Khi lực hút đáng kể",
+      "Ví dụ ở một nhiệt độ nhất định"
+    ],
+    [
+      3,
+      "wall",
+      "Hạt chuẩn bị chạm thành",
+      "Những hạt phía sau kéo lại"
+    ],
+    [
+      6,
+      "dip",
+      "Đường cong võng xuống",
+      "Áp suất thấp hơn dự đoán • Z < 1"
+    ]
+  ],
+  [
+    [
+      0,
+      "crowd",
+      "Khi khoảng cách thu hẹp",
+      "Các hạt có kích thước hữu hạn"
+    ],
+    [
+      3,
+      "repel",
+      "Không gian bị giới hạn",
+      "Tương tác đẩy tăng mạnh ở gần"
+    ],
+    [
+      6,
+      "high",
+      "Đường cong vượt vạch một",
+      "Áp suất cao hơn dự đoán • Z > 1"
+    ]
+  ],
+  [
+    [
+      0,
+      "band",
+      "Dải sai lệch cho phép",
+      "1 − 0,02 ≤ Z ≤ 1 + 0,02"
+    ],
+    [
+      3,
+      "ok",
+      "Nằm trong dải",
+      "99 ÷ 100 = 0,99 • Lệch 1 %"
+    ],
+    [
+      5,
+      "no",
+      "Vượt giới hạn đã chọn",
+      "97 ÷ 100 = 0,97 • Lệch 3 %"
+    ],
+    [
+      7,
+      "phase",
+      "Đổi điều kiện",
+      "Có thể gặp chuyển pha"
+    ],
+    [
+      9,
+      "varied",
+      "Không có một mốc chung",
+      "Cần biết loại khí, nhiệt độ và sai số"
+    ]
+  ]
+]

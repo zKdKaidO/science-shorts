@@ -1,0 +1,392 @@
+[
+ [
+  {
+   "loi": "Một thùng xoài đi qua cơ sở chiếu xạ",
+   "chu": "Một thùng xoài đi qua\ncơ sở chiếu xạ",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "trước khi xuất khẩu.",
+   "chu": "trước khi xuất khẩu.",
+   "co": 56,
+   "t": 1.94
+  },
+  {
+   "loi": "Bạn nhìn thấy kí hiệu xử lí trên bao bì",
+   "chu": "Bạn nhìn thấy kí hiệu\nxử lí trên bao bì",
+   "co": 54,
+   "t": 3.42
+  },
+  {
+   "loi": "và tự hỏi,",
+   "chu": "và tự hỏi,",
+   "co": 57,
+   "t": 5.82
+  },
+  {
+   "loi": "nếu tia đã xuyên qua lớp vỏ,",
+   "chu": "nếu tia đã xuyên qua\nlớp vỏ,",
+   "co": 53,
+   "t": 6.66
+  },
+  {
+   "loi": "liệu quả xoài có mang theo thứ gì",
+   "chu": "liệu quả xoài\ncó mang theo thứ gì",
+   "co": 53,
+   "t": 9.3
+  },
+  {
+   "loi": "tiếp tục phát tia trên đường về nhà?",
+   "chu": "tiếp tục phát tia\ntrên đường về nhà?",
+   "co": 53,
+   "t": 11.1
+  },
+  {
+   "loi": "Muốn trả lời, hãy theo dõi",
+   "chu": "Muốn trả lời,\nhãy theo dõi",
+   "co": 54,
+   "t": 13.48
+  },
+  {
+   "loi": "hai thứ riêng biệt.",
+   "chu": "hai thứ riêng biệt.",
+   "co": 58,
+   "t": 15.3
+  },
+  {
+   "loi": "Năng lượng đi đâu?",
+   "chu": "Năng lượng đi đâu?",
+   "co": 58,
+   "t": 16.6
+  },
+  {
+   "loi": "Còn chất phát ra tia ở đâu?",
+   "chu": "Còn chất phát ra tia\nở đâu?",
+   "co": 53,
+   "t": 17.94
+  }
+ ],
+ [
+  {
+   "loi": "Trước hết hãy nhìn hình cắt ngang",
+   "chu": "Trước hết hãy nhìn\nhình cắt ngang",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "một hệ thống dùng tia gamma.",
+   "chu": "một hệ thống\ndùng tia gamma.",
+   "co": 53,
+   "t": 1.88
+  },
+  {
+   "loi": "Nguồn phát được quản lí",
+   "chu": "Nguồn phát được quản lí",
+   "co": 48,
+   "t": 4.24
+  },
+  {
+   "loi": "trong khu vực chuyên dụng,",
+   "chu": "trong khu vực\nchuyên dụng,",
+   "co": 53,
+   "t": 5.56
+  },
+  {
+   "loi": "còn thực phẩm đi qua vùng nhận bức xạ",
+   "chu": "còn thực phẩm đi qua\nvùng nhận bức xạ",
+   "co": 53,
+   "t": 6.76
+  },
+  {
+   "loi": "theo quy trình kiểm soát.",
+   "chu": "theo quy trình kiểm soát.",
+   "co": 46,
+   "t": 8.86
+  },
+  {
+   "loi": "Thùng xoài không chạm vào chất phóng xạ.",
+   "chu": "Thùng xoài không chạm\nvào chất phóng xạ.",
+   "co": 50,
+   "t": 10.62
+  },
+  {
+   "loi": "Các photon truyền năng lượng",
+   "chu": "Các photon\ntruyền năng lượng",
+   "co": 54,
+   "t": 13.56
+  },
+  {
+   "loi": "cho vật chất trên đường đi,",
+   "chu": "cho vật chất\ntrên đường đi,",
+   "co": 54,
+   "t": 15.22
+  },
+  {
+   "loi": "trong đó có mô quả",
+   "chu": "trong đó có mô quả",
+   "co": 57,
+   "t": 16.48
+  },
+  {
+   "loi": "và cả những sinh vật nhỏ có mặt bên trong.",
+   "chu": "và cả những sinh vật nhỏ\ncó mặt bên trong.",
+   "co": 47,
+   "t": 18.14
+  }
+ ],
+ [
+  {
+   "loi": "Với năng lượng thích hợp,",
+   "chu": "Với năng lượng\nthích hợp,",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "bức xạ có thể làm bật electron",
+   "chu": "bức xạ có thể\nlàm bật electron",
+   "co": 53,
+   "t": 1.06
+  },
+  {
+   "loi": "khỏi nguyên tử",
+   "chu": "khỏi nguyên tử",
+   "co": 57,
+   "t": 2.72
+  },
+  {
+   "loi": "và gây ra những thay đổi hóa học.",
+   "chu": "và gây ra\nnhững thay đổi hóa học.",
+   "co": 48,
+   "t": 3.76
+  },
+  {
+   "loi": "Tổn thương ở vật chất di truyền",
+   "chu": "Tổn thương\nở vật chất di truyền",
+   "co": 53,
+   "t": 6.48
+  },
+  {
+   "loi": "có thể khiến một số côn trùng",
+   "chu": "có thể khiến\nmột số côn trùng",
+   "co": 53,
+   "t": 8.42
+  },
+  {
+   "loi": "mất khả năng sinh sản",
+   "chu": "mất khả năng sinh sản",
+   "co": 53,
+   "t": 10.02
+  },
+  {
+   "loi": "hoặc làm giảm số lượng vi sinh vật.",
+   "chu": "hoặc làm giảm\nsố lượng vi sinh vật.",
+   "co": 54,
+   "t": 11.06
+  },
+  {
+   "loi": "Mục tiêu và liều xử lí được lựa chọn tùy",
+   "chu": "Mục tiêu và liều xử lí\nđược lựa chọn tùy",
+   "co": 54,
+   "t": 13.92
+  },
+  {
+   "loi": "loại thực phẩm và yêu cầu cụ thể.",
+   "chu": "loại thực phẩm\nvà yêu cầu cụ thể.",
+   "co": 54,
+   "t": 16.6
+  }
+ ],
+ [
+  {
+   "loi": "Hãy phóng to một nguyên tử",
+   "chu": "Hãy phóng to\nmột nguyên tử",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "trong quả xoài.",
+   "chu": "trong quả xoài.",
+   "co": 58,
+   "t": 1.12
+  },
+  {
+   "loi": "Bật một electron ra khỏi lớp vỏ",
+   "chu": "Bật một electron\nra khỏi lớp vỏ",
+   "co": 54,
+   "t": 2.1
+  },
+  {
+   "loi": "là một chuyện.",
+   "chu": "là một chuyện.",
+   "co": 58,
+   "t": 4.24
+  },
+  {
+   "loi": "Làm thay đổi hạt nhân để nó trở thành",
+   "chu": "Làm thay đổi hạt nhân\nđể nó trở thành",
+   "co": 53,
+   "t": 5.7
+  },
+  {
+   "loi": "một hạt nhân phóng xạ lại là chuyện khác.",
+   "chu": "một hạt nhân phóng xạ\nlại là chuyện khác.",
+   "co": 51,
+   "t": 7.74
+  },
+  {
+   "loi": "Với những phương pháp và mức năng lượng",
+   "chu": "Với những phương pháp\nvà mức năng lượng",
+   "co": 52,
+   "t": 10.8
+  },
+  {
+   "loi": "được phép dùng để chiếu xạ thực phẩm,",
+   "chu": "được phép dùng\nđể chiếu xạ thực phẩm,",
+   "co": 53,
+   "t": 12.92
+  },
+  {
+   "loi": "quá trình xử lí",
+   "chu": "quá trình xử lí",
+   "co": 57,
+   "t": 15.22
+  },
+  {
+   "loi": "không làm cho quả xoài trở nên phóng xạ.",
+   "chu": "không làm cho quả xoài\ntrở nên phóng xạ.",
+   "co": 49,
+   "t": 16.5
+  }
+ ],
+ [
+  {
+   "loi": "Để thấy sự khác biệt,",
+   "chu": "Để thấy sự khác biệt,",
+   "co": 57,
+   "t": 0.0
+  },
+  {
+   "loi": "hãy nghĩ tới lúc bạn chụp X-quang.",
+   "chu": "hãy nghĩ tới lúc bạn\nchụp X-quang.",
+   "co": 54,
+   "t": 1.0
+  },
+  {
+   "loi": "Chùm tia đi qua cơ thể",
+   "chu": "Chùm tia đi qua cơ thể",
+   "co": 54,
+   "t": 3.62
+  },
+  {
+   "loi": "trong lúc máy hoạt động.",
+   "chu": "trong lúc máy\nhoạt động.",
+   "co": 54,
+   "t": 5.08
+  },
+  {
+   "loi": "Khi máy dừng, chùm tia ấy cũng dừng theo.",
+   "chu": "Khi máy dừng, chùm tia\nấy cũng dừng theo.",
+   "co": 53,
+   "t": 6.66
+  },
+  {
+   "loi": "Bạn có thể mang phim về nhà,",
+   "chu": "Bạn có thể\nmang phim về nhà,",
+   "co": 54,
+   "t": 9.62
+  },
+  {
+   "loi": "còn tia X thì không.",
+   "chu": "còn tia X\nthì không.",
+   "co": 54,
+   "t": 11.52
+  },
+  {
+   "loi": "Còn nếu một chất phóng xạ",
+   "chu": "Còn nếu một\nchất phóng xạ",
+   "co": 54,
+   "t": 13.18
+  },
+  {
+   "loi": "thực sự bám vào vật,",
+   "chu": "thực sự bám vào vật,",
+   "co": 56,
+   "t": 14.84
+  },
+  {
+   "loi": "ta đang nói về nhiễm bẩn phóng xạ,",
+   "chu": "ta đang nói về\nnhiễm bẩn phóng xạ,",
+   "co": 54,
+   "t": 16.24
+  },
+  {
+   "loi": "một tình huống khác hẳn.",
+   "chu": "một tình huống\nkhác hẳn.",
+   "co": 54,
+   "t": 18.4
+  }
+ ],
+ [
+  {
+   "loi": "Trở về thùng xoài, kí hiệu trên nhãn",
+   "chu": "Trở về thùng xoài,\nkí hiệu trên nhãn",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "cho bạn biết sản phẩm đã trải qua",
+   "chu": "cho bạn biết\nsản phẩm đã trải qua",
+   "co": 53,
+   "t": 2.0
+  },
+  {
+   "loi": "một công đoạn xử lí.",
+   "chu": "một công đoạn xử lí.",
+   "co": 57,
+   "t": 4.18
+  },
+  {
+   "loi": "Nó cũng chẳng hứa rằng đồ ăn có thể",
+   "chu": "Nó cũng chẳng hứa\nrằng đồ ăn có thể",
+   "co": 54,
+   "t": 6.04
+  },
+  {
+   "loi": "để mãi hay bỏ qua bảo quản và vệ sinh.",
+   "chu": "để mãi hay bỏ qua\nbảo quản và vệ sinh.",
+   "co": 54,
+   "t": 8.42
+  },
+  {
+   "loi": "Quả xoài vẫn tiếp tục",
+   "chu": "Quả xoài vẫn tiếp tục",
+   "co": 56,
+   "t": 11.64
+  },
+  {
+   "loi": "chín và tiếp xúc với môi trường.",
+   "chu": "chín và tiếp xúc\nvới môi trường.",
+   "co": 54,
+   "t": 13.06
+  },
+  {
+   "loi": "Điều nó mang theo từ căn phòng kia",
+   "chu": "Điều nó mang theo\ntừ căn phòng kia",
+   "co": 54,
+   "t": 14.94
+  },
+  {
+   "loi": "là kết quả của quá trình xử lí,",
+   "chu": "là kết quả\ncủa quá trình xử lí,",
+   "co": 54,
+   "t": 16.92
+  },
+  {
+   "loi": "chứ chẳng mang theo nguồn phát.",
+   "chu": "chứ chẳng mang theo\nnguồn phát.",
+   "co": 54,
+   "t": 19.14
+  }
+ ]
+]

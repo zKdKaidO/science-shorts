@@ -1,0 +1,10 @@
+Hai cuộn dây không chạm nhau, vì sao bóng đèn vẫn sáng?
+
+Đi theo sợi dây nối với bóng đèn, bạn sẽ gặp một cuộn dây đồng. Đi từ nguồn điện bên kia, bạn gặp một cuộn khác. Hai cuộn được cách điện cẩn thận, chẳng có một mối nối kim loại nào giữa chúng. Thế nhưng khi bật nguồn xoay chiều, bóng đèn vẫn sáng. Năng lượng vừa qua khoảng cách ấy bằng đường nào?
+
+Vật lí 12 • Bài 18 • Từ trường
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/13-summary
+https://openstax.org/books/university-physics-volume-2/pages/15-summary

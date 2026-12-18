@@ -1,0 +1,362 @@
+[
+ [
+  {
+   "loi": "Trên vòng tròn này, hai đèn chớp",
+   "chu": "Trên vòng tròn này,\nhai đèn chớp",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "gần như cùng lúc.",
+   "chu": "gần như cùng lúc.",
+   "co": 58,
+   "t": 1.6
+  },
+  {
+   "loi": "Nếu mình nhờ bạn đánh dấu nơi",
+   "chu": "Nếu mình nhờ bạn\nđánh dấu nơi",
+   "co": 53,
+   "t": 2.84
+  },
+  {
+   "loi": "vừa phát ra tín hiệu,",
+   "chu": "vừa phát ra tín hiệu,",
+   "co": 57,
+   "t": 4.6
+  },
+  {
+   "loi": "có lẽ bạn sẽ chấm vào chính giữa hai đèn.",
+   "chu": "có lẽ bạn sẽ chấm\nvào chính giữa hai đèn.",
+   "co": 52,
+   "t": 5.86
+  },
+  {
+   "loi": "Nhưng thử nhìn xem.",
+   "chu": "Nhưng thử nhìn xem.",
+   "co": 58,
+   "t": 9.2
+  },
+  {
+   "loi": "Mình dời điểm phát sang bên trái,",
+   "chu": "Mình dời điểm phát\nsang bên trái,",
+   "co": 54,
+   "t": 10.62
+  },
+  {
+   "loi": "vẫn đúng hai đèn ấy sáng lên.",
+   "chu": "vẫn đúng hai đèn ấy\nsáng lên.",
+   "co": 53,
+   "t": 12.48
+  },
+  {
+   "loi": "Vậy bằng cách nào máy chụp có thể dựng",
+   "chu": "Vậy bằng cách nào\nmáy chụp có thể dựng",
+   "co": 54,
+   "t": 14.96
+  },
+  {
+   "loi": "được cả một bức ảnh?",
+   "chu": "được cả một bức ảnh?",
+   "co": 54,
+   "t": 17.58
+  }
+ ],
+ [
+  {
+   "loi": "Đây là mô hình máy PET.",
+   "chu": "Đây là mô hình máy PET.",
+   "co": 51,
+   "t": 0.0
+  },
+  {
+   "loi": "Trước khi chụp, người ta đưa",
+   "chu": "Trước khi chụp,\nngười ta đưa",
+   "co": 54,
+   "t": 1.44
+  },
+  {
+   "loi": "một lượng nhỏ chất đánh dấu",
+   "chu": "một lượng nhỏ\nchất đánh dấu",
+   "co": 54,
+   "t": 3.28
+  },
+  {
+   "loi": "vào cơ thể theo chỉ định chuyên môn.",
+   "chu": "vào cơ thể theo\nchỉ định chuyên môn.",
+   "co": 54,
+   "t": 5.16
+  },
+  {
+   "loi": "Chất này mang một đồng vị phóng xạ",
+   "chu": "Chất này mang một\nđồng vị phóng xạ",
+   "co": 54,
+   "t": 8.08
+  },
+  {
+   "loi": "có thể phát ra hạt gọi là positron.",
+   "chu": "có thể phát ra hạt\ngọi là positron.",
+   "co": 54,
+   "t": 10.12
+  },
+  {
+   "loi": "Tùy chất được chọn,",
+   "chu": "Tùy chất được chọn,",
+   "co": 57,
+   "t": 12.88
+  },
+  {
+   "loi": "nó tập trung nhiều hay ít ở từng mô,",
+   "chu": "nó tập trung nhiều hay ít\nở từng mô,",
+   "co": 47,
+   "t": 14.16
+  },
+  {
+   "loi": "giúp ta theo dõi một quá trình",
+   "chu": "giúp ta theo dõi\nmột quá trình",
+   "co": 53,
+   "t": 16.42
+  },
+  {
+   "loi": "đang diễn ra trong cơ thể.",
+   "chu": "đang diễn ra\ntrong cơ thể.",
+   "co": 53,
+   "t": 18.08
+  }
+ ],
+ [
+  {
+   "loi": "Trong kiểu phân rã ta đang xét,",
+   "chu": "Trong kiểu phân rã\nta đang xét,",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "positron được phát ra và đi",
+   "chu": "positron được\nphát ra và đi",
+   "co": 54,
+   "t": 1.44
+  },
+  {
+   "loi": "một quãng ngắn trong mô.",
+   "chu": "một quãng ngắn\ntrong mô.",
+   "co": 54,
+   "t": 3.7
+  },
+  {
+   "loi": "Positron có cùng khối lượng",
+   "chu": "Positron có\ncùng khối lượng",
+   "co": 54,
+   "t": 5.9
+  },
+  {
+   "loi": "với electron nhưng điện tích trái dấu.",
+   "chu": "với electron nhưng\nđiện tích trái dấu.",
+   "co": 54,
+   "t": 7.4
+  },
+  {
+   "loi": "Khi đã chậm lại và gặp một electron,",
+   "chu": "Khi đã chậm lại và gặp\nmột electron,",
+   "co": 54,
+   "t": 10.46
+  },
+  {
+   "loi": "hai hạt có thể hủy cặp, thường tạo thành",
+   "chu": "hai hạt có thể hủy cặp,\nthường tạo thành",
+   "co": 52,
+   "t": 13.14
+  },
+  {
+   "loi": "hai photon năng lượng cao",
+   "chu": "hai photon\nnăng lượng cao",
+   "co": 54,
+   "t": 15.62
+  },
+  {
+   "loi": "bay theo hai hướng gần như ngược nhau.",
+   "chu": "bay theo hai hướng\ngần như ngược nhau.",
+   "co": 54,
+   "t": 17.08
+  }
+ ],
+ [
+  {
+   "loi": "Thử che đi một nửa vòng máy.",
+   "chu": "Thử che đi\nmột nửa vòng máy.",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "Một đầu dò ghi nhận tín hiệu,",
+   "chu": "Một đầu dò\nghi nhận tín hiệu,",
+   "co": 54,
+   "t": 1.58
+  },
+  {
+   "loi": "nhưng photon có thể đã đến từ nhiều hướng.",
+   "chu": "nhưng photon có thể\nđã đến từ nhiều hướng.",
+   "co": 53,
+   "t": 3.48
+  },
+  {
+   "loi": "Mở nửa vòng còn lại ra, ta thấy đầu dò",
+   "chu": "Mở nửa vòng còn lại ra,\nta thấy đầu dò",
+   "co": 50,
+   "t": 6.76
+  },
+  {
+   "loi": "phía đối diện cũng vừa sáng.",
+   "chu": "phía đối diện\ncũng vừa sáng.",
+   "co": 54,
+   "t": 9.56
+  },
+  {
+   "loi": "Máy kiểm tra xem hai tín hiệu",
+   "chu": "Máy kiểm tra\nxem hai tín hiệu",
+   "co": 54,
+   "t": 11.24
+  },
+  {
+   "loi": "có đến đủ gần nhau về thời gian",
+   "chu": "có đến đủ gần nhau\nvề thời gian",
+   "co": 54,
+   "t": 13.2
+  },
+  {
+   "loi": "và có năng lượng phù hợp hay không.",
+   "chu": "và có năng lượng\nphù hợp hay không.",
+   "co": 54,
+   "t": 14.86
+  }
+ ],
+ [
+  {
+   "loi": "Nối hai điểm vừa sáng bằng một đường thẳng.",
+   "chu": "Nối hai điểm vừa sáng\nbằng một đường thẳng.",
+   "co": 50,
+   "t": 0.0
+  },
+  {
+   "loi": "Vị trí hủy cặp nhiều khả năng",
+   "chu": "Vị trí hủy cặp\nnhiều khả năng",
+   "co": 54,
+   "t": 2.56
+  },
+  {
+   "loi": "nằm đâu đó gần đường ấy.",
+   "chu": "nằm đâu đó\ngần đường ấy.",
+   "co": 54,
+   "t": 4.62
+  },
+  {
+   "loi": "Chỉ biết hai đèn nào sáng",
+   "chu": "Chỉ biết\nhai đèn nào sáng",
+   "co": 53,
+   "t": 6.46
+  },
+  {
+   "loi": "thì chưa thể chốt một điểm.",
+   "chu": "thì chưa thể\nchốt một điểm.",
+   "co": 53,
+   "t": 8.02
+  },
+  {
+   "loi": "Một số máy còn so xem bên nào nhận trước",
+   "chu": "Một số máy còn so\nxem bên nào nhận trước",
+   "co": 49,
+   "t": 9.82
+  },
+  {
+   "loi": "để thu hẹp vùng tìm kiếm.",
+   "chu": "để thu hẹp\nvùng tìm kiếm.",
+   "co": 53,
+   "t": 12.32
+  },
+  {
+   "loi": "Giờ cho chạy tiếp hàng nghìn sự kiện.",
+   "chu": "Giờ cho chạy tiếp\nhàng nghìn sự kiện.",
+   "co": 54,
+   "t": 14.96
+  },
+  {
+   "loi": "Vùng có nhiều đường đi qua",
+   "chu": "Vùng có nhiều đường\nđi qua",
+   "co": 53,
+   "t": 17.38
+  },
+  {
+   "loi": "theo những góc khác nhau",
+   "chu": "theo những góc khác nhau",
+   "co": 44,
+   "t": 18.86
+  },
+  {
+   "loi": "bắt đầu gợi ra nơi có nhiều chất đánh dấu.",
+   "chu": "bắt đầu gợi ra nơi\ncó nhiều chất đánh dấu.",
+   "co": 49,
+   "t": 20.08
+  },
+  {
+   "loi": "Thuật toán còn phải xử lí",
+   "chu": "Thuật toán\ncòn phải xử lí",
+   "co": 54,
+   "t": 22.9
+  },
+  {
+   "loi": "cả tín hiệu tán xạ và những cặp ghép nhầm.",
+   "chu": "cả tín hiệu tán xạ\nvà những cặp ghép nhầm.",
+   "co": 48,
+   "t": 24.78
+  }
+ ],
+ [
+  {
+   "loi": "Bức ảnh cuối cùng cho biết chất đánh dấu",
+   "chu": "Bức ảnh cuối cùng\ncho biết chất đánh dấu",
+   "co": 51,
+   "t": 0.0
+  },
+  {
+   "loi": "tập trung ở đâu.",
+   "chu": "tập trung ở đâu.",
+   "co": 58,
+   "t": 2.06
+  },
+  {
+   "loi": "Mô hoạt động bình thường",
+   "chu": "Mô hoạt động\nbình thường",
+   "co": 54,
+   "t": 3.56
+  },
+  {
+   "loi": "cũng có thể sáng lên,",
+   "chu": "cũng có thể sáng lên,",
+   "co": 55,
+   "t": 4.9
+  },
+  {
+   "loi": "nên bác sĩ cần thêm bối cảnh để đọc ảnh.",
+   "chu": "nên bác sĩ cần thêm\nbối cảnh để đọc ảnh.",
+   "co": 53,
+   "t": 5.86
+  },
+  {
+   "loi": "Quay lại hai đèn ban đầu.",
+   "chu": "Quay lại hai đèn\nban đầu.",
+   "co": 54,
+   "t": 8.98
+  },
+  {
+   "loi": "Một cặp cho ta một đường.",
+   "chu": "Một cặp cho ta\nmột đường.",
+   "co": 54,
+   "t": 10.84
+  },
+  {
+   "loi": "Rất nhiều cặp ở đủ góc mới giúp ta dựng hình.",
+   "chu": "Rất nhiều cặp ở đủ góc\nmới giúp ta dựng hình.",
+   "co": 53,
+   "t": 12.8
+  }
+ ]
+]

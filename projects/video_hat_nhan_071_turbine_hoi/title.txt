@@ -1,0 +1,12 @@
+Thứ gì thực sự quay turbine trong nhà máy điện hạt nhân?
+
+Che nguồn nhiệt ở hai nhà máy rồi lần ngược theo dòng hơi. Sơ đồ lò nước áp lực cho thấy cách năng lượng từ phân hạch tới trục máy phát.
+
+Nguồn khoa học
+Hai vòng nước và hơi quay turbine, DOE • https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work
+Năng lượng của các mảnh phân hạch, University of Illinois • https://van.physics.illinois.edu/ask/listing/15684
+
+Ảnh minh họa
+Steam turbine blade • Tetris L • Public domain • https://commons.wikimedia.org/wiki/File:Steam_turbine_blade.jpg • Thu phóng, giữ tỉ lệ.
+
+#VatLi12 #VatLiHatNhan #KhoaHoc

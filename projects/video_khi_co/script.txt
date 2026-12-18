@@ -1,0 +1,136 @@
+# Đốt than sưởi trong phòng kín: khí CO giết người thế nào, và máy báo CO hoạt động ra sao? — kịch bản (bản 1, đã duyệt 11/12)
+
+**Thời lượng:** khoảng 118 giây (1:58) · 7 khung · 400 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
+**Đọc:** "CO" đọc "xê-ô"; "CO₂" chỉ hiện trên hình; "115" đọc "một một năm".
+**Ranh giới nội dung:**
+- Không nêu tên, không nêu chi tiết riêng tư của nạn nhân; vụ chưa có kết luận thì chỉ nói "nghi ngộ độc khí CO" như báo đã đưa.
+- Không hướng dẫn điều trị (thở ô-xi cao áp, thuốc…); chỉ nói đưa ra chỗ thoáng và gọi 115.
+- Giá máy báo CO là giá rao bán lẻ tham khảo, không nêu tên hãng.
+- Không dùng ảnh/video của báo, đài Việt Nam; cảnh thật lấy từ Wikimedia Commons / Pexels, ghi "Ảnh minh hoạ".
+**Tin gốc (móc):**
+- https://vnexpress.net/ba-nguoi-trong-gia-dinh-tu-vong-nghi-do-ngat-khi-than-5014575.html
+- https://dantri.com.vn/suc-khoe/suoi-am-sai-cach-nhieu-ca-cap-cuu-nguy-kich-mot-truong-hop-tu-vong-20260129232959966.htm
+- https://tuoitre.vn/phunuonline/dot-than-suoi-am-chong-tu-vong-vo-nguy-kich-1101573563.htm
+- VnExpress Sức khoẻ 10/12/2026: "Giảm đột ngột 10 độ C…" (rét về lại)
+
+## Phong cách hình và chữ
+- Giống video gas: khung 1 chỉ dùng ảnh/video thật (bếp than tổ ong, than hồng, phòng tối, trời rét), Ken Burns, dòng ghi nguồn nhỏ góc dưới trái. Phần cơ chế dựng 3D.
+- Phụ đề Shorts in hoa, từ nhấn màu vàng, khớp lời đọc, cỡ và vị trí như bản gas đã sửa. Không thẻ ghi nguồn cuối video.
+- **Màu cố định:** CO: xám tro mờ (như khói mỏng nhưng gần trong suốt); ô-xi: xanh nhạt; CO₂: trắng; hemoglobin: đỏ thẫm; máu thiếu ô-xi: đỏ tím; cảnh báo: đỏ nhấp nháy.
+- **Camera:** ảnh thật → căn phòng ngủ 3D cắt ngang có chậu than → xuyên vào mạch máu → vào hồng cầu → kéo ra căn phòng an toàn.
+
+## Ảnh/video thật dự kiến (tìm sau khi duyệt, kiểm giấy phép từng file)
+- Than tổ ong đang cháy, bếp than (Commons: "Honeycomb briquette", "Coal briquette stove").
+- Than hồng/chậu than trong nhà (Pexels).
+- Trời rét, sương mù miền Bắc (Commons/Pexels).
+- Máy báo CO gắn tường (Commons: "Carbon monoxide detector").
+
+## Bố cục
+- Phần 1 — Móc (khung 1): rét về, mỗi mùa rét lại có cả nhà không tỉnh dậy vì chậu than.
+- Phần 2 — Cơ chế (khung 2–4): than cháy thiếu ô-xi sinh CO → CO chiếm chỗ ô-xi trong máu → vì sao người ngủ không kịp tỉnh.
+- Phần 3 — Ai dễ chết, nguồn CO khác (khung 5).
+- Phần 4 — Máy báo CO và việc cần làm (khung 6–7).
+
+---
+
+### Khung 01 — Không bao giờ tỉnh dậy   `[64 tiếng · ~18,8 s]`
+
+**Voice:** Rét đang quay lại. Mùa rét đầu năm nay, Trung tâm Chống độc Bạch Mai liên tục nhận ca ngộ độc khí CO vì đốt than sưởi trong phòng kín. Ở Hà Tĩnh, ba người trong một gia đình, có cả một em bé mới sinh, đã không bao giờ tỉnh dậy. Vì sao một chậu than lại giết người lặng lẽ đến vậy?
+
+**Kiến thức:** đầu 2026 (cuối tháng 1, đầu tháng 2): Bạch Mai nhận nhiều ca ngộ độc CO do sưởi than, có ca tử vong (Dân trí 29/1/2026, Tuổi Trẻ); Hà Tĩnh: 3 người trong một nhà (sản phụ, bé mới sinh, người em) tử vong trong phòng đóng kín, dưới giường có nồi than, nghi ngộ độc CO (VnExpress). Rét giảm 10 °C (VnExpress 10/12/2026).
+**Cảnh thật:** than tổ ong cháy đỏ (cận), khói mỏng bốc lên; chậu than trong phòng tối; trời rét sương mù. Mỗi cảnh ~2,5 s, Ken Burns.
+**Chữ trên hình:** "RÉT [GIẢM 10°C]"; "ĐỐT THAN [TRONG PHÒNG KÍN]"; "HÀ TĨNH: [3 NGƯỜI] KHÔNG TỈNH DẬY"; "VÌ SAO?".
+**Âm thanh:** wind (gió rét), sub_drop, heartbeat chậm, question.
+
+---
+
+### Khung 02 — Lửa thiếu ô-xi   `[55 tiếng · ~16,2 s]`
+
+**Voice:** Than cháy cần ô-xi. Đủ ô-xi, nó tạo ra khí CO hai, tương đối vô hại. Nhưng trong phòng đóng kín, ô-xi cạn dần, than cháy không hết và sinh ra khí CO. Khí này không màu, không mùi, không cay mắt. Bạn không thể biết nó đang dày lên quanh mình.
+
+**Kiến thức:** cháy hoàn toàn C + O₂ → CO₂; thiếu ô-xi → cháy không hoàn toàn, sinh CO (giáo trình hoá phổ thông; Trung tâm Chống độc Bạch Mai: than củi, than tổ ong cháy không hết sinh CO). CO không màu, không mùi, không gây kích ứng (CDC, WHO).
+**Hình ảnh & chuyển động:** phòng ngủ 3D cắt ngang, chậu than dưới giường. Phóng vào than: nguyên tử C (đen) gặp O₂ (2 quả xanh) → CO₂ (trắng). Đồng hồ "Ô-XI TRONG PHÒNG" tụt dần; phản ứng chuyển sang C + 1 O → CO (xám). Các phân tử CO xám lan khắp phòng, gần như trong suốt; mũi tên "KHÔNG MÀU, KHÔNG MÙI".
+**Chữ trên hình:** "ĐỦ Ô-XI: [CO₂]"; "THIẾU Ô-XI: [CO]"; "[KHÔNG MÀU, KHÔNG MÙI]".
+**Công thức:** "2C + O₂ → 2CO" (nhỏ, góc trên)
+**Âm thanh:** crackle (than), drone nhỏ, tick (đồng hồ).
+
+---
+
+### Khung 03 — Kẻ chiếm chỗ trong máu   `[55 tiếng · ~16,2 s]`
+
+**Voice:** Trong máu, hồng cầu chở ô-xi bằng hemoglobin, mỗi phân tử có bốn chỗ ngồi. Khí CO bám vào những chỗ đó chặt hơn ô-xi khoảng hai trăm lần, và gần như không chịu nhả ra. Máu vẫn đỏ, tim vẫn bơm, nhưng ô-xi không còn được chở tới não và tim.
+
+**Kiến thức:** ái lực của CO với hemoglobin cao hơn O₂ khoảng 200–250 lần (ATSDR Toxicological Profile CO; tài liệu sinh lý). Hemoglobin có 4 nhóm heme. CO còn làm hemoglobin giữ chặt ô-xi còn lại, không nhả cho mô (đường cong phân ly lệch trái) → nêu gọn "gần như không nhả ra". Não và tim là cơ quan cần ô-xi nhiều nhất (CDC).
+**Hình ảnh & chuyển động:** camera xuyên vào mạch máu: hồng cầu trôi. Vào một hồng cầu: phân tử hemoglobin 3D 4 chỗ (4 đĩa heme đỏ). O₂ xanh bám vào rồi rời ra. CO xám tới, bám chặt (khoá lại, rung nhẹ), O₂ bị đẩy ra. Đếm: 1, 2, 3, 4 chỗ bị CO chiếm. Cân so sánh: "CO" nặng ký gấp ~200 lần "O₂".
+**Chữ trên hình:** "HEMOGLOBIN: [4 CHỖ] CHỞ Ô-XI"; "CO BÁM CHẶT GẤP [~200 LẦN]"; "NÃO VÀ TIM [THIẾU Ô-XI]".
+**Công thức:** —
+**Âm thanh:** bubble (máu chảy), lock/click (CO bám), heartbeat.
+
+---
+
+### Khung 04 — Vì sao người ngủ không tỉnh   `[61 tiếng · ~17,9 s]`
+
+**Voice:** Lúc đầu chỉ là đau đầu, chóng mặt, buồn nôn, rất giống cảm cúm. Nhưng người đang ngủ không nhận ra những dấu hiệu đó. Khi CO tăng thêm, cơ bắp rã rời, đầu óc lơ mơ, có tỉnh cũng không đứng dậy nổi. Vì thế, kể cả hé cửa, đốt than trong phòng ngủ vẫn có thể gây chết người.
+
+**Kiến thức:** triệu chứng sớm: đau đầu, chóng mặt, mệt, buồn nôn, "giống cúm" (CDC); người đang ngủ hoặc say rượu có thể chết trước khi có triệu chứng (CDC); nặng: lú lẫn, yếu cơ, mất ý thức (Bạch Mai). Khuyến cáo không đặt chậu than, bếp than trong phòng ngủ dù hé cửa (Trung tâm Chống độc Bạch Mai, qua báo chí).
+**Hình ảnh & chuyển động:** phòng ngủ 3D, người nằm (dạng khối giản lược, không mặt), thanh "CO trong máu" bên cạnh dâng dần qua các mốc: "ĐAU ĐẦU" → "LƠ MƠ" → "MẤT Ý THỨC". Cửa hé một khe nhỏ: vài phân tử CO thoát ra nhưng chậu than sinh ra nhiều hơn, mức CO trong phòng vẫn dâng.
+**Chữ trên hình:** "TRIỆU CHỨNG [GIỐNG CẢM CÚM]"; "NGƯỜI NGỦ [KHÔNG NHẬN RA]"; "HÉ CỬA [VẪN KHÔNG AN TOÀN]".
+**Công thức:** —
+**Âm thanh:** heartbeat nhanh dần, drone, sub_drop.
+
+---
+
+### Khung 05 — Ai nguy hiểm nhất, CO còn từ đâu   `[53 tiếng · ~15,6 s]`
+
+**Voice:** Trẻ nhỏ, phụ nữ mang thai, người già và người bệnh tim phổi bị ảnh hưởng nhanh và nặng hơn. Và CO không chỉ đến từ than: bếp củi, máy phát điện chạy trong nhà, ô tô nổ máy trong ga ra đóng kín, đều có thể sinh ra lượng CO chết người.
+
+**Kiến thức:** nhóm nguy cơ cao: trẻ sơ sinh, phụ nữ mang thai (thai nhi), người cao tuổi, người bệnh tim, thiếu máu, bệnh hô hấp (CDC "Who is at risk"). Nguồn CO: máy phát điện, ô tô nổ máy trong gara, lò sưởi, bếp đốt nhiên liệu (CDC, US CPSC).
+**Hình ảnh & chuyển động:** 4 biểu tượng người (trẻ nhỏ, bà bầu, người già, tim) sáng lên. Rồi 3 cảnh 3D nhỏ nối tiếp: bếp củi, máy phát điện trong nhà, ô tô trong gara cửa đóng, mỗi cảnh có khói xám CO thoát ra.
+**Chữ trên hình:** "TRẺ NHỎ, BÀ BẦU, NGƯỜI GIÀ: [NẶNG HƠN]"; "MÁY PHÁT ĐIỆN [TRONG NHÀ]"; "Ô TÔ NỔ MÁY [TRONG GA RA KÍN]".
+**Công thức:** —
+**Âm thanh:** blip (mỗi biểu tượng), engine_idle nhỏ.
+
+---
+
+### Khung 06 — Bên trong máy báo CO   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Mũi của chúng ta không ngửi được CO, nhưng máy báo CO thì có. Bên trong là một pin điện hoá nhỏ: CO đi vào bị ô-xi hoá ở một điện cực, sinh ra dòng điện rất yếu. Càng nhiều CO, dòng điện càng lớn. Vượt ngưỡng, máy hú còi, kể cả khi bạn đang ngủ say.
+
+**Kiến thức:** cảm biến CO điện hoá: hai điện cực + chất điện phân; CO bị ô-xi hoá thành CO₂ ở điện cực làm việc, O₂ bị khử ở điện cực kia; dòng điện tỉ lệ với nồng độ CO (NIST "How do carbon monoxide detectors work"). Máy báo theo cả nồng độ và thời gian (nồng độ càng cao báo càng nhanh), theo UL 2034 / EN 50291 → chỉ nói "vượt ngưỡng".
+**Hình ảnh & chuyển động:** máy báo CO 3D gắn tường, camera xuyên vào: màng lọc, 2 điện cực, lớp chất điện phân. Phân tử CO xám vào, gặp điện cực, biến thành CO₂ trắng, nhả ra chấm electron xanh lam chạy qua dây; ampe kế kim nhích lên theo số CO. Vượt vạch đỏ → đèn đỏ, sóng âm còi lan ra phòng ngủ.
+**Chữ trên hình:** "CẢM BIẾN [ĐIỆN HOÁ]"; "CO NHIỀU, [DÒNG ĐIỆN LỚN]"; "VƯỢT NGƯỠNG: [HÚ CÒI]".
+**Công thức:** —
+**Âm thanh:** electric_hum, sparkle, error_buzz (còi).
+
+---
+
+### Khung 07 — Sưởi sao cho an toàn   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Máy báo CO gia đình loại có cảm biến điện hoá giá khoảng một triệu rưỡi đồng, nên gắn gần phòng ngủ. Nhưng cách an toàn nhất vẫn là không đốt than, củi trong phòng kín. Nếu thấy người đau đầu, lơ mơ quanh chậu than: mở hết cửa, đưa ra chỗ thoáng và gọi một một năm.
+
+**Kiến thức:** gắn máy báo CO gần khu vực ngủ (US CPSC, NFPA 720 khuyến nghị mỗi tầng và ngoài khu ngủ). Giá rao bán lẻ VN: loại độc lập cảm biến điện hoá ~1,5 triệu (hacom, 12/2026); chưa tìm được giá loại rẻ có nguồn, nên chỉ nói mức ~1,5 triệu. Khi nghi ngộ độc: mở thông thoáng, đưa nạn nhân ra chỗ thoáng, gọi cấp cứu (Bạch Mai).
+**Hình ảnh & chuyển động:** phòng ngủ 3D sáng: chậu than bị dấu X đỏ, thay bằng chăn ấm/máy sưởi điện. Máy báo CO gắn ngoài cửa phòng ngủ; thẻ giá bật lên. Cuối: 3 việc cần làm hiện lần lượt, kết ở số 115.
+**Chữ trên hình:** "MÁY BÁO CO: [GẦN PHÒNG NGỦ]"; "GIÁ ≈ [1.500.000 Đ]" (dòng nhỏ: "giá rao bán lẻ tham khảo, 12/2026"); "[KHÔNG ĐỐT THAN] TRONG PHÒNG KÍN"; "MỞ CỬA, RA CHỖ THOÁNG, GỌI [115]".
+**Công thức:** —
+**Âm thanh:** pop (giá), success, countdown_beep nhỏ ở 115.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Ca ngộ độc CO do sưởi than đầu 2026 | nhiều ca ở Bạch Mai, có tử vong | Dân trí 29/1/2026, Tuổi Trẻ | chắc |
+| Hà Tĩnh, 3 người một nhà tử vong | nghi ngộ độc CO, phòng kín, nồi than dưới giường | VnExpress, Tiền Phong | chắc ("nghi") |
+| Ái lực CO với hemoglobin | ~200–250 lần O₂ | ATSDR; tài liệu sinh lý (~210–240) | chắc ("khoảng hai trăm lần") |
+| Triệu chứng giống cúm; người ngủ có thể chết trước khi có triệu chứng | đúng | CDC | chắc |
+| Nhóm nguy cơ cao | trẻ nhỏ, thai phụ, người già, bệnh tim phổi | CDC | chắc |
+| Cảm biến điện hoá, dòng tỉ lệ nồng độ | đúng | NIST | chắc |
+| Giá máy báo CO | ~1,5 triệu (loại điện hoá có thương hiệu); loại rẻ hơn | hacom.vn 12/2026; các trang khác | **cần kiểm** khoảng thấp |
+| Số cấp cứu | 115 | quy định VN | chắc |
+
+## Hiểu sai phổ biến đã tránh
+- "Hé cửa là đủ": không đủ (Bạch Mai).
+- "Có mùi khét thì mới nguy hiểm": CO không mùi; mùi khói là của chất khác.
+- "Than hoa/than không khói thì an toàn": vẫn sinh CO khi cháy thiếu ô-xi.
+- "Máy báo khói báo được CO": không, phải là máy báo CO (hoặc loại kết hợp).

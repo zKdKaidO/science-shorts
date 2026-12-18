@@ -1,0 +1,140 @@
+[
+  [
+    [
+      0,
+      "inside",
+      "Từ dưới nhìn lên",
+      "Cửa mở ngay trên đầu người lái"
+    ],
+    [
+      4,
+      "leak",
+      "Nếu thả miệng bóng?",
+      "Khí thoát ra ngoài"
+    ],
+    [
+      6,
+      "valley",
+      "Vì sao vẫn bay lên?",
+      "Điều gì đỡ cả chiếc giỏ?"
+    ]
+  ],
+  [
+    [
+      0,
+      "cube",
+      "Cân không khí",
+      "1 m × 1 m × 1 m = 1 m³"
+    ],
+    [
+      3,
+      "cool",
+      "Một mét khối ngoài trời",
+      "Khối lượng khoảng 1,2 kg"
+    ],
+    [
+      5,
+      "compare",
+      "Đặt cạnh khí nóng",
+      "Hai ô có cùng thể tích"
+    ]
+  ],
+  [
+    [
+      0,
+      "throat",
+      "Miệng túi để mở",
+      "Ở cùng độ cao, áp suất gần bằng nhau"
+    ],
+    [
+      4,
+      "expand",
+      "Khi làm nóng",
+      "Khí nở ra, một phần có thể thoát"
+    ],
+    [
+      8,
+      "compare",
+      "Cùng một thể tích",
+      "Ô nóng chứa ít phân tử hơn"
+    ]
+  ],
+  [
+    [
+      0,
+      "temp",
+      "So sánh ở cùng áp suất",
+      "Ngoài 300 K • Trong 360 K"
+    ],
+    [
+      3,
+      "inverse",
+      "Quan hệ tỉ lệ nghịch",
+      "@\\rho=\\frac{pM}{RT}"
+    ],
+    [
+      6,
+      "ratio",
+      "Lấy nhiệt độ ngoài chia trong",
+      "@\\frac{\\rho_{\\mathrm{trong}}}{\\rho_{\\mathrm{ngoai}}}=\\frac{300}{360}=\\frac{5}{6}"
+    ],
+    [
+      8,
+      "less",
+      "Trong một mét khối",
+      "@1{,}2\\times\\frac{5}{6}=1{,}0\\ \\mathrm{kg}"
+    ]
+  ],
+  [
+    [
+      0,
+      "diff",
+      "Chênh lệch mỗi mét khối",
+      "1,2 − 1,0 = 0,2 kg"
+    ],
+    [
+      2,
+      "total",
+      "Với 2 000 mét khối",
+      "0,2 × 2 000 = 400 kg"
+    ],
+    [
+      4,
+      "lift",
+      "Lực đẩy của khí quyển",
+      "@F_A=\\rho_{\\mathrm{ngoai}}Vg"
+    ],
+    [
+      6,
+      "net",
+      "Trừ trọng lượng khí nóng",
+      "@F_A-P_{\\mathrm{khi}}=400\\ \\mathrm{kg}\\times g"
+    ]
+  ],
+  [
+    [
+      0,
+      "load",
+      "Còn phải mang gì?",
+      "Vỏ, giỏ, thiết bị và nhiên liệu"
+    ],
+    [
+      3,
+      "payload",
+      "Trừ khối lượng thiết bị",
+      "400 − 250 = 150 kg"
+    ],
+    [
+      5,
+      "up",
+      "Muốn tăng tốc đi lên",
+      "Lực đẩy > tổng trọng lượng"
+    ],
+    [
+      7,
+      "valley",
+      "Túi mở vẫn nâng được giỏ",
+      "Không khí nóng nhẹ hơn cùng thể tích"
+    ]
+  ]
+]

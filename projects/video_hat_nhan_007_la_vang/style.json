@@ -1,0 +1,28 @@
+{
+  "tag": "TÁN XẠ HẠT ALPHA",
+  "moods": [
+    "lich_su",
+    "lich_su",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "pop",
+      -37
+    ],
+    "3": [
+      "tick",
+      -36
+    ],
+    "5": [
+      "glass_ping",
+      -40
+    ]
+  },
+  "photo": {},
+  "bg": 1,
+  "accent": "ffdb88"
+}

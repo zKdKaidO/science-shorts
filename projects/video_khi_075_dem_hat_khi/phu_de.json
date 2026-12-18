@@ -1,0 +1,289 @@
+[
+  [
+    {
+      "loi": "Trên bàn có hai bình giống hệt nhau,",
+      "chu": "Trên bàn có\nhai bình giống hệt nhau,",
+      "co": 51
+    },
+    {
+      "loi": "mỗi bình chứa đúng một lít khí.",
+      "chu": "mỗi bình chứa\nđúng một lít khí.",
+      "co": 53
+    },
+    {
+      "loi": "Mình đã trừ đi khối lượng vỏ bình.",
+      "chu": "Mình đã trừ đi\nkhối lượng vỏ bình.",
+      "co": 53
+    },
+    {
+      "loi": "Bên trái là helium,",
+      "chu": "Bên trái là helium,",
+      "co": 53
+    },
+    {
+      "loi": "bên phải là nitrogen.",
+      "chu": "bên phải là nitrogen.",
+      "co": 53
+    },
+    {
+      "loi": "Số đo bên nitrogen lớn gần gấp bảy lần.",
+      "chu": "Số đo bên nitrogen\nlớn gần gấp bảy lần.",
+      "co": 53
+    },
+    {
+      "loi": "Nếu mỗi hạt khí được tính là một,",
+      "chu": "Nếu mỗi hạt khí\nđược tính là một,",
+      "co": 53
+    },
+    {
+      "loi": "bạn có dám cá bình nặng hơn",
+      "chu": "bạn có dám cá\nbình nặng hơn",
+      "co": 53
+    },
+    {
+      "loi": "cũng chứa số hạt nhiều gấp bảy lần không?",
+      "chu": "cũng chứa số hạt\nnhiều gấp bảy lần không?",
+      "co": 47
+    }
+  ],
+  [
+    {
+      "loi": "Trước khi đếm, mình mở hai chiếc đồng hồ",
+      "chu": "Trước khi đếm,\nmình mở hai chiếc đồng hồ",
+      "co": 47
+    },
+    {
+      "loi": "lúc đầu đã che đi.",
+      "chu": "lúc đầu đã che đi.",
+      "co": 53
+    },
+    {
+      "loi": "Áp suất tuyệt đối của cả hai bình",
+      "chu": "Áp suất tuyệt đối\ncủa cả hai bình",
+      "co": 53
+    },
+    {
+      "loi": "đều là một trăm kilopascal.",
+      "chu": "đều là 100 kPa.",
+      "co": 53
+    },
+    {
+      "loi": "Nhiệt độ cùng bằng ba trăm kelvin.",
+      "chu": "Nhiệt độ cùng bằng 300 K.",
+      "co": 47
+    },
+    {
+      "loi": "Bây giờ ta có đủ ba dữ kiện,",
+      "chu": "Bây giờ ta có đủ\nba dữ kiện,",
+      "co": 53
+    },
+    {
+      "loi": "áp suất, thể tích và nhiệt độ.",
+      "chu": "áp suất, thể tích\nvà nhiệt độ.",
+      "co": 53
+    },
+    {
+      "loi": "Nếu coi hai khí là lí tưởng,",
+      "chu": "Nếu coi hai khí là lí tưởng,",
+      "co": 45
+    },
+    {
+      "loi": "chỉ ba con số ấy đã đủ để tính số hạt.",
+      "chu": "chỉ ba con số ấy\nđã đủ để tính số hạt.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Mình sẽ tính số mol trước.",
+      "chu": "Mình sẽ tính số mol trước.",
+      "co": 45
+    },
+    {
+      "loi": "Một trăm kilopascal là một trăm nghìn pascal.",
+      "chu": "Một trăm kilopascal\nlà 100 000 Pa.",
+      "co": 53
+    },
+    {
+      "loi": "Một lít bằng một phần nghìn mét khối.",
+      "chu": "Một lít bằng 0,001 m³.",
+      "co": 53
+    },
+    {
+      "loi": "Nhân hai số ấy với nhau,",
+      "chu": "Nhân hai số ấy với nhau,",
+      "co": 51
+    },
+    {
+      "loi": "ta được một trăm joule.",
+      "chu": "ta được 100 J.",
+      "co": 53
+    },
+    {
+      "loi": "Tiếp theo, lấy hằng số khí xấp xỉ tám phẩy ba một,",
+      "chu": "Tiếp theo, lấy hằng số khí\nxấp xỉ 8,31,",
+      "co": 47
+    },
+    {
+      "loi": "nhân với nhiệt độ ba trăm kelvin.",
+      "chu": "nhân với nhiệt độ 300 K.",
+      "co": 51
+    },
+    {
+      "loi": "Lấy một trăm chia cho kết quả vừa tính,",
+      "chu": "Lấy một trăm chia cho\nkết quả vừa tính,",
+      "co": 53
+    },
+    {
+      "loi": "ta được khoảng không phẩy không bốn mol.",
+      "chu": "ta được khoảng 0,040 mol.",
+      "co": 45
+    },
+    {
+      "loi": "Cả hai bình đều như vậy.",
+      "chu": "Cả hai bình đều như vậy.",
+      "co": 51
+    }
+  ],
+  [
+    {
+      "loi": "Một mol chứa khoảng sáu phẩy không hai nhân mười mũ hai mươi ba hạt.",
+      "chu": "Một mol chứa khoảng\n6,02 × 10²³ hạt.",
+      "co": 53
+    },
+    {
+      "loi": "Nhân với số mol vừa tính,",
+      "chu": "Nhân với số mol vừa tính,",
+      "co": 47
+    },
+    {
+      "loi": "mỗi bình có khoảng hai phẩy bốn nhân mười mũ hai mươi hai hạt khí.",
+      "chu": "mỗi bình có khoảng\n2,4 × 10²² hạt khí.",
+      "co": 53
+    },
+    {
+      "loi": "Bây giờ hãy phóng to từng hạt một.",
+      "chu": "Bây giờ hãy phóng to\ntừng hạt một.",
+      "co": 53
+    },
+    {
+      "loi": "Bên helium, mỗi hạt là một nguyên tử riêng lẻ.",
+      "chu": "Bên helium, mỗi hạt\nlà một nguyên tử riêng lẻ.",
+      "co": 45
+    },
+    {
+      "loi": "Bên nitrogen, mỗi hạt lại là một phân tử",
+      "chu": "Bên nitrogen, mỗi hạt\nlại là một phân tử",
+      "co": 53
+    },
+    {
+      "loi": "gồm hai nguyên tử liên kết với nhau.",
+      "chu": "gồm hai nguyên tử\nliên kết với nhau.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Vậy chiếc cân có sai không?",
+      "chu": "Vậy chiếc cân có sai không?",
+      "co": 43
+    },
+    {
+      "loi": "Một mol helium nặng khoảng bốn gam.",
+      "chu": "Một mol helium\nnặng khoảng bốn gam.",
+      "co": 53
+    },
+    {
+      "loi": "Một mol nitrogen nặng khoảng hai mươi tám gam.",
+      "chu": "Một mol nitrogen\nnặng khoảng 28 g.",
+      "co": 53
+    },
+    {
+      "loi": "Nhân với cùng số mol,",
+      "chu": "Nhân với cùng số mol,",
+      "co": 53
+    },
+    {
+      "loi": "bên helium có khoảng không phẩy mười sáu gam,",
+      "chu": "bên helium có khoảng 0,16 g,",
+      "co": 43
+    },
+    {
+      "loi": "còn bên nitrogen có khoảng một phẩy mười hai gam.",
+      "chu": "còn bên nitrogen\ncó khoảng 1,12 g.",
+      "co": 53
+    },
+    {
+      "loi": "Lấy số lớn chia số nhỏ,",
+      "chu": "Lấy số lớn chia số nhỏ,",
+      "co": 51
+    },
+    {
+      "loi": "ta được gần bảy.",
+      "chu": "ta được gần bảy.",
+      "co": 53
+    },
+    {
+      "loi": "Hai bên cùng số hạt,",
+      "chu": "Hai bên cùng số hạt,",
+      "co": 53
+    },
+    {
+      "loi": "nhưng từng hạt bên phải lại nặng hơn.",
+      "chu": "nhưng từng hạt bên phải\nlại nặng hơn.",
+      "co": 49
+    }
+  ],
+  [
+    {
+      "loi": "Đó là nguyên lí Avogadro.",
+      "chu": "Đó là nguyên lí Avogadro.",
+      "co": 45
+    },
+    {
+      "loi": "Cùng thể tích, cùng áp suất và cùng nhiệt độ,",
+      "chu": "Cùng thể tích, cùng áp suất\nvà cùng nhiệt độ,",
+      "co": 43
+    },
+    {
+      "loi": "hai khí lí tưởng có cùng số hạt.",
+      "chu": "hai khí lí tưởng\ncó cùng số hạt.",
+      "co": 53
+    },
+    {
+      "loi": "Giờ mình đổi câu hỏi nhé.",
+      "chu": "Giờ mình đổi câu hỏi nhé.",
+      "co": 49
+    },
+    {
+      "loi": "Nếu đếm từng nguyên tử,",
+      "chu": "Nếu đếm từng nguyên tử,",
+      "co": 49
+    },
+    {
+      "loi": "bình nào sẽ thắng?",
+      "chu": "bình nào sẽ thắng?",
+      "co": 53
+    },
+    {
+      "loi": "Cứ một chấm bên helium,",
+      "chu": "Cứ một chấm bên helium,",
+      "co": 49
+    },
+    {
+      "loi": "ta thấy một cặp ở bên nitrogen.",
+      "chu": "ta thấy một cặp\nở bên nitrogen.",
+      "co": 53
+    },
+    {
+      "loi": "Bình nặng gần gấp bảy lại chỉ có số nguyên tử",
+      "chu": "Bình nặng gần gấp bảy\nlại chỉ có số nguyên tử",
+      "co": 53
+    },
+    {
+      "loi": "gấp đôi bình kia.",
+      "chu": "gấp đôi bình kia.",
+      "co": 53
+    }
+  ]
+]

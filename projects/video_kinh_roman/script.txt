@@ -1,0 +1,149 @@
+# Kính Roman chụp 10 triệu ngôi sao: sao nhấp nháy đo vũ trụ thế nào? — kịch bản (bản 1, đã duyệt 14/12/2026)
+
+**Thời lượng:** khoảng 113 giây (1:53) · 7 khung · 384 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python cong_cu/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình, không đọc. Trong câu Voice viết sẵn: "Rô-man" (Roman), "Ma-gien-lăng" (Magellan), "Lê-vít" (Leavitt), "Xê-phê-ít" (Cepheid), "Hấp-bồ" (Hubble). Chữ trên hình giữ tên quốc tế.
+**Ranh giới nội dung:**
+- KHÔNG nói Roman đã quay được sao Cepheid đổi sáng: NASA cho biết trong ảnh có nhiều sao Cepheid, nhưng đợt chụp chưa đủ dài để thấy chúng đổi sáng. Cảnh sao nhấp nháy thật chỉ gọi là "sao biến quang".
+- Không nói Roman thay thế Hubble; không bàn năng lượng tối hay tranh cãi hằng số Hubble.
+- Màu trong ảnh là màu gán cho ánh sáng hồng ngoại, không phải màu mắt thấy (ghi nhỏ trên hình ở khung 1).
+**Tin gốc (móc):**
+- https://www.sciencedaily.com/releases/2026/12/261212012810.htm
+- https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/
+
+## Bố cục
+- Phần 1 — Móc (khung 1): hơn 10 triệu ngôi sao trong một bức ảnh, vài ngôi nhấp nháy.
+- Phần 2 — Thiên văn (khung 2–6): thiên hà hàng xóm → sao nhấp nháy thật và giả → vì sao khó đo khoảng cách → quy luật của Leavitt → mốc đo vũ trụ.
+- Phần 3 — Kết (khung 7): Roman sắp làm việc chính thức; điều nên nhớ.
+- **Cảnh thật và cảnh code:** ảnh, video NASA cho phần "có thật"; cảnh code 3D cho cơ chế (hai sao che nhau, sao phồng xẹp, bóng đèn xa gần, thang khoảng cách).
+- **Màu cố định:** sao Cepheid vàng; cặp sao che nhau xanh lam + cam; Ngân Hà trắng xanh; Đám Mây Magellan Lớn hồng cam; đường đo khoảng cách vàng.
+- **Phong cách camera:** lao sâu vào ảnh thật → cận cơ chế → kéo ra quy mô vũ trụ.
+
+---
+
+### Khung 01 — Mười triệu đốm sáng   `[53 tiếng · ~15,6 s]`
+
+**Voice:** Mỗi đốm nhỏ trong bức ảnh này là một ngôi sao. Kính thiên văn Rô-man của NASA vừa chụp hơn mười triệu ngôi sao ở một thiên hà hàng xóm. Trong đó có những ngôi nhấp nháy đều đặn, và nhờ sao nhấp nháy, ta đo được khoảng cách trong vũ trụ.
+
+**Kiến thức:** Ảnh công bố 7/12/2026, hơn 10 triệu sao (trang ảnh NASA ghi 10–15 triệu), chụp 9–10/11/2026, khoảng 28 giờ.
+**Cảnh thật:** ảnh toàn cảnh LMC của Roman, phóng liên tục từ toàn ảnh vào tới từng ngôi sao; cuối khung cắt sang video sao biến quang thật.
+**Hình ảnh & chuyển động:** lao vào biển sao, bộ đếm chạy tới 10.000.000; một ngôi sao được khoanh vòng và nhấp nháy.
+**Góc máy:** phóng sâu một mạch, không cắt.
+**Chữ trên hình:** "HƠN [10 TRIỆU] NGÔI SAO"; "SAO NHẤP NHÁY [ĐO VŨ TRỤ]?"; chữ nhỏ "Màu gán cho ánh sáng hồng ngoại"; dòng ghi nguồn.
+**Công thức:** —
+**Âm thanh:** drone, count_up, sparkle, blip theo nhịp nháy.
+**Tham chiếu engine:** blit Ken Burns, clip video thật, count, phu_de.
+
+---
+
+### Khung 02 — Thiên hà hàng xóm   `[47 tiếng · ~13,9 s]`
+
+**Voice:** Thiên hà đó là Đám Mây Ma-gien-lăng Lớn, đang bay quanh Ngân Hà của chúng ta. Nó cách ta khoảng một trăm sáu mươi nghìn năm ánh sáng. Nghĩa là ánh sáng trong ảnh đã lên đường từ một trăm sáu mươi nghìn năm trước.
+
+**Kiến thức:** Thiên hà vệ tinh lớn nhất của Ngân Hà, nhìn thấy bằng mắt thường ở Nam bán cầu. Khoảng cách 49,59 kpc, tức khoảng 162.000 năm ánh sáng (Pietrzyński 2019); NASA ghi 163.000 → nói tròn "khoảng 160.000".
+**Cảnh thật:** vùng tinh vân chữ S (N119) và cụm sao NGC 1916 trong ảnh Roman.
+**Hình ảnh & chuyển động:** đĩa Ngân Hà 3D xoay chậm, Đám Mây Magellan Lớn ở ngoài; một hạt ánh sáng rời thiên hà nhỏ bay về Trái Đất, đồng hồ năm đếm lùi.
+**Góc máy:** kéo ra từ ảnh thật tới toàn cảnh hai thiên hà, rồi bám theo hạt sáng.
+**Chữ trên hình:** nhãn "NGÂN HÀ", "ĐÁM MÂY MAGELLAN LỚN"; "CÁCH TA [160.000 NĂM ÁNH SÁNG]".
+**Công thức:** —
+**Âm thanh:** whoosh, shimmer, ding khi hạt sáng tới nơi.
+**Tham chiếu engine:** Scene3 glow (hạt sao của đĩa thiên hà), strip quỹ đạo, callout.
+
+---
+
+### Khung 03 — Nhấp nháy giả, nhấp nháy thật   `[51 tiếng · ~15,1 s]`
+
+**Voice:** Sao trên trời đêm lấp lánh là do không khí Trái Đất làm lệch ánh sáng. Ra ngoài vũ trụ thì hết. Nhưng có những ngôi sao đổi độ sáng thật. Ví dụ hai ngôi sao quay quanh nhau: mỗi lần ngôi này che ngôi kia, ánh sáng lại tụt xuống.
+
+**Kiến thức:** Khí quyển bẻ cong ánh sáng nên sao lấp lánh; sao đôi che nhau làm độ sáng giảm theo chu kì. NASA xác nhận có sao đôi che nhau trong dữ liệu LMC của Roman.
+**Cảnh thật:** video "Roman LMC Variable Star Animation" của NASA, đoạn sao sáng lên rồi mờ đi.
+**Hình ảnh & chuyển động:** tia sáng ngoằn ngoèo qua lớp không khí → lên trên khí quyển thì thẳng; cặp sao 3D quay quanh nhau, bên dưới đồ thị độ sáng vẽ theo thời gian thực, tụt đúng lúc che nhau.
+**Góc máy:** từ mặt đất ngẩng lên xuyên khí quyển, rồi nhìn ngang mặt phẳng quỹ đạo cặp sao.
+**Chữ trên hình:** "LẤP LÁNH: [DO KHÔNG KHÍ]"; "ĐỔI SÁNG THẬT: [HAI SAO CHE NHAU]"; nhãn trục "ĐỘ SÁNG".
+**Công thức:** —
+**Âm thanh:** shimmer, whoosh, pop mỗi lần che.
+**Tham chiếu engine:** sphere_mesh, Scene3 glow, polyline đồ thị.
+
+---
+
+### Khung 04 — Mờ vì yếu hay mờ vì xa   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Đo khoảng cách khó ở chỗ này: một ngôi sao trông mờ có thể vì nó yếu, cũng có thể vì nó ở rất xa. Giống một bóng đèn trong đêm, xa gấp đôi thì trông chỉ còn sáng bằng một phần tư. Muốn biết nó xa bao nhiêu, phải biết nó sáng thật cỡ nào.
+
+**Kiến thức:** Độ sáng nhìn thấy giảm theo bình phương khoảng cách.
+**Cảnh thật:** —
+**Hình ảnh & chuyển động:** hai bóng đèn 3D giống hệt nhau trên con đường tối, một bóng lùi ra gấp đôi; lưới ánh sáng toả qua 1 ô vuông rồi 4 ô vuông; đèn đổi dần thành hai ngôi sao.
+**Góc máy:** nhìn dọc con đường, sau đó nhìn nghiêng để thấy lưới 1 ô và 4 ô.
+**Chữ trên hình:** "MỜ VÌ [YẾU] HAY VÌ [XA]?"; "XA GẤP 2, SÁNG CÒN [1/4]".
+**Công thức:** formula_card "b = L / 4πd²", chú thích "độ sáng nhìn thấy".
+**Âm thanh:** electric_hum nhẹ, pop từng ô, question.
+**Tham chiếu engine:** lathe (bóng đèn), Layer.quad (lưới), formula_card.
+
+---
+
+### Khung 05 — Quy luật của bà Leavitt   `[61 tiếng · ~17,9 s]`
+
+**Voice:** Năm một nghìn chín trăm mười hai, nhà thiên văn Lê-vít công bố lời giải, nhờ loại sao tên là Xê-phê-ít. Chúng phồng ra rồi co lại, sáng lên rồi mờ đi theo nhịp. Bà nhận ra sao càng sáng thì nhịp càng chậm. Đo nhịp, ta biết sao sáng thật cỡ nào, rồi tính ra khoảng cách.
+
+**Kiến thức:** Henrietta Swan Leavitt, 1912, quan hệ chu kì – độ sáng của 25 sao Cepheid trong Đám Mây Magellan Nhỏ. Nhịp của loại sao này tính bằng ngày tới vài tháng, không phải giây; hoạt hình tua nhanh và ghi rõ trên hình.
+**Cảnh thật:** ảnh chân dung Henrietta Leavitt (phạm vi công cộng), khoảng 2 giây; nếu không tìm được bản rõ giấy phép thì bỏ.
+**Hình ảnh & chuyển động:** hai sao vàng 3D cạnh nhau: sao nhỏ đập nhanh, sao lớn sáng hơn đập chậm; dưới mỗi sao một đường sóng; rồi các chấm xếp thành đường thẳng trên đồ thị nhịp – độ sáng.
+**Góc máy:** cận hai sao, lùi ra để lộ đồ thị.
+**Chữ trên hình:** "HENRIETTA LEAVITT [1912]"; "CÀNG SÁNG, NHỊP [CÀNG CHẬM]"; chữ nhỏ "Tua nhanh: nhịp thật kéo dài nhiều ngày".
+**Công thức:** —
+**Âm thanh:** heartbeat hai nhịp khác nhau, ding khi các chấm thẳng hàng.
+**Tham chiếu engine:** sphere_mesh đổi bán kính, polyline, stagger.
+
+---
+
+### Khung 06 — Cái mốc của vũ trụ   `[60 tiếng · ~17,6 s]`
+
+**Voice:** Nhờ sao Xê-phê-ít, khoảng một trăm năm trước, Hấp-bồ chứng minh Tiên Nữ là một thiên hà khác, nằm ngoài Ngân Hà. Còn khoảng cách tới Đám Mây Ma-gien-lăng Lớn nay đã đo được với sai số chỉ khoảng một phần trăm. Nó thành cái mốc để chỉnh thước, rồi đo ra xa hơn nữa.
+
+**Kiến thức:** Hubble tìm sao Cepheid trong Andromeda 1923–1924. Khoảng cách LMC chính xác tới 1 % nhờ 20 cặp sao che nhau (Pietrzyński và cộng sự, Nature 2019). Đây là một bậc của "thang khoảng cách vũ trụ".
+**Cảnh thật:** ảnh thiên hà Tiên Nữ của NASA; hai thiên hà nền lộ ra sau LMC trong ảnh Roman.
+**Hình ảnh & chuyển động:** cái thang 3D vươn từ Trái Đất: bậc gần là LMC, bậc tiếp là Tiên Nữ, các bậc sau là thiên hà xa; mỗi bậc sáng lên lần lượt.
+**Góc máy:** bay dọc theo thang, từ gần ra xa.
+**Chữ trên hình:** "TIÊN NỮ: [THIÊN HÀ KHÁC]"; "SAI SỐ [KHOẢNG 1%]"; "THANG ĐO [VŨ TRỤ]".
+**Công thức:** —
+**Âm thanh:** reveal, pop từng bậc, whoosh.
+**Tham chiếu engine:** Scene3, box_mesh (bậc thang), ảnh thật dạng blit.
+
+---
+
+### Khung 07 — Con mắt rộng   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Rô-man chụp vùng này để hiệu chuẩn, trước khi chính thức làm việc vào khoảng đầu năm sau. Mỗi lần chụp, nó bao được vùng trời rộng gấp ít nhất một trăm lần kính Hấp-bồ. Vậy nên hãy nhớ: một ngôi sao nhấp nháy có thể cho ta biết vũ trụ rộng tới đâu.
+
+**Kiến thức:** Phóng 30/8/2026, đang hiệu chuẩn, hoạt động khoa học chính thức chậm nhất 1/1/2027 (NASA).
+**Cảnh thật:** hình minh hoạ hoặc video kính Roman của NASA; kết bằng ảnh toàn cảnh LMC.
+**Hình ảnh & chuyển động:** một ô vuông nhỏ (Hubble) đặt cạnh khung nhìn lớn của Roman trên nền trời sao; kéo lùi khỏi biển sao, một ngôi còn nhấp nháy tới lúc mờ đen.
+**Góc máy:** lùi xa chậm, đối xứng với khung 1.
+**Chữ trên hình:** "VÙNG NHÌN RỘNG GẤP [HƠN 100 LẦN]"; "SAO NHẤP NHÁY = [THƯỚC ĐO VŨ TRỤ]".
+**Công thức:** —
+**Âm thanh:** riser nhẹ, shimmer, gong nhỏ ở cuối.
+**Tham chiếu engine:** panel (khung nhìn), blit ảnh thật, phu_de.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Số sao trong ảnh | hơn 10 triệu (10–15 triệu) | NASA, bài phát hành và trang ảnh LMC | chắc |
+| Khoảng cách LMC | khoảng 160.000 năm ánh sáng | Nature 567, 200 (2019): 49,59 kpc; NASA: 163.000 | chắc |
+| Sai số khoảng cách LMC | khoảng 1 % | Nature 567, 200 (2019), https://arxiv.org/abs/1903.08096 | chắc |
+| Sao càng sáng nhịp càng chậm | định luật Leavitt, 1912 | NASA; https://arxiv.org/html/2502.17438v2 | chắc |
+| Xa gấp 2, sáng còn 1/4 | định luật bình phương nghịch đảo | kiến thức giáo khoa | chắc |
+| Hubble và Andromeda | 1923–1924 | Đại học Heidelberg, https://structures.uni-heidelberg.de/blog/posts/2024_03_womens_day/ | chắc (chỉ nói "khoảng 100 năm trước") |
+| Vùng nhìn của Roman | ít nhất 100 lần Hubble | NASA, https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/ | chắc |
+| Bắt đầu làm việc chính thức | chậm nhất 1/1/2027 | NASA | chắc |
+
+## Cảnh thật dự kiến tải (NASA, ghi nguồn trên hình "Ảnh: NASA, STScI, Caltech/IPAC")
+- Ảnh toàn cảnh, cụm sao NGC 1916, tinh vân N119, thiên hà nền: https://science.nasa.gov/asset/roman/large-magellanic-cloud/
+- Video sao nhấp nháy thật (39 s): https://science.nasa.gov/video-detail/amf-f01c7550-b18e-492f-8860-cca5fb9fe514/
+- Ảnh Tiên Nữ và hình kính Roman: chọn trên nasa.gov lúc dựng, ghi đủ ở `assets/CREDIT.txt`.
+
+## Hiểu sai phổ biến đã tránh
+- "Sao lấp lánh là sao đang đổi sáng": phần lớn là do không khí Trái Đất.
+- "Sao mờ là sao ở xa": có thể chỉ là sao yếu.
+- "Roman đã quay được sao Cepheid": chưa, đợt chụp này chưa đủ dài.

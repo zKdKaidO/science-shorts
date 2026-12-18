@@ -1,0 +1,130 @@
+# Kim la bàn chỉ về đâu khi bật công tắc? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #005, Vật lí 12 / Bài 14. Từ trường. Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 120 giây · 7 khung · 408 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Không khuyến khích nối tắt pin bằng dây trần; hình ghi rõ nguồn có giới hạn dòng.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Nhìn từ trên xuống. Dây thẳng song song trục Bắc Nam, cao hơn la bàn. Mô phỏng nguồn giới hạn dòng, đảo chiều và rải các kim quanh dây thẳng đứng.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Kim vừa quay đi
+- Phần 2 — Cơ chế (khung 2–6): Thủ phạm phía trên; Đổi chiều dòng điện; Loại trừ rung tay; Vòng la bàn quanh dây; Quy tắc nắm tay phải
+- Phần 3 — Kết (khung 7): Tổng hai từ trường
+- **Màu cố định:** Dây dẫn và dòng điện: cam. Đường sức từ của dây: xanh lam. Từ trường Trái Đất: xanh lá nhạt. Kim la bàn: đầu Bắc đỏ, đầu Nam trắng.
+- **Phong cách camera:** Nhìn từ trên xuống suốt thí nghiệm đầu; chuyển sang nhìn nghiêng 3/4 khi dựng dây đứng; quay lại góc trên xuống ở khung kết.
+
+---
+
+### Khung 01 — Kim vừa quay đi   `[59 tiếng · ~17 s]`
+
+**Voice:** Đặt một chiếc la bàn lên bàn gỗ và xoay tờ giấy bên dưới cho chữ Bắc trùng với đầu kim. Từ giờ đến cuối thí nghiệm, cả bàn, tờ giấy lẫn chiếc la bàn đều đứng yên. Mình chỉ cần bấm một công tắc ở đầu bàn bên kia. Bạn nhìn thấy đầu kim vừa quay đi chứ?
+
+**Kiến thức:** Thí nghiệm Oersted: dòng điện gây ra từ trường làm lệch kim la bàn.
+**Hình ảnh & chuyển động:** Bàn gỗ nhìn từ trên. La bàn đặt trên tờ giấy có vạch Bắc bằng mực. Một bàn tay bấm công tắc ở mép bàn xa; đầu kim đỏ quay lệch khỏi vạch rồi dừng.
+**Góc máy:** Tĩnh từ trên xuống, phóng nhẹ vào la bàn lúc kim quay.
+**Chữ trên hình:** Bắc
+**Công thức:** —
+**Âm thanh:** tick khi bấm công tắc, whoosh nhẹ khi kim quay
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Thủ phạm phía trên   `[56 tiếng · ~16 s]`
+
+**Voice:** Thủ phạm là đoạn dây đồng căng phía trên la bàn, chạy dọc theo hướng ban đầu của kim. Lúc công tắc mở, sợi dây đã có mặt ở đó mà chẳng gây ra thay đổi rõ rệt. Khi đóng mạch, trong dây có dòng điện. Một từ trường xuất hiện trong không gian quanh dây.
+
+**Kiến thức:** Dây dẫn có dòng điện tạo ra từ trường trong không gian quanh dây.
+**Hình ảnh & chuyển động:** Hiện đoạn dây đồng căng ngay trên la bàn, song song vạch Bắc. Lúc công tắc mở, dây xám. Đóng mạch: dây chuyển cam, chấm sáng chạy dọc dây, các vòng đường sức xanh lam lan ra quanh dây.
+**Góc máy:** Nghiêng 3/4 để thấy dây nằm cao hơn la bàn.
+**Chữ trên hình:** Dòng điện → từ trường
+**Công thức:** —
+**Âm thanh:** zap nhỏ khi đóng mạch
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Đổi chiều dòng điện   `[46 tiếng · ~14 s]`
+
+**Voice:** Thử đoán xem nếu đổi hai đầu nối của nguồn điện một chiều, kim sẽ quay tiếp theo hướng cũ hay quay ngược lại? Mình ngắt điện, đợi kim trở về, rồi mới đổi chiều dòng điện. Lần này đầu kim lệch sang phía đối diện.
+
+**Kiến thức:** Chiều của từ trường phụ thuộc chiều dòng điện.
+**Hình ảnh & chuyển động:** Hai thẻ dự đoán "quay tiếp" và "quay ngược". Ngắt điện, kim trở về vạch. Đảo hai đầu nối nguồn (mũi tên dòng đổi chiều), kim lệch sang phía đối diện.
+**Góc máy:** Trên xuống.
+**Chữ trên hình:** Đảo chiều dòng
+**Công thức:** —
+**Âm thanh:** pop cho thẻ dự đoán, tick khi đảo
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Loại trừ rung tay   `[57 tiếng · ~17 s]`
+
+**Voice:** Như vậy ngay cả hướng của tác động cũng phụ thuộc vào chiều dòng điện. Để loại trừ khả năng tay bấm làm rung bàn, mình thử lại một lần với công tắc đã tách khỏi nguồn. Tiếng tách vẫn vang lên rất rõ. Còn đầu kim thì vẫn nằm sát vạch mực trên giấy như cũ.
+
+**Kiến thức:** Đối chứng: tách công tắc khỏi nguồn để loại tác động cơ học.
+**Hình ảnh & chuyển động:** Công tắc tách khỏi mạch, dây nối bị cắt và mờ đi. Bấm công tắc: sóng âm "tách" hiện ra, kim nằm yên trên vạch mực.
+**Góc máy:** Trên xuống, cận la bàn.
+**Chữ trên hình:** Không có dòng: kim đứng yên
+**Công thức:** —
+**Âm thanh:** tick to rõ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Vòng la bàn quanh dây   `[61 tiếng · ~18 s]`
+
+**Voice:** Ta dựng đứng đoạn dây, cho nó xuyên qua tâm một tấm bìa nằm ngang. Trên bìa có một vòng những la bàn tí hon. Nếu từ trường do dây đủ mạnh so với từ trường nền, các kim gần như nối đuôi nhau quanh dây. Di chuyển một chiếc ra xa hơn, ảnh hưởng của Trái Đất dần lộ rõ.
+
+**Kiến thức:** Đường sức từ của dòng điện thẳng là các đường tròn đồng tâm quanh dây.
+**Hình ảnh & chuyển động:** Dây dựng đứng xuyên tâm tấm bìa nằm ngang. Tám la bàn tí hon xếp vòng quanh; khi có dòng, các kim xoay nối đuôi thành vòng tròn. Kéo một la bàn ra xa, kim dần quay về hướng Bắc.
+**Góc máy:** Nghiêng 3/4 rồi nâng dần lên nhìn từ trên xuống.
+**Chữ trên hình:** Gần dây: kim nối thành vòng
+**Công thức:** —
+**Âm thanh:** shimmer khi các kim xếp vòng
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Quy tắc nắm tay phải   `[62 tiếng · ~18 s]`
+
+**Voice:** Để nhớ chiều của vòng đó, hãy tưởng tượng tay phải đang nắm dây. Ngón cái duỗi theo chiều dòng điện quy ước. Các ngón còn lại khum theo chiều đường sức từ. Thử áp dụng ngay cho hai chiếc la bàn ở hai phía đối diện của dây. Cùng một dòng điện nhưng hướng trường tại hai chỗ lại ngược nhau.
+
+**Kiến thức:** Quy tắc nắm tay phải xác định chiều đường sức quanh dòng điện thẳng.
+**Hình ảnh & chuyển động:** Bàn tay phải vẽ nét nắm quanh dây: ngón cái theo chiều dòng, bốn ngón khum theo đường sức. Hai la bàn ở hai phía đối diện của dây sáng lên với hai mũi tên ngược chiều.
+**Góc máy:** Từ trên xuống, dây là một chấm.
+**Chữ trên hình:** Nắm tay phải
+**Công thức:** —
+**Âm thanh:** pop cho mỗi la bàn
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Tổng hai từ trường   `[67 tiếng · ~20 s]`
+
+**Voice:** Vậy tại sao ở đầu video, kim chỉ lệch một góc rồi dừng, thay vì quay hẳn một góc vuông? Trái Đất vẫn ở đó. Kim la bàn lựa theo tổng tác dụng của các từ trường tại chỗ. Nếu bạn muốn biết riêng sợi dây đóng góp bao nhiêu, chính góc lệch so với vạch Bắc lúc đầu lại trở thành một số đo hữu ích.
+
+**Kiến thức:** Kim la bàn chỉ theo từ trường tổng hợp tại chỗ đặt kim.
+**Hình ảnh & chuyển động:** Quay lại la bàn ban đầu. Vẽ mũi tên xanh lá (Trái Đất) hướng Bắc và mũi tên xanh lam (dây) hướng ngang; ghép hình bình hành, mũi tên tổng trùng hướng kim. Cung góc lệch tô vàng.
+**Góc máy:** Trên xuống, phóng vào la bàn.
+**Chữ trên hình:** Góc lệch = phép đo
+**Công thức:** —
+**Âm thanh:** ding khi mũi tên tổng trùng kim
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Góc lệch của kim | Không nêu số; kim lệch một góc nhỏ hơn 90° | OpenStax UP2 ch.12 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 12-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-summary | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Kim quay vì dây hút kim loại: thực ra kim không quay khi dây chưa có dòng.
+- Kim sẽ quay hẳn 90°: kim chỉ theo tổng từ trường của dây và của Trái Đất.

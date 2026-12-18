@@ -1,0 +1,28 @@
+{
+  "tag": "PHÂN RÃ NGẪU NHIÊN",
+  "moods": [
+    "nhe_nhang",
+    "nhe_nhang",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "tick",
+      -34
+    ],
+    "2": [
+      "pop",
+      -37
+    ],
+    "5": [
+      "tick",
+      -35
+    ]
+  },
+  "photo": {},
+  "bg": 0,
+  "accent": "70f0cf"
+}

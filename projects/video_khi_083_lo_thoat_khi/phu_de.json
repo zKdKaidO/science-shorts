@@ -1,0 +1,289 @@
+[
+  [
+    {
+      "loi": "Hai bình khí đang đặt trên hai chiếc cân.",
+      "chu": "Hai bình khí đang đặt\ntrên hai chiếc cân.",
+      "co": 53
+    },
+    {
+      "loi": "Bên trái là helium, bên phải là argon.",
+      "chu": "Bên trái là helium,\nbên phải là argon.",
+      "co": 53
+    },
+    {
+      "loi": "Cả hai bình cùng thể tích,",
+      "chu": "Cả hai bình cùng thể tích,",
+      "co": 47
+    },
+    {
+      "loi": "cùng áp suất và cùng nhiệt độ.",
+      "chu": "cùng áp suất\nvà cùng nhiệt độ.",
+      "co": 53
+    },
+    {
+      "loi": "Trên mỗi bình có một lỗ cực nhỏ như nhau,",
+      "chu": "Trên mỗi bình có\nmột lỗ cực nhỏ như nhau,",
+      "co": 47
+    },
+    {
+      "loi": "dẫn ra vùng chân không.",
+      "chu": "dẫn ra vùng chân không.",
+      "co": 47
+    },
+    {
+      "loi": "Khi mở hai lỗ cùng lúc,",
+      "chu": "Khi mở hai lỗ cùng lúc,",
+      "co": 53
+    },
+    {
+      "loi": "bình nào sẽ mất khí nhanh hơn nhỉ?",
+      "chu": "bình nào sẽ mất khí\nnhanh hơn nhỉ?",
+      "co": 53
+    },
+    {
+      "loi": "Câu trả lời còn tùy bạn đang nhìn vào đâu.",
+      "chu": "Câu trả lời còn tùy\nbạn đang nhìn vào đâu.",
+      "co": 51
+    }
+  ],
+  [
+    {
+      "loi": "Hãy phóng to một lỗ.",
+      "chu": "Hãy phóng to một lỗ.",
+      "co": 53
+    },
+    {
+      "loi": "Trước khi đụng hạt khác,",
+      "chu": "Trước khi đụng hạt khác,",
+      "co": 47
+    },
+    {
+      "loi": "một hạt khí bay được một quãng đường nào đó.",
+      "chu": "một hạt khí bay được\nmột quãng đường nào đó.",
+      "co": 47
+    },
+    {
+      "loi": "Quãng đường ấy lúc dài, lúc ngắn.",
+      "chu": "Quãng đường ấy\nlúc dài, lúc ngắn.",
+      "co": 53
+    },
+    {
+      "loi": "Đo nhiều lần rồi lấy trung bình,",
+      "chu": "Đo nhiều lần\nrồi lấy trung bình,",
+      "co": 53
+    },
+    {
+      "loi": "ta gọi đó là quãng đường tự do trung bình.",
+      "chu": "ta gọi đó là\nquãng đường tự do trung bình.",
+      "co": 39
+    },
+    {
+      "loi": "Lỗ đang xét nhỏ hơn rất nhiều so với quãng đó.",
+      "chu": "Lỗ đang xét nhỏ hơn\nrất nhiều so với quãng đó.",
+      "co": 45
+    },
+    {
+      "loi": "Vách lại rất mỏng.",
+      "chu": "Vách lại rất mỏng.",
+      "co": 53
+    },
+    {
+      "loi": "Một hạt bay trúng cửa có thể đi thẳng ra ngoài.",
+      "chu": "Một hạt bay trúng cửa\ncó thể đi thẳng ra ngoài.",
+      "co": 47
+    }
+  ],
+  [
+    {
+      "loi": "Bây giờ hãy tưởng tượng bạn đang đứng gác bên cửa.",
+      "chu": "Bây giờ hãy tưởng tượng\nbạn đang đứng gác bên cửa.",
+      "co": 43
+    },
+    {
+      "loi": "Những hạt khí trong phòng bay tứ phía,",
+      "chu": "Những hạt khí trong phòng\nbay tứ phía,",
+      "co": 43
+    },
+    {
+      "loi": "chạm vào tường rồi bật trở lại.",
+      "chu": "chạm vào tường\nrồi bật trở lại.",
+      "co": 53
+    },
+    {
+      "loi": "Thỉnh thoảng mới có một hạt trúng lỗ.",
+      "chu": "Thỉnh thoảng mới có\nmột hạt trúng lỗ.",
+      "co": 53
+    },
+    {
+      "loi": "Muốn biết trong một giây có bao nhiêu hạt đi qua,",
+      "chu": "Muốn biết trong một giây\ncó bao nhiêu hạt đi qua,",
+      "co": 47
+    },
+    {
+      "loi": "ta cần biết trong phòng có bao nhiêu hạt",
+      "chu": "ta cần biết trong phòng\ncó bao nhiêu hạt",
+      "co": 49
+    },
+    {
+      "loi": "trên mỗi đơn vị thể tích,",
+      "chu": "trên mỗi đơn vị thể tích,",
+      "co": 49
+    },
+    {
+      "loi": "và chúng di chuyển nhanh đến mức nào.",
+      "chu": "và chúng di chuyển\nnhanh đến mức nào.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Lúc đầu, hai khí lí tưởng cùng áp suất và nhiệt độ,",
+      "chu": "Lúc đầu, hai khí lí tưởng\ncùng áp suất và nhiệt độ,",
+      "co": 47
+    },
+    {
+      "loi": "nên trong mỗi mét khối đều có cùng số hạt.",
+      "chu": "nên trong mỗi mét khối\nđều có cùng số hạt.",
+      "co": 53
+    },
+    {
+      "loi": "Nhưng một nguyên tử argon nặng gần gấp mười lần",
+      "chu": "Nhưng một nguyên tử argon\nnặng gần gấp mười lần",
+      "co": 43
+    },
+    {
+      "loi": "một nguyên tử helium.",
+      "chu": "một nguyên tử helium.",
+      "co": 53
+    },
+    {
+      "loi": "Ở cùng nhiệt độ,",
+      "chu": "Ở cùng nhiệt độ,",
+      "co": 53
+    },
+    {
+      "loi": "tốc độ trung bình của helium lớn hơn.",
+      "chu": "tốc độ trung bình\ncủa helium lớn hơn.",
+      "co": 53
+    },
+    {
+      "loi": "Vì thế, mỗi giây,",
+      "chu": "Vì thế, mỗi giây,",
+      "co": 53
+    },
+    {
+      "loi": "chúng có nhiều cơ hội hơn để gặp đúng cái lỗ.",
+      "chu": "chúng có nhiều cơ hội hơn\nđể gặp đúng cái lỗ.",
+      "co": 47
+    }
+  ],
+  [
+    {
+      "loi": "Định luật Graham cho ta con số cụ thể.",
+      "chu": "Định luật Graham\ncho ta con số cụ thể.",
+      "co": 53
+    },
+    {
+      "loi": "Lấy khối lượng mol của argon là bốn mươi,",
+      "chu": "Lấy khối lượng mol\ncủa argon là bốn mươi,",
+      "co": 51
+    },
+    {
+      "loi": "chia cho của helium là bốn, được mười.",
+      "chu": "chia cho của helium\nlà bốn, được mười.",
+      "co": 53
+    },
+    {
+      "loi": "Lấy căn bậc hai của mười,",
+      "chu": "Lấy căn bậc hai của mười,",
+      "co": 47
+    },
+    {
+      "loi": "ta được khoảng ba phẩy mười sáu.",
+      "chu": "ta được khoảng 3,16.",
+      "co": 53
+    },
+    {
+      "loi": "Vậy nếu bên argon có một trăm hạt đi qua,",
+      "chu": "Vậy nếu bên argon\ncó một trăm hạt đi qua,",
+      "co": 51
+    },
+    {
+      "loi": "thì trong cùng khoảng thời gian ban đầu ấy,",
+      "chu": "thì trong cùng khoảng\nthời gian ban đầu ấy,",
+      "co": 51
+    },
+    {
+      "loi": "bên helium có khoảng ba trăm mười sáu hạt,",
+      "chu": "bên helium\ncó khoảng 316 hạt,",
+      "co": 53
+    },
+    {
+      "loi": "tính theo trung bình.",
+      "chu": "tính theo trung bình.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Nhưng giờ nhìn xuống cân.",
+      "chu": "Nhưng giờ nhìn xuống cân.",
+      "co": 45
+    },
+    {
+      "loi": "Mỗi hạt argon nặng gấp mười,",
+      "chu": "Mỗi hạt argon\nnặng gấp mười,",
+      "co": 53
+    },
+    {
+      "loi": "nên một trăm hạt argon",
+      "chu": "nên một trăm hạt argon",
+      "co": 49
+    },
+    {
+      "loi": "nặng bằng khoảng một nghìn hạt helium.",
+      "chu": "nặng bằng khoảng\nmột nghìn hạt helium.",
+      "co": 53
+    },
+    {
+      "loi": "So một nghìn với ba trăm mười sáu,",
+      "chu": "So một nghìn\nvới ba trăm mười sáu,",
+      "co": 53
+    },
+    {
+      "loi": "bên argon lại mất khối lượng nhanh hơn",
+      "chu": "bên argon lại mất\nkhối lượng nhanh hơn",
+      "co": 53
+    },
+    {
+      "loi": "khoảng ba phẩy hai lần.",
+      "chu": "khoảng ba phẩy hai lần.",
+      "co": 49
+    },
+    {
+      "loi": "Kết quả này chỉ áp dụng cho giai đoạn đầu",
+      "chu": "Kết quả này chỉ áp dụng\ncho giai đoạn đầu",
+      "co": 51
+    },
+    {
+      "loi": "với lỗ thoát cực nhỏ.",
+      "chu": "với lỗ thoát cực nhỏ.",
+      "co": 53
+    },
+    {
+      "loi": "Đếm hạt thì helium thắng.",
+      "chu": "Đếm hạt thì helium thắng.",
+      "co": 47
+    },
+    {
+      "loi": "Đặt lên cân, argon mới là bên",
+      "chu": "Đặt lên cân,\nargon mới là bên",
+      "co": 53
+    },
+    {
+      "loi": "nhẹ đi nhanh hơn.",
+      "chu": "nhẹ đi nhanh hơn.",
+      "co": 53
+    }
+  ]
+]

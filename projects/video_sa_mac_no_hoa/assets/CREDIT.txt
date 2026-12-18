@@ -1,0 +1,23 @@
+NGUỒN TƯ LIỆU — video_sa_mac_no_hoa
+
+Ảnh vệ tinh (tư liệu sự kiện 2026, phạm vi công cộng NASA):
+- atacamabloom_oli_20260914.jpg, atacamabloom_oli2_20261024.jpg, goc/atacamadesert_oli_20260914_lrg.jpg, goc/atacamadesert_oli2_20261024_lrg.jpg
+  NASA Earth Observatory images by Michala Garrison, using Landsat data from the U.S. Geological Survey. "El Niño Rains Paint the Atacama", 19/11/2026.
+  https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/
+- iss_atacama.jpg — NASA, ảnh iss074e0315662 (13/2/2026), sa mạc Atacama nhìn từ Trạm Vũ trụ Quốc tế. Phạm vi công cộng.
+
+Ảnh hoa mặt đất (ẢNH MINH HỌA từ các mùa hoa trước, Wikimedia Commons):
+- hoa_tham_hong.jpg — "Desierto florido 2010", Joselyn Anfossi Mardones, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Desierto_florido_2010.jpg
+- hoa_doi_nui.jpg — "Desierto Florido 1" (2017), Chang Hyon Lee, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Desierto_Florido_1.jpg
+- hoa_suong_mu.jpg — "Desierto Florido 2" (2017), Chang Hyon Lee, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Desierto_Florido_2.jpg
+- pata_de_guanaco.jpg — "Cistanthe grandiflora", Mar del Sur, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Cistanthe_grandiflora.jpg
+- cay_tren_da.jpg — "Desierto florido 2015 (21922546479)", Pato Novoa, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Desierto_florido_2015_(21922546479).jpg
+- hoa_toan_canh.jpg — "Desierto florido 2015 (21921600578)", Pato Novoa, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Desierto_florido_2015_(21921600578).jpg
+- nolana.jpg — "Nolana baccata, suspiro blanco" (2017), Pontificia Universidad Católica de Chile, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Nolana_baccata,_suspiro_blanco.jpg
+- garra_de_leon.jpg — "Garra de León Bomarea ovallei" (2017), Leenarti, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Garra_de_Le%C3%B3n_Bomarea_ovallei.jpg
+- hoa_llanos_challe.jpg — "Desierto Florido Llanos de Challe" (2017), Orlando Muñoz Amigo, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Desierto_Florido_Llanos_de_Challe.jpg
+Ảnh CC BY-SA được cắt khung và chồng chữ; bản chỉnh sửa theo cùng giấy phép.
+
+Không dùng: ảnh mặt đất của PUCV trên trang NASA (chỉ được dùng có phép, không phải phạm vi công cộng).
+
+Không dùng trong bản dựng cuối (chỉ giữ bản gốc ở goc/): cay_tren_da.jpg, garra_de_leon.jpg, hoa_llanos_challe.jpg.

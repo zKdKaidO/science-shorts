@@ -1,0 +1,130 @@
+# Động cơ điện vượt qua nửa vòng khó nhất ra sao? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #069, Vật lí 12 / Bài 15. Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ (mở rộng). Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 122 giây · 7 khung · 415 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Mô hình khung một vòng, bỏ qua ma sát chi tiết.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Mô hình động cơ một chiều với khung một vòng và cổ góp hai nửa. Dừng trước và sau vị trí mômen bằng không. So khi nối cố định và khi đảo dòng.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Quay rồi dừng
+- Phần 2 — Cơ chế (khung 2–6): Nhìn dọc trục; Như xoay vô lăng; Vị trí chết; Vượt qua rồi bị kéo về; Cổ góp
+- Phần 3 — Kết (khung 7): Nhiều cuộn lệch góc
+- **Màu cố định:** Khung dây và dòng điện: cam. Lực từ: vàng. Nam châm: cực Bắc đỏ, cực Nam xanh lam. Cổ góp: đồng; chổi than: xám đậm.
+- **Phong cách camera:** Nhìn 3/4 động cơ → nhìn dọc trục (khung thành một đoạn thẳng) → cận cổ góp.
+
+---
+
+### Khung 01 — Quay rồi dừng   `[68 tiếng · ~20 s]`
+
+**Voice:** Một đoạn dây có dòng điện đặt trong từ trường có thể bị đẩy sang bên. Gấp dây thành một cái khung, ta còn có thể khiến nó quay. Nhưng hãy thử lắp một động cơ đơn giản tới đúng bước ấy rồi bật điện. Khung quay được một đoạn, lắc lư vài cái và dừng. Vì sao nó chẳng chịu quay mãi như cánh quạt trên bàn?
+
+**Kiến thức:** Khung dây có dòng điện trong từ trường chịu tác dụng làm quay.
+**Hình ảnh & chuyển động:** Đoạn dây bị đẩy sang bên; gập thành khung, khung quay. Động cơ tự lắp: quay một đoạn, lắc lư rồi dừng. Quạt bàn bên cạnh vẫn quay đều.
+**Góc máy:** 3/4.
+**Chữ trên hình:** Vì sao dừng lại?
+**Công thức:** —
+**Âm thanh:** tick khi bật
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Nhìn dọc trục   `[63 tiếng · ~18 s]`
+
+**Voice:** Hãy nhìn từ phía đầu trục. Hai cạnh đối diện của khung nằm trong từ trường giữa hai cực nam châm. Dòng điện chạy dọc cạnh bên trái theo một chiều rồi trở về ở cạnh bên phải theo chiều ngược lại. Vì vậy hai cạnh chịu hai lực ngược hướng nhau, một bên bị đẩy lên, bên còn lại bị đẩy xuống.
+
+**Kiến thức:** Hai cạnh khung có dòng ngược chiều chịu lực ngược chiều.
+**Hình ảnh & chuyển động:** Nhìn từ đầu trục: khung là một đoạn thẳng, hai đầu là chấm và dấu nhân (dòng ra, dòng vào). Mũi tên vàng: một bên lên, một bên xuống.
+**Góc máy:** Dọc trục.
+**Chữ trên hình:** Hai lực ngược hướng
+**Công thức:** —
+**Âm thanh:** pop cho mỗi mũi tên
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Như xoay vô lăng   `[42 tiếng · ~12 s]`
+
+**Voice:** Hai lực tác dụng ở hai chỗ khác nhau, giống như hai tay bạn đang xoay vô lăng. Khung bắt đầu quay. Nhưng khi xoay đi, khoảng cách vuông góc từ trục đến đường tác dụng của mỗi lực cũng thay đổi.
+
+**Kiến thức:** Mômen ngẫu lực phụ thuộc cánh tay đòn.
+**Hình ảnh & chuyển động:** Hình hai tay xoay vô lăng. Khung quay; đoạn cánh tay đòn từ trục tới đường lực được tô sáng, ngắn dần.
+**Góc máy:** Dọc trục.
+**Chữ trên hình:** Cánh tay đòn ngắn dần
+**Công thức:** —
+**Âm thanh:** whoosh nhẹ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Vị trí chết   `[45 tiếng · ~13 s]`
+
+**Voice:** Có một vị trí mà cả hai đường lực đi qua trục. Lúc ấy tác dụng làm quay bằng không. Nhìn từ đầu trục, bạn có thể tự kiểm tra bằng cách kéo dài hai mũi tên lực cho tới khi chúng chạm tâm quay.
+
+**Kiến thức:** Mômen bằng không khi đường tác dụng của lực đi qua trục.
+**Hình ảnh & chuyển động:** Khung tới vị trí mặt khung vuông góc đường sức. Kéo dài hai mũi tên lực bằng nét đứt: chạm đúng tâm quay. Thẻ "mômen = 0".
+**Góc máy:** Dọc trục, phóng nhẹ.
+**Chữ trên hình:** Đường lực qua trục: mômen = 0
+**Công thức:** —
+**Âm thanh:** ding
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Vượt qua rồi bị kéo về   `[66 tiếng · ~19 s]`
+
+**Voice:** Nhờ quán tính, khung đang có tốc độ có thể vượt qua vị trí đó. Rắc rối xuất hiện ngay sau khi vượt qua. Nếu dòng điện trong khung vẫn giữ chiều cũ, hai lực giờ lại có xu hướng kéo khung quay trở về. Ta cần một cách đổi chiều dòng đúng lúc mà người đứng ngoài chẳng phải liên tục đảo hai cực pin.
+
+**Kiến thức:** Nếu dòng không đổi chiều, mômen sau vị trí chết đổi dấu.
+**Hình ảnh & chuyển động:** Khung lướt qua vị trí chết nhờ quán tính; mũi tên mômen đổi sang ngược chiều quay, khung lắc về. Biểu tượng bàn tay đảo cực pin liên tục bị gạch chéo.
+**Góc máy:** Dọc trục.
+**Chữ trên hình:** Cần đổi chiều dòng đúng lúc
+**Công thức:** —
+**Âm thanh:** tick mỗi lần lắc
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Cổ góp   `[65 tiếng · ~19 s]`
+
+**Voice:** Nhìn xuống trục, có một vòng kim loại bị chia thành hai nửa cách điện với nhau. Mỗi nửa nối với một đầu dây và cùng quay theo khung. Hai chổi tiếp xúc với nguồn thì đứng yên. Sau mỗi nửa vòng, hai nửa kim loại đổi chổi tiếp xúc, thế là dòng trong khung đảo chiều, còn chiều quay mong muốn được duy trì.
+
+**Kiến thức:** Cổ góp đảo chiều dòng trong khung sau mỗi nửa vòng.
+**Hình ảnh & chuyển động:** Cận trục: vòng kim loại chia hai nửa cách điện, hai chổi đứng yên. Quay qua nửa vòng: hai nửa đổi chổi, chấm dòng trong khung đảo chiều, mũi tên mômen giữ cùng chiều quay.
+**Góc máy:** Cận cổ góp, chèn khung nhìn dọc trục.
+**Chữ trên hình:** Sau mỗi nửa vòng: đảo dòng
+**Công thức:** —
+**Âm thanh:** tick khi đổi chổi
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Nhiều cuộn lệch góc   `[66 tiếng · ~19 s]`
+
+**Voice:** Nếu khung đơn đứng yên ngay đúng điểm khó khởi động thì sao? Nhiều động cơ thực tế dùng nhiều cuộn đặt lệch góc để khi cuộn này ít tạo mômen, cuộn khác vẫn có thể góp sức. Bộ phận nhỏ trên trục tên là cổ góp đã biến nguồn điện một chiều bên ngoài thành những lần đổi chiều vừa đúng nhịp ở bên trong.
+
+**Kiến thức:** Động cơ thực dùng nhiều cuộn đặt lệch góc để mômen không về 0.
+**Hình ảnh & chuyển động:** Khung đơn đứng yên ở vị trí chết có dấu "?". Thêm cuộn thứ hai lệch 90°: luôn có một cuộn tạo mômen. Đồ thị mômen của hai cuộn cộng lại không chạm 0.
+**Góc máy:** 3/4 rồi dọc trục.
+**Chữ trên hình:** Cổ góp: đổi chiều đúng nhịp
+**Công thức:** —
+**Âm thanh:** shimmer khi kết
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Vị trí mômen bằng không | Mặt khung vuông góc đường sức | OpenStax UP2 11.5 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 11-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/11-summary | 1–7 |
+| 2 | OpenStax, Physics, mục 20-2-motors-generators-and-transformers | OpenStax, Rice University | 2020 | https://openstax.org/books/physics/pages/20-2-motors-generators-and-transformers | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Lực bằng không ở vị trí chết: lực vẫn còn, chỉ đi qua trục nên không làm quay.

@@ -1,0 +1,170 @@
+[
+ [
+  [
+   0,
+   "Trên nhãn mẫu vật",
+   "Hoạt độ tại nguồn",
+   ""
+  ],
+  [
+   4.1,
+   "Người bên cạnh nhận bao nhiêu?",
+   "Thông tin ban đầu chưa đủ",
+   ""
+  ],
+  [
+   9.22,
+   "Có đổi đơn vị được không?",
+   "Từ nguồn đến người",
+   ""
+  ],
+  [
+   15.96,
+   "Theo dấu bức xạ",
+   "Cần biết hành trình và tương tác",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Đồng hồ thứ nhất",
+   "Hoạt độ của mẫu",
+   ""
+  ],
+  [
+   3.18,
+   "Một phân rã mỗi giây",
+   "Tính trung bình",
+   "1\\,\\mathrm{Bq}=1\\,\\mathrm{s}^{-1}"
+  ],
+  [
+   7.8,
+   "1 000 lần mỗi giây",
+   "Trung bình tại thời điểm xét",
+   "1\\,000\\,\\mathrm{Bq}=1\\,000\\,\\mathrm{s}^{-1}"
+  ],
+  [
+   15.0,
+   "Đếm tại nguồn",
+   "Chưa biết liều ở người",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Hạt hoặc photon",
+   "Loại và năng lượng có thể khác",
+   ""
+  ],
+  [
+   5.72,
+   "Không phải tất cả đều tới",
+   "Có thể đi lệch hoặc bị hấp thụ",
+   ""
+  ],
+  [
+   10.28,
+   "Chỉ truyền một phần",
+   "Năng lượng còn lại đi tiếp",
+   ""
+  ],
+  [
+   15.78,
+   "Còn thiếu dữ kiện",
+   "Mô đã hấp thụ bao nhiêu năng lượng?",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Đồng hồ thứ hai",
+   "Liều hấp thụ",
+   ""
+  ],
+  [
+   2.14,
+   "Năng lượng trên khối lượng",
+   "E là năng lượng hấp thụ",
+   "D=\\frac{E}{m}"
+  ],
+  [
+   7.06,
+   "Ví dụ riêng về liều hấp thụ",
+   "Một khối nhận trọn 1 J",
+   "\\frac{1\\,\\mathrm{J}}{1\\,\\mathrm{kg}}=1\\,\\mathrm{Gy}"
+  ],
+  [
+   10.6,
+   "Vẫn chỉ có 1 J",
+   "Chia đều cho hai khối bằng nhau",
+   "D=\\frac{1\\,\\mathrm{J}}{2\\,\\mathrm{kg}}"
+  ],
+  [
+   14.68,
+   "Mỗi khối nhận một nửa",
+   "Liều trung bình",
+   "\\frac{1\\,\\mathrm{J}}{2\\,\\mathrm{kg}}=0{,}5\\,\\mathrm{Gy}"
+  ]
+ ],
+ [
+  [
+   0,
+   "Đồng hồ thứ ba",
+   "Xét thêm loại bức xạ",
+   ""
+  ],
+  [
+   3.86,
+   "Cùng liều hấp thụ",
+   "Tác động sinh học có thể khác",
+   ""
+  ],
+  [
+   9.12,
+   "Liều tương đương",
+   "Tính đến loại bức xạ",
+   ""
+  ],
+  [
+   14.62,
+   "Liều hiệu dụng",
+   "Xét thêm độ nhạy của từng mô",
+   ""
+  ],
+  [
+   18.82,
+   "Đều dùng sievert",
+   "Hai đại lượng khác nhau",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Trở lại với mẫu vật",
+   "Bq cho biết hoạt độ",
+   ""
+  ],
+  [
+   5.72,
+   "Cần biết thêm điều gì?",
+   "Điều kiện phơi nhiễm có ý nghĩa",
+   ""
+  ],
+  [
+   12.34,
+   "Ba đại lượng khác nhau",
+   "Hãy xem đơn vị trước khi so sánh",
+   ""
+  ],
+  [
+   16.24,
+   "Không thể đổi thẳng",
+   "Bq không tự cho biết số Sv",
+   ""
+  ]
+ ]
+]

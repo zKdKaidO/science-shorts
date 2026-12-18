@@ -1,0 +1,356 @@
+[
+ [
+  {
+   "loi": "Bạn ném cả nắm bi vào một tấm rèm.",
+   "chu": "Bạn ném cả nắm bi\nvào một tấm rèm.",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "Gần như tất cả bay xuyên qua",
+   "chu": "Gần như tất cả\nbay xuyên qua",
+   "co": 54,
+   "t": 2.08
+  },
+  {
+   "loi": "và rơi xuống phía bên kia.",
+   "chu": "và rơi xuống\nphía bên kia.",
+   "co": 54,
+   "t": 3.96
+  },
+  {
+   "loi": "Bỗng một viên quay ngược lại,",
+   "chu": "Bỗng một viên\nquay ngược lại,",
+   "co": 54,
+   "t": 6.0
+  },
+  {
+   "loi": "rơi ngay dưới chân bạn.",
+   "chu": "rơi ngay dưới chân bạn.",
+   "co": 51,
+   "t": 8.16
+  },
+  {
+   "loi": "Nếu muốn biết bên trong tấm rèm có gì,",
+   "chu": "Nếu muốn biết bên trong\ntấm rèm có gì,",
+   "co": 49,
+   "t": 9.84
+  },
+  {
+   "loi": "bạn sẽ nhìn theo đám đông,",
+   "chu": "bạn sẽ nhìn theo\nđám đông,",
+   "co": 54,
+   "t": 12.12
+  },
+  {
+   "loi": "hay tua chậm đường bay",
+   "chu": "hay tua chậm\nđường bay",
+   "co": 54,
+   "t": 13.96
+  },
+  {
+   "loi": "của đúng viên bi vừa quay lại?",
+   "chu": "của đúng viên bi\nvừa quay lại?",
+   "co": 54,
+   "t": 15.46
+  }
+ ],
+ [
+  {
+   "loi": "Hơn một thế kỉ trước,",
+   "chu": "Hơn một thế kỉ trước,",
+   "co": 55,
+   "t": 0.0
+  },
+  {
+   "loi": "hai nhà vật lí Geiger và Marsden",
+   "chu": "hai nhà vật lí\nGeiger và Marsden",
+   "co": 53,
+   "t": 1.02
+  },
+  {
+   "loi": "gặp một chuyện tương tự.",
+   "chu": "gặp một chuyện tương tự.",
+   "co": 45,
+   "t": 2.82
+  },
+  {
+   "loi": "Tấm rèm là một lá vàng cực mỏng.",
+   "chu": "Tấm rèm là\nmột lá vàng cực mỏng.",
+   "co": 51,
+   "t": 4.64
+  },
+  {
+   "loi": "Những viên bi là các hạt alpha",
+   "chu": "Những viên bi\nlà các hạt alpha",
+   "co": 54,
+   "t": 7.32
+  },
+  {
+   "loi": "mang điện dương.",
+   "chu": "mang điện dương.",
+   "co": 58,
+   "t": 9.24
+  },
+  {
+   "loi": "Khi một hạt đập vào màn phủ chất phát sáng,",
+   "chu": "Khi một hạt đập vào\nmàn phủ chất phát sáng,",
+   "co": 48,
+   "t": 10.9
+  },
+  {
+   "loi": "người ta thấy một chớp nhỏ qua kính hiển vi.",
+   "chu": "người ta thấy một\nchớp nhỏ qua kính hiển vi.",
+   "co": 47,
+   "t": 13.32
+  },
+  {
+   "loi": "Thay đổi vị trí quan sát và đếm chớp ở từng góc,",
+   "chu": "Thay đổi vị trí quan sát\nvà đếm chớp ở từng góc,",
+   "co": 49,
+   "t": 16.26
+  },
+  {
+   "loi": "họ biết có bao nhiêu hạt đi về mỗi phía.",
+   "chu": "họ biết có bao nhiêu\nhạt đi về mỗi phía.",
+   "co": 54,
+   "t": 19.54
+  }
+ ],
+ [
+  {
+   "loi": "Nếu điện tích dương của nguyên tử trải đều",
+   "chu": "Nếu điện tích dương\ncủa nguyên tử trải đều",
+   "co": 52,
+   "t": 0.0
+  },
+  {
+   "loi": "khắp một vùng rộng, hạt alpha lao nhanh",
+   "chu": "khắp một vùng rộng,\nhạt alpha lao nhanh",
+   "co": 54,
+   "t": 2.0
+  },
+  {
+   "loi": "qua đó thường chỉ bị bẻ hướng chút ít.",
+   "chu": "qua đó thường chỉ bị\nbẻ hướng chút ít.",
+   "co": 54,
+   "t": 4.3
+  },
+  {
+   "loi": "Trong mô phỏng nhìn từ trên xuống,",
+   "chu": "Trong mô phỏng\nnhìn từ trên xuống,",
+   "co": 54,
+   "t": 7.02
+  },
+  {
+   "loi": "đúng là phần lớn hạt đi qua gần như thẳng.",
+   "chu": "đúng là phần lớn hạt\nđi qua gần như thẳng.",
+   "co": 54,
+   "t": 8.96
+  },
+  {
+   "loi": "Một số hạt lệch đi.",
+   "chu": "Một số hạt lệch đi.",
+   "co": 58,
+   "t": 12.06
+  },
+  {
+   "loi": "Và rất hiếm khi,",
+   "chu": "Và rất hiếm khi,",
+   "co": 58,
+   "t": 13.4
+  },
+  {
+   "loi": "có hạt bị bẻ ngoặt về phía xuất phát.",
+   "chu": "có hạt bị bẻ ngoặt\nvề phía xuất phát.",
+   "co": 54,
+   "t": 14.9
+  }
+ ],
+ [
+  {
+   "loi": "Hãy tua lại đúng đường bay hiếm hoi đó.",
+   "chu": "Hãy tua lại đúng\nđường bay hiếm hoi đó.",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "Hạt alpha đang tiến rất gần một vùng",
+   "chu": "Hạt alpha đang tiến\nrất gần một vùng",
+   "co": 54,
+   "t": 2.78
+  },
+  {
+   "loi": "mang nhiều điện tích dương.",
+   "chu": "mang nhiều\nđiện tích dương.",
+   "co": 54,
+   "t": 5.0
+  },
+  {
+   "loi": "Hai điện tích cùng dấu đẩy nhau.",
+   "chu": "Hai điện tích\ncùng dấu đẩy nhau.",
+   "co": 54,
+   "t": 6.38
+  },
+  {
+   "loi": "Càng tới gần, lực càng mạnh.",
+   "chu": "Càng tới gần,\nlực càng mạnh.",
+   "co": 54,
+   "t": 8.64
+  },
+  {
+   "loi": "Nếu đường bay gần như đâm thẳng vào",
+   "chu": "Nếu đường bay\ngần như đâm thẳng vào",
+   "co": 51,
+   "t": 11.4
+  },
+  {
+   "loi": "tâm vùng này, hạt có thể",
+   "chu": "tâm vùng này,\nhạt có thể",
+   "co": 54,
+   "t": 13.28
+  },
+  {
+   "loi": "chậm lại rồi quay đầu",
+   "chu": "chậm lại rồi quay đầu",
+   "co": 55,
+   "t": 14.82
+  },
+  {
+   "loi": "dù chưa hề chạm một bề mặt cứng nào.",
+   "chu": "dù chưa hề chạm\nmột bề mặt cứng nào.",
+   "co": 54,
+   "t": 16.26
+  }
+ ],
+ [
+  {
+   "loi": "Bây giờ cho hai hạt tới lệch tâm một chút,",
+   "chu": "Bây giờ cho hai hạt\ntới lệch tâm một chút,",
+   "co": 52,
+   "t": 0.0
+  },
+  {
+   "loi": "rồi lệch thêm chút nữa.",
+   "chu": "rồi lệch thêm chút nữa.",
+   "co": 50,
+   "t": 2.16
+  },
+  {
+   "loi": "Quỹ đạo cong ít dần.",
+   "chu": "Quỹ đạo cong ít dần.",
+   "co": 58,
+   "t": 3.4
+  },
+  {
+   "loi": "Nếu vùng tích điện dương",
+   "chu": "Nếu vùng\ntích điện dương",
+   "co": 54,
+   "t": 5.92
+  },
+  {
+   "loi": "rất nhỏ so với cả nguyên tử,",
+   "chu": "rất nhỏ so với\ncả nguyên tử,",
+   "co": 54,
+   "t": 7.26
+  },
+  {
+   "loi": "xác suất đi sát nó cũng rất thấp.",
+   "chu": "xác suất đi sát\nnó cũng rất thấp.",
+   "co": 54,
+   "t": 8.82
+  },
+  {
+   "loi": "Một vùng dương nhỏ xíu",
+   "chu": "Một vùng dương nhỏ xíu",
+   "co": 49,
+   "t": 11.92
+  },
+  {
+   "loi": "như vậy giải thích được",
+   "chu": "như vậy giải thích được",
+   "co": 51,
+   "t": 13.32
+  },
+  {
+   "loi": "cả biển chấm sáng phía trước",
+   "chu": "cả biển chấm sáng\nphía trước",
+   "co": 53,
+   "t": 14.56
+  },
+  {
+   "loi": "lẫn vài chấm lẻ loi phía sau.",
+   "chu": "lẫn vài chấm lẻ loi\nphía sau.",
+   "co": 53,
+   "t": 16.2
+  }
+ ],
+ [
+  {
+   "loi": "Từ những phép đếm ở nhiều góc,",
+   "chu": "Từ những phép đếm\nở nhiều góc,",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "Rutherford đi tới mô hình nguyên tử",
+   "chu": "Rutherford đi tới\nmô hình nguyên tử",
+   "co": 54,
+   "t": 1.36
+  },
+  {
+   "loi": "có một hạt nhân rất nhỏ,",
+   "chu": "có một hạt nhân rất nhỏ,",
+   "co": 47,
+   "t": 3.86
+  },
+  {
+   "loi": "mang điện dương và chứa gần hết",
+   "chu": "mang điện dương\nvà chứa gần hết",
+   "co": 54,
+   "t": 5.18
+  },
+  {
+   "loi": "khối lượng nguyên tử.",
+   "chu": "khối lượng nguyên tử.",
+   "co": 54,
+   "t": 7.68
+  },
+  {
+   "loi": "Thử tưởng tượng người quan sát",
+   "chu": "Thử tưởng tượng\nngười quan sát",
+   "co": 54,
+   "t": 9.48
+  },
+  {
+   "loi": "lúc đó chỉ đặt màn ở ngay phía trước",
+   "chu": "lúc đó chỉ đặt màn\nở ngay phía trước",
+   "co": 54,
+   "t": 11.2
+  },
+  {
+   "loi": "để hứng nơi sáng nhất.",
+   "chu": "để hứng nơi sáng nhất.",
+   "co": 53,
+   "t": 13.26
+  },
+  {
+   "loi": "Họ sẽ đếm được rất nhiều hạt,",
+   "chu": "Họ sẽ đếm được\nrất nhiều hạt,",
+   "co": 54,
+   "t": 15.5
+  },
+  {
+   "loi": "nhưng có lẽ lại bỏ lỡ chính những hạt kể",
+   "chu": "nhưng có lẽ lại bỏ lỡ\nchính những hạt kể",
+   "co": 54,
+   "t": 17.36
+  },
+  {
+   "loi": "cho mình nghe nhiều nhất về cấu trúc bên trong.",
+   "chu": "cho mình nghe nhiều nhất\nvề cấu trúc bên trong.",
+   "co": 47,
+   "t": 19.76
+  }
+ ]
+]

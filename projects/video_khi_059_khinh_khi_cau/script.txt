@@ -1,0 +1,37 @@
+# Khinh khí cầu hở miệng vì sao vẫn bay lên? — Bản sản xuất theo lời đã duyệt
+
+426 tiếng, khoảng 123 giây trước khi thu. 6 khung. Mã tra cứu 059 chỉ dùng trong hồ sơ.
+
+### Khung 01 — Miệng túi để mở   `[62 tiếng · ~18.0 s]`
+
+**Voice:** Nhìn lên từ chiếc giỏ khinh khí cầu, bạn sẽ thấy một chi tiết hơi khó tin. Ngay trên đầu người lái là một lỗ mở rất lớn. Thổi căng một quả bóng bay rồi buông tay ra, khí sẽ thoát ra ngoài. Vậy tại sao chiếc túi vải khổng lồ này vẫn nâng được cả giỏ và những người bên trong?
+
+### Khung 02 — Cân một mét khối   `[72 tiếng · ~20.9 s]`
+
+**Voice:** Mình sẽ thử cân một mét khối không khí. Hãy hình dung một khối hộp mỗi cạnh dài một mét. Trong ví dụ này, không khí ngoài trời nằm trong chiếc hộp ấy có khối lượng khoảng một phẩy hai kilôgam. Bây giờ đưa một khung hộp giống hệt như thế vào trong khinh khí cầu. Ở đó không khí nóng hơn. Bạn đoán bên nào sẽ có nhiều phân tử hơn?
+
+### Khung 03 — Không khí nóng đi đâu?   `[69 tiếng · ~20.0 s]`
+
+**Voice:** Để ý cái miệng túi nhé. Vì nó để mở, áp suất bên trong gần bằng áp suất bên ngoài ở cùng độ cao. Khi được đốt nóng, không khí trong túi có xu hướng nở ra. Đến khi vỏ túi đã căng gần hết, một phần khí có thể thoát qua miệng. Trong cùng một thể tích, bên trong túi giờ chứa ít phân tử hơn bên ngoài.
+
+### Khung 04 — Khối lượng riêng giảm   `[79 tiếng · ~22.9 s]`
+
+**Voice:** Ít hơn bao nhiêu? Giả sử nhiệt độ ngoài trời là ba trăm kelvin, còn trong túi trung bình là ba trăm sáu mươi kelvin. Cùng loại khí, gần cùng áp suất, khi nhiệt độ tuyệt đối tăng lên bao nhiêu lần, khối lượng riêng giảm đi bấy nhiêu lần. Ta lấy ba trăm chia cho ba trăm sáu mươi, được năm phần sáu. Nhân với một phẩy hai, mỗi mét khối trong túi chỉ còn một kilôgam khí.
+
+### Khung 05 — Cả túi nâng được gì?   `[65 tiếng · ~18.8 s]`
+
+**Voice:** Một mét khối chênh nhau hai trăm gam. Với một túi khí hai nghìn mét khối, hãy lấy không phẩy hai nhân với hai nghìn. Kết quả là bốn trăm kilôgam. Khí quyển đẩy túi lên bằng trọng lượng của phần không khí bị túi chiếm chỗ. Trừ đi trọng lượng khí nóng trong túi, lực còn lại vừa đủ để đỡ bốn trăm kilôgam.
+
+### Khung 06 — Trừ phần phải mang   `[79 tiếng · ~22.9 s]`
+
+**Voice:** Thế chở được luôn bốn trăm kilôgam khách ư? Ta còn phải tính cả vỏ túi, giỏ, thiết bị và nhiên liệu nữa. Nếu tất cả những thứ đó nặng hai trăm năm mươi kilôgam, phần còn lại chỉ đủ đỡ một trăm năm mươi kilôgam. Muốn bay lên, lực đẩy còn phải thắng tổng trọng lượng ấy. Bí mật nằm ở chỗ cả túi khí nóng rất lớn chứa khối khí nhẹ hơn lượng khí nó chiếm chỗ.
+
+## Cách giải và giới hạn
+
+Ví dụ cùng áp suất và thành phần. 300/360 = 5/6. Khối lượng riêng từ 1,2 xuống 1,0 kg/m³. Chênh 0,2 × 2 000 = 400 kg trước khi trừ vỏ, giỏ, thiết bị và nhiên liệu. Nếu tổng khối lượng các phần đó là 250 kg thì còn 150 kg để cân bằng.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Phạm vi |
+|---|---|---|
+| Phương trình trạng thái và đơn vị, OpenStax | https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |
+| Lực đẩy Archimedes, OpenStax | https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |

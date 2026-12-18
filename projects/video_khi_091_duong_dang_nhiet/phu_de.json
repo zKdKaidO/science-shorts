@@ -1,0 +1,319 @@
+[
+  [
+    {
+      "loi": "Mình có hai lần đọc nhiệt kế.",
+      "chu": "Mình có hai lần\nđọc nhiệt kế.",
+      "co": 53
+    },
+    {
+      "loi": "Lúc bắt đầu, ba trăm kelvin.",
+      "chu": "Lúc bắt đầu, 300 K.",
+      "co": 53
+    },
+    {
+      "loi": "Lúc kết thúc, vẫn ba trăm kelvin.",
+      "chu": "Lúc kết thúc,\nvẫn 300 K.",
+      "co": 53
+    },
+    {
+      "loi": "Trên đồ thị, mình nối hai trạng thái ấy",
+      "chu": "Trên đồ thị, mình nối\nhai trạng thái ấy",
+      "co": 53
+    },
+    {
+      "loi": "bằng một đoạn thẳng.",
+      "chu": "bằng một đoạn thẳng.",
+      "co": 53
+    },
+    {
+      "loi": "Nếu khí đi theo đúng đoạn thẳng này,",
+      "chu": "Nếu khí đi theo\nđúng đoạn thẳng này,",
+      "co": 53
+    },
+    {
+      "loi": "liệu có lúc nào nhiệt kế lại chỉ tới",
+      "chu": "liệu có lúc nào\nnhiệt kế lại chỉ tới",
+      "co": 53
+    },
+    {
+      "loi": "bốn trăm kelvin không?",
+      "chu": "400 K không?",
+      "co": 53
+    },
+    {
+      "loi": "Câu trả lời nằm ngay giữa hai điểm.",
+      "chu": "Câu trả lời nằm ngay\ngiữa hai điểm.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Hãy đọc hai trục trước.",
+      "chu": "Hãy đọc hai trục trước.",
+      "co": 49
+    },
+    {
+      "loi": "Trục ngang cho biết thể tích khí trong xilanh.",
+      "chu": "Trục ngang cho biết\nthể tích khí trong xilanh.",
+      "co": 47
+    },
+    {
+      "loi": "Trục đứng cho biết áp suất tuyệt đối.",
+      "chu": "Trục đứng cho biết\náp suất tuyệt đối.",
+      "co": 53
+    },
+    {
+      "loi": "Ở điểm đầu, khí chiếm một lít,",
+      "chu": "Ở điểm đầu,\nkhí chiếm một lít,",
+      "co": 53
+    },
+    {
+      "loi": "áp suất ba trăm kilopascal.",
+      "chu": "áp suất 300 kPa.",
+      "co": 53
+    },
+    {
+      "loi": "Ở điểm cuối, thể tích tăng lên ba lít,",
+      "chu": "Ở điểm cuối,\nthể tích tăng lên ba lít,",
+      "co": 49
+    },
+    {
+      "loi": "còn áp suất giảm xuống một trăm kilopascal.",
+      "chu": "còn áp suất\ngiảm xuống 100 kPa.",
+      "co": 53
+    },
+    {
+      "loi": "Từ đầu đến cuối,",
+      "chu": "Từ đầu đến cuối,",
+      "co": 53
+    },
+    {
+      "loi": "lượng khí vẫn giữ nguyên.",
+      "chu": "lượng khí vẫn giữ nguyên.",
+      "co": 47
+    }
+  ],
+  [
+    {
+      "loi": "Khi ta giữ nguyên lượng khí lí tưởng,",
+      "chu": "Khi ta giữ nguyên\nlượng khí lí tưởng,",
+      "co": 53
+    },
+    {
+      "loi": "nhiệt độ tuyệt đối tỉ lệ với tích",
+      "chu": "nhiệt độ tuyệt đối\ntỉ lệ với tích",
+      "co": 53
+    },
+    {
+      "loi": "của áp suất và thể tích.",
+      "chu": "của áp suất và thể tích.",
+      "co": 49
+    },
+    {
+      "loi": "Ở điểm đầu, ta lấy",
+      "chu": "Ở điểm đầu, ta lấy",
+      "co": 53
+    },
+    {
+      "loi": "một nhân ba trăm được ba trăm.",
+      "chu": "một nhân ba trăm\nđược ba trăm.",
+      "co": 53
+    },
+    {
+      "loi": "Ở điểm cuối, ba nhân một trăm,",
+      "chu": "Ở điểm cuối,\nba nhân một trăm,",
+      "co": 53
+    },
+    {
+      "loi": "cũng bằng ba trăm.",
+      "chu": "cũng bằng ba trăm.",
+      "co": 53
+    },
+    {
+      "loi": "Hai tích bằng nhau,",
+      "chu": "Hai tích bằng nhau,",
+      "co": 53
+    },
+    {
+      "loi": "hai lần đo nhiệt độ giống nhau là đúng rồi.",
+      "chu": "hai lần đo nhiệt độ\ngiống nhau là đúng rồi.",
+      "co": 51
+    },
+    {
+      "loi": "Nhưng phép tính ấy chưa cho biết",
+      "chu": "Nhưng phép tính ấy\nchưa cho biết",
+      "co": 53
+    },
+    {
+      "loi": "chuyện gì xảy ra trên đường đi.",
+      "chu": "chuyện gì xảy ra\ntrên đường đi.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Dừng lại ở chính giữa đoạn thẳng nhé.",
+      "chu": "Dừng lại ở chính giữa\nđoạn thẳng nhé.",
+      "co": 53
+    },
+    {
+      "loi": "Thể tích là hai lít,",
+      "chu": "Thể tích là hai lít,",
+      "co": 53
+    },
+    {
+      "loi": "áp suất hai trăm kilopascal.",
+      "chu": "áp suất 200 kPa.",
+      "co": 53
+    },
+    {
+      "loi": "Hai nhân hai trăm bằng bốn trăm.",
+      "chu": "Hai nhân hai trăm\nbằng bốn trăm.",
+      "co": 53
+    },
+    {
+      "loi": "So với ba trăm lúc đầu,",
+      "chu": "So với ba trăm lúc đầu,",
+      "co": 51
+    },
+    {
+      "loi": "tích này lớn gấp bốn phần ba lần.",
+      "chu": "tích này lớn gấp\nbốn phần ba lần.",
+      "co": 53
+    },
+    {
+      "loi": "Vậy nhiệt độ cũng phải tăng theo đúng tỉ lệ ấy.",
+      "chu": "Vậy nhiệt độ cũng phải\ntăng theo đúng tỉ lệ ấy.",
+      "co": 51
+    },
+    {
+      "loi": "Lấy ba trăm kelvin nhân với bốn phần ba,",
+      "chu": "Lấy 300 K\nnhân với bốn phần ba,",
+      "co": 53
+    },
+    {
+      "loi": "ta được bốn trăm kelvin.",
+      "chu": "ta được 400 K.",
+      "co": 53
+    },
+    {
+      "loi": "Khí đã nóng lên rồi lại nguội đi.",
+      "chu": "Khí đã nóng lên\nrồi lại nguội đi.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Vậy muốn giữ khí ở ba trăm kelvin",
+      "chu": "Vậy muốn giữ khí\nở 300 K",
+      "co": 53
+    },
+    {
+      "loi": "suốt hành trình thì sao?",
+      "chu": "suốt hành trình thì sao?",
+      "co": 49
+    },
+    {
+      "loi": "Ta cần giữ tích của áp suất và thể tích",
+      "chu": "Ta cần giữ tích\ncủa áp suất và thể tích",
+      "co": 51
+    },
+    {
+      "loi": "luôn bằng ba trăm theo các đơn vị đang dùng.",
+      "chu": "luôn bằng ba trăm\ntheo các đơn vị đang dùng.",
+      "co": 43
+    },
+    {
+      "loi": "Tại hai lít, lấy ba trăm chia hai,",
+      "chu": "Tại hai lít,\nlấy ba trăm chia hai,",
+      "co": 53
+    },
+    {
+      "loi": "áp suất chỉ được là một trăm năm mươi kilopascal.",
+      "chu": "áp suất chỉ được\nlà 150 kPa.",
+      "co": 53
+    },
+    {
+      "loi": "Hạ chấm giữa xuống đúng mức ấy.",
+      "chu": "Hạ chấm giữa xuống\nđúng mức ấy.",
+      "co": 53
+    },
+    {
+      "loi": "Tính thêm vài điểm,",
+      "chu": "Tính thêm vài điểm,",
+      "co": 53
+    },
+    {
+      "loi": "ta có một đường cong nằm dưới đoạn thẳng.",
+      "chu": "ta có một đường cong\nnằm dưới đoạn thẳng.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Còn một mẹo rất nhanh.",
+      "chu": "Còn một mẹo rất nhanh.",
+      "co": 49
+    },
+    {
+      "loi": "Từ điểm đang xét,",
+      "chu": "Từ điểm đang xét,",
+      "co": 53
+    },
+    {
+      "loi": "kẻ hai đường vuông góc xuống hai trục",
+      "chu": "kẻ hai đường vuông góc\nxuống hai trục",
+      "co": 51
+    },
+    {
+      "loi": "có gốc bằng không.",
+      "chu": "có gốc bằng không.",
+      "co": 53
+    },
+    {
+      "loi": "Chiều ngang là thể tích,",
+      "chu": "Chiều ngang là thể tích,",
+      "co": 49
+    },
+    {
+      "loi": "chiều cao là áp suất.",
+      "chu": "chiều cao là áp suất.",
+      "co": 53
+    },
+    {
+      "loi": "Diện tích hình chữ nhật cho ta đúng tích vừa tính.",
+      "chu": "Diện tích hình chữ nhật\ncho ta đúng tích vừa tính.",
+      "co": 45
+    },
+    {
+      "loi": "Trên đường đẳng nhiệt,",
+      "chu": "Trên đường đẳng nhiệt,",
+      "co": 51
+    },
+    {
+      "loi": "hình lúc cao gầy, lúc thấp bè,",
+      "chu": "hình lúc cao gầy,\nlúc thấp bè,",
+      "co": 53
+    },
+    {
+      "loi": "nhưng diện tích giữ nguyên.",
+      "chu": "nhưng diện tích giữ nguyên.",
+      "co": 43
+    },
+    {
+      "loi": "Còn trên đoạn thẳng,",
+      "chu": "Còn trên đoạn thẳng,",
+      "co": 53
+    },
+    {
+      "loi": "nhìn hình chữ nhật phình to ở giữa,",
+      "chu": "nhìn hình chữ nhật\nphình to ở giữa,",
+      "co": 53
+    },
+    {
+      "loi": "bạn biết ngay lúc nào khí nóng nhất.",
+      "chu": "bạn biết ngay lúc nào\nkhí nóng nhất.",
+      "co": 53
+    }
+  ]
+]

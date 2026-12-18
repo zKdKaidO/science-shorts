@@ -1,0 +1,9 @@
+Có thể đổi thẳng từ becquerel sang sievert không?
+
+Ba đơn vị Bq, Gy và Sv gắn với ba câu hỏi khác nhau. Hai ví dụ độc lập giúp phân biệt hoạt độ của nguồn với năng lượng mà vật chất hấp thụ.
+
+Nguồn khoa học
+Đơn vị hoạt độ và liều, EPA • https://www.epa.gov/radiation/radiation-terms-and-units
+Liều hấp thụ và trọng số bức xạ, IAEA • https://www-pub.iaea.org/mtcd/publications/pdf/prtm-3r1_web.pdf#page=18
+
+#VatLi12 #VatLiHatNhan #KhoaHoc

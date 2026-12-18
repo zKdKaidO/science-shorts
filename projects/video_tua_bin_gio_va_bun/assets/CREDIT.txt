@@ -1,0 +1,25 @@
+Kiểm nguồn ngày 18/12/2026. Ghi công đầy đủ trong title.txt.
+
+Ảnh minh họa Kentish Flats Offshore Wind Farm, Back ache, 10/08/2024, Wikimedia Commons. Science Shorts cắt dọc, phóng và dịch khung hình. CC0 1.0.
+https://commons.wikimedia.org/wiki/File:Kentish_Flats_Offshore_Wind_Farm.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Đường bờ theo Natural Earth, bản đồ đất liền 1:10 triệu, phạm vi công cộng. Science Shorts cắt vùng Biển Bắc, tô màu và vẽ đường đi minh họa.
+https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Âm thanh gió của crashoverride6, Freesound 146932, CC0 1.0. Nhạc và các hiệu ứng còn lại do kênh tổng hợp.
+https://freesound.org/people/crashoverride6/sounds/146932/
+
+Khung 1, u từ 0 đến 2,35 giây. goc/Kentish_Flats_Offshore_Wind_Farm.jpg
+Ảnh chụp từ tàu nhìn từ phía bắc. Mục Licensing, Back ache tự chụp và công bố theo CC0, cho phép chỉnh sửa và sử dụng thương mại. Góc dưới trái ghi “Ảnh minh họa Kentish Flats • Back ache, CC0”.
+
+Khung 3 và 7. shore.json lấy đường bao từ https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson
+Natural Earth, Tom Patterson, Nathaniel Vaughn Kelso và cộng sự. Terms of Use công bố dữ liệu vector thuộc phạm vi công cộng. Nguồn góc dưới trái. Mũi tên, tua-bin, đường đi và chấm bùn do kênh vẽ, không số hóa dữ liệu từ bài báo.
+
+Khung 1 và 5. wind_gust_01, hồ sơ audio/library/giay_phep.csv, fs146932. Hạ mức, trộn dưới lời.
+
+Đã xem nhưng không đưa vào phim
+goc/Hornsea_2_wind_farm_from_the_air.jpg của dom fellowes, 07/09/2017, CC BY 2.0. Các trụ quá nhỏ ở khung dọc.
+https://commons.wikimedia.org/wiki/File:Hornsea_2_wind_farm_from_the_air.jpg
+https://creativecommons.org/licenses/by/2.0/

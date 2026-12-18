@@ -1,0 +1,9 @@
+Hạt nhân helium có đủ 4 hạt, vì sao cân lại nhẹ hơn?
+
+Đặt hai proton và hai neutron lên bàn cân tưởng tượng trước và sau khi liên kết. Từ số đo bằng u, ta thử tính năng lượng liên kết của helium-4.
+
+Nguồn khoa học
+Hằng số CODATA 2022 và khối lượng hạt, NIST • https://physics.nist.gov/cuu/pdf/all.pdf#page=6
+Năng lượng liên kết của helium-4, UMass Amherst • https://people.umass.edu/kastor/energy/pdflectures/Lecture-21.pdf#page=22
+
+#VatLi12 #VatLiHatNhan #KhoaHoc

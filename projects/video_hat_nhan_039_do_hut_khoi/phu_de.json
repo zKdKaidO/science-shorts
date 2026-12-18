@@ -1,0 +1,350 @@
+[
+ [
+  {
+   "loi": "Trên một chiếc cân tưởng tượng,",
+   "chu": "Trên một chiếc cân\ntưởng tượng,",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "mình đặt hai proton và hai neutron",
+   "chu": "mình đặt hai proton\nvà hai neutron",
+   "co": 54,
+   "t": 1.26
+  },
+  {
+   "loi": "cách xa nhau, tất cả đều đứng yên.",
+   "chu": "cách xa nhau,\ntất cả đều đứng yên.",
+   "co": 54,
+   "t": 3.2
+  },
+  {
+   "loi": "Ghi lại tổng khối lượng.",
+   "chu": "Ghi lại tổng khối lượng.",
+   "co": 50,
+   "t": 5.7
+  },
+  {
+   "loi": "Trên chiếc cân thứ hai là hạt nhân",
+   "chu": "Trên chiếc cân\nthứ hai là hạt nhân",
+   "co": 54,
+   "t": 7.66
+  },
+  {
+   "loi": "của đồng vị helium bốn gồm đúng hai proton",
+   "chu": "của đồng vị helium-4\ngồm đúng hai proton",
+   "co": 54,
+   "t": 9.86
+  },
+  {
+   "loi": "và hai neutron ấy đã liên kết với nhau.",
+   "chu": "và hai neutron ấy\nđã liên kết với nhau.",
+   "co": 54,
+   "t": 13.18
+  },
+  {
+   "loi": "Bốn hạt vẫn đủ,",
+   "chu": "Bốn hạt vẫn đủ,",
+   "co": 57,
+   "t": 15.48
+  },
+  {
+   "loi": "thế mà bên thứ hai lại nhẹ hơn.",
+   "chu": "thế mà bên thứ hai\nlại nhẹ hơn.",
+   "co": 53,
+   "t": 17.14
+  },
+  {
+   "loi": "Có phải chiếc cân bị lỗi?",
+   "chu": "Có phải chiếc cân bị lỗi?",
+   "co": 50,
+   "t": 19.38
+  }
+ ],
+ [
+  {
+   "loi": "Trước khi trả lời, mình sẽ đổi",
+   "chu": "Trước khi trả lời,\nmình sẽ đổi",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "sang một câu hỏi khác.",
+   "chu": "sang một câu hỏi khác.",
+   "co": 51,
+   "t": 1.82
+  },
+  {
+   "loi": "Nếu muốn tháo hạt nhân helium ấy",
+   "chu": "Nếu muốn tháo\nhạt nhân helium ấy",
+   "co": 54,
+   "t": 3.26
+  },
+  {
+   "loi": "thành bốn hạt tự do rồi đưa chúng ra xa nhau,",
+   "chu": "thành bốn hạt tự do rồi\nđưa chúng ra xa nhau,",
+   "co": 50,
+   "t": 5.16
+  },
+  {
+   "loi": "bạn có phải cung cấp năng lượng không?",
+   "chu": "bạn có phải cung cấp\nnăng lượng không?",
+   "co": 54,
+   "t": 8.2
+  },
+  {
+   "loi": "Câu trả lời là có.",
+   "chu": "Câu trả lời là có.",
+   "co": 58,
+   "t": 11.16
+  },
+  {
+   "loi": "Khi các hạt ở rất gần nhau",
+   "chu": "Khi các hạt\nở rất gần nhau",
+   "co": 54,
+   "t": 12.82
+  },
+  {
+   "loi": "trong hạt nhân bền,",
+   "chu": "trong hạt nhân bền,",
+   "co": 58,
+   "t": 14.42
+  },
+  {
+   "loi": "tương tác hạt nhân giữ chúng",
+   "chu": "tương tác hạt nhân\ngiữ chúng",
+   "co": 53,
+   "t": 15.34
+  },
+  {
+   "loi": "trong một trạng thái có năng lượng thấp.",
+   "chu": "trong một trạng thái\ncó năng lượng thấp.",
+   "co": 54,
+   "t": 16.78
+  }
+ ],
+ [
+  {
+   "loi": "Hãy hình dung một viên bi nằm dưới đáy hõm.",
+   "chu": "Hãy hình dung một viên bi\nnằm dưới đáy hõm.",
+   "co": 48,
+   "t": 0.0
+  },
+  {
+   "loi": "Bạn phải bỏ công đưa nó lên mặt bàn.",
+   "chu": "Bạn phải bỏ công\nđưa nó lên mặt bàn.",
+   "co": 54,
+   "t": 2.48
+  },
+  {
+   "loi": "Chiều ngược lại,",
+   "chu": "Chiều ngược lại,",
+   "co": 58,
+   "t": 5.8
+  },
+  {
+   "loi": "khi bi lăn xuống và nằm yên dưới đáy,",
+   "chu": "khi bi lăn xuống và\nnằm yên dưới đáy,",
+   "co": 54,
+   "t": 6.86
+  },
+  {
+   "loi": "phần năng lượng chênh lệch",
+   "chu": "phần năng lượng\nchênh lệch",
+   "co": 54,
+   "t": 9.38
+  },
+  {
+   "loi": "phải truyền đi đâu đó.",
+   "chu": "phải truyền đi đâu đó.",
+   "co": 55,
+   "t": 10.68
+  },
+  {
+   "loi": "Hình ảnh này giúp ta theo dõi mức năng lượng,",
+   "chu": "Hình ảnh này giúp ta\ntheo dõi mức năng lượng,",
+   "co": 47,
+   "t": 12.7
+  },
+  {
+   "loi": "dù lực giữ các hạt trong lõi nguyên tử",
+   "chu": "dù lực giữ các hạt\ntrong lõi nguyên tử",
+   "co": 54,
+   "t": 15.16
+  },
+  {
+   "loi": "khác hẳn trọng lực kéo viên bi.",
+   "chu": "khác hẳn trọng lực\nkéo viên bi.",
+   "co": 54,
+   "t": 17.56
+  }
+ ],
+ [
+  {
+   "loi": "Khi hình thành hạt nhân,",
+   "chu": "Khi hình thành hạt nhân,",
+   "co": 49,
+   "t": 0.0
+  },
+  {
+   "loi": "bức xạ hoặc các hạt khác",
+   "chu": "bức xạ hoặc\ncác hạt khác",
+   "co": 53,
+   "t": 1.14
+  },
+  {
+   "loi": "có thể mang năng lượng đi.",
+   "chu": "có thể mang\nnăng lượng đi.",
+   "co": 53,
+   "t": 2.7
+  },
+  {
+   "loi": "Lúc cân, ta chỉ đặt hạt nhân lên đĩa.",
+   "chu": "Lúc cân, ta chỉ đặt\nhạt nhân lên đĩa.",
+   "co": 54,
+   "t": 4.46
+  },
+  {
+   "loi": "Năng lượng nghỉ của nó thấp hơn",
+   "chu": "Năng lượng nghỉ\ncủa nó thấp hơn",
+   "co": 54,
+   "t": 7.04
+  },
+  {
+   "loi": "tổng năng lượng nghỉ của bốn hạt rời.",
+   "chu": "tổng năng lượng nghỉ\ncủa bốn hạt rời.",
+   "co": 54,
+   "t": 9.02
+  },
+  {
+   "loi": "Nếu tính cả phần đã truyền ra ngoài,",
+   "chu": "Nếu tính cả phần đã\ntruyền ra ngoài,",
+   "co": 54,
+   "t": 11.96
+  },
+  {
+   "loi": "năng lượng toàn hệ vẫn được bảo toàn.",
+   "chu": "năng lượng toàn hệ\nvẫn được bảo toàn.",
+   "co": 54,
+   "t": 14.04
+  }
+ ],
+ [
+  {
+   "loi": "Giờ nhìn hai số trên cân,",
+   "chu": "Giờ nhìn hai số trên cân,",
+   "co": 49,
+   "t": 0.0
+  },
+  {
+   "loi": "cùng tính bằng đơn vị khối lượng nguyên tử.",
+   "chu": "cùng tính bằng đơn vị\nkhối lượng nguyên tử.",
+   "co": 53,
+   "t": 1.4
+  },
+  {
+   "loi": "Lấy tổng khối lượng bốn hạt rời",
+   "chu": "Lấy tổng khối lượng\nbốn hạt rời",
+   "co": 53,
+   "t": 4.44
+  },
+  {
+   "loi": "trừ đi khối lượng hạt nhân,",
+   "chu": "trừ đi\nkhối lượng hạt nhân,",
+   "co": 53,
+   "t": 6.44
+  },
+  {
+   "loi": "ta được độ hụt khối, xấp xỉ không phẩy không ba đơn vị khối lượng nguyên tử.",
+   "chu": "ta được độ hụt khối,\nxấp xỉ 0,03 u.",
+   "co": 53,
+   "t": 7.94
+  },
+  {
+   "loi": "Theo hệ thức của Einstein,",
+   "chu": "Theo hệ thức\ncủa Einstein,",
+   "co": 54,
+   "t": 13.58
+  },
+  {
+   "loi": "nhân phần chênh lệch này",
+   "chu": "nhân phần chênh lệch này",
+   "co": 45,
+   "t": 15.22
+  },
+  {
+   "loi": "với bình phương tốc độ ánh sáng,",
+   "chu": "với bình phương\ntốc độ ánh sáng,",
+   "co": 53,
+   "t": 16.52
+  },
+  {
+   "loi": "ta được năng lượng liên kết,",
+   "chu": "ta được\nnăng lượng liên kết,",
+   "co": 53,
+   "t": 18.28
+  },
+  {
+   "loi": "khoảng hai mươi tám phẩy ba triệu electron volt.",
+   "chu": "khoảng 28,3 MeV.",
+   "co": 58,
+   "t": 20.22
+  }
+ ],
+ [
+  {
+   "loi": "Nếu bạn bấm ra một số hơi khác,",
+   "chu": "Nếu bạn bấm\nra một số hơi khác,",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "hãy xem lại tên cột trong bảng tra.",
+   "chu": "hãy xem lại tên cột\ntrong bảng tra.",
+   "co": 54,
+   "t": 1.46
+  },
+  {
+   "loi": "Khối lượng nguyên tử helium trung hòa",
+   "chu": "Khối lượng nguyên tử\nhelium trung hòa",
+   "co": 53,
+   "t": 4.38
+  },
+  {
+   "loi": "còn tính cả hai electron.",
+   "chu": "còn tính cả hai electron.",
+   "co": 46,
+   "t": 6.24
+  },
+  {
+   "loi": "Chiếc cân của mình chỉ so các hạt trong lõi",
+   "chu": "Chiếc cân của mình chỉ\nso các hạt trong lõi",
+   "co": 54,
+   "t": 8.38
+  },
+  {
+   "loi": "nên phải dùng đúng khối lượng hạt nhân.",
+   "chu": "nên phải dùng đúng\nkhối lượng hạt nhân.",
+   "co": 54,
+   "t": 10.84
+  },
+  {
+   "loi": "Bốn hạt vẫn đủ.",
+   "chu": "Bốn hạt vẫn đủ.",
+   "co": 57,
+   "t": 13.38
+  },
+  {
+   "loi": "Chính độ lệch trên cân cho biết năng lượng",
+   "chu": "Chính độ lệch trên cân\ncho biết năng lượng",
+   "co": 52,
+   "t": 15.18
+  },
+  {
+   "loi": "tối thiểu cần để tách chúng ra xa nhau.",
+   "chu": "tối thiểu cần để tách\nchúng ra xa nhau.",
+   "co": 54,
+   "t": 17.4
+  }
+ ]
+]

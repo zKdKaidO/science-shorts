@@ -1,0 +1,146 @@
+[
+  [
+    [
+      0,
+      "weigh",
+      "Hai bình một lít",
+      "Đã trừ khối lượng vỏ"
+    ],
+    [
+      5,
+      "heavy",
+      "Nặng hơn, nhiều hạt hơn?",
+      "1,12 g ÷ 0,16 g ≈ 7"
+    ]
+  ],
+  [
+    [
+      0,
+      "gauges",
+      "Mở đồng hồ",
+      "Cùng thể tích 1 L"
+    ],
+    [
+      2,
+      "pressure",
+      "Áp suất tuyệt đối",
+      "Cả hai cùng 100 kPa"
+    ],
+    [
+      4,
+      "temperature",
+      "Đọc nhiệt kế",
+      "Cả hai cùng 300 K"
+    ],
+    [
+      7,
+      "count",
+      "Có thể đếm gián tiếp",
+      "@N=\\frac{pV}{k_B T}"
+    ]
+  ],
+  [
+    [
+      0,
+      "units",
+      "Đổi đơn vị",
+      "100 kPa = 100 000 Pa"
+    ],
+    [
+      2,
+      "litre",
+      "Đổi thể tích",
+      "1 L = 0,001 m³"
+    ],
+    [
+      3,
+      "pv",
+      "Nhân áp suất với thể tích",
+      "100 000 × 0,001 = 100 J"
+    ],
+    [
+      5,
+      "rt",
+      "Tính tích ở mẫu số",
+      "8,31 × 300 = 2 493 J/mol"
+    ],
+    [
+      7,
+      "mol",
+      "Cả hai cùng số mol",
+      "@n=\\frac{pV}{RT}=\\frac{100}{2493}\\approx0{,}040\\ \\mathrm{mol}"
+    ]
+  ],
+  [
+    [
+      0,
+      "avog",
+      "Một mol có bao nhiêu hạt?",
+      "@N_A\\approx6{,}02\\times10^{23}\\ \\mathrm{mol}^{-1}"
+    ],
+    [
+      1,
+      "many",
+      "Nhân với số mol",
+      "@0{,}040\\times6{,}02\\times10^{23}\\approx2{,}4\\times10^{22}"
+    ],
+    [
+      3,
+      "zoom",
+      "Nhìn vào từng hạt",
+      "He là nguyên tử • N₂ là phân tử"
+    ]
+  ],
+  [
+    [
+      0,
+      "mass",
+      "Khối lượng mol",
+      "He ≈ 4 g/mol • N₂ ≈ 28 g/mol"
+    ],
+    [
+      3,
+      "he",
+      "Nhân với số mol của He",
+      "0,040 × 4 ≈ 0,16 g"
+    ],
+    [
+      5,
+      "n2",
+      "Làm tương tự với N₂",
+      "0,040 × 28 ≈ 1,12 g"
+    ],
+    [
+      6,
+      "heavy",
+      "So lại hai số trên cân",
+      "1,12 ÷ 0,16 ≈ 7"
+    ]
+  ],
+  [
+    [
+      0,
+      "count",
+      "Nguyên lí Avogadro",
+      "Cùng p, V, T → cùng số hạt"
+    ],
+    [
+      3,
+      "zoom",
+      "Đổi cách đếm",
+      "Đếm từng nguyên tử trong một hạt"
+    ],
+    [
+      6,
+      "atoms",
+      "Mỗi hạt gồm mấy nguyên tử?",
+      "1 nguyên tử He • 2 nguyên tử N trong N₂"
+    ],
+    [
+      8,
+      "atoms",
+      "Nếu đếm nguyên tử",
+      "N₂ có số nguyên tử gấp đôi"
+    ]
+  ]
+]

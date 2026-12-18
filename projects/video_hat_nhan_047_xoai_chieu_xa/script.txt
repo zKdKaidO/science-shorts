@@ -1,0 +1,117 @@
+# Xoài chiếu xạ có trở thành nguồn phóng xạ không? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 24 +. Bài tra cứu 047 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 124 giây · 6 khung · 424 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Không đồng nhất chiếu xạ với nhiễm bẩn. Không nói xoài vô trùng, không hứa bảo quản vô thời hạn.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Thùng xoài
+- Cơ chế — Đường đi → Ion hóa → Vỏ và nhân → So với X-quang
+- Kết — Sau xử lí
+- **Màu cố định:** Xoài vàng, tia lam, vật liệu nguồn tím.
+- **Phong cách camera:** Toàn thùng, cắt ngang khái niệm, phóng to nguyên tử rồi về nhãn.
+- **Trên hình:** Theo một thùng xoài và vị trí nguồn gamma. Phóng to lớp electron rồi chuyển vào hạt nhân. Phân biệt chiếu xạ với nhiễm bẩn phóng xạ.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Thùng xoài   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Một thùng xoài đi qua cơ sở chiếu xạ trước khi xuất khẩu. Bạn nhìn thấy kí hiệu xử lí trên bao bì và tự hỏi, nếu tia đã xuyên qua lớp vỏ, liệu quả xoài có mang theo thứ gì tiếp tục phát tia trên đường về nhà? Muốn trả lời, hãy theo dõi hai thứ riêng biệt. Năng lượng đi đâu? Còn chất phát ra tia ở đâu?
+
+**Kiến thức:** Tia đi rồi, còn lại gì? Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Mở từ quả xoài tới thùng có nhãn đã chiếu xạ. Tách mũi tên năng lượng khỏi biểu tượng chất phát tia.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** Tia đi rồi, còn lại gì?
+**Công thức:** —
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 02 — Đường đi   `[73 tiếng · ~21.4 s]`
+
+**Voice:** Trước hết hãy nhìn hình cắt ngang một hệ thống dùng tia gamma. Nguồn phát được quản lí trong khu vực chuyên dụng, còn thực phẩm đi qua vùng nhận bức xạ theo quy trình kiểm soát. Thùng xoài không chạm vào chất phóng xạ. Các photon truyền năng lượng cho vật chất trên đường đi, trong đó có mô quả và cả những sinh vật nhỏ có mặt bên trong.
+
+**Kiến thức:** Nguồn và sản phẩm tách biệt. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Sơ đồ nguyên lí gamma truyền tới sản phẩm, không tiếp xúc vật liệu nguồn. Bỏ mọi chi tiết thiết bị hoặc vận hành.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Nguồn và sản phẩm tách biệt
+**Công thức:** —
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 03 — Ion hóa   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Với năng lượng thích hợp, bức xạ có thể làm bật electron khỏi nguyên tử và gây ra những thay đổi hóa học. Tổn thương ở vật chất di truyền có thể khiến một số côn trùng mất khả năng sinh sản hoặc làm giảm số lượng vi sinh vật. Mục tiêu và liều xử lí được lựa chọn tùy loại thực phẩm và yêu cầu cụ thể.
+
+**Kiến thức:** Thay đổi ở cấp phân tử. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Phóng to nguyên tử, một electron bật ra. Chuyển tới biểu tượng mô quả và côn trùng để giải thích tác dụng xử lí.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Thay đổi ở cấp phân tử
+**Công thức:** —
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 04 — Vỏ và nhân   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Hãy phóng to một nguyên tử trong quả xoài. Bật một electron ra khỏi lớp vỏ là một chuyện. Làm thay đổi hạt nhân để nó trở thành một hạt nhân phóng xạ lại là chuyện khác. Với những phương pháp và mức năng lượng được phép dùng để chiếu xạ thực phẩm, quá trình xử lí không làm cho quả xoài trở nên phóng xạ.
+
+**Kiến thức:** Chiếu xạ thực phẩm đúng quy định. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Xoay lớp vỏ quanh lõi, cố định số proton và neutron của nguyên tử ví dụ. Xoài đi ra, không vẽ hiệu ứng phát sáng.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** Chiếu xạ thực phẩm đúng quy định
+**Công thức:** —
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 05 — So với X-quang   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Để thấy sự khác biệt, hãy nghĩ tới lúc bạn chụp X-quang. Chùm tia đi qua cơ thể trong lúc máy hoạt động. Khi máy dừng, chùm tia ấy cũng dừng theo. Bạn có thể mang phim về nhà, còn tia X thì không. Còn nếu một chất phóng xạ thực sự bám vào vật, ta đang nói về nhiễm bẩn phóng xạ, một tình huống khác hẳn.
+
+**Kiến thức:** Chiếu xạ và nhiễm bẩn. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Chùm tia X dừng khi máy dừng. Cắt sang hình ví dụ riêng về chất bám trên vật để tránh hiểu đó là xoài trong thùng.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Chiếu xạ và nhiễm bẩn
+**Công thức:** —
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 06 — Sau xử lí   `[74 tiếng · ~21.6 s]`
+
+**Voice:** Trở về thùng xoài, kí hiệu trên nhãn cho bạn biết sản phẩm đã trải qua một công đoạn xử lí. Nó cũng chẳng hứa rằng đồ ăn có thể để mãi hay bỏ qua bảo quản và vệ sinh. Quả xoài vẫn tiếp tục chín và tiếp xúc với môi trường. Điều nó mang theo từ căn phòng kia là kết quả của quá trình xử lí, chứ chẳng mang theo nguồn phát.
+
+**Kiến thức:** Vẫn cần bảo quản. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Nhãn công đoạn trở lại trên thùng, quả xoài chín dần. Kết với nguồn ở lại và thùng đi tiếp.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Vẫn cần bảo quản
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Chiếu xạ thực phẩm đúng quy định truyền năng lượng cho sản phẩm mà không làm nó có tính phóng xạ. | Minh họa định tính với tia gamma, không nêu mốc liều hoặc thao tác nguồn. | 1, 2 | chắc |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Chiếu xạ thực phẩm và bảo quản | FDA | 18/12/2026 | https://www.fda.gov/food/buy-store-serve-safe-food/food-irradiation-what-you-need-know | 1–6 |
+| 2 | Tác dụng của chiếu xạ với côn trùng | IAEA | 18/12/2026 | https://www-pub.iaea.org/MTCD/Publications/PDF/trs481web-98290059.pdf#page=15 | 2–4 |
+
+## Hiểu sai phổ biến đã tránh
+- Không đồng nhất chiếu xạ với nhiễm bẩn. Không nói xoài vô trùng, không hứa bảo quản vô thời hạn.

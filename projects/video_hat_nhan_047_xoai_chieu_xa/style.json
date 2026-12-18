@@ -1,0 +1,33 @@
+{
+  "tag": "CHIẾU XẠ THỰC PHẨM",
+  "moods": [
+    "nhe_nhang",
+    "nhe_nhang",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "pop",
+      -37
+    ],
+    "2": [
+      "tick",
+      -36
+    ],
+    "5": [
+      "glass_ping",
+      -40
+    ]
+  },
+  "photo": {
+    "file": "A_beautiful_ripen_mango_fruit.jpg",
+    "by": "Yahuzaishat",
+    "scene": 1,
+    "desc": "Quả xoài chín"
+  },
+  "bg": 0,
+  "accent": "bce987"
+}

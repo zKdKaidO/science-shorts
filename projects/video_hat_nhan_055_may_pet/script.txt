@@ -1,0 +1,118 @@
+# Máy PET ghép hai chớp sáng thành ảnh bằng cách nào? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 24 +. Bài tra cứu 055 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 121 giây · 6 khung · 412 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Đường đáp ứng không cho một điểm duy nhất. Vị trí hủy cặp khác điểm phát positron. Không chẩn đoán qua vùng sáng.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Hai đèn lóe sáng
+- Cơ chế — Chất đánh dấu → Hủy cặp → Nhận cặp → Từ đường đến vùng
+- Kết — Đọc ảnh
+- **Màu cố định:** Đầu dò lam, photon vàng, chất đánh dấu xanh ngọc.
+- **Phong cách camera:** Mặt cắt ngang vòng máy, cận mô rồi về bản đồ.
+- **Trên hình:** Một cặp đầu dò → một đường. Mỗi photon xấp xỉ 511 keV khi hủy cặp gần như đứng yên. Đối chiếu đo thời gian bay và tích lũy nhiều hướng, dùng dữ liệu mô phỏng.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Hai đèn lóe sáng   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Trên vòng tròn này, hai đèn chớp gần như cùng lúc. Nếu mình nhờ bạn đánh dấu nơi vừa phát ra tín hiệu, có lẽ bạn sẽ chấm vào chính giữa hai đèn. Nhưng thử nhìn xem. Mình dời điểm phát sang bên trái, vẫn đúng hai đèn ấy sáng lên. Vậy bằng cách nào máy chụp có thể dựng được cả một bức ảnh?
+
+**Kiến thức:** Có phải ở chính giữa? Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Hiện hai đầu dò đối diện. Dịch điểm hủy cặp dọc cùng dây cung. Vẫn đúng cặp đèn đó, độ lệch thời gian có thể đổi.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** Có phải ở chính giữa?
+**Công thức:** —
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 02 — Chất đánh dấu   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Đây là mô hình máy PET. Trước khi chụp, người ta đưa một lượng nhỏ chất đánh dấu vào cơ thể theo chỉ định chuyên môn. Chất này mang một đồng vị phóng xạ có thể phát ra hạt gọi là positron. Tùy chất được chọn, nó tập trung nhiều hay ít ở từng mô, giúp ta theo dõi một quá trình đang diễn ra trong cơ thể.
+
+**Kiến thức:** Hoạt động của mô. Đối chiếu nguồn 1, 3.
+**Hình ảnh & chuyển động:** Cắt lớp vòng PET, phóng to chất đánh dấu trong hai vùng mô giả lập. Dùng mật độ chấm và chú giải, không dùng dữ liệu bệnh nhân.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Hoạt động của mô
+**Công thức:** —
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 03 — Hủy cặp   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Trong kiểu phân rã ta đang xét, positron được phát ra và đi một quãng ngắn trong mô. Positron có cùng khối lượng với electron nhưng điện tích trái dấu. Khi đã chậm lại và gặp một electron, hai hạt có thể hủy cặp, thường tạo thành hai photon năng lượng cao bay theo hai hướng gần như ngược nhau.
+
+**Kiến thức:** Hai hướng gần đối nhau. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Đoạn ngắn từ phát positron đến lúc hủy cặp với electron. Hai photon đi gần ngược chiều từ điểm thứ hai. Ghi mô hình gần đứng yên.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Hai hướng gần đối nhau
+**Công thức:** E mỗi photon ≈ 511 keV
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 04 — Nhận cặp   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Thử che đi một nửa vòng máy. Một đầu dò ghi nhận tín hiệu, nhưng photon có thể đã đến từ nhiều hướng. Mở nửa vòng còn lại ra, ta thấy đầu dò phía đối diện cũng vừa sáng. Máy kiểm tra xem hai tín hiệu có đến đủ gần nhau về thời gian và có năng lượng phù hợp hay không.
+
+**Kiến thức:** Cùng cửa sổ thời gian. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Che nửa vòng, đưa nhiều đường ứng viên vào một đầu dò. Mở che, so năng lượng và hai mốc trên trục thời gian.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** Cùng cửa sổ thời gian
+**Công thức:** —
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 05 — Từ đường đến vùng   `[95 tiếng · ~27.6 s]`
+
+**Voice:** Nối hai điểm vừa sáng bằng một đường thẳng. Vị trí hủy cặp nhiều khả năng nằm đâu đó gần đường ấy. Chỉ biết hai đèn nào sáng thì chưa thể chốt một điểm. Một số máy còn so xem bên nào nhận trước để thu hẹp vùng tìm kiếm. Giờ cho chạy tiếp hàng nghìn sự kiện. Vùng có nhiều đường đi qua theo những góc khác nhau bắt đầu gợi ra nơi có nhiều chất đánh dấu. Thuật toán còn phải xử lí cả tín hiệu tán xạ và những cặp ghép nhầm.
+
+**Kiến thức:** Nhiều góc cùng góp thông tin. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Nối hai đầu dò. Trường hợp có thời gian bay chỉ thu hẹp dải. Tích lũy nhiều cặp rồi tái tạo ảnh minh họa, tách nhiễu.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Nhiều góc cùng góp thông tin
+**Công thức:** —
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 06 — Đọc ảnh   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Bức ảnh cuối cùng cho biết chất đánh dấu tập trung ở đâu. Mô hoạt động bình thường cũng có thể sáng lên, nên bác sĩ cần thêm bối cảnh để đọc ảnh. Quay lại hai đèn ban đầu. Một cặp cho ta một đường. Rất nhiều cặp ở đủ góc mới giúp ta dựng hình.
+
+**Kiến thức:** Phân bố chất đánh dấu. Đối chiếu nguồn 3.
+**Hình ảnh & chuyển động:** So vòng máy với lát cắt giả lập. Nhấn một vùng sáng và chú thích nhiều khả năng. Trở lại câu đố hai đèn.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Phân bố chất đánh dấu
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Hai đầu dò ghi trùng phùng giới hạn vị trí hủy cặp, nhiều hướng đóng góp vào ảnh tái tạo. | Hai photon xấp xỉ 511 keV mỗi photon trong mô hình gần đứng yên. Nhiều nghìn sự kiện là dữ liệu mô phỏng. | 1, 2, 3 | chắc |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Hủy cặp và đường đáp ứng | IAEA | 18/12/2026 | https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1642web-16821314.pdf#page=22 | 1–5 |
+| 2 | Thông tin thời gian bay | PubMed Central | 18/12/2026 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4608751/ | 4–5 |
+| 3 | Chất đánh dấu và ý nghĩa ảnh PET | ACR và RSNA | 18/12/2026 | https://www.radiologyinfo.org/en/info/pet | 2, 6 |
+
+## Hiểu sai phổ biến đã tránh
+- Đường đáp ứng không cho một điểm duy nhất. Vị trí hủy cặp khác điểm phát positron. Không chẩn đoán qua vùng sáng.

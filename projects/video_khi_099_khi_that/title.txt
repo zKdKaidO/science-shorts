@@ -1,0 +1,9 @@
+Nén khí đến đâu thì công thức pV = nRT bắt đầu sai đáng kể?
+
+Có một mức áp suất chung cho mọi khí không? Dùng hệ số nén Z và đồ thị minh họa để xem lực hút, lực đẩy và ngưỡng sai lệch ta chấp nhận ảnh hưởng thế nào tới câu trả lời.
+
+Nguồn khoa học
+Hệ số nén của khí thực, OpenStax • https://openstax.org/books/chemistry-2e/pages/9-6-non-ideal-gas-behavior
+Phương trình trạng thái và đơn vị, OpenStax • https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+
+#VatLi12 #KhiLiTuong #KhoaHoc

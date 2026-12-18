@@ -1,0 +1,135 @@
+# Cân điện tử đo được lực lên sợi dây lơ lửng thế nào? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #013, Vật lí 12 / Bài 15. Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ (mở rộng). Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 124 giây · 7 khung · 423 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Số liệu là ví dụ minh họa, không phải phép đo thật. Không nói cân "đo khối lượng mới".
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Mô phỏng cân dòng điện, nam châm đặt trên cân, dây do giá ngoài giữ. Đổi chiều dòng rồi thay chiều dài hữu hiệu. Hiện F = BIL sin α, F = |Δm|g.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Cân nhảy số
+- Phần 2 — Cơ chế (khung 2–6): Nhìn từ cạnh bàn; Quy tắc bàn tay trái; Lực ngược lên nam châm; Từ gam ra newton; Tính cảm ứng từ
+- Phần 3 — Kết (khung 7): Xoay dây song song
+- **Màu cố định:** Nam châm: cực Bắc đỏ, cực Nam xanh lam. Dây và dòng điện: cam. Lực lên dây: vàng. Lực lên nam châm: tím. Số cân: xanh ngọc.
+- **Phong cách camera:** Trước mặt bàn → nhìn từ cạnh bàn (mặt cắt) → cận số trên cân.
+
+---
+
+### Khung 01 — Cân nhảy số   `[70 tiếng · ~20 s]`
+
+**Voice:** Một khối nam châm nằm im trên mặt cân điện tử. Phía trên có một đoạn dây đồng luồn qua khe giữa hai cực, cách đều hai bên và hoàn toàn không chạm vào cân. Mình bật dòng điện. Số chỉ trên cân tăng lên. Đảo chiều dòng, số chỉ còn thấp hơn cả ban đầu. Bằng cách nào một sợi dây treo ngoài cân lại làm được chuyện ấy?
+
+**Kiến thức:** Định luật III Newton áp dụng cho lực từ giữa dây và nam châm.
+**Hình ảnh & chuyển động:** Cân điện tử, khối nam châm chữ U nằm trên đĩa. Đoạn dây đồng xuyên qua khe, không chạm. Bật dòng: số cân tăng. Đảo dòng: số cân giảm xuống dưới số ban đầu.
+**Góc máy:** Trước mặt, cận màn hình số cân.
+**Chữ trên hình:** Dây không chạm cân
+**Công thức:** —
+**Âm thanh:** tick khi bật, tick khi đảo
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Nhìn từ cạnh bàn   `[45 tiếng · ~13 s]`
+
+**Voice:** Nhìn từ cạnh bàn sẽ rõ hơn. Sợi dây được giữ bởi một giá riêng. Phần nằm trong khe nam châm đặt vuông góc với hướng từ trường. Khi cho dòng điện chạy qua, từ trường tác dụng lên đoạn dây một lực thẳng đứng.
+
+**Kiến thức:** Lực từ lên đoạn dây đặt vuông góc với đường sức.
+**Hình ảnh & chuyển động:** Mặt cắt nhìn ngang: giá đỡ riêng giữ dây; đường sức đi ngang qua khe; dây là chấm cam. Bật dòng, mũi tên vàng thẳng đứng hiện lên tại dây.
+**Góc máy:** Nhìn ngang mặt cắt.
+**Chữ trên hình:** Dây ⊥ từ trường
+**Công thức:** —
+**Âm thanh:** whoosh khi chuyển góc
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Quy tắc bàn tay trái   `[46 tiếng · ~14 s]`
+
+**Voice:** Trong lần bật đầu tiên, lực ấy hướng lên trên. Ta có thể kiểm tra hướng này bằng bàn tay trái, đặt sao cho đường sức đi vào lòng bàn tay và các ngón duỗi theo chiều dòng điện. Ngón cái choãi ra chỉ chiều lực.
+
+**Kiến thức:** Quy tắc bàn tay trái xác định chiều lực từ.
+**Hình ảnh & chuyển động:** Bàn tay trái vẽ nét: đường sức đi vào lòng bàn tay, bốn ngón theo chiều dòng, ngón cái choãi ra chỉ lực hướng lên.
+**Góc máy:** Cận bàn tay.
+**Chữ trên hình:** Bàn tay trái
+**Công thức:** —
+**Âm thanh:** pop khi ngón cái hiện
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Lực ngược lên nam châm   `[58 tiếng · ~17 s]`
+
+**Voice:** Nhưng nam châm cũng chịu một lực có độ lớn bằng như vậy, hướng xuống dưới. Sợi dây có giá đỡ riêng nên tác dụng lên giá. Còn nam châm lại ép xuống đĩa cân mạnh hơn. Chiếc cân hiển thị bằng gam, khiến ta có cảm giác khối nam châm vừa nhận thêm một chút vật chất.
+
+**Kiến thức:** Nam châm chịu phản lực cùng độ lớn, ngược chiều.
+**Hình ảnh & chuyển động:** Mũi tên tím hướng xuống trên nam châm, dài bằng mũi tên vàng. Giá đỡ dây gánh lực vàng; đĩa cân bị ép thêm. Số trên cân đổi sang đơn vị gam.
+**Góc máy:** Nhìn ngang, lùi ra thấy cả cân.
+**Chữ trên hình:** Cân ghi lực ép, đổi ra gam
+**Công thức:** —
+**Âm thanh:** impact nhẹ khi mũi tên tím
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Từ gam ra newton   `[59 tiếng · ~17 s]`
+
+**Voice:** Giả sử độ chênh là hai gam. Đổi thành hai phần nghìn kilôgam rồi nhân với gia tốc trọng trường, ta được lực xấp xỉ hai phần trăm newton. Chỉ cần đo thêm cường độ dòng điện và chiều dài phần dây nằm trong từ trường đều, ta còn tính ngược được độ lớn cảm ứng từ trong khe.
+
+**Kiến thức:** F = |Δm|·g; đo thêm I và L để tìm B.
+**Hình ảnh & chuyển động:** Màn hình cân hiện +2 g. Thẻ đổi đơn vị: 2 g → 0,002 kg → ≈ 0,02 N.
+**Góc máy:** Cận số cân.
+**Chữ trên hình:** 2 g → 0,02 N
+**Công thức:** F = |Δm|g
+**Âm thanh:** tick cho mỗi bước đổi
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Tính cảm ứng từ   `[63 tiếng · ~18 s]`
+
+**Voice:** Chẳng hạn dòng điện là hai ampere, chiều dài hữu hiệu năm centimét. Chia lực vừa tìm cho tích của hai số ấy, nhớ đổi chiều dài sang mét, kết quả xấp xỉ hai phần mười tesla. Bây giờ ta thử giảm dòng điện một nửa. Nếu bố trí vẫn giữ nguyên, độ lệch trên cân cũng phải giảm còn khoảng một gam.
+
+**Kiến thức:** B = F/(IL) khi dây vuông góc với từ trường.
+**Hình ảnh & chuyển động:** Ampe kế 2 A, thước đo phần dây trong khe 5 cm. Phép chia hiện ra cho kết quả ≈ 0,2 T. Sau đó núm dòng vặn về 1 A, số cân giảm còn ≈ 1 g.
+**Góc máy:** Tĩnh, chia đôi màn hình ampe kế và cân.
+**Chữ trên hình:** B ≈ 0,2 T
+**Công thức:** B = F/(IL)
+**Âm thanh:** ding khi ra kết quả
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Xoay dây song song   `[82 tiếng · ~24 s]`
+
+**Voice:** Còn đây là phép thử cuối cùng. Mình tắt nguồn rồi chỉnh giá để dây gần như song song với từ trường, sau đó bật lại. Lần này độ lệch gần biến mất dù ampe kế vẫn chỉ có dòng điện. Góc đặt dây đã tham gia vào kết quả. Vậy là chỉ một chiếc cân, với ba lần thay đổi nhỏ, có thể cho ta biết cả hướng lực, độ lớn lực và cách bố trí làm lực từ mạnh nhất.
+
+**Kiến thức:** F = BIL sin α: lực lớn nhất khi α = 90°, gần bằng 0 khi α ≈ 0.
+**Hình ảnh & chuyển động:** Nhìn từ trên: giá xoay dây cho tới khi song song đường sức. Bật lại: ampe kế vẫn chỉ 2 A, số cân gần như không đổi. Ba thẻ tổng kết: hướng lực, độ lớn, cách đặt dây.
+**Góc máy:** Từ trên xuống, rồi lùi ra toàn cảnh.
+**Chữ trên hình:** Song song: lực ≈ 0
+**Công thức:** F = BIL sin α
+**Âm thanh:** pop cho ba thẻ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Độ chênh trên cân | 2 g | Ví dụ minh họa | chắc |
+| Lực từ | 0,002 kg × 9,8 m/s² ≈ 0,02 N | Tính theo F = |Δm|g | chắc |
+| Dòng điện, chiều dài | 2 A, 5 cm = 0,05 m | Ví dụ minh họa | chắc |
+| Cảm ứng từ | 0,0196 / (2 × 0,05) ≈ 0,2 T | F = BIL, OpenStax UP2 ch.11 | chắc |
+| Giảm dòng một nửa | Độ chênh ≈ 1 g | F tỉ lệ với I | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 11-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/11-summary | 1–7 |
+| 2 | Lời giải hoạt động trang 61, Vật lí 12 Kết nối tri thức (tham khảo bố trí SGK) | VietJack | — | https://www.vietjack.com/vat-li-12-kn/hoat-dong-trang-61-vat-li-12.jsp | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Nam châm nặng thêm: cân chỉ đo lực ép, đổi ra gam.
+- Lực từ luôn có, bất kể góc: dây song song với từ trường thì lực gần bằng không.

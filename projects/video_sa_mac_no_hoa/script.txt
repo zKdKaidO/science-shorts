@@ -1,0 +1,147 @@
+# Sa mạc khô nhất thế giới bỗng phủ kín hoa — kịch bản (bản 2, người dùng duyệt 18/12/2026)
+
+**Thời lượng:** khoảng 83 giây (1:23) · 6 khung · 279 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** không có công thức. Phát âm C: giữ chính tả gốc Atacama, Chile, El Niño.
+**Cách viết bản này (theo góp ý "Kính Roman còn khó nghe"):**
+- Kể như một câu chuyện có một nhân vật chính: **hạt giống ngủ dưới cát**. Mỗi khung là một bước của nó: ngủ → được đánh thức → chạy đua → để lại câu hỏi.
+- Mỗi khung chỉ **một ý**, câu ngắn, từ thường ngày. Không thuật ngữ nào chưa giải thích ngay trong câu.
+- Gần như không có con số; chỉ giữ một mốc (1997) vì nó tạo bất ngờ.
+- Câu cuối mỗi khung dẫn sang khung sau (câu hỏi hoặc "rồi…").
+**Ranh giới nội dung:**
+- Không khẳng định "lớn nhất lịch sử" hay "có loài mới": cả hai là câu hỏi còn mở.
+- Không nói "mưa nhiều nhất kể từ 1950" chung chung cho cả sa mạc (chưa tìm được nguồn gốc); chỉ nói "mưa lớn hiếm thấy, lớn nhất nhiều chục năm".
+- Mưa này cũng gây lũ chết người: chỉ nhắc "gây cả lũ quét", không nêu thương vong, không dùng hình thiệt hại.
+**Tin gốc (móc):**
+- https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/
+- https://www.npr.org/2026/11/08/nx-s1-6023812-e1/a-desert-stirs-to-life-chiles-atacama-erupts-in-its-biggest-floral-display-in-decades
+
+## Thay đổi bản 2 (18/12/2026)
+- Người dùng siết lời khung 1, 2, 4, 5. Khung 1 bỏ "nếu không tính hai vùng cực" khỏi lời đọc, đưa thành chữ nhỏ trên hình.
+- Khung 5: thay "khi con người bắt đầu ghi chép" bằng "khi người ta bắt đầu theo dõi kĩ hiện tượng này" cho đúng nguồn (1997 là năm hiện tượng bắt đầu được nghiên cứu chi tiết; người ta đã ghi nhận sa mạc nở hoa từ trước đó). "97" viết thành chữ để giọng đọc đúng.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): nơi khô nhất thế giới phủ kín hoa → hoa từ đâu ra?
+- Phần 2 — Câu chuyện của hạt (khung 2–5): mưa hiếm tới → hạt ngủ sẵn dưới đất thức dậy → chạy đua trước khi đất khô → điều lạ năm nay và việc nhặt hạt.
+- Phần 3 — Kết (khung 6): hai câu hỏi còn mở; "sa mạc không chết, nó chỉ đang chờ mưa".
+- **Cảnh thật và cảnh code:** ảnh vệ tinh Landsat (NASA) và ảnh, video hoa thật cho phần "có thật"; cảnh code cho cơ chế (mặt cắt đất có hạt ngủ, nước ngấm, cây mọc tua nhanh, lá giữ nước).
+- **Màu cố định:** cát vàng đất; nước xanh lam; hạt nâu; mầm và lá xanh lá; hoa tím hồng (pata de guanaco); đường thời gian trắng.
+- **Phong cách camera:** từ trên vệ tinh nhìn xuống → chui xuống mặt cắt dưới đất → ngoi lên mặt đất → kéo lên lại vệ tinh (đối xứng).
+
+---
+
+### Khung 01 — Nơi khô nhất lại nở hoa   `[36 tiếng · ~10,8 s]`
+
+**Voice:** Đây là Atacama, sa mạc khô nhất thế giới. Vậy mà năm nay, cả vùng đất cằn cỗi này bỗng phủ kín hoa. Hoa từ đâu ra, ở nơi cả năm chẳng mấy khi có mưa?
+
+**Kiến thức:** Atacama là sa mạc ngoài vùng cực khô nhất. Đợt nở hoa 2026 có thể rộng nhất từ khi có vệ tinh theo dõi (NASA Earth Observatory, 19/11/2026).
+**Cảnh thật:** cặp ảnh Landsat cùng một vùng gần Copiapó: 14/9/2026 và 24/10/2026, trượt qua lại để thấy đất nâu chuyển màu; cắt xuống ảnh mặt đất thảm hoa tím.
+**Hình ảnh & chuyển động:** bản đồ Nam Mỹ, chấm Atacama; zoom thẳng xuống, thanh trượt "trước / sau".
+**Góc máy:** từ quỹ đạo lao xuống mặt đất.
+**Chữ trên hình:** "SA MẠC [KHÔ NHẤT] THẾ GIỚI"; "BỖNG [PHỦ KÍN HOA]"; chữ nhỏ "Khô nhất ngoài vùng cực"; dòng ghi nguồn.
+**Công thức:** —
+**Âm thanh:** wind, whoosh, reveal khi thảm hoa hiện ra.
+**Tham chiếu engine:** blit Ken Burns, slider so sánh, phu_de.
+
+---
+
+### Khung 02 — Một trận mưa hiếm   `[41 tiếng · ~12,2 s]`
+
+**Voice:** Bình thường, có nơi cả năm chỉ được vài giọt mưa. Nhưng giữa năm nay, hiện tượng El Niño làm nước biển ấm lên bất thường, kéo về những trận mưa lớn hiếm thấy, lớn tới mức gây cả lũ quét.
+
+**Kiến thức:** Mưa vùng Vallenar không có El Niño trung bình khoảng 2 mm/năm; tháng 7–9/2026 đo được khoảng 180 mm. Trận mưa tháng 7 thuộc loại lớn nhất nhiều chục năm (DMC Chile, qua NASA).
+**Cảnh thật:** — (không dùng hình lũ, thiệt hại).
+**Hình ảnh & chuyển động:** mặt biển Thái Bình Dương đổi từ xanh sang cam (ấm lên), mây bốc lên trôi vào đất liền; mưa đổ xuống mặt cát. Cạnh đó hai cái cốc: "năm thường" gần như trống, "năm nay" đầy (minh hoạ so sánh, không ghi số).
+**Góc máy:** nhìn ngang từ biển vào bờ.
+**Chữ trên hình:** "BÌNH THƯỜNG: [VÀI GIỌT MƯA]"; "EL NIÑO: [MƯA LỚN HIẾM THẤY]".
+**Công thức:** —
+**Âm thanh:** ocean, rain nặng dần, thunder nhẹ.
+**Tham chiếu engine:** particle mưa, gradient mặt biển, hai cốc nước.
+
+---
+
+### Khung 03 — Hạt giống ngủ dưới cát   `[43 tiếng · ~12,8 s]`
+
+**Voice:** Nhưng mưa không mang hoa tới. Hạt giống và những củ cây nhỏ đã nằm sẵn dưới lớp đất từ lâu, im lìm như đang ngủ. Chúng có thể chờ hàng chục năm. Chỉ khi nước ngấm đủ sâu, chúng mới thức dậy.
+
+**Kiến thức:** Hạt và củ ở trạng thái ngủ nghỉ, có thể kéo dài nhiều năm, thậm chí nhiều chục năm (CONAF, César Pizarro, qua AP 1/10/2026).
+**Cảnh thật:** —
+**Hình ảnh & chuyển động:** mặt cắt đất như bể kính: lớp cát trên, các hạt nâu và củ nằm rải rác, có "zZz" nhẹ. Đồng hồ năm chạy vèo. Nước xanh lam ngấm từ trên xuống; khi chạm hạt, hạt nứt, mầm nhú.
+**Góc máy:** chui từ mặt đất xuống mặt cắt, giữ yên, rồi bám theo mầm đi lên.
+**Chữ trên hình:** "HẠT GIỐNG [ĐANG NGỦ]"; "CHỜ [HÀNG CHỤC NĂM]".
+**Công thức:** —
+**Âm thanh:** drip, low drone, pop khi hạt nứt.
+**Tham chiếu engine:** layer mặt cắt, mask nước ngấm, stagger hạt nứt.
+
+---
+
+### Khung 04 — Cuộc chạy đua   `[45 tiếng · ~13,4 s]`
+
+**Voice:** Rồi một cuộc chạy đua bắt đầu. Cây phải mọc, nở hoa và kịp kết hạt trước khi đất khô. Để không thua cuộc, lá cây phải phủ lông mịn hoặc một lớp sáp dày như áo mưa, giữ chặt từng giọt nước bên trong.
+
+**Kiến thức:** Vòng đời ngắn chỉ trong mùa ẩm; lông mịn trên lá giữ lớp không khí ẩm và chắn nắng, lớp biểu bì sáp dày làm giảm thoát hơi nước (kiến thức sinh học thực vật sa mạc; chi tiết loài: cần kiểm).
+**Cảnh thật:** ảnh cận hoa thật: pata de guanaco (Cistanthe) và Nolana (ảnh PUCV qua NASA, xin xem quyền khi dựng).
+**Hình ảnh & chuyển động:** tua nhanh: mầm → lá → nụ → hoa → hạt rơi xuống đất, thanh "đất còn ẩm" tụt dần. Rồi zoom vào một chiếc lá: một nửa có lông mịn, nửa kia có lớp sáp bóng; chấm nước bị giữ lại không bay ra.
+**Góc máy:** cận ngang thân cây, rồi siêu cận lá.
+**Chữ trên hình:** "MỌC → NỞ HOA → [KẾT HẠT]"; "LÔNG MỊN"; "LỚP SÁP".
+**Công thức:** —
+**Âm thanh:** ticking nhanh, sparkle khi hoa nở, pop khi hạt rơi.
+**Tham chiếu engine:** timelapse cây vẽ vector, thanh tiến trình, callout.
+
+---
+
+### Khung 05 — Những hạt ngủ lâu nhất   `[60 tiếng · ~17,6 s]`
+
+**Voice:** Lạ nhất là năm nay, hoa nở cả ở những chỗ chưa từng thấy bao giờ. Nghĩa là có những hạt đã ngủ vùi ở đó từ trước năm chín mươi bảy, khi người ta bắt đầu theo dõi kĩ hiện tượng này. Các nhà khoa học đang vội nhặt hạt mang đi cất giữ, trước khi hoa tàn mất.
+
+**Kiến thức:** Hoa xuất hiện ở nơi chưa từng ghi nhận → củ có thể đã ngủ từ trước 1997, năm hiện tượng bắt đầu được nghiên cứu chi tiết (NPR, 8/11/2026). Viện INIA của Chile thu hạt cho ngân hàng hạt giống để bảo tồn nguồn gene (NPR).
+**Cảnh thật:** ảnh, video nhà khoa học trên đồi hoa (nếu có giấy phép), hoặc minh hoạ.
+**Hình ảnh & chuyển động:** bản đồ: các chấm "đã từng nở hoa" màu trắng, rồi chấm mới màu tím sáng lên ở chỗ trống. Đường thời gian lùi về 1997. Bàn tay nhặt hạt bỏ vào lọ, lọ xếp lên kệ ngân hàng hạt.
+**Góc máy:** nhìn từ trên bản đồ, rồi cận bàn tay và lọ hạt.
+**Chữ trên hình:** "NƠI [CHƯA TỪNG] CÓ HOA"; "NGỦ TỪ [TRƯỚC 1997]"; "NGÂN HÀNG [HẠT GIỐNG]".
+**Công thức:** —
+**Âm thanh:** ding khi chấm mới sáng, rewind ngắn, clink lọ thủy tinh.
+**Tham chiếu engine:** bản đồ chấm, timeline, stagger.
+
+---
+
+### Khung 06 — Sa mạc đang chờ   `[54 tiếng · ~15,9 s]`
+
+**Voice:** Giờ hoa đã tàn, những hạt mới lại nằm xuống chờ. Các nhà khoa học vẫn đang tìm lời giải: đây có phải lần nở hoa lớn nhất từng thấy, và trong hàng triệu cây kia, có loài nào chưa ai biết tới? Hóa ra sa mạc không chết. Nó chỉ đang chờ mưa.
+
+**Kiến thức:** Đầu tháng 12/2026 hoa đã qua đỉnh, cây trở lại trạng thái ngủ (weather.com, 12/12/2026). Hai câu hỏi còn mở theo NPR.
+**Cảnh thật:** ảnh vệ tinh, thảm hoa ngả màu khô, kéo lên.
+**Hình ảnh & chuyển động:** hoa héo, hạt rơi xuống; mặt cắt đất lại đầy hạt ngủ như khung 3 (đối xứng). Hai dấu hỏi lớn. Kéo lên quỹ đạo, sa mạc trở lại màu nâu.
+**Góc máy:** từ mặt đất kéo lên vệ tinh, đối xứng với khung 1.
+**Chữ trên hình:** "LỚN NHẤT [TỪNG THẤY]?"; "CÓ [LOÀI MỚI]?"; "SA MẠC [CHỈ ĐANG CHỜ MƯA]".
+**Công thức:** —
+**Âm thanh:** wind nhẹ, question, gong nhỏ cuối.
+**Tham chiếu engine:** layer mặt cắt dùng lại, blit ảnh vệ tinh, phu_de.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Sa mạc ngoài vùng cực khô nhất | Atacama | NASA; kiến thức địa lí | chắc |
+| Đợt nở hoa rộng nhất thời vệ tinh | "có thể" | NASA Earth Observatory 19/11/2026 | chắc (chỉ nói ở chữ "phủ kín", không nói kỉ lục) |
+| Bình thường cả năm vài giọt mưa | khoảng 2 mm/năm (Vallenar) | báo Mỹ Latinh trích số đo, qua tìm kiếm | cần kiểm (lời đọc chỉ nói "vài giọt") |
+| Mưa lớn nhất nhiều chục năm, gây lũ quét | tháng 7/2026 | DMC Chile qua NASA | chắc |
+| Hạt, củ ngủ hàng chục năm | nhiều năm đến nhiều chục năm | CONAF qua AP 1/10/2026 | chắc |
+| Lá lông mịn, lớp sáp dày | đặc điểm thích nghi | bài tin người dùng gửi | cần kiểm nguồn gốc (đúng về sinh học thực vật sa mạc nói chung) |
+| Hoa ở nơi chưa từng ghi nhận, ngủ từ trước 1997 | — | NPR 8/11/2026 | chắc theo NPR, chưa đọc được bài gốc trực tiếp |
+| Nhặt hạt cho ngân hàng hạt giống | INIA Chile | NPR 8/11/2026 | chắc theo NPR |
+| Hoa đã tàn đầu tháng 12 | — | weather.com 12/12/2026 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị | Ngày | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | El Niño Rains Paint the Atacama | NASA Earth Observatory | 19/11/2026 | https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/ | 1, 2 |
+| 2 | A desert stirs to life… | NPR | 8/11/2026 | https://www.npr.org/2026/11/08/nx-s1-6023812-e1/a-desert-stirs-to-life-chiles-atacama-erupts-in-its-biggest-floral-display-in-decades | 5, 6 |
+| 3 | Chile's Atacama Desert is blossoming | AP (qua US News) | 1/10/2026 | https://www.usnews.com/news/news/articles/2026-10-01/its-spring-in-the-southern-hemisphere-and-even-chiles-atacama-desert-is-blossoming | 3 |
+| 4 | How El Niño turned one of Earth's driest places into a garden | weather.com | 12/12/2026 | https://weather.com/2026/12/12/science/nature/how-el-nino-turned-one-of-earths-driest-places-into-a-lush-garden | 6 |
+
+## Hiểu sai phổ biến đã tránh
+- "Mưa mang hạt tới": hạt đã nằm sẵn dưới đất từ trước.
+- "Sa mạc chết rồi sống lại": sự sống vẫn ở đó, chỉ ngủ.
+- "Đã xác nhận kỉ lục / loài mới": chưa, vẫn là câu hỏi.

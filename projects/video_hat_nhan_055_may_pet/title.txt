@@ -1,0 +1,10 @@
+Máy PET ghép hai chớp sáng thành ảnh bằng cách nào?
+
+Hai đầu dò cùng sáng giúp máy PET xác định được gì? Dùng mô hình và dữ liệu giả lập để đi từ một đường tới ảnh phân bố chất đánh dấu. Video chỉ giải thích nguyên lí tạo ảnh.
+
+Nguồn khoa học
+Hủy cặp và đường đáp ứng, IAEA • https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1642web-16821314.pdf#page=22
+Thông tin thời gian bay, PubMed Central • https://pmc.ncbi.nlm.nih.gov/articles/PMC4608751/
+Chất đánh dấu và ý nghĩa ảnh PET, ACR và RSNA • https://www.radiologyinfo.org/en/info/pet
+
+#VatLi12 #VatLiHatNhan #KhoaHoc

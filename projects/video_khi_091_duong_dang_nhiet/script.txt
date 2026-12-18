@@ -1,0 +1,37 @@
+# Đường thẳng nối hai điểm cùng nhiệt độ có phải đường đẳng nhiệt? — Bản sản xuất theo lời đã duyệt
+
+416 tiếng, khoảng 120 giây trước khi thu. 6 khung. Mã tra cứu 091 chỉ dùng trong hồ sơ.
+
+### Khung 01 — Nhiệt kế ở hai đầu   `[62 tiếng · ~18.0 s]`
+
+**Voice:** Mình có hai lần đọc nhiệt kế. Lúc bắt đầu, ba trăm kelvin. Lúc kết thúc, vẫn ba trăm kelvin. Trên đồ thị, mình nối hai trạng thái ấy bằng một đoạn thẳng. Nếu khí đi theo đúng đoạn thẳng này, liệu có lúc nào nhiệt kế lại chỉ tới bốn trăm kelvin không? Câu trả lời nằm ngay giữa hai điểm.
+
+### Khung 02 — Đọc đúng hai trục   `[60 tiếng · ~17.4 s]`
+
+**Voice:** Hãy đọc hai trục trước. Trục ngang cho biết thể tích khí trong xilanh. Trục đứng cho biết áp suất tuyệt đối. Ở điểm đầu, khí chiếm một lít, áp suất ba trăm kilopascal. Ở điểm cuối, thể tích tăng lên ba lít, còn áp suất giảm xuống một trăm kilopascal. Từ đầu đến cuối, lượng khí vẫn giữ nguyên.
+
+### Khung 03 — So sánh hai tích   `[73 tiếng · ~21.1 s]`
+
+**Voice:** Khi ta giữ nguyên lượng khí lí tưởng, nhiệt độ tuyệt đối tỉ lệ với tích của áp suất và thể tích. Ở điểm đầu, ta lấy một nhân ba trăm được ba trăm. Ở điểm cuối, ba nhân một trăm, cũng bằng ba trăm. Hai tích bằng nhau, hai lần đo nhiệt độ giống nhau là đúng rồi. Nhưng phép tính ấy chưa cho biết chuyện gì xảy ra trên đường đi.
+
+### Khung 04 — Dừng ở điểm giữa   `[72 tiếng · ~20.9 s]`
+
+**Voice:** Dừng lại ở chính giữa đoạn thẳng nhé. Thể tích là hai lít, áp suất hai trăm kilopascal. Hai nhân hai trăm bằng bốn trăm. So với ba trăm lúc đầu, tích này lớn gấp bốn phần ba lần. Vậy nhiệt độ cũng phải tăng theo đúng tỉ lệ ấy. Lấy ba trăm kelvin nhân với bốn phần ba, ta được bốn trăm kelvin. Khí đã nóng lên rồi lại nguội đi.
+
+### Khung 05 — Đường đẳng nhiệt   `[71 tiếng · ~20.6 s]`
+
+**Voice:** Vậy muốn giữ khí ở ba trăm kelvin suốt hành trình thì sao? Ta cần giữ tích của áp suất và thể tích luôn bằng ba trăm theo các đơn vị đang dùng. Tại hai lít, lấy ba trăm chia hai, áp suất chỉ được là một trăm năm mươi kilopascal. Hạ chấm giữa xuống đúng mức ấy. Tính thêm vài điểm, ta có một đường cong nằm dưới đoạn thẳng.
+
+### Khung 06 — Đo bằng diện tích   `[78 tiếng · ~22.6 s]`
+
+**Voice:** Còn một mẹo rất nhanh. Từ điểm đang xét, kẻ hai đường vuông góc xuống hai trục có gốc bằng không. Chiều ngang là thể tích, chiều cao là áp suất. Diện tích hình chữ nhật cho ta đúng tích vừa tính. Trên đường đẳng nhiệt, hình lúc cao gầy, lúc thấp bè, nhưng diện tích giữ nguyên. Còn trên đoạn thẳng, nhìn hình chữ nhật phình to ở giữa, bạn biết ngay lúc nào khí nóng nhất.
+
+## Cách giải và giới hạn
+
+Cùng số mol. A và B đều có pV = 300 J. Trên đoạn thẳng, M có pV = 400 J và T = 400 K. Ở V = 2 L, muốn giữ 300 K phải có p = 150 kPa.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Phạm vi |
+|---|---|---|
+| Phương trình trạng thái và đơn vị, OpenStax | https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |
+| Mô hình phân tử, OpenStax | https://openstax.org/books/university-physics-volume-2/pages/2-summary | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |

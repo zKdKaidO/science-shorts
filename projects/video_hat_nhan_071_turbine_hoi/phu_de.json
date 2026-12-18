@@ -1,0 +1,380 @@
+[
+ [
+  {
+   "loi": "Mình che phần bên trái",
+   "chu": "Mình che phần bên trái",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "của hai sơ đồ nhà máy điện.",
+   "chu": "của hai sơ đồ\nnhà máy điện.",
+   "co": 54,
+   "t": 1.06
+  },
+  {
+   "loi": "Một bên dùng than,",
+   "chu": "Một bên dùng than,",
+   "co": 58,
+   "t": 2.74
+  },
+  {
+   "loi": "bên kia dùng năng lượng hạt nhân.",
+   "chu": "bên kia dùng\nnăng lượng hạt nhân.",
+   "co": 54,
+   "t": 4.04
+  },
+  {
+   "loi": "Bạn thử đoán xem đâu là nhà máy nào.",
+   "chu": "Bạn thử đoán xem\nđâu là nhà máy nào.",
+   "co": 54,
+   "t": 6.08
+  },
+  {
+   "loi": "Cả hai đều có ống dẫn hơi,",
+   "chu": "Cả hai đều\ncó ống dẫn hơi,",
+   "co": 54,
+   "t": 9.44
+  },
+  {
+   "loi": "những dãy cánh turbine",
+   "chu": "những dãy cánh turbine",
+   "co": 50,
+   "t": 11.34
+  },
+  {
+   "loi": "và một máy phát ở cuối trục.",
+   "chu": "và một máy phát\nở cuối trục.",
+   "co": 54,
+   "t": 12.58
+  },
+  {
+   "loi": "Muốn tìm điểm khác biệt,",
+   "chu": "Muốn tìm điểm khác biệt,",
+   "co": 49,
+   "t": 15.0
+  },
+  {
+   "loi": "ta phải lần ngược đường đi của hơi nước.",
+   "chu": "ta phải lần ngược\nđường đi của hơi nước.",
+   "co": 53,
+   "t": 16.42
+  }
+ ],
+ [
+  {
+   "loi": "Ở nhà máy điện hạt nhân",
+   "chu": "Ở nhà máy điện hạt nhân",
+   "co": 50,
+   "t": 0.0
+  },
+  {
+   "loi": "kiểu nước áp lực trên hình,",
+   "chu": "kiểu nước áp lực\ntrên hình,",
+   "co": 54,
+   "t": 1.06
+  },
+  {
+   "loi": "hơi đến từ một bộ trao đổi nhiệt rất lớn.",
+   "chu": "hơi đến từ một\nbộ trao đổi nhiệt rất lớn.",
+   "co": 45,
+   "t": 2.54
+  },
+  {
+   "loi": "Một bên là nước sẽ biến thành hơi",
+   "chu": "Một bên là nước\nsẽ biến thành hơi",
+   "co": 53,
+   "t": 6.18
+  },
+  {
+   "loi": "chạy sang turbine.",
+   "chu": "chạy sang turbine.",
+   "co": 57,
+   "t": 8.3
+  },
+  {
+   "loi": "Bên kia có một dòng nước khác",
+   "chu": "Bên kia có một\ndòng nước khác",
+   "co": 54,
+   "t": 10.08
+  },
+  {
+   "loi": "nóng hơn đang đi qua những ống kim loại.",
+   "chu": "nóng hơn đang đi qua\nnhững ống kim loại.",
+   "co": 54,
+   "t": 11.56
+  },
+  {
+   "loi": "Hai dòng trao đổi năng lượng qua vách ống",
+   "chu": "Hai dòng trao đổi\nnăng lượng qua vách ống",
+   "co": 46,
+   "t": 14.4
+  },
+  {
+   "loi": "và trong vận hành bình thường",
+   "chu": "và trong vận hành\nbình thường",
+   "co": 53,
+   "t": 16.98
+  },
+  {
+   "loi": "được giữ tách biệt.",
+   "chu": "được giữ tách biệt.",
+   "co": 57,
+   "t": 18.46
+  },
+  {
+   "loi": "Mũi tên chỉ nhiệt đi xuyên qua thành ống.",
+   "chu": "Mũi tên chỉ nhiệt đi\nxuyên qua thành ống.",
+   "co": 54,
+   "t": 20.14
+  },
+  {
+   "loi": "Còn nước thì ở lại mỗi bên.",
+   "chu": "Còn nước\nthì ở lại mỗi bên.",
+   "co": 54,
+   "t": 22.5
+  }
+ ],
+ [
+  {
+   "loi": "Hãy theo dòng nóng hơn trở lại lõi lò phản ứng.",
+   "chu": "Hãy theo dòng nóng hơn\ntrở lại lõi lò phản ứng.",
+   "co": 49,
+   "t": 0.0
+  },
+  {
+   "loi": "Ở đó, khi một hạt nhân nặng",
+   "chu": "Ở đó, khi một\nhạt nhân nặng",
+   "co": 53,
+   "t": 3.68
+  },
+  {
+   "loi": "thích hợp hấp thụ neutron,",
+   "chu": "thích hợp hấp thụ neutron,",
+   "co": 43,
+   "t": 5.62
+  },
+  {
+   "loi": "nó có thể phân chia thành những hạt nhân",
+   "chu": "nó có thể phân chia\nthành những hạt nhân",
+   "co": 53,
+   "t": 7.24
+  },
+  {
+   "loi": "nhẹ hơn, đồng thời phát thêm neutron",
+   "chu": "nhẹ hơn, đồng thời\nphát thêm neutron",
+   "co": 54,
+   "t": 9.72
+  },
+  {
+   "loi": "và giải phóng năng lượng.",
+   "chu": "và giải phóng\nnăng lượng.",
+   "co": 54,
+   "t": 12.4
+  },
+  {
+   "loi": "Một phần lớn năng lượng ban đầu",
+   "chu": "Một phần lớn\nnăng lượng ban đầu",
+   "co": 54,
+   "t": 14.34
+  },
+  {
+   "loi": "nằm trong chuyển động rất nhanh",
+   "chu": "nằm trong chuyển động\nrất nhanh",
+   "co": 49,
+   "t": 15.94
+  },
+  {
+   "loi": "của hai mảnh phân hạch.",
+   "chu": "của hai mảnh phân hạch.",
+   "co": 49,
+   "t": 17.58
+  }
+ ],
+ [
+  {
+   "loi": "Các mảnh này tương tác với vật chất xung quanh",
+   "chu": "Các mảnh này tương tác\nvới vật chất xung quanh",
+   "co": 48,
+   "t": 0.0
+  },
+  {
+   "loi": "và chậm lại trên quãng đường rất ngắn.",
+   "chu": "và chậm lại trên\nquãng đường rất ngắn.",
+   "co": 51,
+   "t": 2.6
+  },
+  {
+   "loi": "Năng lượng chuyển động",
+   "chu": "Năng lượng\nchuyển động",
+   "co": 54,
+   "t": 5.5
+  },
+  {
+   "loi": "được phân tán vào vật liệu,",
+   "chu": "được phân tán\nvào vật liệu,",
+   "co": 54,
+   "t": 6.64
+  },
+  {
+   "loi": "làm nhiên liệu nóng lên.",
+   "chu": "làm nhiên liệu nóng lên.",
+   "co": 50,
+   "t": 8.42
+  },
+  {
+   "loi": "Nước chạy qua nhận nhiệt",
+   "chu": "Nước chạy qua nhận nhiệt",
+   "co": 45,
+   "t": 10.32
+  },
+  {
+   "loi": "và mang nó tới bộ trao đổi.",
+   "chu": "và mang nó\ntới bộ trao đổi.",
+   "co": 53,
+   "t": 11.94
+  },
+  {
+   "loi": "Ở vòng này, áp suất cao giúp",
+   "chu": "Ở vòng này,\náp suất cao giúp",
+   "co": 54,
+   "t": 14.54
+  },
+  {
+   "loi": "nước vẫn ở dạng lỏng dù nhiệt độ vượt xa",
+   "chu": "nước vẫn ở dạng lỏng\ndù nhiệt độ vượt xa",
+   "co": 54,
+   "t": 16.72
+  },
+  {
+   "loi": "điểm sôi của nước trong căn bếp.",
+   "chu": "điểm sôi của nước\ntrong căn bếp.",
+   "co": 54,
+   "t": 19.74
+  }
+ ],
+ [
+  {
+   "loi": "Quay về vòng thứ hai,",
+   "chu": "Quay về vòng thứ hai,",
+   "co": 55,
+   "t": 0.0
+  },
+  {
+   "loi": "hơi nước giãn nở qua các dãy cánh,",
+   "chu": "hơi nước giãn nở\nqua các dãy cánh,",
+   "co": 54,
+   "t": 1.22
+  },
+  {
+   "loi": "làm trục turbine quay.",
+   "chu": "làm trục turbine quay.",
+   "co": 51,
+   "t": 3.18
+  },
+  {
+   "loi": "Máy phát chuyển một phần cơ năng",
+   "chu": "Máy phát chuyển\nmột phần cơ năng",
+   "co": 54,
+   "t": 5.24
+  },
+  {
+   "loi": "thành điện năng nhờ cảm ứng điện từ.",
+   "chu": "thành điện năng\nnhờ cảm ứng điện từ.",
+   "co": 54,
+   "t": 7.02
+  },
+  {
+   "loi": "Ra khỏi turbine, hơi được làm lạnh,",
+   "chu": "Ra khỏi turbine,\nhơi được làm lạnh,",
+   "co": 54,
+   "t": 10.04
+  },
+  {
+   "loi": "ngưng tụ thành nước rồi quay lại.",
+   "chu": "ngưng tụ thành\nnước rồi quay lại.",
+   "co": 54,
+   "t": 12.6
+  },
+  {
+   "loi": "Một hệ thống giải nhiệt khác",
+   "chu": "Một hệ thống\ngiải nhiệt khác",
+   "co": 54,
+   "t": 14.58
+  },
+  {
+   "loi": "mang phần năng lượng còn lại ra môi trường.",
+   "chu": "mang phần năng lượng\ncòn lại ra môi trường.",
+   "co": 52,
+   "t": 16.1
+  }
+ ],
+ [
+  {
+   "loi": "Giờ mình bỏ tấm che.",
+   "chu": "Giờ mình bỏ tấm che.",
+   "co": 58,
+   "t": 0.0
+  },
+  {
+   "loi": "Bên này, nhiệt đến từ việc đốt than.",
+   "chu": "Bên này, nhiệt\nđến từ việc đốt than.",
+   "co": 54,
+   "t": 1.18
+  },
+  {
+   "loi": "Bên kia, nhiệt đến từ phân hạch.",
+   "chu": "Bên kia, nhiệt đến\ntừ phân hạch.",
+   "co": 53,
+   "t": 3.84
+  },
+  {
+   "loi": "Từ chỗ tạo ra hơi nước,",
+   "chu": "Từ chỗ tạo ra hơi nước,",
+   "co": 51,
+   "t": 6.78
+  },
+  {
+   "loi": "hai sơ đồ đã rất giống nhau.",
+   "chu": "hai sơ đồ đã\nrất giống nhau.",
+   "co": 54,
+   "t": 8.58
+  },
+  {
+   "loi": "Trong một vòng quay của trục máy,",
+   "chu": "Trong một vòng quay\ncủa trục máy,",
+   "co": 53,
+   "t": 10.8
+  },
+  {
+   "loi": "ta gặp cả ba chương vật lí.",
+   "chu": "ta gặp cả\nba chương vật lí.",
+   "co": 54,
+   "t": 12.62
+  },
+  {
+   "loi": "Hạt nhân giải thích nguồn nhiệt,",
+   "chu": "Hạt nhân giải thích\nnguồn nhiệt,",
+   "co": 54,
+   "t": 14.96
+  },
+  {
+   "loi": "nhiệt học giải thích cách hơi nước sinh công,",
+   "chu": "nhiệt học giải thích\ncách hơi nước sinh công,",
+   "co": 48,
+   "t": 16.64
+  },
+  {
+   "loi": "còn cảm ứng điện từ giải thích",
+   "chu": "còn cảm ứng điện từ\ngiải thích",
+   "co": 53,
+   "t": 19.0
+  },
+  {
+   "loi": "cách trục quay làm máy phát tạo ra điện.",
+   "chu": "cách trục quay làm\nmáy phát tạo ra điện.",
+   "co": 53,
+   "t": 20.98
+  }
+ ]
+]

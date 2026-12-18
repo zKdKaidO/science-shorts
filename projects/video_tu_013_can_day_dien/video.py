@@ -1,0 +1,27 @@
+from pathlib import Path
+from .captions import phu_de_theo_khung, co_phu_de
+from .scenes.scene_01 import khung1
+from .scenes.scene_02 import khung2
+from .scenes.scene_03 import khung3
+from .scenes.scene_04 import khung4
+from .scenes.scene_05 import khung5
+from .scenes.scene_06 import khung6
+from .scenes.scene_07 import khung7
+TEN = 'Cân điện tử đo được lực lên sợi dây lơ lửng thế nào?'
+CORE_MIN = (1,0,1)
+TU_DONG_AM = False
+CANH = [
+    (1, 'Cân nhảy số', khung1, 21.133333333333333, False, False),
+    (2, 'Nhìn từ cạnh bàn', khung2, 13.8, 0.18, False),
+    (3, 'Quy tắc bàn tay trái', khung3, 13.55, 0.18, False),
+    (4, 'Lực ngược lên nam châm', khung4, 17.533333333333335, 0.18, False),
+    (5, 'Từ gam ra newton', khung5, 18.0, 0.18, False),
+    (6, 'Tính cảm ứng từ', khung6, 19.366666666666667, 0.18, False),
+    (7, 'Xoay dây song song', khung7, 23.05, 0.18, True),
+]
+CHIA_CUM = {1: [('Một khối\n[nam châm] nằm im', 0, 1.29), ('trên mặt\n[cân điện tử].', 1.29, 2.97), ('Phía trên có một\nđoạn dây đồng luồn', 2.97, 5.19), ('qua khe giữa hai cực,\ncách đều hai bên', 5.19, 7.59), ('và hoàn toàn\nkhông chạm vào cân.', 7.59, 10.11), ('Mình bật\n[dòng điện].', 10.11, 11.33), ('Số chỉ\ntrên cân tăng lên.', 11.33, 13.79), ('Đảo chiều dòng,\nsố chỉ', 13.79, 15.59), ('còn thấp hơn\ncả ban đầu.', 15.59, 17.33), ('Bằng cách nào\nmột sợi dây treo', 17.33, 19.03), ('ngoài cân\nlại làm được chuyện ấy?', 19.03, 21.133333333333333)], 2: [('Nhìn từ cạnh bàn\nsẽ rõ hơn.', 0, 1.67), ('Sợi dây được giữ\nbởi một giá riêng.', 1.67, 4.67), ('Phần nằm\ntrong khe [nam châm]', 4.67, 6.29), ('đặt vuông góc\nvới hướng từ trường.', 6.29, 8.57), ('Khi cho [dòng điện]\nchạy qua,', 8.57, 10.23), ('từ trường tác dụng', 10.23, 11.43), ('lên đoạn dây một\n[lực] thẳng đứng.', 11.43, 13.8)], 3: [('Trong lần\nbật đầu tiên,', 0, 1.05), ('[lực] ấy hướng\nlên trên.', 1.05, 2.45), ('Ta có thể kiểm\ntra hướng này', 2.45, 4.25), ('bằng [bàn tay trái],\nđặt sao', 4.25, 5.97), ('cho đường sức đi\nvào lòng bàn tay', 5.97, 7.89), ('và các ngón duỗi\ntheo chiều [dòng điện].', 7.89, 11.03), ('[Ngón cái] choãi\nra chỉ chiều lực.', 11.03, 13.55)], 4: [('Nhưng [nam châm]\ncũng chịu một lực', 0, 1.67), ('có độ lớn\nbằng như vậy,', 1.67, 3.15), ('hướng xuống dưới.', 3.15, 4.57), ('Sợi dây\ncó giá đỡ riêng', 4.57, 6.37), ('nên tác dụng\nlên giá.', 6.37, 7.63), ('Còn [nam châm]\nlại ép', 7.63, 9.57), ('xuống đĩa\ncân mạnh hơn.', 9.57, 11.25), ('Chiếc cân hiển thị\nbằng gam,', 11.25, 12.95), ('khiến ta\ncó cảm giác khối nam', 12.95, 15.01), ('châm vừa nhận thêm\nmột chút vật chất.', 15.01, 17.533333333333335)], 5: [('Giả sử độ chênh\nlà [hai gam].', 0, 1.59), ('Đổi thành hai\nphần nghìn kilôgam', 1.59, 3.65), ('rồi nhân\nvới gia tốc trọng trường,', 3.65, 5.97), ('ta được lực xấp xỉ hai\nphần trăm [newton].', 5.97, 9.41), ('Chỉ cần đo thêm\ncường độ [dòng điện]', 9.41, 11.43), ('và chiều dài\nphần dây nằm', 11.43, 13.21), ('trong từ\ntrường đều,', 13.21, 14.21), ('ta còn tính ngược\nđược độ lớn cảm ứng', 14.21, 16.61), ('từ trong khe.', 16.61, 18.0)], 6: [('Chẳng hạn [dòng điện]\nlà hai ampere,', 0, 1.89), ('chiều dài hữu\nhiệu năm centimét.', 1.89, 4.31), ('Chia [lực] vừa tìm', 4.31, 5.65), ('cho tích\ncủa hai số ấy,', 5.65, 6.89), ('nhớ đổi chiều\ndài sang mét,', 6.89, 8.65), ('kết quả xấp xỉ hai\nphần mười [tesla].', 8.65, 11.21), ('Bây giờ ta thử giảm\n[dòng điện] một nửa.', 11.21, 14.33), ('Nếu bố trí\nvẫn giữ nguyên,', 14.33, 16.01), ('độ lệch trên cân\ncũng phải giảm', 16.01, 17.97), ('còn khoảng\n[một gam].', 17.97, 19.366666666666667)], 7: [('Còn đây là phép\nthử cuối cùng.', 0, 2.05), ('Mình tắt nguồn\nrồi chỉnh giá', 2.05, 3.69), ('để dây gần\nnhư [song song]', 3.69, 4.97), ('với từ trường,\nsau đó bật lại.', 4.97, 7.25), ('Lần này độ lệch\ngần biến mất', 7.25, 9.11), ('dù ampe kế vẫn chỉ\ncó [dòng điện].', 9.11, 11.51), ('[Góc đặt dây]\nđã tham gia vào kết quả.', 11.51, 14.21), ('Vậy là\nchỉ một chiếc cân,', 14.21, 15.85), ('với ba lần\nthay đổi nhỏ,', 15.85, 17.33), ('có thể cho\nta biết cả hướng [lực],', 17.33, 19.37), ('độ lớn [lực]', 19.37, 20.33), ('và cách bố trí làm [lực]\ntừ mạnh nhất.', 20.33, 23.05)]}
+CUES = {}
+CUM = phu_de_theo_khung(Path(__file__).parent,CANH,CHIA_CUM)
+KHUNG = [(k,name,co_phu_de(fn,CUM[k]),D,fin,fout) for k,name,fn,D,fin,fout in CANH]
+CUE_AM = [{'khung': 1, 't_hh': 10.11, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Bật dòng điện', 'lech_dinh': 0}, {'khung': 2, 't_hh': 8.57, 'am': 'tick', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Lực thẳng đứng', 'lech_dinh': 0}, {'khung': 3, 't_hh': 2.45, 'am': 'glass_ping', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Quy tắc bàn tay trái', 'lech_dinh': 0}, {'khung': 4, 't_hh': 11.25, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Cân ghi gam', 'lech_dinh': 0}, {'khung': 5, 't_hh': 9.41, 'am': 'tick', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Đo thêm I và L', 'lech_dinh': 0}, {'khung': 6, 't_hh': 11.21, 'am': 'glass_ping', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Giảm dòng một nửa', 'lech_dinh': 0}, {'khung': 7, 't_hh': 11.51, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Góc đặt dây', 'lech_dinh': 0}]
+AM_THANH = dict(phien_ban=2, giong="ban_B", xuat_stem=True, nhac=dict(mood={1: 'bi_an', 2: 'bi_an', 3: 'kham_pha', 4: 'kham_pha', 5: 'kham_pha', 6: 'nhe_nhang', 7: 'nhe_nhang'},duck_db=-13,muc_db=-2.5), ambience=None, master=dict(lufs=-14.,tran_db=-2.7), khep_cuoi_s=.65, sfx=dict(cue=CUE_AM,duck_db=-4))

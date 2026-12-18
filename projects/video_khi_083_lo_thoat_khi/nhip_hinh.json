@@ -1,0 +1,140 @@
+[
+  [
+    [
+      0,
+      "both",
+      "Cùng điều kiện ban đầu",
+      "Cùng áp suất, thể tích và nhiệt độ"
+    ],
+    [
+      4,
+      "gates",
+      "Mở hai lỗ như nhau",
+      "Cùng thông sang chân không"
+    ],
+    [
+      7,
+      "race",
+      "Bình nào mất khí nhanh hơn?",
+      "Đếm hạt hay đo khối lượng?"
+    ]
+  ],
+  [
+    [
+      0,
+      "track",
+      "Giữa hai lần va chạm",
+      "Mỗi đoạn là một lần bay tự do"
+    ],
+    [
+      4,
+      "free",
+      "Quãng đường tự do trung bình",
+      "Lấy trung bình nhiều đoạn"
+    ],
+    [
+      6,
+      "gate",
+      "Lỗ nhỏ trên vách mỏng",
+      "Lỗ rất nhỏ so với quãng bay tự do"
+    ]
+  ],
+  [
+    [
+      0,
+      "gate",
+      "Quan sát từ cửa",
+      "Mỗi lần qua cửa tính một hạt"
+    ],
+    [
+      3,
+      "escape",
+      "Chỉ một số hạt lọt qua",
+      "Hạt bay đúng hướng sẽ thoát ra"
+    ],
+    [
+      5,
+      "race",
+      "Hai yếu tố",
+      "Mật độ hạt và tốc độ trung bình"
+    ]
+  ],
+  [
+    [
+      0,
+      "same",
+      "Số hạt trên mỗi mét khối",
+      "@\\frac{N}{V}=\\frac{p}{k_B T}"
+    ],
+    [
+      2,
+      "mass",
+      "Hai nguyên tử khác nhau",
+      "Ar nặng gần gấp 10 lần He"
+    ],
+    [
+      4,
+      "speed",
+      "Cùng nhiệt độ",
+      "Hạt He bay nhanh hơn về trung bình"
+    ]
+  ],
+  [
+    [
+      0,
+      "graham",
+      "Định luật Graham",
+      "@\\frac{r_{\\mathrm{He}}}{r_{\\mathrm{Ar}}}=\\sqrt{\\frac{M_{\\mathrm{Ar}}}{M_{\\mathrm{He}}}}"
+    ],
+    [
+      2,
+      "ratio",
+      "So khối lượng mol",
+      "40 ÷ 4 ≈ 10"
+    ],
+    [
+      3,
+      "root",
+      "Căn bậc hai của tỉ số",
+      "@\\sqrt{10}\\approx3{,}16"
+    ],
+    [
+      5,
+      "units",
+      "So số hạt thoát lúc đầu",
+      "100 × 3,16 ≈ 316 hạt He"
+    ]
+  ],
+  [
+    [
+      0,
+      "mass",
+      "Đổi sang đơn vị khối lượng",
+      "1 hạt Ar ≈ 10 hạt He về khối lượng"
+    ],
+    [
+      2,
+      "convert",
+      "Quy về cùng một đơn vị",
+      "100 × 10 = 1 000"
+    ],
+    [
+      4,
+      "loss",
+      "So khối lượng mất đi",
+      "1 000 ÷ 316 ≈ 3,2"
+    ],
+    [
+      7,
+      "gates",
+      "Điều kiện áp dụng",
+      "Thời điểm đầu • Lỗ cực nhỏ"
+    ],
+    [
+      9,
+      "verdict",
+      "Đếm và cân",
+      "He thoát nhiều hạt • Ar mất nhiều gam"
+    ]
+  ]
+]

@@ -1,0 +1,164 @@
+[
+ [
+  [
+   0,
+   "Đầu dò đếm được gì?",
+   "Thí nghiệm mô phỏng",
+   ""
+  ],
+  [
+   3.58,
+   "Số đếm trung bình",
+   "420 xung mỗi phút",
+   ""
+  ],
+  [
+   8.66,
+   "Xa gấp đôi",
+   "Dự đoán số xung trong một phút",
+   ""
+  ],
+  [
+   10.98,
+   "Chia hai hay chia bốn?",
+   "Hai dự đoán",
+   ""
+  ],
+  [
+   15.88,
+   "Cả hai đều chưa đúng",
+   "Ta đã quên điều gì?",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Tạm bỏ nguồn đi",
+   "Máy vẫn đếm",
+   ""
+  ],
+  [
+   2.48,
+   "Đo riêng phần nền",
+   "Trung bình 20 xung mỗi phút",
+   ""
+  ],
+  [
+   5.64,
+   "Nền đến từ đâu?",
+   "Bức xạ tự nhiên và hệ đo",
+   ""
+  ],
+  [
+   12.36,
+   "Tách tín hiệu nguồn",
+   "Đơn vị xung/phút",
+   "420-20=400"
+  ]
+ ],
+ [
+  [
+   0,
+   "Một nguồn gần như điểm",
+   "Phát đều theo mọi hướng",
+   ""
+  ],
+  [
+   6.96,
+   "Mặt cầu quanh nguồn",
+   "Môi trường gần như không hấp thụ",
+   ""
+  ],
+  [
+   12.12,
+   "Ô vuông hứng photon",
+   "Diện tích đầu dò cố định",
+   ""
+  ],
+  [
+   15.98,
+   "So sánh hai mặt cầu",
+   "Cùng kích thước ô vuông",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Bán kính gấp đôi",
+   "Diện tích gấp bốn",
+   "S=4\\pi r^2"
+  ],
+  [
+   3.46,
+   "Cùng lượng photon",
+   "Diện tích tăng gấp bốn",
+   "4\\pi(2r)^2=4\\cdot4\\pi r^2"
+  ],
+  [
+   7.08,
+   "Phần đầu dò nhận được",
+   "Xấp xỉ một phần tư",
+   "I(2r)\\approx\\frac{I(r)}{4}"
+  ],
+  [
+   13.3,
+   "Chỉ tính phần nguồn",
+   "Đơn vị xung/phút",
+   "400\\div4=100"
+  ],
+  [
+   15.78,
+   "Đã cộng nền chưa?",
+   "Phần màu xám vẫn còn",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Đọc số đếm của máy",
+   "Tín hiệu nguồn cộng với nền",
+   "100+20=120"
+  ],
+  [
+   4.62,
+   "Từng phút có thể khác nhau",
+   "Kỳ vọng 120 xung mỗi phút",
+   ""
+  ],
+  [
+   10.0,
+   "Khi mô hình cần điều chỉnh",
+   "Nguồn rộng, tán xạ hoặc hấp thụ",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Giảm chiếu xạ ngoài",
+   "Ba nguyên tắc",
+   ""
+  ],
+  [
+   6.6,
+   "Mô phỏng để hiểu số đo",
+   "Không tự tính khoảng cách an toàn",
+   ""
+  ],
+  [
+   13.96,
+   "Hai dự đoán đã bỏ sót gì?",
+   "Tách nền rồi mới chia",
+   ""
+  ],
+  [
+   17.72,
+   "Máy vẫn đếm cả nền",
+   "Ở xa gấp đôi, dự kiến 120 xung/phút",
+   "100+20=120"
+  ]
+ ]
+]

@@ -1,0 +1,9 @@
+Đồ họa mô phỏng do dự án tự dựng. Nhạc và hiệu ứng tổng hợp bằng mã của dự án.
+
+Ảnh minh họa • A_beautiful_ripen_mango_fruit.jpg • Khung 01, mốc theo nhip_hinh.json và build/timeline.json
+Quả xoài chín • Yahuzaishat • 03/04/2025
+Trang gốc và bằng chứng quyền https://commons.wikimedia.org/wiki/File:A_beautiful_ripen_mango_fruit.jpg • xem mục Licensing, tra ngày 2026-12-18
+CC0 1.0 • https://creativecommons.org/publicdomain/zero/1.0/
+SHA-256 cd8a5ae2fb550670293c8fbeff67f02ea791743854e874bde3b78e180b5527c6
+Nguồn ngắn dưới ảnh suốt lúc hiện. Nhóm dựng điều chỉnh cỡ, giữ tỉ lệ, bo viền. Ảnh không chứng minh sự kiện cụ thể.
+A beautiful ripen mango fruit • Yahuzaishat • CC0 1.0 • https://commons.wikimedia.org/wiki/File:A_beautiful_ripen_mango_fruit.jpg • https://creativecommons.org/publicdomain/zero/1.0/ • Thu phóng, giữ tỉ lệ.

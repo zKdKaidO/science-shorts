@@ -1,0 +1,146 @@
+[
+ [
+  [
+   0,
+   "Bốn hạt trên hai cân",
+   "Cùng hai proton và hai neutron",
+   ""
+  ],
+  [
+   7.66,
+   "Khi bốn hạt liên kết",
+   "So khối lượng nghỉ",
+   ""
+  ],
+  [
+   15.48,
+   "Vì sao bên phải nhẹ hơn?",
+   "Đơn vị khối lượng nguyên tử",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Tháo một hạt nhân",
+   "Trạng thái liên kết",
+   ""
+  ],
+  [
+   3.26,
+   "Đưa bốn hạt ra xa",
+   "Cần cung cấp năng lượng",
+   ""
+  ],
+  [
+   12.82,
+   "Mức năng lượng thấp",
+   "Hệ liên kết bền",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Viên bi trong hõm",
+   "Phép ví von về năng lượng",
+   ""
+  ],
+  [
+   2.48,
+   "Đưa lên cao",
+   "Cần thực hiện công",
+   ""
+  ],
+  [
+   5.8,
+   "Khi bi lăn xuống",
+   "Năng lượng truyền ra ngoài",
+   ""
+  ],
+  [
+   12.7,
+   "Hai lực khác bản chất",
+   "Chỉ so sánh mức năng lượng",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Theo dấu năng lượng",
+   "Khi hình thành hạt nhân",
+   ""
+  ],
+  [
+   4.46,
+   "Khi chỉ cân phần nhân",
+   "Năng lượng nghỉ thấp hơn",
+   ""
+  ],
+  [
+   11.96,
+   "Xét cả hệ kín",
+   "Tổng năng lượng bảo toàn",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Đọc hai bàn cân",
+   "Cùng đơn vị u",
+   ""
+  ],
+  [
+   4.44,
+   "Độ hụt khối",
+   "Lấy tổng hạt rời trừ khối lượng nhân",
+   "\\Delta m=(4{,}031883-4{,}001506)\\,\\mathrm{u}"
+  ],
+  [
+   7.94,
+   "Phần chênh lệch",
+   "Đơn vị u",
+   "\\Delta m\\approx 0{,}030377\\,\\mathrm{u}"
+  ],
+  [
+   13.58,
+   "Năng lượng liên kết",
+   "Hệ thức Einstein",
+   "E=\\Delta m\\,c^2"
+  ],
+  [
+   18.28,
+   "Đổi sang MeV",
+   "Mỗi u tương ứng 931,494 MeV khi nhân c²",
+   "0{,}030377\\times931{,}494\\approx28{,}3"
+  ]
+ ],
+ [
+  [
+   0,
+   "Đã tra đúng cột chưa?",
+   "Nguyên tử helium trung hòa",
+   ""
+  ],
+  [
+   4.38,
+   "Hai electron cũng có khối lượng",
+   "Đếm cả lớp vỏ",
+   ""
+  ],
+  [
+   8.38,
+   "Chỉ cân hạt nhân",
+   "Loại hai electron ra khỏi phép so",
+   ""
+  ],
+  [
+   13.38,
+   "Độ lệch trên cân",
+   "Năng lượng tối thiểu để tách nhân",
+   "E\\approx28{,}3\\,\\mathrm{MeV}"
+  ]
+ ]
+]

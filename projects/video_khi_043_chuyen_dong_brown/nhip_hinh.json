@@ -1,0 +1,134 @@
+[
+  [
+    [
+      0,
+      "field",
+      "Những chấm sáng là gì?",
+      "Quan sát qua kính hiển vi"
+    ],
+    [
+      2,
+      "cell",
+      "Một buồng kính kín",
+      "Ánh sáng đi từ bên hông"
+    ],
+    [
+      4,
+      "zoom",
+      "Đó là phân tử khí?",
+      "Phóng đại một chấm"
+    ]
+  ],
+  [
+    [
+      0,
+      "cell",
+      "Nhìn từ bên hông",
+      "Ánh sáng chiếu ngang"
+    ],
+    [
+      2,
+      "light",
+      "Ánh sáng đổi hướng",
+      "Một phần đi về phía ống kính"
+    ],
+    [
+      5,
+      "scale",
+      "Hai thang kích thước",
+      "Hạt khói lớn hơn phân tử khí"
+    ],
+    [
+      7,
+      "field",
+      "Bắt đầu theo dõi",
+      "Chọn một hạt"
+    ]
+  ],
+  [
+    [
+      0,
+      "sample",
+      "Cứ 0,1 giây ghi một điểm",
+      "Vị trí liên tiếp của cùng một hạt"
+    ],
+    [
+      3,
+      "path",
+      "Nối theo thứ tự",
+      "Các đoạn thẳng nối vị trí đã ghi"
+    ],
+    [
+      6,
+      "drift",
+      "Có gió trong buồng?",
+      "So sánh với các hạt bên cạnh"
+    ]
+  ],
+  [
+    [
+      0,
+      "drift",
+      "Trôi sang phải",
+      "Nhiều hạt có chung một hướng trôi"
+    ],
+    [
+      1,
+      "remove",
+      "Đi cùng cả nhóm",
+      "Vị trí tương đối = vị trí − độ trôi"
+    ],
+    [
+      5,
+      "pair",
+      "Hai hạt, hai hướng",
+      "Đã trừ chuyển động chung"
+    ]
+  ],
+  [
+    [
+      0,
+      "micro",
+      "Phóng to hạt khói",
+      "Các phân tử khí va từ nhiều phía"
+    ],
+    [
+      3,
+      "right",
+      "Bên trái đẩy mạnh hơn",
+      "Hạt khói lệch phải"
+    ],
+    [
+      6,
+      "turn",
+      "Lần này đổi hướng",
+      "Tổng các cú đẩy luôn thay đổi"
+    ]
+  ],
+  [
+    [
+      0,
+      "path",
+      "Chuyển động Brown",
+      "Theo dấu một hạt nhỏ"
+    ],
+    [
+      1,
+      "ball",
+      "Còn quả bóng đá?",
+      "Các cú đẩy gần như bù nhau"
+    ],
+    [
+      6,
+      "hidden",
+      "Giữa hai lần ghi",
+      "Vẫn còn rất nhiều va chạm"
+    ],
+    [
+      9,
+      "path",
+      "Chấm sáng là hạt khói",
+      "Chuyển động cho thấy dấu vết của khí"
+    ]
+  ]
+]

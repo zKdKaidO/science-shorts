@@ -1,0 +1,13 @@
+Vì sao khinh khí cầu hở miệng mà vẫn bay lên?
+
+Không khí nóng thoát qua miệng túi, vậy thứ gì nâng được cả chiếc giỏ? Từ một mét khối không khí, ta thử tính sức nâng của một khinh khí cầu giả định rồi trừ đi khối lượng thiết bị.
+
+Nguồn khoa học
+Phương trình trạng thái và đơn vị, OpenStax • https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+Lực đẩy Archimedes, OpenStax • https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy
+
+Ảnh minh họa
+Hot air balloon - Looking inside • christina rutz • CC BY 2.0 • https://commons.wikimedia.org/wiki/File:Hot_air_balloon_-_Looking_inside.jpg • https://creativecommons.org/licenses/by/2.0/ • Thu phóng, giữ tỉ lệ.
+Hot air balloons • Daniela Cuevas • CC0 1.0 • https://commons.wikimedia.org/wiki/File:Hot_air_balloons.jpg • https://creativecommons.org/publicdomain/zero/1.0/ • Thu phóng, giữ tỉ lệ.
+
+#VatLi12 #KhiLiTuong #KhoaHoc

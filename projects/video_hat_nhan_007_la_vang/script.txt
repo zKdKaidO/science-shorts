@@ -1,0 +1,117 @@
+# Vì sao vài hạt bật ngược từ lá vàng lại làm lộ hạt nhân? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 21 +. Bài tra cứu 007 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 118 giây · 6 khung · 402 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Bi và rèm chỉ là ví dụ. Không có bề mặt cứng làm viên alpha nảy lại.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Bi bật ngược
+- Cơ chế — Đếm chớp → Dự đoán → Tua chậm → Lệch tâm
+- Kết — Phần hiếm
+- **Màu cố định:** Vàng cho lá kim loại, xanh ngọc cho vệt, cam cho tâm dương.
+- **Phong cách camera:** Từ sau rèm đến toàn cảnh buồng, rồi nhìn theo quỹ đạo.
+- **Trên hình:** Chùm hạt tới → đếm chớp ở nhiều góc → tua chậm một hạt quay đầu vì lực đẩy điện. Hình phóng đại, không theo tỉ lệ.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Bi bật ngược   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bạn ném cả nắm bi vào một tấm rèm. Gần như tất cả bay xuyên qua và rơi xuống phía bên kia. Bỗng một viên quay ngược lại, rơi ngay dưới chân bạn. Nếu muốn biết bên trong tấm rèm có gì, bạn sẽ nhìn theo đám đông, hay tua chậm đường bay của đúng viên bi vừa quay lại?
+
+**Kiến thức:** Theo một viên bi. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Rèm vải và đường bay, một viên bật lại sát chân người ném. Mở cảnh bằng câu đố, chưa vẽ hạt nhân.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** Theo một viên bi
+**Công thức:** —
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 02 — Đếm chớp   `[77 tiếng · ~22.5 s]`
+
+**Voice:** Hơn một thế kỉ trước, hai nhà vật lí Geiger và Marsden gặp một chuyện tương tự. Tấm rèm là một lá vàng cực mỏng. Những viên bi là các hạt alpha mang điện dương. Khi một hạt đập vào màn phủ chất phát sáng, người ta thấy một chớp nhỏ qua kính hiển vi. Thay đổi vị trí quan sát và đếm chớp ở từng góc, họ biết có bao nhiêu hạt đi về mỗi phía.
+
+**Kiến thức:** Mỗi chớp ứng với một hạt tới màn. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Thay tấm rèm bằng lá vàng mỏng. Khe, màn và kính quan sát chuyển lần lượt quanh tâm. Đồng hồ chạy cùng khoảng ở từng góc.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Mỗi chớp ứng với một hạt tới màn
+**Công thức:** —
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 03 — Dự đoán   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Nếu điện tích dương của nguyên tử trải đều khắp một vùng rộng, hạt alpha lao nhanh qua đó thường chỉ bị bẻ hướng chút ít. Trong mô phỏng nhìn từ trên xuống, đúng là phần lớn hạt đi qua gần như thẳng. Một số hạt lệch đi. Và rất hiếm khi, có hạt bị bẻ ngoặt về phía xuất phát.
+
+**Kiến thức:** Hầu hết đi thẳng. Đối chiếu nguồn 2.
+**Hình ảnh & chuyển động:** Tách dự đoán điện tích dàn đều khỏi các vệt đếm. Tích lũy nhiều chớp phía trước và vài chớp phía sau.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Hầu hết đi thẳng
+**Công thức:** —
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 04 — Tua chậm   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Hãy tua lại đúng đường bay hiếm hoi đó. Hạt alpha đang tiến rất gần một vùng mang nhiều điện tích dương. Hai điện tích cùng dấu đẩy nhau. Càng tới gần, lực càng mạnh. Nếu đường bay gần như đâm thẳng vào tâm vùng này, hạt có thể chậm lại rồi quay đầu dù chưa hề chạm một bề mặt cứng nào.
+
+**Kiến thức:** Điện tích cùng dấu đẩy nhau. Đối chiếu nguồn 2.
+**Hình ảnh & chuyển động:** Bám theo hạt đến gần tâm, vẽ lực đẩy hướng ra. Vectơ vận tốc ngắn dần rồi đổi chiều. Giữ khe hở giữa hai hạt.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** Điện tích cùng dấu đẩy nhau
+**Công thức:** —
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 05 — Lệch tâm   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bây giờ cho hai hạt tới lệch tâm một chút, rồi lệch thêm chút nữa. Quỹ đạo cong ít dần. Nếu vùng tích điện dương rất nhỏ so với cả nguyên tử, xác suất đi sát nó cũng rất thấp. Một vùng dương nhỏ xíu như vậy giải thích được cả biển chấm sáng phía trước lẫn vài chấm lẻ loi phía sau.
+
+**Kiến thức:** Càng xa tâm, càng ít lệch. Đối chiếu nguồn 2.
+**Hình ảnh & chuyển động:** Ba đường tới song song cùng tốc độ, thay độ lệch ngang. Giữ dấu vị trí ban đầu và cung góc tán xạ.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Càng xa tâm, càng ít lệch
+**Công thức:** —
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 06 — Phần hiếm   `[78 tiếng · ~22.8 s]`
+
+**Voice:** Từ những phép đếm ở nhiều góc, Rutherford đi tới mô hình nguyên tử có một hạt nhân rất nhỏ, mang điện dương và chứa gần hết khối lượng nguyên tử. Thử tưởng tượng người quan sát lúc đó chỉ đặt màn ở ngay phía trước để hứng nơi sáng nhất. Họ sẽ đếm được rất nhiều hạt, nhưng có lẽ lại bỏ lỡ chính những hạt kể cho mình nghe nhiều nhất về cấu trúc bên trong.
+
+**Kiến thức:** Hạt nhân nhỏ và mang điện dương. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Thu mô hình về giữa nguyên tử rồi quay về màn phía sau. Gắn nhãn phóng đại và đánh dấu vùng chứa gần hết khối lượng.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Hạt nhân nhỏ và mang điện dương
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Tán xạ ngược do lực đẩy điện khi hạt alpha tới gần điện tích dương tập trung. | Phần lớn đi thẳng, một phần rất nhỏ lệch mạnh. Mốc lịch sử đầu thế kỉ XX. Không dùng tỉ lệ đếm giả làm số liệu. | 1, 2 | chắc |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Geiger, Marsden và những chớp sáng | AIP | 18/12/2026 | https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html | 1–2, 6 |
+| 2 | Tán xạ hạt alpha | Purdue | 18/12/2026 | https://chemed.chem.purdue.edu/genchem/history/rutherford | 3–6 |
+
+## Hiểu sai phổ biến đã tránh
+- Bi và rèm chỉ là ví dụ. Không có bề mặt cứng làm viên alpha nảy lại.

@@ -1,0 +1,117 @@
+# Lùi xa gấp đôi, số đếm bức xạ có giảm đúng 4 lần? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 24 +. Bài tra cứu 087 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 122 giây · 6 khung · 418 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Không áp dụng cho nguồn rộng hoặc môi trường tán xạ mạnh. Không tính khoảng cách an toàn bằng mô phỏng này.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Hai dự đoán
+- Cơ chế — Tách nền → Hai mặt cầu → Chia bốn → Thêm lại nền
+- Kết — Điều kiện đo
+- **Màu cố định:** Nền xám, tín hiệu xanh ngọc, mức trung bình vàng.
+- **Phong cách camera:** Toàn tuyến đo, nghiêng nhìn hai mặt cầu, trở lại mặt máy.
+- **Trên hình:** Số xung mỗi phút. Tách nền 420 − 20 = 400. Bán kính ×2 làm diện tích mặt cầu ×4. Tín hiệu nguồn 400 ÷ 4 = 100. Cộng lại nền 100 + 20 = 120.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Hai dự đoán   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Trên màn hình là một nguồn phát bức xạ giả lập và một máy đếm nhỏ. Ở vị trí đầu tiên, máy ghi trung bình bốn trăm hai mươi xung trong một phút. Mình kéo đầu dò ra xa gấp đôi. Có bạn đoán còn hai trăm mười xung. Có bạn chia bốn, ra một trăm lẻ năm. Điều thú vị là cả hai đều chưa trúng.
+
+**Kiến thức:** 210 hay 105 xung mỗi phút? Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Đặt nguồn điểm và máy đếm ảo. Mốc r hiển thị 420, kéo tới 2r. So hai thẻ đoán, dấu hỏi ở kết quả.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** 210 hay 105 xung mỗi phút?
+**Công thức:** 420 ÷ 4 = 105 (dự đoán)
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 02 — Tách nền   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Trước tiên, ta bỏ nguồn ra khỏi mô phỏng. Chiếc máy vẫn ghi trung bình hai mươi xung mỗi phút. Trong những phép đo thật, tín hiệu nền có thể đến từ bức xạ tự nhiên và những đóng góp khác của hệ đo. Ta lấy bốn trăm hai mươi trừ hai mươi, còn bốn trăm xung mỗi phút do riêng nguồn này.
+
+**Kiến thức:** Chỉ còn tín hiệu nguồn. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Ẩn nguồn, giữ dải nền xám cao 20. Khôi phục, tách dải xám khỏi cột 420 để lộ cột 400. Mọi số đều tính theo phút.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Chỉ còn tín hiệu nguồn
+**Công thức:** 420 − 20 = 400
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 03 — Hai mặt cầu   `[77 tiếng · ~22.5 s]`
+
+**Voice:** Giờ hãy tưởng tượng nguồn này rất nhỏ, phát photon đều theo mọi hướng và môi trường gần như không hấp thụ chúng. Mình vẽ một mặt cầu bao quanh nguồn. Các photon tỏa ra khắp mặt cầu. Đầu dò chỉ hứng được phần lọt vào diện tích nhỏ nó chiếm. Mình giữ nguyên ô vuông đánh dấu diện tích đầu dò trên cả hai mặt cầu để bạn có thể so ngay bằng mắt.
+
+**Kiến thức:** Đầu dò giữ nguyên diện tích. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Nguồn đẳng hướng, môi trường trong. Dùng cùng một ô vuông đặt vuông góc với phương tới, tăng bán kính mặt cầu.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Đầu dò giữ nguyên diện tích
+**Công thức:** S = 4πr²
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 04 — Chia bốn   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Khi bán kính tăng gấp đôi, diện tích mặt cầu tăng gấp bốn. Cùng số photon giờ trải ra diện tích lớn gấp bốn, nên một đầu dò nhỏ đặt vuông góc với hướng tới sẽ nhận trung bình khoảng một phần tư tín hiệu ban đầu. Bốn trăm chia bốn còn một trăm. Vậy màn hình sẽ hiện một trăm ư? Nhớ cột màu xám lúc đầu nhé.
+
+**Kiến thức:** Chỉ chia phần do nguồn. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Tăng bán kính gấp đôi, chia bề mặt thành bốn phần diện tích tương ứng. Thu cột màu về một phần tư, giữ dải xám riêng.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** Chỉ chia phần do nguồn
+**Công thức:** 400 ÷ 2² = 100
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 05 — Thêm lại nền   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Cộng hai mươi xung nền vào một trăm, ta dự kiến khoảng một trăm hai mươi xung mỗi phút. Chạy đồng hồ vài lượt, số đếm thực tế lên xuống quanh mức ấy do tính ngẫu nhiên. Nếu nguồn rộng, có tường làm tán xạ hoặc môi trường hấp thụ đáng kể, quy luật đơn giản của mặt cầu còn cần điều chỉnh.
+
+**Kiến thức:** Trung bình 120 xung mỗi phút. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Đặt dải xám dưới cột 100. Tô mức trung bình, cho một vài phép đếm ảo dao động quanh đó và nêu điều kiện áp dụng.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Trung bình 120 xung mỗi phút
+**Công thức:** 100 + 20 = 120
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 06 — Điều kiện đo   `[78 tiếng · ~22.8 s]`
+
+**Voice:** Khoảng cách là một trong ba nguyên tắc giảm chiếu xạ ngoài, bên cạnh rút ngắn thời gian và che chắn phù hợp. Đây là bài mô phỏng để đọc số liệu, không dùng nó để tự quyết định khoảng cách an toàn với vật nghi có phóng xạ. Chi tiết khiến cả hai dự đoán đầu phim trượt đáp án chính là hai mươi tiếng đếm vẫn có mặt ngay cả khi nguồn đã được đưa đi.
+
+**Kiến thức:** Thời gian, khoảng cách, che chắn. Đối chiếu nguồn 2.
+**Hình ảnh & chuyển động:** Ba hình nguyên tắc bảo vệ và ghi chú mô phỏng. Trở lại hai dự đoán, đánh dấu đúng 20 xung nền bị bỏ sót.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Thời gian, khoảng cách, che chắn
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Tách nền ổn định khỏi tín hiệu của nguồn điểm trước khi đổi khoảng cách. | Giả định 420 xung/phút gồm 20 nền. Đo ở 2r dự kiến (420 − 20)/4 + 20 = 120 xung/phút, khác dự đoán 210 và 105. | 1, 2 | chắc trong ví dụ giả định |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Trừ nền và quy luật nghịch đảo bình phương | UT Arlington | 18/12/2026 | https://cdn.web.uta.edu/-/media/project/website/science/physics/documents/degree-programs/physics-lab/nuclear-lab/lab-shelf-ratio.ashx#page=2 | 1–5 |
+| 2 | Thời gian, khoảng cách và che chắn | EPA | 18/12/2026 | https://www.epa.gov/radiation/protecting-yourself-radiation | 6 |
+
+## Hiểu sai phổ biến đã tránh
+- Không áp dụng cho nguồn rộng hoặc môi trường tán xạ mạnh. Không tính khoảng cách an toàn bằng mô phỏng này.

@@ -1,0 +1,129 @@
+# Tua-bin gió làm bùn dưới đáy biển đổi chỗ thế nào? — kịch bản (bản 2, người dùng duyệt 18/12/2026)
+
+**Thời lượng:** khoảng 82 giây · 7 khung · 273 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây, cộng 0,5 giây mỗi khung theo tools/dem_tieng.py.
+**Đọc:** Giọng trò chuyện. Ngừng một nhịp trước câu hỏi ở chân trụ. Hạ giọng khi hạt chạm đáy. Khung 7 đọc gọn, nhấn “Biển Bắc”, nghỉ một nhịp trước “Hóa ra” rồi đọc chậm câu cuối.
+**Ranh giới nội dung:** Hành trình của hạt bùn là minh họa. Nghiên cứu so sánh lượng bùn giữa các mô phỏng. Chỉ kể trường hợp bùn từ sông Rhine và bãi Helgoland ở Biển Bắc.
+**Tin gốc (móc):** https://www.sciencedaily.com/releases/2026/12/261213004712.htm (đường dẫn do người dùng cung cấp, chỉ dùng làm đầu mối).
+
+## Bố cục
+- Mở (1) — Bãi bùn ở xa nhận được ít bùn hơn. Bùn đi đâu?
+- Hành trình (2–6) — Theo hạt ra biển, tua lại, tưởng hạt đi xa hơn vì xoáy dưới chân trụ rồi nhìn lên cánh quạt.
+- Kết (7) — Hai điểm dừng trên cùng một bản đồ giải đáp câu hỏi đầu phim.
+- **Màu cố định:** Hạt chính màu hổ phách sáng, các hạt khác màu đất, nước sông xanh ngọc, nước mặn xanh thẫm, tua-bin trắng.
+- **Phong cách camera:** Từ trời xuống đáy, theo ngang rồi nhìn từ trên xuống. Phụ đề ngắn trắng viền tối, nhấn vàng theo nhịp video sa mạc nở hoa.
+
+---
+
+### Khung 01 — Bùn đi đâu mất?   `[35 tiếng · ~10,5 s]`
+
+**Voice:** Những cánh quạt này chẳng hề chạm vào nước. Vậy mà tận dưới đáy biển, một bãi bùn cách đó rất xa lại có thể nhận được ít bùn hơn. Thế bùn đi đâu mất?
+
+**Kiến thức:** Chen và cộng sự, hình 2 và 5. Bãi bùn Helgoland có thể nhận ít bùn hơn do nguồn cung giảm.
+**Hình ảnh & chuyển động:** Dự kiến mở bằng cảnh thật tua-bin ngoài khơi nếu có tư liệu đủ quyền. Lướt từ đầu cánh xuống biển, chuyển sang sơ đồ bãi ở xa. Không vẽ bãi cũ bị khoét đi.
+**Góc máy:** Từ cánh quạt hạ xuống đáy rồi kéo rộng.
+**Chữ trên hình:** BÙN ĐI [ĐÂU MẤT]? | Minh họa Biển Bắc
+**Công thức:** —
+**Âm thanh:** wind, whoosh
+**Tham chiếu engine:** core.tu_lieu, vector_layer, phu_de_in
+
+---
+
+### Khung 02 — Hạt bùn ra biển   `[33 tiếng · ~9,9 s]`
+
+**Voice:** Thử đi theo một hạt bùn vừa trôi từ sông ra biển. Hạt bùn nhỏ xíu, chìm rất chậm. Trong lúc nó còn lơ lửng, dòng nước đã kịp đưa nó đi xa.
+
+**Kiến thức:** Chen và cộng sự, phần vận chuyển bùn từ sông Rhine và phần phương pháp về tốc độ lắng. Hạt đại diện cho bùn mịn.
+**Hình ảnh & chuyển động:** Bám theo một hạt màu hổ phách giữa đám bùn ở cửa sông. Cho thấy quãng trôi ngang lớn trong lúc hạt chìm chậm.
+**Góc máy:** Cận hạt, theo ngang.
+**Chữ trên hình:** TỪ [CỬA SÔNG] | Hạt phóng đại
+**Công thức:** —
+**Âm thanh:** bubble
+**Tham chiếu engine:** vector_layer, phu_de_in
+
+---
+
+### Khung 03 — Tua ngược hành trình   `[41 tiếng · ~12,2 s]`
+
+**Voice:** Cứ thế, nó có thể trôi dọc bờ biển, đến tận bãi bùn này rồi mới lắng xuống. Giờ thử tua ngược lại. Vẫn hạt bùn ấy, nhưng lần này, trên đường đi có thêm cả một rừng tua-bin gió.
+
+**Kiến thức:** Hình 2 và 5. Dùng chung điểm xuất phát để minh họa hai trường hợp có và không có tác động điện gió.
+**Hình ảnh & chuyển động:** Theo hạt tới bãi, ghi dấu điểm đến. Tua ngược đúng nét đường cũ về cửa sông, để các cụm tua-bin hiện ra rồi phát lại.
+**Góc máy:** Từ mặt cắt sang nhìn xuống dải bờ.
+**Chữ trên hình:** Lần lượt hiện KHÔNG CÓ TUA-BIN và CÓ TUA-BIN. Giữ nhãn Sơ đồ minh họa.
+**Công thức:** —
+**Âm thanh:** whoosh_rev, tick
+**Tham chiếu engine:** vector_layer, phu_de_in
+
+---
+
+### Khung 04 — Xoáy nước ở chân trụ   `[30 tiếng · ~9,1 s]`
+
+**Voice:** Nước chảy qua chân trụ, cuộn thành những xoáy nhỏ, có thể cuốn cả bùn dưới đáy lên. Ơ, thế thì hạt bùn lại càng dễ trôi xa chứ nhỉ?
+
+**Kiến thức:** Phần mở đầu và hình 3. Trụ có thể làm bùn ở đáy bị cuốn trở lại vào nước tại chỗ.
+**Hình ảnh & chuyển động:** Nước tách quanh chân trụ, xoáy nhỏ nâng một vài hạt từ đáy. Hạt đang theo dõi tiếp tục trôi.
+**Góc máy:** Cận phía sau chân trụ.
+**Chữ trên hình:** [XOÁY NƯỚC] QUANH TRỤ
+**Công thức:** —
+**Âm thanh:** bubble, question
+**Tham chiếu engine:** vector_layer, phu_de_in
+
+---
+
+### Khung 05 — Gió trộn hai lớp nước   `[47 tiếng · ~13,9 s]`
+
+**Voice:** Nhưng còn gió thì sao? Ở cửa sông, nước ngọt nhẹ hơn nên nổi trên nước mặn. Bình thường, gió khuấy mặt biển, giúp hai lớp nước trộn vào nhau. Phía sau tua-bin, gió yếu đi, nên hai lớp nước cũng ít trộn vào nhau hơn.
+
+**Kiến thức:** Phần mở đầu, hình 4 và 5. Tại một số vùng xuôi gió, tác động giảm trộn do gió yếu lấn át tác động cục bộ của trụ. Ví dụ vùng nước chịu ảnh hưởng của sông Rhine.
+**Hình ảnh & chuyển động:** Từ xoáy ở chân trụ nhìn lên mặt biển. Hiện hai lớp nước ở cửa sông, các vệt màu trộn vào nhau khi gió khuấy. Theo hướng gió qua cánh quạt. Phía sau tua-bin, vệt gió chậm lại, nước hai màu ít trộn hơn nhưng vẫn có ranh giới mềm.
+**Góc máy:** Từ chân trụ lên mặt cắt cửa sông rồi theo gió qua tua-bin, giữ cả phần nước bên dưới trong hình.
+**Chữ trên hình:** Nước ít mặn và Nước mặn hơn, sau đó GIÓ [YẾU ĐI]
+**Công thức:** —
+**Âm thanh:** wind
+**Tham chiếu engine:** vector_layer, phu_de_in
+
+---
+
+### Khung 06 — Hạt bùn dừng giữa đường   `[38 tiếng · ~11,4 s]`
+
+**Voice:** Ở một số nơi, khi hai lớp nước tách nhau rõ hơn, dòng chảy sát đáy cũng chậm lại. Nước chảy chậm, bùn dễ lắng xuống hơn. Nhìn kìa, hạt bùn của mình đã dừng lại giữa đường.
+
+**Kiến thức:** Hình 3–5. Thay đổi phân tầng và dòng chảy tùy nơi. Khi dòng sát đáy yếu đi, bùn dễ tích tụ.
+**Hình ảnh & chuyển động:** Vệt dòng sát đáy chậm dần. Hạt chạm đáy trước điểm đến cũ, các hạt khác vẫn đi tiếp. Giữ dấu cũ ở xa.
+**Góc máy:** Đi ngang theo hạt rồi dừng cùng hạt.
+**Chữ trên hình:** [LẮNG SỚM] HƠN
+**Công thức:** —
+**Âm thanh:** pad, tick
+**Tham chiếu engine:** vector_layer, phu_de_in
+
+---
+
+### Khung 07 — Bãi bùn ở xa   `[49 tiếng · ~14,5 s]`
+
+**Voice:** Khi đưa hàng loạt trang trại điện gió vào mô hình Biển Bắc, các nhà khoa học thấy một phần bùn lắng lại quanh các tua-bin. Thế là ít bùn trôi tới bãi ở xa. Hóa ra, bùn chẳng biến mất. Nó chỉ lắng xuống sớm hơn thôi.
+
+**Kiến thức:** Hình 2c và thảo luận sau hình 5. Bùn từ sông Rhine tích tụ quanh các trang trại ngoài khơi Hà Lan, phần đi tiếp tới vùng Helgoland giảm. So sánh mô hình.
+**Hình ảnh & chuyển động:** Đối chiếu hai sơ đồ Biển Bắc cùng tỉ lệ. Một phần chấm bùn nằm lại gần trang trại, bãi ở xa nhận ít chấm mới hơn. Kết ở hạt hổ phách trên đáy.
+**Góc máy:** Lùi lên bản đồ rồi về cận hạt.
+**Chữ trên hình:** MÔ PHỎNG BIỂN BẮC | Sơ đồ theo Chen và cộng sự, 2026. Sau đó hiện BÙN [LẮNG SỚM HƠN].
+**Công thức:** —
+**Âm thanh:** reveal, pad
+**Tham chiếu engine:** vector_layer, phu_de_in
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Năm trên dòng ghi nguồn | 2026 | Chen và cộng sự, trang công bố | chắc |
+| Đối chiếu | Có và không có tác động của trang trại điện gió | Bài gốc, hình 2c và bảng 1 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Chen và cộng sự, Sediment transport pathways and organic carbon burial impacted by offshore wind farms in shelf seas | Communications Earth & Environment, 7, 262 | 14/03/2026 | https://www.nature.com/articles/s43247-026-03390-6 | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Chênh lệch trong mô hình không phải số đo trực tiếp ngoài biển. Không dùng số chấm để chỉ tỉ lệ thực.
+- Bãi Helgoland nhận ít bùn mới hơn. Không suy ra bùn cũ bị xói mất hay tua-bin sinh thêm bùn.
+- Xoáy sát trụ và vùng gió yếu phía sau có thể tác động khác nhau. Mức độ trộn còn phụ thuộc vị trí và mùa.
+- Hạt trên hình đại diện cho một phần bùn có thể lắng sớm. Nhiều hạt khác vẫn trôi tiếp hoặc bị cuốn lên lại.

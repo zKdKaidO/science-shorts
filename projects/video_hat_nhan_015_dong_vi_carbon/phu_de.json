@@ -1,0 +1,368 @@
+[
+ [
+  {
+   "loi": "Trước mặt bạn có ba chiếc hộp",
+   "chu": "Trước mặt bạn\ncó ba chiếc hộp",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "đựng ba nguyên tử đã giấu tên.",
+   "chu": "đựng ba nguyên tử\nđã giấu tên.",
+   "co": 54,
+   "t": 1.58
+  },
+  {
+   "loi": "Chiếc thứ nhất có mười hai hạt trong lõi.",
+   "chu": "Chiếc thứ nhất\ncó mười hai hạt trong lõi.",
+   "co": 46,
+   "t": 3.9
+  },
+  {
+   "loi": "Chiếc thứ hai có mười ba.",
+   "chu": "Chiếc thứ hai có mười ba.",
+   "co": 49,
+   "t": 6.34
+  },
+  {
+   "loi": "Chiếc thứ ba cũng có mười ba.",
+   "chu": "Chiếc thứ ba\ncũng có mười ba.",
+   "co": 54,
+   "t": 8.28
+  },
+  {
+   "loi": "Nếu được chọn hai hộp chứa cùng một nguyên tố,",
+   "chu": "Nếu được chọn hai hộp\nchứa cùng một nguyên tố,",
+   "co": 45,
+   "t": 10.92
+  },
+  {
+   "loi": "bạn có đặt cược vào cặp cuối cùng không?",
+   "chu": "bạn có đặt cược vào\ncặp cuối cùng không?",
+   "co": 54,
+   "t": 13.84
+  }
+ ],
+ [
+  {
+   "loi": "Mở nắp nào.",
+   "chu": "Mở nắp nào.",
+   "co": 58,
+   "t": 0.0
+  },
+  {
+   "loi": "Mình tô đỏ proton mang điện dương,",
+   "chu": "Mình tô đỏ proton\nmang điện dương,",
+   "co": 54,
+   "t": 1.16
+  },
+  {
+   "loi": "tô xám neutron trung hòa điện.",
+   "chu": "tô xám neutron\ntrung hòa điện.",
+   "co": 54,
+   "t": 3.46
+  },
+  {
+   "loi": "Hộp đầu tiên",
+   "chu": "Hộp đầu tiên",
+   "co": 58,
+   "t": 5.06
+  },
+  {
+   "loi": "có sáu viên đỏ và sáu viên xám.",
+   "chu": "có sáu viên đỏ\nvà sáu viên xám.",
+   "co": 54,
+   "t": 6.18
+  },
+  {
+   "loi": "Sang hộp thứ hai,",
+   "chu": "Sang hộp thứ hai,",
+   "co": 58,
+   "t": 8.22
+  },
+  {
+   "loi": "vẫn sáu đỏ nhưng có thêm một xám.",
+   "chu": "vẫn sáu đỏ nhưng\ncó thêm một xám.",
+   "co": 54,
+   "t": 9.7
+  },
+  {
+   "loi": "Còn hộp cuối cùng chứa bảy đỏ và sáu xám.",
+   "chu": "Còn hộp cuối cùng chứa\nbảy đỏ và sáu xám.",
+   "co": 50,
+   "t": 12.1
+  },
+  {
+   "loi": "Bây giờ nhìn lại bảng tuần hoàn,",
+   "chu": "Bây giờ nhìn lại\nbảng tuần hoàn,",
+   "co": 54,
+   "t": 15.1
+  },
+  {
+   "loi": "bạn muốn đổi đáp án chứ?",
+   "chu": "bạn muốn đổi\nđáp án chứ?",
+   "co": 54,
+   "t": 16.98
+  }
+ ],
+ [
+  {
+   "loi": "Ô số sáu là carbon.",
+   "chu": "Ô số sáu là carbon.",
+   "co": 58,
+   "t": 0.0
+  },
+  {
+   "loi": "Ô số bảy là nitrogen.",
+   "chu": "Ô số bảy là nitrogen.",
+   "co": 56,
+   "t": 1.28
+  },
+  {
+   "loi": "Số proton trong hạt nhân",
+   "chu": "Số proton\ntrong hạt nhân",
+   "co": 54,
+   "t": 3.6
+  },
+  {
+   "loi": "quyết định nguyên tố nằm ở ô nào.",
+   "chu": "quyết định nguyên tố\nnằm ở ô nào.",
+   "co": 54,
+   "t": 5.02
+  },
+  {
+   "loi": "Thế nên hai hộp đầu cùng là carbon,",
+   "chu": "Thế nên hai hộp đầu\ncùng là carbon,",
+   "co": 54,
+   "t": 7.62
+  },
+  {
+   "loi": "dù tổng số hạt trong lõi khác nhau.",
+   "chu": "dù tổng số hạt\ntrong lõi khác nhau.",
+   "co": 54,
+   "t": 9.66
+  },
+  {
+   "loi": "Người ta gọi hai phiên bản này",
+   "chu": "Người ta gọi\nhai phiên bản này",
+   "co": 54,
+   "t": 12.0
+  },
+  {
+   "loi": "là hai đồng vị,",
+   "chu": "là hai đồng vị,",
+   "co": 57,
+   "t": 13.6
+  },
+  {
+   "loi": "lần lượt mang tên",
+   "chu": "lần lượt mang tên",
+   "co": 57,
+   "t": 14.58
+  },
+  {
+   "loi": "carbon mười hai và carbon mười ba.",
+   "chu": "carbon-12\nvà carbon-13.",
+   "co": 53,
+   "t": 15.84
+  },
+  {
+   "loi": "Còn hai chiếc hộp",
+   "chu": "Còn hai chiếc hộp",
+   "co": 58,
+   "t": 18.08
+  },
+  {
+   "loi": "cùng ghi mười ba lúc đầu thì sao?",
+   "chu": "cùng ghi mười ba\nlúc đầu thì sao?",
+   "co": 54,
+   "t": 19.24
+  }
+ ],
+ [
+  {
+   "loi": "Ta thử đọc kí hiệu của hộp thứ ba nhé.",
+   "chu": "Ta thử đọc kí hiệu\ncủa hộp thứ ba nhé.",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "Số mười ba ở trên bên trái",
+   "chu": "Số mười ba\nở trên bên trái",
+   "co": 53,
+   "t": 1.94
+  },
+  {
+   "loi": "là tổng số proton và neutron.",
+   "chu": "là tổng số proton\nvà neutron.",
+   "co": 54,
+   "t": 3.68
+  },
+  {
+   "loi": "Số bảy ở dưới cho biết riêng số proton.",
+   "chu": "Số bảy ở dưới cho biết\nriêng số proton.",
+   "co": 54,
+   "t": 5.7
+  },
+  {
+   "loi": "Vậy có bao nhiêu neutron?",
+   "chu": "Vậy có bao nhiêu neutron?",
+   "co": 44,
+   "t": 8.5
+  },
+  {
+   "loi": "Lấy mười ba trừ bảy, còn sáu.",
+   "chu": "Lấy mười ba trừ bảy,\ncòn sáu.",
+   "co": 53,
+   "t": 10.06
+  },
+  {
+   "loi": "Đúng sáu viên xám lúc mở nắp.",
+   "chu": "Đúng sáu viên xám\nlúc mở nắp.",
+   "co": 54,
+   "t": 12.12
+  },
+  {
+   "loi": "Hai hộp cuối chỉ giống nhau về số khối.",
+   "chu": "Hai hộp cuối chỉ\ngiống nhau về số khối.",
+   "co": 54,
+   "t": 14.34
+  },
+  {
+   "loi": "Một bên là carbon mười ba,",
+   "chu": "Một bên là carbon-13,",
+   "co": 53,
+   "t": 17.0
+  },
+  {
+   "loi": "bên kia là nitrogen mười ba.",
+   "chu": "bên kia là nitrogen-13.",
+   "co": 52,
+   "t": 18.84
+  }
+ ],
+ [
+  {
+   "loi": "Giờ mình giữ nguyên hạt nhân của hộp đầu,",
+   "chu": "Giờ mình giữ nguyên\nhạt nhân của hộp đầu,",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "nhưng lấy bớt một electron ở lớp vỏ.",
+   "chu": "nhưng lấy bớt\nmột electron ở lớp vỏ.",
+   "co": 51,
+   "t": 1.96
+  },
+  {
+   "loi": "Cả nguyên tử ban đầu",
+   "chu": "Cả nguyên tử ban đầu",
+   "co": 55,
+   "t": 4.66
+  },
+  {
+   "loi": "trung hòa điện nay mang điện dương.",
+   "chu": "trung hòa điện nay\nmang điện dương.",
+   "co": 54,
+   "t": 5.96
+  },
+  {
+   "loi": "Nó có nhảy sang ô thứ bảy",
+   "chu": "Nó có nhảy\nsang ô thứ bảy",
+   "co": 54,
+   "t": 7.78
+  },
+  {
+   "loi": "vì điện tích tăng lên không?",
+   "chu": "vì điện tích\ntăng lên không?",
+   "co": 54,
+   "t": 9.4
+  },
+  {
+   "loi": "Đếm lại những viên đỏ trong lõi.",
+   "chu": "Đếm lại\nnhững viên đỏ trong lõi.",
+   "co": 48,
+   "t": 11.96
+  },
+  {
+   "loi": "Vẫn là sáu.",
+   "chu": "Vẫn là sáu.",
+   "co": 58,
+   "t": 13.98
+  },
+  {
+   "loi": "Ta vừa tạo ra một ion của carbon.",
+   "chu": "Ta vừa tạo ra một ion\ncủa carbon.",
+   "co": 54,
+   "t": 15.02
+  }
+ ],
+ [
+  {
+   "loi": "Bây giờ mình trả electron về chỗ cũ",
+   "chu": "Bây giờ mình trả\nelectron về chỗ cũ",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "và đổi câu đố.",
+   "chu": "và đổi câu đố.",
+   "co": 58,
+   "t": 1.96
+  },
+  {
+   "loi": "Nếu trong lõi có sáu proton",
+   "chu": "Nếu trong lõi\ncó sáu proton",
+   "co": 54,
+   "t": 3.12
+  },
+  {
+   "loi": "và tám neutron thì đây là gì?",
+   "chu": "và tám neutron\nthì đây là gì?",
+   "co": 54,
+   "t": 4.8
+  },
+  {
+   "loi": "Sáu proton vẫn cho ta carbon.",
+   "chu": "Sáu proton\nvẫn cho ta carbon.",
+   "co": 54,
+   "t": 7.2
+  },
+  {
+   "loi": "Cộng thêm tám neutron, số khối bằng mười bốn.",
+   "chu": "Cộng thêm tám neutron,\nsố khối bằng mười bốn.",
+   "co": 48,
+   "t": 9.84
+  },
+  {
+   "loi": "Đó là carbon mười bốn, đồng vị giúp người ta",
+   "chu": "Đó là carbon-14,\nđồng vị giúp người ta",
+   "co": 54,
+   "t": 12.88
+  },
+  {
+   "loi": "ước tính tuổi của gỗ cổ.",
+   "chu": "ước tính tuổi\ncủa gỗ cổ.",
+   "co": 54,
+   "t": 15.8
+  },
+  {
+   "loi": "Lần tới, nếu chỉ được mở một ngăn để đoán",
+   "chu": "Lần tới, nếu chỉ được mở\nmột ngăn để đoán",
+   "co": 50,
+   "t": 17.78
+  },
+  {
+   "loi": "tên nguyên tố, bạn biết mình cần",
+   "chu": "tên nguyên tố,\nbạn biết mình cần",
+   "co": 54,
+   "t": 20.44
+  },
+  {
+   "loi": "tìm ngăn đựng những viên màu nào rồi đấy.",
+   "chu": "tìm ngăn đựng những\nviên màu nào rồi đấy.",
+   "co": 54,
+   "t": 22.3
+  }
+ ]
+]

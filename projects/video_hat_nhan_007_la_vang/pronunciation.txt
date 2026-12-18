@@ -1,0 +1,8 @@
+# Phương pháp C cho project mới. Giữ dòng dưới, ghi ngoại lệ sau khi nghe.
+@nguyen_ban
+# Ký hiệu và từ tiếng Việt vẫn cần đọc đúng.
+CO = xê-ô
+Tia X = Tia ích
+tia X = tia ích
+# Tên mới giữ nguyên. Khi cần, dùng Tên gốc = cách đọc | ngon_ngu=en
+Geiger = Gai-gơ

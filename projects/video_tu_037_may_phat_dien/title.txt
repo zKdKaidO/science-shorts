@@ -1,0 +1,9 @@
+Máy phát điện quay đến vị trí nào thì điện áp lớn nhất?
+
+Mình có một khung dây đang quay đều giữa hai cực nam châm. Bạn được quyền bấm nút chụp đúng lúc điện áp giữa hai đầu dây có độ lớn cao nhất. Một bạn chọn khi khung mở rộng hết cỡ, đón được nhiều đường sức từ nhất. Kết quả chiếc đồng hồ trên bức ảnh lại hiện gần bằng không. Tại sao?
+
+Vật lí 12 • Bài 17 • Từ trường
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/13-summary

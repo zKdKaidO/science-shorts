@@ -1,0 +1,34 @@
+# Vì sao lốp xe vừa chạy xa lại báo áp suất cao hơn? — Bài 11 +, Khí lí tưởng. Bản sản xuất từ bản lời đọc 18.12.2026 (#019), chia khung giữ nguyên lời.
+
+### Khung 01 — Bốn lốp đều tăng
+**Voice:** Buổi sáng, màn hình xe báo áp suất bốn lốp khá đều nhau. Sau một chặng đường dài, cả bốn con số đều tăng. Chẳng có chiếc máy bơm nào chạy theo xe cả. Vậy bằng cách nào đám khí cũ lại có thể đẩy lên thành lốp mạnh hơn lúc xe còn nằm trong gara?
+
+### Khung 02 — Một bình cứng
+**Voice:** Ta thay lốp xe bằng một bình cứng có thể tích cố định và giữ kín cùng một lượng không khí. Một đầu dò ghi nhiệt độ, một cảm biến ghi áp suất. Trong mô phỏng, mình cho bình đi qua các bể nước ấm dần. Mỗi lần đợi đủ lâu, ta có một cặp số mới để đưa lên đồ thị.
+
+### Khung 03 — Phân tử va vào thành
+**Voice:** Hãy theo dõi một phân tử khí đang bay qua bình. Khi va vào thành rồi bật ngược lại, nó truyền cho thành một xung lượng. Khí nóng hơn, các phân tử chuyển động nhanh hơn về trung bình. Chúng vừa có thể va vào thành thường xuyên hơn vừa truyền nhiều xung lượng hơn trong mỗi lần va chạm. Áp suất vì thế tăng lên.
+
+### Khung 04 — Dự báo một con số
+**Voice:** Bây giờ thử dự báo một con số. Buổi sáng nhiệt độ khí là hai mươi bảy độ C, tương ứng khoảng ba trăm kelvin. Sau đó tăng lên năm mươi bảy độ C, tức khoảng ba trăm ba mươi kelvin.
+
+### Khung 05 — Mười phần trăm
+**Voice:** Trong mô hình đẳng tích, nhiệt độ tuyệt đối tăng mười phần trăm thì áp suất tuyệt đối cũng tăng mười phần trăm. Thử che số cuối trên áp kế và dùng riêng tỉ số hai nhiệt độ này để điền vào chỗ trống.
+
+### Khung 06 — Cái bẫy trên màn hình
+**Voice:** Có một cái bẫy ngay trên màn hình xe. Giả sử áp kế báo hai bar so với không khí ngoài trời, còn áp suất khí quyển xấp xỉ một bar. Bên trong lốp khi đó là ba bar tuyệt đối. Tăng mười phần trăm ta được ba phẩy ba. Trừ đi một bar bên ngoài, màn hình có thể hiện hai phẩy ba.
+
+### Khung 07 — Phép nhân sai
+**Voice:** Nếu lấy ngay hai bar ban đầu nhân với một phẩy một thì mình đã đoán sai. Lốp thật còn biến dạng khi lăn, và chính quá trình biến dạng lặp đi lặp lại cũng làm nó ấm lên.
+
+### Khung 08 — Vạch số không
+**Voice:** Những con số trên đây chỉ minh họa cho một bình gần như giữ nguyên thể tích. Khi so hai lần đo, bạn hãy để ý cả nhiệt độ của khí và vạch số không mà chiếc đồng hồ đã chọn.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Vì sao lốp xe vừa chạy xa lại báo áp suất cao hơn? | https://openstax.org/books/university-physics-volume-2/pages/2-summary | Đối chiếu cơ chế, công thức và đơn vị |
+
+Các số đo là số liệu minh họa tính theo mô hình, không phải số đo hiện trường.
+## Ghi chú biên tập
+Ví dụ minh họa: 300 K lên 330 K, áp suất dư 2 bar, khí quyển xấp xỉ 1 bar. 3 bar × 1,1 = 3,3 bar tuyệt đối, tức 2,3 bar dư. Lốp thật không giữ đúng thể tích.

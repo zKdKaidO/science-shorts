@@ -1,0 +1,37 @@
+# Bong bóng dưới hồ nở thêm bao nhiêu trên đường lên? — Bản sản xuất theo lời đã duyệt
+
+418 tiếng, khoảng 121 giây trước khi thu. 6 khung. Mã tra cứu 067 chỉ dùng trong hồ sơ.
+
+### Khung 01 — Bọt khí đang lớn lên   `[69 tiếng · ~20.0 s]`
+
+**Voice:** Một bọt khí nổi lên từ đáy hồ. Càng gần mặt nước, bọt càng phình to. Có phải nó vừa nuốt thêm không khí trên đường đi? Mình sẽ đánh dấu đúng một bọt, giả sử từ đầu đến cuối chẳng có phân tử khí nào đi vào hay thoát ra. Để xem chỉ riêng việc nổi lên gần mặt nước đã khiến nó lớn thêm bao nhiêu nhé.
+
+### Khung 02 — Hai phần áp suất   `[69 tiếng · ~20.0 s]`
+
+**Voice:** Hãy nhìn thước đo bên cạnh bọt khí. Ở độ sâu mười mét trong nước ngọt, có hai phần sức ép cộng lại với nhau. Phần màu vàng là áp suất khí quyển, gần một trăm kilopascal. Phần màu xanh do cột nước phía trên, cũng gần một trăm kilopascal. Bỏ qua sức căng bề mặt, áp suất tuyệt đối trong bọt lúc này xấp xỉ hai trăm kilopascal.
+
+### Khung 03 — Từ đáy lên mặt hồ   `[65 tiếng · ~18.8 s]`
+
+**Voice:** Bây giờ cho bọt nổi lên. Cột nước phía trên ngắn dần đi. Nhìn phần màu xanh đang co lại kìa. Ngay sát mặt hồ, phần ấy gần như biến mất. Còn phần màu vàng vẫn nguyên như cũ. Áp suất quanh bọt giảm từ hai trăm xuống còn một trăm kilopascal. Nói cách khác, sức ép của môi trường chỉ còn khoảng một nửa.
+
+### Khung 04 — Thêm nhiệt độ   `[77 tiếng · ~22.3 s]`
+
+**Voice:** Nếu nhiệt độ giữ nguyên, áp suất giảm một nửa thì thể tích tăng gấp đôi. Một bọt khí một mililít sẽ thành hai mililít. Nhưng giả sử nước sát đáy mát hơn nước trên mặt. Khí trong bọt kịp ấm lên từ hai trăm chín mươi đến ba trăm kelvin. Ta lấy hai mililít vừa rồi, nhân thêm với ba trăm chia cho hai trăm chín mươi. Kết quả xấp xỉ hai phẩy không bảy mililít.
+
+### Khung 05 — Đo đường kính   `[66 tiếng · ~19.1 s]`
+
+**Voice:** Khoan, nếu đo trên phim, bạn có thấy bọt rộng ra gấp đôi đâu? Thứ chiếc thước đo được là đường kính. Thể tích hình cầu tỉ lệ với lập phương đường kính. Thử lấy trường hợp thể tích tăng đúng gấp đôi. Lấy căn bậc ba của hai, ta được khoảng một phẩy hai sáu. Đường kính chỉ tăng khoảng hai mươi sáu phần trăm.
+
+### Khung 06 — Bọt thật khác gì?   `[72 tiếng · ~20.9 s]`
+
+**Voice:** Với bọt vừa nổi lên vừa ấm thêm lúc nãy, đường kính tăng khoảng hai mươi bảy phần trăm. Ngoài hồ, bọt thật có thể méo đi, nhập với bọt khác hoặc trao đổi khí với nước. Mình đã tạm bỏ qua những chuyện ấy. Vậy lần sau thấy một bọt khí lớn dần, hãy nhớ chiếc thước chỉ đo được một chiều, còn khí đang nở ra theo cả ba chiều.
+
+## Cách giải và giới hạn
+
+Bọt giữ nguyên lượng khí, gần cân bằng, bỏ qua sức căng bề mặt. Ở 10 m, p ≈ 100 + 100 = 200 kPa. Từ 290 K đến 300 K, thể tích 1 mL thành 2,07 mL. Nếu chỉ tăng gấp đôi thể tích thì đường kính tăng khoảng 26%. Khi thể tích tăng 2,07 lần, đường kính tăng khoảng 27%.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Phạm vi |
+|---|---|---|
+| Áp suất trong chất lỏng, OpenStax | https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |
+| Phương trình trạng thái và đơn vị, OpenStax | https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |

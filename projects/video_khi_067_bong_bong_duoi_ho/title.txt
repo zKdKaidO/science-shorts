@@ -1,0 +1,9 @@
+Bọt khí nở gấp đôi thể tích, sao đường kính chỉ tăng 26%?
+
+Theo dấu một bọt khí từ độ sâu 10 m lên sát mặt hồ. Trong mô hình bọt hình cầu giữ nguyên lượng khí, áp suất và nhiệt độ quyết định thể tích. Nhưng chiếc thước trên hình lại đo đường kính.
+
+Nguồn khoa học
+Áp suất trong chất lỏng, OpenStax • https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure
+Phương trình trạng thái và đơn vị, OpenStax • https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+
+#VatLi12 #KhiLiTuong #KhoaHoc

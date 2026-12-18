@@ -1,0 +1,37 @@
+# Rò qua một lỗ tí hon, bình nào mất nhiều khí hơn? — Bản sản xuất theo lời đã duyệt
+
+416 tiếng, khoảng 120 giây trước khi thu. 6 khung. Mã tra cứu 083 chỉ dùng trong hồ sơ.
+
+### Khung 01 — Hai bình cùng áp suất   `[69 tiếng · ~20.0 s]`
+
+**Voice:** Hai bình khí đang đặt trên hai chiếc cân. Bên trái là helium, bên phải là argon. Cả hai bình cùng thể tích, cùng áp suất và cùng nhiệt độ. Trên mỗi bình có một lỗ cực nhỏ như nhau, dẫn ra vùng chân không. Khi mở hai lỗ cùng lúc, bình nào sẽ mất khí nhanh hơn nhỉ? Câu trả lời còn tùy bạn đang nhìn vào đâu.
+
+### Khung 02 — Lỗ nhỏ đến đâu?   `[70 tiếng · ~20.3 s]`
+
+**Voice:** Hãy phóng to một lỗ. Trước khi đụng hạt khác, một hạt khí bay được một quãng đường nào đó. Quãng đường ấy lúc dài, lúc ngắn. Đo nhiều lần rồi lấy trung bình, ta gọi đó là quãng đường tự do trung bình. Lỗ đang xét nhỏ hơn rất nhiều so với quãng đó. Vách lại rất mỏng. Một hạt bay trúng cửa có thể đi thẳng ra ngoài.
+
+### Khung 03 — Gác bên cửa   `[68 tiếng · ~19.7 s]`
+
+**Voice:** Bây giờ hãy tưởng tượng bạn đang đứng gác bên cửa. Những hạt khí trong phòng bay tứ phía, chạm vào tường rồi bật trở lại. Thỉnh thoảng mới có một hạt trúng lỗ. Muốn biết trong một giây có bao nhiêu hạt đi qua, ta cần biết trong phòng có bao nhiêu hạt trên mỗi đơn vị thể tích, và chúng di chuyển nhanh đến mức nào.
+
+### Khung 04 — Hạt nào nhanh hơn?   `[63 tiếng · ~18.2 s]`
+
+**Voice:** Lúc đầu, hai khí lí tưởng cùng áp suất và nhiệt độ, nên trong mỗi mét khối đều có cùng số hạt. Nhưng một nguyên tử argon nặng gần gấp mười lần một nguyên tử helium. Ở cùng nhiệt độ, tốc độ trung bình của helium lớn hơn. Vì thế, mỗi giây, chúng có nhiều cơ hội hơn để gặp đúng cái lỗ.
+
+### Khung 05 — Đếm hạt mỗi giây   `[71 tiếng · ~20.6 s]`
+
+**Voice:** Định luật Graham cho ta con số cụ thể. Lấy khối lượng mol của argon là bốn mươi, chia cho của helium là bốn, được mười. Lấy căn bậc hai của mười, ta được khoảng ba phẩy mười sáu. Vậy nếu bên argon có một trăm hạt đi qua, thì trong cùng khoảng thời gian ban đầu ấy, bên helium có khoảng ba trăm mười sáu hạt, tính theo trung bình.
+
+### Khung 06 — Đổi sang cân khối lượng   `[75 tiếng · ~21.7 s]`
+
+**Voice:** Nhưng giờ nhìn xuống cân. Mỗi hạt argon nặng gấp mười, nên một trăm hạt argon nặng bằng khoảng một nghìn hạt helium. So một nghìn với ba trăm mười sáu, bên argon lại mất khối lượng nhanh hơn khoảng ba phẩy hai lần. Kết quả này chỉ áp dụng cho giai đoạn đầu với lỗ thoát cực nhỏ. Đếm hạt thì helium thắng. Đặt lên cân, argon mới là bên nhẹ đi nhanh hơn.
+
+## Cách giải và giới hạn
+
+So lúc đầu qua lỗ nhỏ hơn nhiều quãng đường tự do trung bình, cùng p, T. Cùng tiết diện lỗ mỏng, phía nhận là chân không. He ra nhiều hạt hơn khoảng √(40/4) ≈ 3,16 lần. Ar mất khối lượng nhanh hơn khoảng 10/3,16 ≈ 3,16 lần.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Phạm vi |
+|---|---|---|
+| Định luật Graham, OpenStax | https://openstax.org/books/chemistry-2e/pages/9-4-effusion-and-diffusion-of-gases | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |
+| Áp suất và chuyển động phân tử, OpenStax | https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |

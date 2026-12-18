@@ -1,0 +1,13 @@
+Nguồn ảnh/video của video_bao_gas (đều từ Wikimedia Commons, giấy phép tự do; tải 11/12/2026).
+Cột: file | tên trên Commons | tác giả | giấy phép | kích thước | mô tả | trang file
+Clip đã cắt: no_binh_gas_an_do.webm giây 16,4–22,0 → assets/clip_no_an_do/ (chuan_bi_canh_that.py).
+Trên hình luôn ghi "Ảnh/Video minh hoạ" + nơi chụp + tác giả + giấy phép; không phải ảnh các vụ ở Việt Nam.
+
+no_tbilisi.jpg | File:Gas Explosion Site (Tbilisi, Georgia).jpg | AlexandreAssatiani | CC BY 4.0 | 4032x3024 | Site of a gas explosion in the Didube neighborhood of Tbilisi, Georgia. | https://commons.wikimedia.org/wiki/File%3AGas_Explosion_Site_%28Tbilisi%2C_Georgia%29.jpg
+no_nga_chung_cu.jpg | File:Explosion of gas in the flat AOSS.jpg | Demien arh | CC BY-SA 3.0 | 3648x2736 | Взрыв бытового газа в жилом доме. Аварийно-спасательные работы. | https://commons.wikimedia.org/wiki/File%3AExplosion_of_gas_in_the_flat_AOSS.jpg
+no_quan_an_trung_quoc.jpg | File:Backyard of Xiaohuzi Restaurant after Gas Explosion, March 2019.jpg | Theodore Xu | CC BY-SA 4.0 | 4032x3024 | Backyard of Xiaohuzi Restaurant after gas explosion in Yanji, China. The photograph was taken in 23rd March 20 | https://commons.wikimedia.org/wiki/File%3ABackyard_of_Xiaohuzi_Restaurant_after_Gas_Explosion%2C_March_2019.jpg
+binh_gas_han_quoc.jpg | File:Korea Liquefied petroleum gas cylinders.jpg | Mykim5902 | CC BY-SA 4.0 | 3024x4032 | Liquefied petroleum gas cylinders | https://commons.wikimedia.org/wiki/File%3AKorea_Liquefied_petroleum_gas_cylinders.jpg
+no_binh_gas_an_do.webm | File:Gas cylinder blast in dharti-3 at new ranip.webm | clash with Amish | CC BY 3.0 | 640x352 | Gas cylinder blast in dharti-3 at new ranip | https://commons.wikimedia.org/wiki/File%3AGas_cylinder_blast_in_dharti-3_at_new_ranip.webm
+binh_gas_trong_bep.jpg | File:Kitchen-LPG cooking gas cylinder.JPG | Palagiri | CC BY-SA 3.0 | 1200x1600 | cooking gas cylinder of LPG gas | https://commons.wikimedia.org/wiki/File%3AKitchen-LPG_cooking_gas_cylinder.JPG
+giao_gas_dai_loan.jpg | File:Liquefied petroleum gas delivery in downtown Lugang, Changhua.jpg | misco | CC0 | 2087x2103 | Liquefied petroleum gas delivery in downtown Lukang, Changhua | https://commons.wikimedia.org/wiki/File%3ALiquefied_petroleum_gas_delivery_in_downtown_Lugang%2C_Changhua.jpg
+no_kazan.jpg | File:Kazan gas explosion 22.jpg | МЧС РТ | CC BY 4.0 | 2896x1936 | Обрушение жилого дома | https://commons.wikimedia.org/wiki/File%3AKazan_gas_explosion_22.jpg

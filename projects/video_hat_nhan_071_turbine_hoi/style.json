@@ -1,0 +1,33 @@
+{
+  "tag": "ĐIỆN HẠT NHÂN",
+  "moods": [
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "pop",
+      -37
+    ],
+    "3": [
+      "tick",
+      -36
+    ],
+    "5": [
+      "glass_ping",
+      -40
+    ]
+  },
+  "photo": {
+    "file": "Steam_turbine_blade.jpg",
+    "by": "Tetris L",
+    "scene": 5,
+    "desc": "Cánh turbine hơi"
+  },
+  "bg": 1,
+  "accent": "79e1ff"
+}

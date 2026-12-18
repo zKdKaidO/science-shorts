@@ -1,0 +1,117 @@
+# Thứ gì thực sự quay turbine trong nhà máy điện hạt nhân? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 24 +. Bài tra cứu 071 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 122 giây · 6 khung · 418 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Không nối nước sơ cấp thẳng vào turbine. Không diễn giải sơ đồ thành chỉ dẫn thao tác thiết bị.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Che nguồn nhiệt
+- Cơ chế — Hai dòng nước → Tách hạt nhân → Nhiệt từ đâu → Cánh quay
+- Kết — Mở tấm che
+- **Màu cố định:** Sơ cấp cam, thứ cấp xanh, giải nhiệt xanh ngọc.
+- **Phong cách camera:** Bám đường ống ngược tới nguồn nhiệt rồi theo chiều năng lượng ra trục.
+- **Trên hình:** Hai sơ đồ che nguồn nhiệt. Phân hạch → nhiệt → hơi nước → turbine → máy phát. Ba tuyến nước tách biệt trong sơ đồ lò nước áp lực.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Che nguồn nhiệt   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Mình che phần bên trái của hai sơ đồ nhà máy điện. Một bên dùng than, bên kia dùng năng lượng hạt nhân. Bạn thử đoán xem đâu là nhà máy nào. Cả hai đều có ống dẫn hơi, những dãy cánh turbine và một máy phát ở cuối trục. Muốn tìm điểm khác biệt, ta phải lần ngược đường đi của hơi nước.
+
+**Kiến thức:** Nhìn turbine đoán nhà máy. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Hai sơ đồ cùng góc nhìn. Che phần cấp nhiệt, tô chung đường hơi, cánh quay và máy phát. Đi ngược đường hơi.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** Nhìn turbine đoán nhà máy
+**Công thức:** —
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 02 — Hai dòng nước   `[84 tiếng · ~24.5 s]`
+
+**Voice:** Ở nhà máy điện hạt nhân kiểu nước áp lực trên hình, hơi đến từ một bộ trao đổi nhiệt rất lớn. Một bên là nước sẽ biến thành hơi chạy sang turbine. Bên kia có một dòng nước khác nóng hơn đang đi qua những ống kim loại. Hai dòng trao đổi năng lượng qua vách ống và trong vận hành bình thường được giữ tách biệt. Mũi tên chỉ nhiệt đi xuyên qua thành ống. Còn nước thì ở lại mỗi bên.
+
+**Kiến thức:** Truyền nhiệt qua thành ống. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Cận thành ống chia hai màu nước. Mũi tên nhiệt băng qua. Dấu dòng chất lỏng không xuyên vách.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Truyền nhiệt qua thành ống
+**Công thức:** —
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 03 — Tách hạt nhân   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Hãy theo dòng nóng hơn trở lại lõi lò phản ứng. Ở đó, khi một hạt nhân nặng thích hợp hấp thụ neutron, nó có thể phân chia thành những hạt nhân nhẹ hơn, đồng thời phát thêm neutron và giải phóng năng lượng. Một phần lớn năng lượng ban đầu nằm trong chuyển động rất nhanh của hai mảnh phân hạch.
+
+**Kiến thức:** Năng lượng chuyển động. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Từ đường nước sơ cấp chuyển tới sơ đồ một phân hạch. Cho hai mảnh chuyển động ngược hướng, cân đối động lượng định tính.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Năng lượng chuyển động
+**Công thức:** —
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 04 — Nhiệt từ đâu   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Các mảnh này tương tác với vật chất xung quanh và chậm lại trên quãng đường rất ngắn. Năng lượng chuyển động được phân tán vào vật liệu, làm nhiên liệu nóng lên. Nước chạy qua nhận nhiệt và mang nó tới bộ trao đổi. Ở vòng này, áp suất cao giúp nước vẫn ở dạng lỏng dù nhiệt độ vượt xa điểm sôi của nước trong căn bếp.
+
+**Kiến thức:** Nước áp lực cao vẫn lỏng. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Mảnh giảm tốc còn chuyển động nhiệt tăng. Trở về hình cắt vòng sơ cấp với nước nóng, không vẽ bọt hơi ở vòng này.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** Nước áp lực cao vẫn lỏng
+**Công thức:** —
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 05 — Cánh quay   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Quay về vòng thứ hai, hơi nước giãn nở qua các dãy cánh, làm trục turbine quay. Máy phát chuyển một phần cơ năng thành điện năng nhờ cảm ứng điện từ. Ra khỏi turbine, hơi được làm lạnh, ngưng tụ thành nước rồi quay lại. Một hệ thống giải nhiệt khác mang phần năng lượng còn lại ra môi trường.
+
+**Kiến thức:** Hơi sinh công. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Bám một vòng hơi thứ cấp qua turbine, máy phát và bình ngưng. Đổi màu khi trở lại thành nước. Vòng giải nhiệt tách riêng.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Hơi sinh công
+**Công thức:** —
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 06 — Mở tấm che   `[78 tiếng · ~22.8 s]`
+
+**Voice:** Giờ mình bỏ tấm che. Bên này, nhiệt đến từ việc đốt than. Bên kia, nhiệt đến từ phân hạch. Từ chỗ tạo ra hơi nước, hai sơ đồ đã rất giống nhau. Trong một vòng quay của trục máy, ta gặp cả ba chương vật lí. Hạt nhân giải thích nguồn nhiệt, nhiệt học giải thích cách hơi nước sinh công, còn cảm ứng điện từ giải thích cách trục quay làm máy phát tạo ra điện.
+
+**Kiến thức:** Cùng dùng hơi, khác nguồn nhiệt. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Mở hai tấm che, một phía than, một phía phân hạch. Lần theo đường năng lượng từ nhiệt đến trục rồi điện.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Cùng dùng hơi, khác nguồn nhiệt
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Lò nước áp lực cung cấp nhiệt để tạo hơi ở vòng thứ cấp, hơi làm quay turbine. | Hai vòng chính và một đường giải nhiệt minh họa. Không gán mọi nhà máy điện hạt nhân cho kiểu này. | 1, 2 | chắc |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Hai vòng nước và hơi quay turbine | DOE | 18/12/2026 | https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work | 1–6 |
+| 2 | Năng lượng của các mảnh phân hạch | University of Illinois | 18/12/2026 | https://van.physics.illinois.edu/ask/listing/15684 | 3–4 |
+
+## Hiểu sai phổ biến đã tránh
+- Không nối nước sơ cấp thẳng vào turbine. Không diễn giải sơ đồ thành chỉ dẫn thao tác thiết bị.

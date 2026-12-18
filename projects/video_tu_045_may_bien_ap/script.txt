@@ -1,0 +1,135 @@
+# Hai cuộn dây không chạm nhau, vì sao bóng đèn vẫn sáng? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #045, Vật lí 12 / Bài 18. Ứng dụng hiện tượng cảm ứng điện từ. Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 126 giây · 7 khung · 427 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Chỉ dùng nguồn xoay chiều thấp áp 6 V trong mô hình. Không tháo thiết bị cắm điện lưới.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Mô hình máy biến áp cách li dùng tín hiệu xoay chiều thấp áp. Đổi cuộn 200 và 100 vòng, đo điện áp hiệu dụng không tải. Hiện U₂/U₁ ≈ N₂/N₁. Mô phỏng riêng bước cấp dòng không đổi.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Hai cuộn không chạm
+- Phần 2 — Cơ chế (khung 2–6): Lõi thép lá; Mỗi vòng góp một phần; Hai đường kín riêng; Đo trước khi mắc bóng; Không có năng lượng miễn phí
+- Phần 3 — Kết (khung 7): Thử dòng một chiều
+- **Màu cố định:** Cuộn sơ cấp và mạch nguồn: cam. Cuộn thứ cấp và mạch đèn: xanh lam. Từ thông trong lõi: tím. Lõi thép: xám.
+- **Phong cách camera:** Nhìn chính diện máy biến áp mô hình; mặt cắt lõi; cận đồng hồ đo ở đầu ra.
+
+---
+
+### Khung 01 — Hai cuộn không chạm   `[64 tiếng · ~19 s]`
+
+**Voice:** Đi theo sợi dây nối với bóng đèn, bạn sẽ gặp một cuộn dây đồng. Đi từ nguồn điện bên kia, bạn gặp một cuộn khác. Hai cuộn được cách điện cẩn thận, chẳng có một mối nối kim loại nào giữa chúng. Thế nhưng khi bật nguồn xoay chiều, bóng đèn vẫn sáng. Năng lượng vừa qua khoảng cách ấy bằng đường nào?
+
+**Kiến thức:** Máy biến áp truyền năng lượng nhờ cảm ứng điện từ.
+**Hình ảnh & chuyển động:** Lần theo dây từ bóng đèn tới cuộn xanh, từ nguồn tới cuộn cam. Khe cách điện giữa hai cuộn có dấu "không nối". Bật nguồn xoay chiều: đèn sáng.
+**Góc máy:** Chính diện, lia dọc dây.
+**Chữ trên hình:** Không có mối nối kim loại
+**Công thức:** —
+**Âm thanh:** tick khi bật, shimmer khi đèn sáng
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Lõi thép lá   `[63 tiếng · ~18 s]`
+
+**Voice:** Mình tháo lớp vỏ để bạn thấy hai cuộn cùng quấn quanh một lõi sắt ghép từ nhiều lá mỏng. Dòng điện xoay chiều trong cuộn nối nguồn tạo ra từ trường biến thiên. Lõi giúp dẫn phần lớn từ thông theo một đường đi xuyên qua cả cuộn dây bên kia. Đến đây cuộn thứ hai đã có được thứ nó cần.
+
+**Kiến thức:** Dòng xoay chiều tạo từ trường biến thiên; lõi dẫn từ thông qua cuộn thứ cấp.
+**Hình ảnh & chuyển động:** Tháo vỏ: lõi ghép từ nhiều lá mỏng. Mũi tên từ thông tím chạy vòng trong lõi, đổi chiều theo nhịp dòng điện, xuyên qua cả cuộn xanh.
+**Góc máy:** Mặt cắt lõi.
+**Chữ trên hình:** Từ thông chạy trong lõi
+**Công thức:** —
+**Âm thanh:** whoosh khi tháo vỏ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Mỗi vòng góp một phần   `[49 tiếng · ~14 s]`
+
+**Voice:** Mỗi vòng dây có từ thông biến thiên xuyên qua sẽ xuất hiện suất điện động cảm ứng. Quấn nhiều vòng cùng chiều, những đóng góp nhỏ đó cộng lại. Khi nối với bóng đèn tạo thành đường kín, cuộn thứ hai có thể cấp dòng điện qua đèn.
+
+**Kiến thức:** Suất điện động cảm ứng ở các vòng cùng chiều cộng lại.
+**Hình ảnh & chuyển động:** Từng vòng của cuộn xanh sáng lên với một thanh suất điện động nhỏ; các thanh xếp chồng thành cột cao. Nối đèn: chấm dòng chạy trong mạch xanh.
+**Góc máy:** Cận cuộn thứ cấp.
+**Chữ trên hình:** Nhiều vòng: cộng lại
+**Công thức:** —
+**Âm thanh:** pop cho từng vòng
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Hai đường kín riêng   `[39 tiếng · ~12 s]`
+
+**Voice:** Electron trong dây bên nguồn vẫn ở mạch bên nguồn. Bây giờ bạn có thể dùng bút vạch hai đường kín riêng biệt trên hình mà không bao giờ phải nhảy từ đường nọ sang đường kia.
+
+**Kiến thức:** Electron ở mạch nào thì ở mạch đó.
+**Hình ảnh & chuyển động:** Bút vẽ đường kín cam quanh mạch nguồn, đường kín xanh quanh mạch đèn; hai đường không bao giờ cắt nhau.
+**Góc máy:** Chính diện toàn cảnh.
+**Chữ trên hình:** Hai mạch tách biệt
+**Công thức:** —
+**Âm thanh:** tick khi khép mỗi đường
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Đo trước khi mắc bóng   `[69 tiếng · ~20 s]`
+
+**Voice:** Ta thử một phép đo trước khi mắc bóng. Cuộn thứ nhất có hai trăm vòng, được cấp điện áp xoay chiều hiệu dụng sáu volt. Cuộn thứ hai chỉ có một trăm vòng. Nếu phần từ thông xuyên qua mỗi vòng gần như nhau và tổn hao nhỏ, đồng hồ phía ra sẽ báo khoảng ba volt. Đổi sang bốn trăm vòng, kết quả xấp xỉ mười hai.
+
+**Kiến thức:** U₂/U₁ ≈ N₂/N₁ khi không tải, tổn hao nhỏ.
+**Hình ảnh & chuyển động:** Sơ cấp 200 vòng, vôn kế 6 V. Thứ cấp 100 vòng: vôn kế ≈ 3 V. Đổi cuộn 400 vòng: ≈ 12 V.
+**Góc máy:** Cận hai vôn kế.
+**Chữ trên hình:** 200 → 100 vòng: 6 V → 3 V
+**Công thức:** U₂/U₁ ≈ N₂/N₁
+**Âm thanh:** tick cho mỗi số đo
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Không có năng lượng miễn phí   `[67 tiếng · ~20 s]`
+
+**Voice:** Có phải cứ thêm vòng dây là ta tạo được năng lượng miễn phí? Khi mắc tải, dòng điện bên thứ hai cũng tạo ra từ trường. Nguồn bên thứ nhất phải cung cấp thêm năng lượng. Với máy lí tưởng, nếu tăng điện áp lên gấp đôi thì để truyền cùng công suất cho tải thuần trở, cường độ dòng điện tương ứng giảm một nửa.
+
+**Kiến thức:** Với máy lí tưởng, công suất vào bằng công suất ra.
+**Hình ảnh & chuyển động:** Mắc tải: cuộn xanh sinh từ thông ngược, nguồn cấp thêm năng lượng. Hai thanh: điện áp ×2, dòng điện ÷2, tích hai thanh không đổi.
+**Góc máy:** Tĩnh.
+**Chữ trên hình:** Điện áp ×2 thì dòng ÷2
+**Công thức:** U₁I₁ ≈ U₂I₂
+**Âm thanh:** pop
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Thử dòng một chiều   `[76 tiếng · ~22 s]`
+
+**Voice:** Cuối cùng hãy xem mô phỏng khi dòng điện cuộn đầu được giữ ổn định theo một chiều. Trong lúc thay đổi ban đầu có thể xuất hiện tín hiệu ngắn ở đầu ra. Sau đó từ thông đứng yên và tín hiệu biến mất. Hóa ra hai cuộn dây chỉ cần cùng tham gia vào một từ trường đang thay đổi để chuyển năng lượng qua chỗ mà điện tích chẳng hề đi xuyên qua.
+
+**Kiến thức:** Từ thông không đổi thì không có suất điện động cảm ứng.
+**Hình ảnh & chuyển động:** Mô phỏng: nguồn chuyển sang một chiều. Đồ thị đầu ra: một xung ngắn lúc đóng mạch rồi về 0. Kết: hai mạch đứng riêng, chỉ từ thông biến thiên đi qua lõi.
+**Góc máy:** Đồ thị cạnh mô hình.
+**Chữ trên hình:** Từ thông đứng yên: không có tín hiệu
+**Công thức:** —
+**Âm thanh:** zap ở xung, shimmer khi kết
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Sơ cấp | 200 vòng, 6 V hiệu dụng | Ví dụ minh họa | chắc |
+| Thứ cấp 100 vòng | ≈ 3 V | U₂/U₁ ≈ N₂/N₁, OpenStax UP2 ch.15 | chắc |
+| Thứ cấp 400 vòng | ≈ 12 V | U₂/U₁ ≈ N₂/N₁ | chắc |
+| Máy lí tưởng | U × 2 thì I ÷ 2 với cùng công suất | P = UI | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 13-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/13-summary | 1–7 |
+| 2 | OpenStax, University Physics Volume 2, mục 15-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-summary | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Electron chạy từ cuộn này sang cuộn kia: hai mạch điện tách biệt.
+- Thêm vòng dây tạo năng lượng miễn phí: công suất không tăng.
+- Máy biến áp dùng được với dòng một chiều: chỉ có xung ngắn lúc đóng ngắt.

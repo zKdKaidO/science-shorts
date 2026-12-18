@@ -1,0 +1,152 @@
+[
+ [
+  [
+   0,
+   "Hai nhà máy giấu tên",
+   "Đâu là điện hạt nhân?",
+   ""
+  ],
+  [
+   9.44,
+   "Cùng một đường hơi",
+   "Hơi nước làm quay turbine",
+   ""
+  ],
+  [
+   15.0,
+   "Lần ngược dòng hơi",
+   "Trở về nguồn cấp nhiệt",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Lò nước áp lực",
+   "Sơ đồ nguyên lí",
+   ""
+  ],
+  [
+   6.18,
+   "Vòng thứ cấp",
+   "Nước nhận nhiệt rồi hóa hơi",
+   ""
+  ],
+  [
+   10.08,
+   "Vòng sơ cấp",
+   "Nước nóng trong ống",
+   ""
+  ],
+  [
+   14.4,
+   "Chỉ nhiệt truyền qua",
+   "Hai dòng nước tách biệt",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Lần về lõi lò",
+   "Nước mang nhiệt ra khỏi lò",
+   ""
+  ],
+  [
+   3.68,
+   "Một hạt nhân hấp thụ neutron",
+   "Có thể xảy ra phân hạch",
+   ""
+  ],
+  [
+   10.4,
+   "Hai mảnh nhẹ hơn",
+   "Kèm theo neutron",
+   ""
+  ],
+  [
+   14.34,
+   "Động năng của các mảnh",
+   "Chuyển động rất nhanh",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Từ động năng thành nhiệt",
+   "Mảnh phân hạch chậm dần",
+   ""
+  ],
+  [
+   5.5,
+   "Nhiên liệu nóng lên",
+   "Chuyển động nhiệt tăng",
+   ""
+  ],
+  [
+   10.32,
+   "Nước trong vòng sơ cấp",
+   "Mang nhiệt tới bộ trao đổi",
+   ""
+  ],
+  [
+   15.56,
+   "Vẫn ở dạng lỏng",
+   "Nước được giữ ở áp suất cao",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Những dãy cánh turbine",
+   "Cánh thật và mô hình",
+   ""
+  ],
+  [
+   5.24,
+   "Từ trục quay đến dòng điện",
+   "Cảm ứng điện từ",
+   ""
+  ],
+  [
+   10.04,
+   "Hơi ngưng tụ lại",
+   "Nước quay về bộ tạo hơi",
+   ""
+  ],
+  [
+   14.58,
+   "Vòng giải nhiệt",
+   "Nhận nhiệt từ bình ngưng",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Mở tấm che",
+   "Hai nguồn cấp nhiệt",
+   ""
+  ],
+  [
+   3.84,
+   "Đốt than và phân hạch",
+   "Cùng làm nóng nước",
+   ""
+  ],
+  [
+   6.78,
+   "Từ hơi nước đến máy phát",
+   "Cùng chuyển nhiệt thành công",
+   ""
+  ],
+  [
+   14.96,
+   "Ba chương vật lí",
+   "Phân hạch, nhiệt học và điện từ",
+   ""
+  ]
+ ]
+]

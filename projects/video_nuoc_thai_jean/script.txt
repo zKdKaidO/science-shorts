@@ -1,0 +1,158 @@
+# Thứ ăn được mà giết cả dòng kênh: sự thật về nước thải giặt jean và rửa nhựa — kịch bản (bản 1, chờ duyệt)
+
+**Thời lượng:** khoảng 137 giây (2:17) · 8 khung · 467 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python cong_cu/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình, không đọc. "CO hai" = CO₂, "CO" đọc xê-ô (đã có trong `phien_am.txt`).
+**Kiểu kể:** "tưởng vậy mà không phải vậy": mỗi khung lật một điều học sinh hay hiểu sai.
+**Ranh giới nội dung:**
+- KHÔNG nêu tên 5 công ty, không nói cơ sở nào thải chất gì: báo chí không công bố kết quả phân tích nước. Video nói cơ chế chung của loại nước thải này.
+- KHÔNG nói các xưởng này đốt nhựa: báo ghi họ xay và rửa nhựa phế liệu.
+- KHÔNG nói màu chàm vô hại, không nói vi nhựa gây bệnh gì cho người (chưa đủ bằng chứng), không nói CO₂ vô hại.
+**Tin gốc (móc):**
+- https://thanhnien.vn/mot-xa-o-tphcm-cat-dien-5-co-so-gay-o-nhiem-moi-truong-185261214084127166.htm
+- https://tuoitre.vn/cat-dien-5-co-so-vi-pham-moi-truong-o-xa-tan-vinh-loc-tphcm-1002612141620167.htm
+- https://dantri.com.vn/thoi-su/cat-dien-5-co-so-co-dau-hieu-gay-o-nhiem-moi-truong-o-tphcm-20261214105025426.htm
+
+## Bố cục
+- Phần 1 — Móc (khung 1): thứ ăn được mà giết cả dòng kênh.
+- Phần 2 — Xưởng giặt jean (khung 2–5): tinh bột → vi khuẩn giành ô-xi → nước đen, mùi trứng thối → màu nhuộm chặn nắng.
+- Phần 3 — Xưởng rửa nhựa (khung 6–7): chất "đã no" là gì (CO₂, CO, nhựa) → vi nhựa.
+- Phần 4 — Kết (khung 8): chính vi khuẩn cũng là thuốc chữa.
+- **Màu cố định:** ô-xi xanh lam sáng; tinh bột trắng kem; vi khuẩn xanh lá; khí trứng thối vàng lục; màu chàm xanh đậm; nhựa cam.
+- **Cảnh thật và cảnh code:** cảnh thật (xưởng giặt jean, kênh ô nhiễm, bể sục khí) chỉ lấy ảnh/video giấy phép mở, ghi nguồn, kèm chữ "Ảnh minh hoạ"; không dùng ảnh của báo. Cơ chế dựng 3D.
+- **Phong cách camera:** từ mặt kênh lặn xuống nước → vào tới phân tử → trồi lên ở bể xử lí.
+
+---
+
+### Khung 01 — Thứ ăn được   `[52 tiếng · ~15,4 s]`
+
+**Voice:** Thành phố Hồ Chí Minh vừa cắt điện năm cơ sở gây ô nhiễm: ba xưởng giặt quần jean và hai xưởng xay rửa nhựa. Thấy nước thải đen ngòm, ai cũng nghĩ tới chất độc. Nhưng có một thứ trong đó vốn ăn được, mà vẫn giết được cả dòng kênh.
+
+**Kiến thức:** Xã Tân Vĩnh Lộc, ngày 11 và 14/12/2026; 3 cơ sở giặt sấy jean, 2 cơ sở xay rửa nhựa phế liệu (3 báo khớp nhau).
+**Hình ảnh & chuyển động:** cầu dao gạt xuống, dãy đèn xưởng tắt lần lượt; ống cống đổ nước sẫm ra kênh; máy quay lặn xuống, gặp một hạt trắng kem phát sáng kèm dấu hỏi.
+**Góc máy:** toàn cảnh xưởng → theo ống cống → chúi xuống mặt nước.
+**Chữ trên hình:** "CẮT ĐIỆN [5 CƠ SỞ]"; "ĂN ĐƯỢC MÀ [GIẾT CẢ DÒNG KÊNH]?"
+**Công thức:** —
+**Âm thanh:** click, downlifter, bubble, question.
+**Tham chiếu engine:** box_mesh, tube_along, Scene3 glow.
+
+---
+
+### Khung 02 — Nồi cháo khổng lồ   `[51 tiếng · ~15,1 s]`
+
+**Voice:** Thứ đó là tinh bột, cùng loại chất có trong bát cơm. Trước khi dệt, sợi vải jean thường được hồ tinh bột cho cứng, khỏi đứt. Tới lúc giặt, lớp hồ ấy bị rửa trôi. Nước thải khi đó giống một nồi cháo loãng khổng lồ, đổ thẳng ra kênh.
+
+**Kiến thức:** Hồ sợi dọc bằng tinh bột; công đoạn rũ hồ tạo khoảng 35–50 % tổng BOD của nước thải xử lí vải.
+**Hình ảnh & chuyển động:** cận sợi vải 3D bọc lớp hồ trắng kem, thoi dệt lướt qua; chuyển sang lồng giặt quay, lớp hồ bong ra thành hạt; các hạt chảy thành dòng, hình bát cháo thoáng hiện.
+**Góc máy:** siêu cận sợi vải → lùi ra lồng giặt.
+**Chữ trên hình:** "HỒ VẢI = [TINH BỘT]"; "NƯỚC THẢI NHƯ [CHÁO LOÃNG]"
+**Công thức:** —
+**Âm thanh:** swish, warp nhẹ, bubble.
+**Tham chiếu engine:** helix_tube, tube_along, lathe.
+
+---
+
+### Khung 03 — Cá không trúng độc, cá ngạt thở   `[54 tiếng · ~15,9 s]`
+
+**Voice:** Vi khuẩn gặp cháo thì ăn, sinh sôi, và thở. Chúng thở bằng chính ô-xi của cá. Mà nước vốn rất nghèo ô-xi: một lít nước chỉ chứa khoảng một phần ba mươi so với một lít không khí. Nên cá có thể chết mà không hề trúng độc. Nó chết ngạt.
+
+**Kiến thức:** Vi khuẩn phân huỷ chất hữu cơ tiêu thụ ô-xi hoà tan. Ở 28 °C: nước bão hoà khoảng 7,8 mg/L, không khí khoảng 270 mg/L (tỉ lệ khoảng 1/35, nói tròn "khoảng 1/30"). Dưới 2 mg/L phần lớn cá bắt đầu chết.
+**Hình ảnh & chuyển động:** hai khối lập phương 1 lít cạnh nhau: không khí đầy hạt xanh, nước lác đác vài hạt; vi khuẩn nhân đôi 1 → 2 → 4 → 8, nuốt dần hạt xanh; vạch ô-xi tụt từ 8 xuống dưới 2; cá 3D ngoi lên mặt nước đớp khí rồi chìm dần vào tối.
+**Góc máy:** ngang tầm mắt cá, lùi chậm.
+**Chữ trên hình:** "1 LÍT NƯỚC: Ô-XI CHỈ BẰNG [1/30] KHÔNG KHÍ"; "CÁ [CHẾT NGẠT]"
+**Công thức:** formula_card "tinh bột + O₂ → CO₂ + H₂O", chú thích "vi khuẩn ăn và thở"
+**Âm thanh:** bubble, pop khi nhân đôi, heartbeat chậm dần.
+**Tham chiếu engine:** loft (thân cá), sphere_mesh, Scene3 glow, formula_card.
+
+---
+
+### Khung 04 — Nước đen không hẳn vì thuốc nhuộm   `[63 tiếng · ~18,5 s]`
+
+**Voice:** Hết ô-xi, một nhóm vi khuẩn khác lên thay. Chúng thở bằng sun-phát và nhả ra khí mùi trứng thối. Khí này gặp sắt trong bùn thì tạo ra chất màu đen. Nên kênh đen không hẳn vì thuốc nhuộm. Còn khí ấy khi quá đậm đặc sẽ làm mũi tê liệt: hết ngửi thấy mùi, nhưng không hề hết độc.
+
+**Kiến thức:** Vi khuẩn khử sun-phát là vi khuẩn kị khí, tạo H₂S; H₂S gặp Fe²⁺ cho FeS đen. Khoảng 100 ppm trở lên, khứu giác mất khả năng báo mùi (OSHA, NIOSH).
+**Hình ảnh & chuyển động:** vi khuẩn xanh mờ đi, nhóm vàng lục bừng lên từ đáy bùn; phân tử H₂S bay lên, gặp ion sắt gỉ thì hoá hạt đen rơi lả tả, nước tối dần; thanh nồng độ tăng, biểu tượng mùi đậm dần rồi tắt phụt, thanh vẫn tăng.
+**Góc máy:** từ đáy bùn ngẩng lên mặt nước.
+**Chữ trên hình:** "SẮT + KHÍ TRỨNG THỐI = [ĐEN]"; "HẾT MÙI [KHÔNG PHẢI] HẾT ĐỘC"
+**Công thức:** formula_card "Fe²⁺ + H₂S → FeS + 2H⁺"
+**Âm thanh:** bubble, downlifter, error_buzz.
+**Tham chiếu engine:** sphere_mesh (phân tử), Scene3 glow, formula_card (kiểm glyph ²⁺ ⁺ trước).
+
+---
+
+### Khung 05 — Màu nhuộm che mất nắng   `[54 tiếng · ~15,9 s]`
+
+**Voice:** Vậy thuốc nhuộm vô can? Không. Nước đậm màu chắn mất nắng, tảo và cây dưới nước không quang hợp được, nên không làm ra ô-xi mới. Thí nghiệm còn cho thấy thuốc nhuộm chàm làm tổn thương mang cá. Tinh bột rút cạn ô-xi, còn màu nhuộm khoá luôn vòi nạp.
+
+**Kiến thức:** Nước thải nhuộm giảm ánh sáng truyền vào nước, ức chế quang hợp, giảm ô-xi hoà tan. Nghiên cứu trên cá ngựa vằn: cả chàm tổng hợp và tự nhiên đều gây tổn thương mang.
+**Hình ảnh & chuyển động:** bên trái nước trong, tia nắng xuống tới rong, bọt ô-xi bay lên; bên phải màu chàm loang, tia nắng ngắn dần rồi tắt, bọt ngừng; cuối khung hình cái bể có lỗ rò (tinh bột) và vòi bị khoá (màu).
+**Góc máy:** trượt ngang từ nửa trong sang nửa đục.
+**Chữ trên hình:** "NƯỚC ĐẬM MÀU [CHẮN NẮNG]"; "RÚT CẠN + KHOÁ VÒI = [HẾT Ô-XI]"
+**Công thức:** —
+**Âm thanh:** shimmer, swoop, thud.
+**Tham chiếu engine:** Scene3 beam, tube_along (rong), Layer.quad.
+
+---
+
+### Khung 06 — Chất đã "no" thì hiền?   `[68 tiếng · ~19,9 s]`
+
+**Voice:** Giờ tới xưởng nhựa. Trong hoá học, có những chất đã no, chẳng buồn phản ứng. Như CO hai: các-bon đã nắm đủ ô-xi, nên không cháy được nữa. Còn CO thì thiếu ô-xi, vẫn cháy được, lại bám rất chặt vào máu nên cực độc. Túi ni lông cũng thuộc nhóm hiền, gần như trơ. Nhưng hiền chưa chắc đã vô hại.
+
+**Kiến thức:** Các-bon trong CO₂ có số ô-xi hoá +4 (cao nhất), trong CO là +2. CO gắn hemoglobin chặt hơn O₂ khoảng 200 lần. Polyetylen là mạch hiđrocacbon no, rất kém hoạt động. Ghi nhỏ trên hình: "CO₂ vẫn làm Trái Đất nóng lên, và gây ngạt khi quá đậm đặc".
+**Hình ảnh & chuyển động:** mô hình CO₂ (hai tay nắm hai quả ô-xi, đứng yên), mô hình CO (một tay còn trống) lao tới dính vào hồng cầu; mạch polyetylen dài lững lờ, các phân tử khác va vào đều bật ra.
+**Góc máy:** xoay quanh từng phân tử, whip sang phân tử kế.
+**Chữ trên hình:** "CO₂: [ĐÃ NO]"; "CO: [CÒN ĐÓI]"; "NHỰA: [GẦN NHƯ TRƠ]"
+**Công thức:** —
+**Âm thanh:** pop, zap, bounce bằng glass_ping.
+**Tham chiếu engine:** sphere_mesh, cylinder_mesh, lathe (hồng cầu).
+
+---
+
+### Khung 07 — Trơ nên không chịu biến mất   `[59 tiếng · ~17,4 s]`
+
+**Voice:** Chính vì trơ, vi khuẩn gần như không ăn nổi nhựa. Khi bị xay và rửa, nhựa vỡ thành hạt li ti trôi theo nước. Ở một nhà máy tái chế tại Anh, các nhà khoa học ước tính: nếu không lọc, lượng vi nhựa thoát ra có thể lên tới mười ba phần trăm lượng nhựa đem vào.
+
+**Kiến thức:** Brown và cộng sự 2023: ước tính cao nhất khoảng 13 % khi không lọc, khoảng 6 % khi có lọc; một nhà máy duy nhất, không đại diện mọi nơi.
+**Hình ảnh & chuyển động:** mảnh nhựa cam rơi vào dao xay, vỡ nhỏ dần; kính lúp phóng to nước rửa thấy hạt li ti; 100 hạt xếp lưới, 13 hạt rơi xuống cống; vi khuẩn cắn thử một hạt rồi bỏ đi.
+**Góc máy:** rơi theo mảnh nhựa qua lưỡi dao, rồi vào kính lúp.
+**Chữ trên hình:** "KHÔNG LỌC: CÓ THỂ TỚI [13%]"; chữ nhỏ "Ước tính cao nhất tại một nhà máy ở Anh, 2023"
+**Công thức:** —
+**Âm thanh:** crackle, ticks, pop.
+**Tham chiếu engine:** box_mesh, cylinder_mesh, stagger.
+
+---
+
+### Khung 08 — Thủ phạm cũng là thuốc chữa   `[66 tiếng · ~19,4 s]`
+
+**Voice:** Hay nhất là thuốc chữa lại chính là đám vi khuẩn kia. Nhốt chúng trong bể, bơm không khí cho đủ thở, chúng sẽ ăn gần hết tinh bột trước khi nước ra kênh. Màu và hạt nhựa thì phải lọc riêng. Vậy nên hãy nhớ: ô nhiễm không chỉ là chất độc. Đôi khi, nó là một thứ hiền lành, quá nhiều và sai chỗ.
+
+**Kiến thức:** Nguyên lí bùn hoạt tính hiếu khí trong xử lí nước thải; chất màu và hạt lơ lửng cần công đoạn khác (keo tụ, lọc, hấp phụ).
+**Hình ảnh & chuyển động:** bể 3D với dàn bọt khí bừng lên, vi khuẩn xanh lá ăn hạt trắng kem tới sạch; nước qua lớp lọc, đổi từ đục sang trong; trồi lên mặt kênh, cá bơi lại, nắng chiếu.
+**Góc máy:** đối xứng khung 1: từ dưới nước trồi lên toàn cảnh.
+**Chữ trên hình:** "CÙNG VI KHUẨN, [ĐÚNG CHỖ]"; "Ô NHIỄM = QUÁ NHIỀU + [SAI CHỖ]"
+**Công thức:** —
+**Âm thanh:** bubble, shimmer, success.
+**Tham chiếu engine:** box_mesh trong suốt, Scene3 glow, loft (cá).
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Số cơ sở, loại hình | 5: 3 giặt sấy jean, 2 xay rửa nhựa | Thanh Niên, Tuổi Trẻ, Dân trí 14/12/2026 | chắc |
+| Tinh bột trong nước rũ hồ | khoảng 35–50 % tổng BOD | https://p2infohouse.org/ref/11/10489/sectors75ab.html và tài liệu dệt nhuộm | chắc về xu hướng, số này không đọc trong voice |
+| Ô-xi trong nước so với không khí | khoảng 1/30 | tính từ độ tan ô-xi ở 28 °C (7,8 mg/L) và khí lí tưởng (270 mg/L) | chắc |
+| Cá bắt đầu chết | dưới khoảng 2 mg/L | https://ask.ifas.ufl.edu/publication/fa002 | chắc |
+| H₂S làm tê khứu giác | khoảng 100 ppm | https://www.osha.gov/hydrogen-sulfide/hazards , https://www.cdc.gov/niosh/npg/npgd0337.html | chắc |
+| FeS làm nước đen | vi khuẩn khử sun-phát → H₂S → FeS | https://pherobase.com/literature/data/details/B/3919 (tổng quan kênh đen hôi ở Trung Quốc) | chắc |
+| Màu nhuộm chắn sáng | giảm quang hợp, giảm ô-xi | https://pmc.ncbi.nlm.nih.gov/articles/PMC12561609 | chắc |
+| Chàm và mang cá | chàm tự nhiên và tổng hợp đều gây tổn thương mang cá ngựa vằn | Đại học UNESP, Brazil: https://repositorio.unesp.br/bitstreams/731b2868-8c10-433c-a050-aae12d57932b/download | chắc (thí nghiệm, đọc phần tóm tắt) |
+| CO gắn hemoglobin | chặt hơn O₂ khoảng 200 lần | đã kiểm ở video_khi_co | chắc |
+| Vi nhựa thoát ra | tới khoảng 13 % (không lọc), 6 % (có lọc) | https://strathprints.strath.ac.uk/id/eprint/85425 , https://resource-recycling.com/plastics/2023/05/09/study-reclaimers-discharge-ample-microplastics/ | chắc, là ước tính cao nhất của một nhà máy |
+
+## Hiểu sai phổ biến đã tránh
+- "Nước thải giết cá vì có chất độc": có thể chỉ vì hết ô-xi.
+- "Kênh đen là do mực, do thuốc nhuộm": sắt sunfua sinh ra khi nước cạn ô-xi cũng làm kênh đen.
+- "Hết mùi là hết nguy hiểm": với H₂S thì ngược lại.
+- "CO₂ đã no nên vô hại": nó không độc như CO, nhưng vẫn gây ngạt khi đậm đặc và làm Trái Đất nóng lên.
+- "Nhựa trơ nên an toàn": trơ nên mới tồn tại lâu.

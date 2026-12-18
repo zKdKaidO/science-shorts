@@ -1,0 +1,10 @@
+Gấp đôi số vòng dây có chắc nam châm điện mạnh gấp đôi?
+
+Một nhóm học sinh chế tạo nam châm điện. Cuộn đầu tiên có một trăm vòng dây. Nhóm quyết định quấn thêm một trăm vòng nữa và tin chắc từ trường sẽ mạnh gấp đôi. Nhưng sau khi đo, có nhóm được gần gấp đôi, có nhóm gần như chẳng thay đổi. Cùng đếm đủ hai trăm vòng, các bạn đã làm khác nhau ở đâu?
+
+Vật lí 12 • Bài 14 + • Từ trường
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/12-summary
+https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids

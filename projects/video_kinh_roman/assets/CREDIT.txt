@@ -1,0 +1,12 @@
+Nguồn ảnh và video thật dùng trong video_kinh_roman (tải ngày 14/12/2026)
+Hướng dẫn dùng media của NASA: https://www.nasa.gov/nasa-brand-center/images-and-media/ (ghi nguồn, không dùng logo, không gợi ý NASA bảo trợ).
+File gốc nặng để ở assets/goc/ (không lên git); file dùng được cắt bằng chuan_bi_canh_that.py.
+
+| File | Nội dung | Tải từ | Ghi nguồn trên hình |
+|---|---|---|---|
+| zoom_0..3.jpg (goc/lmc_25.jpg) | Thanh sao của Đám Mây Magellan Lớn, bản 25% (13051×7793) | https://science.nasa.gov/asset/roman/large-magellanic-cloud/ | Ảnh: NASA, STScI, Caltech/IPAC |
+| n119.jpg | Tinh vân LHA 120-N 119 | như trên | Ảnh: NASA, STScI, Caltech/IPAC |
+| clip_nhap_nhay/ (goc/sao_nhap_nhay.mp4) | Video sao biến quang thật ROM J052002.9341-694559.522 | https://science.nasa.gov/video-detail/amf-f01c7550-b18e-492f-8860-cca5fb9fe514/ | Ảnh: NASA, STScI, Caltech/IPAC |
+| tien_nu.jpg | Thiên hà Tiên Nữ, GALEX, PIA04921 | https://images.nasa.gov/details/PIA04921 | Ảnh tử ngoại: NASA/JPL/California Institute of Technology |
+| leavitt.jpg | Henrietta Swan Leavitt, khoảng 1898 | https://commons.wikimedia.org/wiki/File:Henrietta_Swan_Leavitt.jpg | Ảnh: khoảng 1898, phạm vi công cộng (Wikimedia Commons) |
+Xử lý ảnh Roman: Alyssa Pagan, Joseph DePasquale, Dario Fadda, Andrea Bellini (STScI), Robert Hurt, Rachel Akeson (Caltech/IPAC), Maxime Rizzo (NASA-GSFC).

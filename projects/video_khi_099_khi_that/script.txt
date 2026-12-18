@@ -1,0 +1,37 @@
+# Nén khí đến đâu thì công thức trong sách bắt đầu lệch? — Bản sản xuất theo lời đã duyệt
+
+434 tiếng, khoảng 126 giây trước khi thu. 6 khung. Mã tra cứu 099 chỉ dùng trong hồ sơ.
+
+### Khung 01 — Đồng hồ và máy tính   `[63 tiếng · ~18.2 s]`
+
+**Voice:** Trong phòng thí nghiệm, bạn nén một bình khí. Đồng hồ báo một con số, còn công thức vừa học lại cho một con số khác. Bạn kiểm tra nhiệt kế, đọc lại thể tích, thử cả đồng hồ áp suất. Tất cả vẫn hoạt động tốt. Vậy nén đến mức nào thì mô hình khí lí tưởng bắt đầu sai đáng kể?
+
+### Khung 02 — Mô hình hạt điểm   `[75 tiếng · ~21.7 s]`
+
+**Voice:** Hãy nhìn hai hạt khí trên màn hình. Mình vẽ chúng như hai chấm nhỏ. Khi chúng ở rất xa nhau, kích thước của mỗi hạt nhỏ đến mức ta có thể bỏ qua khi so với khoảng cách giữa hai hạt. Ta cũng tạm bỏ qua lực hút và lực đẩy giữa những lần va chạm. Đó là hai cách đơn giản hóa giúp công thức khí lí tưởng trở nên gọn như vậy.
+
+### Khung 03 — Vạch chuẩn bằng một   `[72 tiếng · ~20.9 s]`
+
+**Voice:** Bây giờ giữ nguyên lượng khí và nhiệt độ, rồi nén thật chậm. Tại mỗi vị trí piston, mình so áp suất đo được với áp suất lí tưởng tính cho cùng thể tích ấy. Lấy số đo chia cho kết quả tính toán, ta được một tỉ số gọi là hệ số nén. Nếu hai bên khớp nhau, tỉ số bằng một. Mình kẻ một đường ngang ngay tại vạch này.
+
+### Khung 04 — Khi lực hút chiếm ưu thế   `[69 tiếng · ~20.0 s]`
+
+**Voice:** Với một số khí ở nhiệt độ phù hợp, khi các phân tử xích lại gần nhau, lực hút bắt đầu thể hiện rõ. Hãy nhìn hạt sắp đập vào thành bình. Những hạt phía trong có thể kéo nó lại, khiến lực ép lên thành nhỏ hơn dự đoán. Áp suất đo được thấp hơn áp suất lí tưởng. Thế là đường cong võng xuống dưới vạch một.
+
+### Khung 05 — Khi các hạt quá gần   `[68 tiếng · ~19.7 s]`
+
+**Voice:** Tiếp tục nén, các hạt đã sát nhau. Lúc này thử thay những chấm nhỏ ban đầu bằng các quả cầu có kích thước rõ ràng. Tâm của một hạt đâu thể tùy ý chui vào giữa một hạt khác. Ép chúng quá gần, lực đẩy tăng rất mạnh. Áp suất có thể tăng nhanh hơn công thức dự đoán, và đường cong vượt lên trên vạch một.
+
+### Khung 06 — Chọn mức sai lệch   `[87 tiếng · ~25.2 s]`
+
+**Voice:** Vậy công thức dùng được đến áp suất nào? Thử chấp nhận sai lệch tối đa hai phần trăm so với dự đoán lí tưởng. Nếu tính ra một trăm mà đo được chín mươi chín, ta mới lệch một phần trăm. Đo được chín mươi bảy, ta đã lệch ba phần trăm, vượt mức vừa chọn. Đổi loại khí hay nhiệt độ, đường cong cũng đổi. Có khi khí còn hóa lỏng. Vì vậy chẳng có một mốc áp suất chung cho tất cả các khí.
+
+## Cách giải và giới hạn
+
+Đường Z theo p ở nhiệt độ cố định mang tính định tính. Z = pV/(nRT). Vạch 1 ứng với khí lí tưởng. Dải 0,98–1,02 là ví dụ ngưỡng sai lệch 2% tính theo giá trị lí tưởng, không phải giới hạn cho mọi khí.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Phạm vi |
+|---|---|---|
+| Hệ số nén của khí thực, OpenStax | https://openstax.org/books/chemistry-2e/pages/9-6-non-ideal-gas-behavior | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |
+| Phương trình trạng thái và đơn vị, OpenStax | https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |

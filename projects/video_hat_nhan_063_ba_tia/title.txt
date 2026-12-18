@@ -1,0 +1,11 @@
+Alpha, beta và gamma qua điện trường, tia nào đi thẳng?
+
+Đảo dấu hai bản kim loại và theo dõi ba vệt trong mô phỏng. Từ hướng lực điện, cùng đối chiếu những thay đổi của số khối và số proton sau mỗi kiểu phát xạ.
+
+Nguồn khoa học
+Đặc điểm các bức xạ, WPI • https://www.wpi.edu/offices/environmental-health-safety/radiation/training/reference
+Phân rã beta trừ, DOE • https://www.energy.gov/science/doe-explainsbeta-decay
+Từ radium-226 đến radon-222, EPA • https://www.epa.gov/sites/default/files/2015-05/documents/402-b-04-001b-14-final.pdf#page=148
+Ba tia trong điện trường, UMass Boston • https://alpha.chem.umb.edu/chemistry/ch115/carter/files/103overheads/Ch103BrownCh2ov2.pdf#page=13
+
+#VatLi12 #VatLiHatNhan #KhoaHoc

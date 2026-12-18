@@ -1,0 +1,356 @@
+[
+ [
+  {
+   "loi": "Từ một chiếc hộp trong mô phỏng,",
+   "chu": "Từ một chiếc hộp\ntrong mô phỏng,",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "ba chùm bức xạ hẹp",
+   "chu": "ba chùm bức xạ hẹp",
+   "co": 57,
+   "t": 1.94
+  },
+  {
+   "loi": "cùng bay ra theo phương ngang.",
+   "chu": "cùng bay ra\ntheo phương ngang.",
+   "co": 53,
+   "t": 3.36
+  },
+  {
+   "loi": "Mình bật điện trường giữa hai bản kim loại.",
+   "chu": "Mình bật điện trường\ngiữa hai bản kim loại.",
+   "co": 54,
+   "t": 5.1
+  },
+  {
+   "loi": "Một vệt cong lên, một vệt cong xuống,",
+   "chu": "Một vệt cong lên,\nmột vệt cong xuống,",
+   "co": 54,
+   "t": 7.96
+  },
+  {
+   "loi": "vệt còn lại cứ thế đi thẳng.",
+   "chu": "vệt còn lại cứ\nthế đi thẳng.",
+   "co": 54,
+   "t": 10.88
+  },
+  {
+   "loi": "Chỉ từ hướng rẽ ấy,",
+   "chu": "Chỉ từ hướng rẽ ấy,",
+   "co": 58,
+   "t": 12.82
+  },
+  {
+   "loi": "bạn có thể đoán đâu là tia alpha,",
+   "chu": "bạn có thể đoán\nđâu là tia alpha,",
+   "co": 54,
+   "t": 14.2
+  },
+  {
+   "loi": "đâu là beta trừ và đâu là gamma?",
+   "chu": "đâu là beta trừ\nvà đâu là gamma?",
+   "co": 54,
+   "t": 16.4
+  }
+ ],
+ [
+  {
+   "loi": "Trước tiên hãy đọc dấu trên hai bản.",
+   "chu": "Trước tiên hãy đọc dấu\ntrên hai bản.",
+   "co": 51,
+   "t": 0.0
+  },
+  {
+   "loi": "Bản phía trên mang điện âm,",
+   "chu": "Bản phía trên\nmang điện âm,",
+   "co": 53,
+   "t": 3.2166
+  },
+  {
+   "loi": "bản dưới mang điện dương.",
+   "chu": "bản dưới mang điện dương.",
+   "co": 45,
+   "t": 4.58
+  },
+  {
+   "loi": "Một hạt mang điện dương",
+   "chu": "Một hạt mang điện dương",
+   "co": 47,
+   "t": 6.52
+  },
+  {
+   "loi": "đi ngang qua sẽ chịu lực hướng lên trên.",
+   "chu": "đi ngang qua sẽ chịu\nlực hướng lên trên.",
+   "co": 54,
+   "t": 8.06
+  },
+  {
+   "loi": "Với hạt mang điện âm, hướng lực đảo lại.",
+   "chu": "Với hạt mang điện âm,\nhướng lực đảo lại.",
+   "co": 54,
+   "t": 11.04
+  },
+  {
+   "loi": "Còn bức xạ không mang điện sẽ không bị",
+   "chu": "Còn bức xạ không\nmang điện sẽ không bị",
+   "co": 54,
+   "t": 14.12
+  },
+  {
+   "loi": "điện trường đều bẻ hướng theo cách này.",
+   "chu": "điện trường đều\nbẻ hướng theo cách này.",
+   "co": 48,
+   "t": 16.64
+  }
+ ],
+ [
+  {
+   "loi": "Vệt đi lên là hạt alpha,",
+   "chu": "Vệt đi lên là hạt alpha,",
+   "co": 51,
+   "t": 0.0
+  },
+  {
+   "loi": "gồm hai proton và hai neutron.",
+   "chu": "gồm hai proton\nvà hai neutron.",
+   "co": 54,
+   "t": 1.64
+  },
+  {
+   "loi": "Đó chính là",
+   "chu": "Đó chính là",
+   "co": 58,
+   "t": 3.82
+  },
+  {
+   "loi": "một hạt nhân helium bốn.",
+   "chu": "một hạt nhân helium-4.",
+   "co": 51,
+   "t": 4.88
+  },
+  {
+   "loi": "Khi cụm này rời đi, số khối giảm bốn,",
+   "chu": "Khi cụm này rời đi,\nsố khối giảm bốn,",
+   "co": 54,
+   "t": 6.28
+  },
+  {
+   "loi": "số proton giảm hai.",
+   "chu": "số proton giảm hai.",
+   "co": 58,
+   "t": 8.98
+  },
+  {
+   "loi": "Hãy nhìn ví dụ radium trên màn hình.",
+   "chu": "Hãy nhìn ví dụ radium\ntrên màn hình.",
+   "co": 54,
+   "t": 10.4
+  },
+  {
+   "loi": "Hai trăm hai mươi sáu trừ bốn còn hai trăm hai mươi hai.",
+   "chu": "226 trừ bốn còn 222.",
+   "co": 58,
+   "t": 12.84
+  },
+  {
+   "loi": "Tám mươi tám proton trừ hai còn tám mươi sáu.",
+   "chu": "88 proton\ntrừ hai còn 86.",
+   "co": 53,
+   "t": 16.32
+  },
+  {
+   "loi": "Lùi hai ô",
+   "chu": "Lùi hai ô",
+   "co": 58,
+   "t": 19.22
+  },
+  {
+   "loi": "trên bảng tuần hoàn, ta gặp radon.",
+   "chu": "trên bảng tuần hoàn,\nta gặp radon.",
+   "co": 54,
+   "t": 20.18
+  }
+ ],
+ [
+  {
+   "loi": "Vệt đi xuống trong thí nghiệm này",
+   "chu": "Vệt đi xuống\ntrong thí nghiệm này",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "là beta trừ, tức electron",
+   "chu": "là beta trừ,\ntức electron",
+   "co": 53,
+   "t": 1.28
+  },
+  {
+   "loi": "phát ra khi một neutron trong hạt nhân biến đổi",
+   "chu": "phát ra khi một neutron\ntrong hạt nhân biến đổi",
+   "co": 49,
+   "t": 3.34
+  },
+  {
+   "loi": "thành proton, đồng thời",
+   "chu": "thành proton,\nđồng thời",
+   "co": 54,
+   "t": 6.6
+  },
+  {
+   "loi": "sinh ra electron và một phản neutrino.",
+   "chu": "sinh ra electron\nvà một phản neutrino.",
+   "co": 53,
+   "t": 7.92
+  },
+  {
+   "loi": "Tổng số proton cộng neutron",
+   "chu": "Tổng số proton\ncộng neutron",
+   "co": 53,
+   "t": 10.82
+  },
+  {
+   "loi": "vẫn giữ nguyên,",
+   "chu": "vẫn giữ nguyên,",
+   "co": 57,
+   "t": 12.8
+  },
+  {
+   "loi": "nhưng số proton tăng thêm một.",
+   "chu": "nhưng số proton\ntăng thêm một.",
+   "co": 54,
+   "t": 14.3
+  },
+  {
+   "loi": "Vậy nguyên tố mới tiến một ô.",
+   "chu": "Vậy nguyên tố\nmới tiến một ô.",
+   "co": 54,
+   "t": 16.6
+  },
+  {
+   "loi": "Electron ấy được tạo ra",
+   "chu": "Electron ấy\nđược tạo ra",
+   "co": 54,
+   "t": 19.32
+  },
+  {
+   "loi": "trong quá trình biến đổi hạt nhân.",
+   "chu": "trong quá trình\nbiến đổi hạt nhân.",
+   "co": 54,
+   "t": 20.86
+  }
+ ],
+ [
+  {
+   "loi": "Còn vệt đi thẳng là photon gamma.",
+   "chu": "Còn vệt đi thẳng\nlà photon gamma.",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "Hạt nhân đang ở trạng thái kích thích",
+   "chu": "Hạt nhân đang ở\ntrạng thái kích thích",
+   "co": 54,
+   "t": 2.0
+  },
+  {
+   "loi": "có thể chuyển về mức năng lượng thấp hơn",
+   "chu": "có thể chuyển về mức\nnăng lượng thấp hơn",
+   "co": 54,
+   "t": 4.12
+  },
+  {
+   "loi": "và phát photon.",
+   "chu": "và phát photon.",
+   "co": 58,
+   "t": 6.38
+  },
+  {
+   "loi": "Số proton, số neutron vẫn như cũ.",
+   "chu": "Số proton, số neutron\nvẫn như cũ.",
+   "co": 52,
+   "t": 8.14
+  },
+  {
+   "loi": "Nếu chỉ nhìn tên nguyên tố và số khối trước sau,",
+   "chu": "Nếu chỉ nhìn tên nguyên tố\nvà số khối trước sau,",
+   "co": 45,
+   "t": 11.1
+  },
+  {
+   "loi": "bạn có thể bỏ lỡ cả một lần phát bức xạ.",
+   "chu": "bạn có thể bỏ lỡ\ncả một lần phát bức xạ.",
+   "co": 50,
+   "t": 13.96
+  }
+ ],
+ [
+  {
+   "loi": "Bây giờ mình đảo dấu hai bản.",
+   "chu": "Bây giờ mình đảo\ndấu hai bản.",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "Hai chùm hạt đi vào sau đó cong",
+   "chu": "Hai chùm hạt\nđi vào sau đó cong",
+   "co": 54,
+   "t": 2.2
+  },
+  {
+   "loi": "về phía ngược lại, còn đường",
+   "chu": "về phía ngược lại,\ncòn đường",
+   "co": 54,
+   "t": 4.6
+  },
+  {
+   "loi": "của gamma vẫn thẳng.",
+   "chu": "của gamma vẫn thẳng.",
+   "co": 53,
+   "t": 6.52
+  },
+  {
+   "loi": "Ngoài ba loại đã chọn, còn có những hạt",
+   "chu": "Ngoài ba loại đã chọn,\ncòn có những hạt",
+   "co": 53,
+   "t": 8.12
+  },
+  {
+   "loi": "trung hòa khác cũng đi thẳng được,",
+   "chu": "trung hòa khác\ncũng đi thẳng được,",
+   "co": 54,
+   "t": 10.62
+  },
+  {
+   "loi": "nên một đường thẳng riêng lẻ chưa đủ",
+   "chu": "nên một đường thẳng\nriêng lẻ chưa đủ",
+   "co": 54,
+   "t": 12.46
+  },
+  {
+   "loi": "để nhận dạng mọi loại bức xạ.",
+   "chu": "để nhận dạng\nmọi loại bức xạ.",
+   "co": 54,
+   "t": 14.8
+  },
+  {
+   "loi": "Nhưng với ba ứng viên đã biết hôm nay,",
+   "chu": "Nhưng với ba ứng viên\nđã biết hôm nay,",
+   "co": 53,
+   "t": 17.32
+  },
+  {
+   "loi": "hướng rẽ đã giúp ta đọc ra ba kiểu thay đổi",
+   "chu": "hướng rẽ đã giúp ta\nđọc ra ba kiểu thay đổi",
+   "co": 52,
+   "t": 19.68
+  },
+  {
+   "loi": "hoàn toàn khác nhau trong lõi nguyên tử.",
+   "chu": "hoàn toàn khác nhau\ntrong lõi nguyên tử.",
+   "co": 54,
+   "t": 22.92
+  }
+ ]
+]

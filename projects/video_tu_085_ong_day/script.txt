@@ -1,0 +1,134 @@
+# Gấp đôi số vòng dây có chắc nam châm điện mạnh gấp đôi? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #085, Vật lí 12 / Bài 14. Từ trường (mở rộng). Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 122 giây · 7 khung · 416 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Ống dài lõi không khí, dòng giữ ổn định trong mô phỏng; không nói về lõi sắt.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Mô phỏng ống dây dài lõi không khí, đầu dò tại tâm, nguồn điều chỉnh giữ dòng. So 100 vòng với 200 vòng trên cùng chiều dài và trên chiều dài gấp đôi. Hiện B ≈ μ₀NI/ℓ.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Hai trăm vòng, hai kết quả
+- Phần 2 — Cơ chế (khung 2–6): Ống dây rỗng; 20 cm và 40 cm; Ô cửa một centimét; Vòng xa đóng góp ít; Mười vòng mỗi centimét
+- Phần 3 — Kết (khung 7): Điện trở tăng
+- **Màu cố định:** Vòng dây: cam. Đường sức trong ống: xanh lam. Đầu dò: vàng. Khung giấy 1 cm: trắng.
+- **Phong cách camera:** Nhìn ngang ống dây; cận đoạn giữa ống; chia màn hình khi so hai cách quấn.
+
+---
+
+### Khung 01 — Hai trăm vòng, hai kết quả   `[66 tiếng · ~19 s]`
+
+**Voice:** Một nhóm học sinh chế tạo nam châm điện. Cuộn đầu tiên có một trăm vòng dây. Nhóm quyết định quấn thêm một trăm vòng nữa và tin chắc từ trường sẽ mạnh gấp đôi. Nhưng sau khi đo, có nhóm được gần gấp đôi, có nhóm gần như chẳng thay đổi. Cùng đếm đủ hai trăm vòng, các bạn đã làm khác nhau ở đâu?
+
+**Kiến thức:** Từ trường trong ống dây phụ thuộc mật độ vòng và dòng điện.
+**Hình ảnh & chuyển động:** Bàn học sinh: cuộn 100 vòng, quấn thêm 100. Hai nhóm đo: một màn hình chỉ gần gấp đôi, một màn hình gần như cũ.
+**Góc máy:** Nhìn ngang hai bàn.
+**Chữ trên hình:** 200 vòng: gấp đôi hay không?
+**Công thức:** —
+**Âm thanh:** tick cho mỗi số đo
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Ống dây rỗng   `[58 tiếng · ~17 s]`
+
+**Voice:** Để gỡ rối, mình tạm bỏ lõi sắt và chỉ giữ một ống dây dài, rỗng bên trong. Đầu dò cảm ứng từ nằm đúng giữa ống, hướng dọc theo trục. Nguồn trong mô phỏng cho phép giữ cường độ dòng điện ổn định. Bây giờ kéo camera ra xa để thấy cách các vòng dây phân bố.
+
+**Kiến thức:** Mô hình ống dây dài lõi không khí.
+**Hình ảnh & chuyển động:** Bỏ lõi sắt. Ống dài rỗng; đầu dò vàng ở chính giữa, hướng dọc trục. Nguồn có núm giữ dòng. Camera lùi ra thấy toàn bộ cách quấn.
+**Góc máy:** Nhìn ngang, lùi ra.
+**Chữ trên hình:** Đầu dò ở giữa ống
+**Công thức:** —
+**Âm thanh:** whoosh khi lùi
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — 20 cm và 40 cm   `[42 tiếng · ~12 s]`
+
+**Voice:** Ở lần đầu, một trăm vòng được quấn đều trên chiều dài hai mươi centimét. Mỗi centimét có năm vòng. Ta ghi số đo ở giữa ống. Lần thứ hai, mình quấn hai trăm vòng nhưng trải dọc tới bốn mươi centimét.
+
+**Kiến thức:** Hai cách quấn có cùng mật độ vòng.
+**Hình ảnh & chuyển động:** Hai ống chồng trên dưới: 100 vòng trên 20 cm và 200 vòng trên 40 cm, thước kẻ dưới mỗi ống.
+**Góc máy:** Chia màn hình trên dưới.
+**Chữ trên hình:** 100 vòng / 20 cm   200 vòng / 40 cm
+**Công thức:** —
+**Âm thanh:** pop cho mỗi ống
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Ô cửa một centimét   `[48 tiếng · ~14 s]`
+
+**Voice:** Nhìn vào một đoạn một centimét ở giữa, vẫn chỉ có năm vòng như cũ. Thử lấy một khung giấy chỉ hở đúng một centimét rồi kéo dọc phần giữa hai cuộn. Nhìn qua ô cửa nhỏ ấy, bạn gần như chẳng phân biệt được hai cách quấn.
+
+**Kiến thức:** Cùng 5 vòng mỗi centimét.
+**Hình ảnh & chuyển động:** Khung giấy trắng hở 1 cm trượt dọc phần giữa hai ống: trong ô cửa, cả hai đều thấy 5 vòng giống hệt.
+**Góc máy:** Cận ô cửa.
+**Chữ trên hình:** 5 vòng mỗi cm
+**Công thức:** —
+**Âm thanh:** tick khi khung dừng
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Vòng xa đóng góp ít   `[72 tiếng · ~21 s]`
+
+**Voice:** Với ống dây đủ dài so với đường kính, từ trường ở phần giữa phụ thuộc rất mạnh vào số vòng trên mỗi đơn vị chiều dài và cường độ dòng. Những vòng tăng thêm nằm xa đầu dò hơn, tác dụng của chúng ở giữa nhỏ dần. Bởi vậy kéo dài ống đồng thời tăng số vòng theo cùng tỉ lệ có thể chẳng làm số đo thay đổi bao nhiêu.
+
+**Kiến thức:** Với ống dài, B ở giữa phụ thuộc n = N/ℓ và I.
+**Hình ảnh & chuyển động:** Mũi tên đóng góp từ từng vòng tới đầu dò: vòng gần dài, vòng ở xa ngắn dần. Hai cột số đo của hai ống gần bằng nhau.
+**Góc máy:** Nhìn ngang.
+**Chữ trên hình:** Vòng ở xa góp ít
+**Công thức:** B ≈ μ₀NI/ℓ
+**Âm thanh:** pop
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Mười vòng mỗi centimét   `[60 tiếng · ~18 s]`
+
+**Voice:** Lần thứ ba, mình đưa cả hai trăm vòng về nằm trên hai mươi centimét ban đầu. Mỗi centimét giờ có mười vòng. Nếu giữ đúng dòng điện cũ và hình học gần với mô hình lí tưởng, cảm ứng từ ở giữa mới tăng gần gấp đôi. Thử dịch đầu dò ra gần miệng ống, giá trị lại khác.
+
+**Kiến thức:** Gấp đôi mật độ vòng, giữ dòng: B ở giữa gần gấp đôi.
+**Hình ảnh & chuyển động:** 200 vòng dồn về 20 cm; ô cửa đếm 10 vòng. Cột số đo cao gần gấp đôi. Dịch đầu dò ra gần miệng ống: số đo giảm.
+**Góc máy:** Cận ống, đầu dò trượt.
+**Chữ trên hình:** 10 vòng mỗi cm
+**Công thức:** —
+**Âm thanh:** ding khi cột gấp đôi
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Điện trở tăng   `[70 tiếng · ~20 s]`
+
+**Voice:** Còn một nguyên nhân dễ gặp khi làm thật. Thêm dây thường làm tăng điện trở. Nếu vẫn dùng một nguồn điện áp cố định, dòng có thể giảm và bù mất một phần lợi ích vừa có. Lần sau so hai nam châm điện, ngoài câu hỏi quấn mấy vòng, bạn hãy xin thêm cây thước, số chỉ ampe kế và vị trí người ta đã đặt đầu dò.
+
+**Kiến thức:** Dây dài hơn có điện trở lớn hơn; nguồn áp cố định thì dòng giảm.
+**Hình ảnh & chuyển động:** Nguồn điện áp cố định: thêm dây, ampe kế giảm, cột B tụt bớt. Kết: ba thẻ cần hỏi — thước, ampe kế, vị trí đầu dò.
+**Góc máy:** Tĩnh.
+**Chữ trên hình:** Hỏi thêm: chiều dài, dòng, vị trí đo
+**Công thức:** —
+**Âm thanh:** pop cho ba thẻ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Lần 1 | 100 vòng / 20 cm = 5 vòng/cm | Ví dụ minh họa | chắc |
+| Lần 2 | 200 vòng / 40 cm = 5 vòng/cm | Ví dụ minh họa | chắc |
+| Lần 3 | 200 vòng / 20 cm = 10 vòng/cm | Ví dụ minh họa | chắc |
+| Ống dài lí tưởng | B ≈ μ₀ n I | OpenStax UP2 12.6 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 12-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-summary | 1–7 |
+| 2 | OpenStax, University Physics Volume 2, mục 12-6-solenoids-and-toroids | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Số vòng gấp đôi thì từ trường gấp đôi: phải xét số vòng trên mỗi đơn vị chiều dài.
+- Thêm vòng dây luôn có lợi: điện trở tăng có thể làm giảm dòng.

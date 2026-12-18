@@ -1,0 +1,28 @@
+{
+  "tag": "NĂNG LƯỢNG LIÊN KẾT",
+  "moods": [
+    "bi_an",
+    "bi_an",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "pop",
+      -37
+    ],
+    "3": [
+      "tick",
+      -36
+    ],
+    "5": [
+      "glass_ping",
+      -40
+    ]
+  },
+  "photo": {},
+  "bg": 1,
+  "accent": "9fe4ff"
+}

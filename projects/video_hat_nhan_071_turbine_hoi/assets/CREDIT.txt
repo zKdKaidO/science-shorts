@@ -1,0 +1,9 @@
+Đồ họa mô phỏng do dự án tự dựng. Nhạc và hiệu ứng tổng hợp bằng mã của dự án.
+
+Ảnh minh họa • Steam_turbine_blade.jpg • Khung 05, mốc theo nhip_hinh.json và build/timeline.json
+Cánh turbine hơi • Tetris L • 18/02/2008
+Trang gốc và bằng chứng quyền https://commons.wikimedia.org/wiki/File:Steam_turbine_blade.jpg • xem mục Licensing, tra ngày 2026-12-18
+Public domain • https://commons.wikimedia.org/wiki/File:Steam_turbine_blade.jpg#Licensing
+SHA-256 e69cfe9f98cfa7b4432faa90171bedb10c7915dc3bcae44204da6715c686abfc
+Nguồn ngắn dưới ảnh suốt lúc hiện. Nhóm dựng điều chỉnh cỡ, giữ tỉ lệ, bo viền. Ảnh không chứng minh sự kiện cụ thể.
+Steam turbine blade • Tetris L • Public domain • https://commons.wikimedia.org/wiki/File:Steam_turbine_blade.jpg • Thu phóng, giữ tỉ lệ.

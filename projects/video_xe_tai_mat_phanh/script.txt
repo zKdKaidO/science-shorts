@@ -1,0 +1,130 @@
+# Vì sao xe tải, xe khách "mất phanh" khi đổ đèo? — kịch bản (bản 1, đã duyệt 11/12)
+
+**Thời lượng:** khoảng 117 giây (1:57) · 7 khung · 397 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
+**Ranh giới nội dung:**
+- Vụ xe khách Lào Cai (1/11/2026) và xe tải đèo Đá Trang, Phú Thọ (1/2/2026) báo ghi "nghi mất phanh": chỉ dùng làm móc, không kết luận nguyên nhân.
+- KHÔNG dùng vụ đèo Mẹ Bồng Con 9/12 (xe tuột lùi khi lên dốc, không phải đổ đèo; đang điều tra).
+- Không hướng dẫn kỹ thuật lái xe chi tiết cho tài xế chuyên nghiệp ngoài các nguyên tắc chung có trong sổ tay lái xe; không chê trách tài xế cụ thể.
+- Số năng lượng/nhiệt độ ở khung 2 là phép tính minh hoạ (ghi "nếu dồn hết vào phanh"), không phải số đo của một xe cụ thể.
+**Tin gốc (móc):**
+- https://tienphong.vn/xe-khach-nghi-mat-phanh-lao-vut-xuong-deo-dam-vao-oto-con-post1890655.tpo (Lào Cai, 1/11/2026)
+- VnExpress (TikTok chính thức) 1/2/2026: xe tải nghi mất phanh trên đèo Đá Trang, Phú Thọ — **cần kiểm** bài báo gốc
+- https://dantri.com.vn/o-to-xe-may/mat-phanh-khi-do-deo-3-sai-lam-chi-mang-va-ky-nang-song-con-phai-biet-20251227235852223.htm
+
+## Phong cách hình và chữ
+- Khung 1 chỉ ảnh/video thật: đèo núi có xe tải nối đuôi, đường cứu nạn bằng sỏi, tang trống phanh đỏ rực (Commons). Phần cơ chế dựng 3D. Phụ đề như bản gas đã sửa.
+- **Màu cố định:** xe tải: cabin xanh lá đậm, thùng xám; năng lượng chuyển động: xanh lam; nhiệt: cam → đỏ; má phanh: nâu; tang trống: xám thép; sỏi: be.
+- **Camera:** ảnh thật → con đèo 3D nhìn từ trên cao → bám theo xe tải → xuyên vào bánh xe/tang trống → kéo ra làn cứu nạn.
+
+## Ảnh/video thật dự kiến (tìm sau khi duyệt)
+- "Runaway truck ramp" (nhiều ảnh trên Commons, Mỹ/châu Âu, CC BY-SA/PD).
+- "Brake drum glowing"/"red hot brake disc" (Commons).
+- Đèo núi có xe tải (Commons, có thể ảnh đèo ở Việt Nam do người dùng Commons chụp).
+
+## Bố cục
+- Phần 1 — Móc (khung 1).
+- Phần 2 — Cơ chế (khung 2–4): năng lượng khổng lồ phải biến thành nhiệt → phanh nóng thì "mỏi" → phanh động cơ đỡ cho phanh.
+- Phần 3 — Thói quen nguy hiểm (khung 5).
+- Phần 4 — Đường cứu nạn (khung 6) và người đi đường cần làm gì (khung 7).
+
+---
+
+### Khung 01 — Lao xuống đèo   `[57 tiếng · ~16,8 s]`
+
+**Voice:** Đầu tháng mười một, một xe khách nghi mất phanh khi đổ đèo ở Lào Cai, lao vào ô tô con phía trước. Đầu tháng hai, một xe tải nghi mất phanh trên đèo Đá Trắng ở Phú Thọ, rồi đâm vào vách núi. Nếu phanh vẫn còn đó, vì sao chúng lại có thể không ăn?
+
+**Kiến thức:** 1/11/2026, Tỉnh lộ 155 (Sa Pa – Lào Cai): xe khách nghi mất phanh khi xuống đèo, va chạm ô tô con (Tiền Phong). 1/2/2026, đèo Đá Trang (Phú Thọ): xe tải nghi mất phanh, tài xế đánh lái né nhiều xe rồi đâm vào vách núi (VnExpress) — **cần kiểm** bài gốc.
+**Cảnh thật:** đèo núi quanh co có xe tải (Commons), cận tang trống phanh đỏ rực (Commons), xe tải lao lên làn cứu nạn bằng sỏi (Commons). Dòng nguồn ghi rõ nơi chụp.
+**Chữ trên hình:** "1/11 LÀO CAI: XE KHÁCH [NGHI MẤT PHANH]"; "ĐÈO Ở PHÚ THỌ: [LAO VÀO VÁCH NÚI]"; "VÌ SAO PHANH [KHÔNG ĂN]?".
+**Âm thanh:** engine_idle (xe), skid, impact, question.
+
+---
+
+### Khung 02 — Núi năng lượng phải đổ vào đâu   `[59 tiếng · ~17,4 s]`
+
+**Voice:** Một xe tải ba mươi tấn đổ xuống con đèo cao ba trăm mét mang theo năng lượng đủ đun sôi hơn hai trăm lít nước. Muốn giữ tốc độ, toàn bộ năng lượng đó phải biến thành nhiệt ở đâu đó. Nếu chỉ dồn vào phanh, các tang trống phanh có thể bị nung lên hàng trăm độ.
+
+**Kiến thức:** thế năng mgh = 30 000 kg × 9,8 × 300 m ≈ 88 MJ. Đun nước 20 → 100 °C cần 4186 × 80 ≈ 0,33 MJ/kg → ≈ 260 L. Nếu ~320 kg gang tang trống (8 bánh × ~40 kg, c ≈ 460 J/kg·K) hấp thụ hết: ΔT ≈ 600 °C — thực tế một phần toả ra không khí, nên voice chỉ nói "hàng trăm độ" (tự tính; nguyên lý: phanh ma sát biến động năng thành nhiệt — sổ tay lái xe thương mại).
+**Hình ảnh & chuyển động:** con đèo 3D, xe tải ở đỉnh; thước độ cao "300 m". Xe đổ dốc, thanh "NĂNG LƯỢNG" xanh lam chảy vào bánh xe; bên cạnh hiện 260 xô nước nhỏ sôi sùng sục (đếm lên). Tang trống đổi màu từ xám → cam → đỏ.
+**Chữ trên hình:** "30 TẤN, ĐÈO [300 m]"; "ĐỦ ĐUN SÔI [~260 LÍT NƯỚC]"; "TANG TRỐNG [HÀNG TRĂM °C]".
+**Công thức:** "E = m·g·h" (nhỏ)
+**Âm thanh:** engine, count_up, bubble, hiss.
+
+---
+
+### Khung 03 — Phanh "mỏi" vì nóng   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Khi quá nóng, tang trống bằng gang nở ra, rời xa má phanh. Vật liệu má phanh cũng biến đổi, ma sát giảm hẳn. Tài xế đạp càng mạnh, xe càng ít chậm lại. Người ta gọi đó là phanh bị mỏi. Với xe phanh hơi, rà phanh liên tục còn làm hao hụt hơi nén.
+
+**Kiến thức:** brake fade: tang trống nở ra xa guốc phanh; nhiệt độ cao làm biến đổi hoá học vật liệu má phanh, giảm ma sát; phanh tang trống dễ bị hơn phanh đĩa (sổ tay CDL California, Georgia; Wikipedia "Brake fade"). Phanh hơi: dùng phanh quá nhiều có thể làm áp suất hơi giảm (sổ tay CDL, phần Air Brakes).
+**Hình ảnh & chuyển động:** cắt ngang bánh xe 3D: tang trống tròn, 2 guốc phanh có má nâu ép vào. Tang trống đỏ rực, nở to ra (phóng đại), khe hở giữa má và tang xuất hiện (mũi tên). Đồng hồ "LỰC PHANH" tụt dù chân đạp (mũi tên lực) dài ra. Đồng hồ áp suất hơi kim tụt nhẹ.
+**Chữ trên hình:** "TANG TRỐNG [NỞ RA]"; "MA SÁT [GIẢM HẲN]"; "PHANH [BỊ MỎI]".
+**Công thức:** —
+**Âm thanh:** hiss, metal_creak, error_buzz.
+
+---
+
+### Khung 04 — Để động cơ phanh giúp   `[59 tiếng · ~17,4 s]`
+
+**Voice:** Vì thế, tài xế được dạy về số thấp ngay từ đỉnh đèo, để động cơ ghìm xe lại, phanh chỉ là phần hỗ trợ. Khi cần, đạp phanh dứt khoát cho xe chậm hẳn rồi nhả ra cho phanh nguội, không rà phanh suốt cả con dốc. Và đừng chờ xe đã lao nhanh mới cố về số.
+
+**Kiến thức:** trên dốc dài, phanh chỉ bổ trợ cho phanh động cơ; chọn số thấp TRƯỚC khi xuống dốc; không về số khi xe đã nhanh (có thể không vào số được, mất phanh động cơ); phanh "nhịp" (snub braking): đạp dứt khoát giảm ~8 km/h dưới tốc độ an toàn rồi nhả (sổ tay CDL California §2.16, Georgia; Dân trí "3 sai lầm chí mạng").
+**Hình ảnh & chuyển động:** chia đôi: trái "RÀ PHANH SUỐT DỐC" tang trống đỏ dần; phải "SỐ THẤP + PHANH NHỊP" động cơ có mũi tên ghìm, tang trống nóng lên rồi nguội xen kẽ, giữ màu cam nhạt. Đồng hồ tốc độ bên phải giữ ổn định.
+**Chữ trên hình:** "VỀ [SỐ THẤP] TỪ ĐỈNH ĐÈO"; "PHANH [DỨT KHOÁT] RỒI NHẢ"; "[KHÔNG RÀ PHANH] SUỐT DỐC".
+**Công thức:** —
+**Âm thanh:** engine_rev (về số), click, whoosh.
+
+---
+
+### Khung 05 — Những cách tiết kiệm nguy hiểm   `[50 tiếng · ~14,8 s]`
+
+**Voice:** Có những thói quen làm phanh nóng nhanh hơn nhiều: chở quá tải, vì năng lượng tăng theo khối lượng; thả trôi về số không cho đỡ tốn dầu, khiến xe mất hẳn lực ghìm của động cơ; và chậm bảo dưỡng, má phanh mòn, hệ thống hơi rò rỉ.
+
+**Kiến thức:** thế năng/động năng tỉ lệ với khối lượng → quá tải 50 % thì phanh phải hấp thụ thêm 50 % năng lượng (vật lý cơ bản); thả trôi ("coasting") ở số 0 bị cấm/khuyến cáo tránh trên dốc vì mất phanh động cơ (sổ tay CDL; Dân trí); bảo dưỡng, kiểm tra hệ thống phanh hơi.
+**Hình ảnh & chuyển động:** 3 cảnh nối tiếp có dấu X đỏ: xe chất hàng cao quá thùng, thanh năng lượng dài ra; cần số đẩy về "N", mũi tên ghìm của động cơ biến mất; má phanh mòn mỏng, đường hơi có tia xì.
+**Chữ trên hình:** "[1] [CHỞ QUÁ TẢI]"; "[2] [THẢ TRÔI] SỐ 0"; "[3] MÁ PHANH MÒN, [RÒ HƠI]".
+**Công thức:** —
+**Âm thanh:** error_buzz (mỗi ý), hiss.
+
+---
+
+### Khung 06 — Đường cứu nạn: bãi sỏi cứu mạng   `[59 tiếng · ~17,4 s]`
+
+**Voice:** Khi phanh đã mất, nhiều con đèo trên thế giới có đường cứu nạn: một làn đường cụt phủ sỏi tròn rất dày, hoặc dốc ngược lên núi. Bánh xe lún vào sỏi, mỗi viên sỏi lăn đi lấy mất một ít năng lượng, và cả chiếc xe nặng hàng chục tấn dừng lại chỉ sau vài trăm mét.
+
+**Kiến thức:** đường cứu nạn (runaway truck ramp): loại dốc ngược (gravity ramp), loại bãi sỏi (arrester bed) với sỏi tròn rời, loại kết hợp; bánh lún vào sỏi tạo lực cản lăn lớn; chiều dài cần thiết phụ thuộc khối lượng, tốc độ, độ dốc và lực cản lăn của sỏi (FHWA 1978; ADOT; Wikipedia). Ở Việt Nam một số đèo có "đường cứu nạn"/"làn thoát hiểm" — **cần kiểm** trước khi nói tên đèo; voice hiện chỉ nói "trên thế giới".
+**Hình ảnh & chuyển động:** con đèo 3D, cạnh khúc cua có làn rẽ phủ sỏi be. Xe tải đỏ phanh lao vào; bánh xe lún, các viên sỏi bắn tung; thanh năng lượng xanh tụt nhanh; xe dừng hẳn. Thước "vài trăm m".
+**Chữ trên hình:** "[ĐƯỜNG CỨU NẠN]"; "SỎI TRÒN [LẤY ĐI NĂNG LƯỢNG]"; "DỪNG SAU [VÀI TRĂM MÉT]".
+**Công thức:** —
+**Âm thanh:** gravel_crunch, whoosh, thud, success.
+
+---
+
+### Khung 07 — Người đi đường nên làm gì   `[57 tiếng · ~16,8 s]`
+
+**Voice:** Nếu bạn đi xe máy hay ô tô qua đèo, đừng bám sát phía sau hay ngay phía trước xe tải, xe khách lúc đổ dốc, đừng vượt ở khúc cua, và nhường đường khi nghe còi dồn dập. Còn với tài xế: về số thấp từ đỉnh đèo, để động cơ gánh bớt cho phanh.
+
+**Kiến thức:** khuyến cáo chung về giữ khoảng cách với xe lớn trên đèo dốc, không vượt ở đường cong; xe lớn mất phanh thường bấm còi, nháy đèn báo hiệu (Dân trí; các bài kỹ năng đổ đèo). "Phanh động cơ không bị mỏi vì nhiệt như phanh ma sát" — phát biểu đơn giản hoá; **cần kiểm** cách nói để không sai (phanh động cơ không dựa vào ma sát ở bánh xe).
+**Hình ảnh & chuyển động:** con đèo 3D nhìn từ trên: xe tải đổ dốc, vùng đỏ trước và sau xe ("ĐỪNG Ở ĐÂY"); xe máy nhỏ lùi ra xa, nhường đường. Kết: cần số về số thấp, ánh sáng xanh.
+**Chữ trên hình:** "ĐỪNG BÁM [SÁT XE LỚN]"; "[KHÔNG VƯỢT] Ở KHÚC CUA"; "SỐ THẤP: [ĐỘNG CƠ GÁNH BỚT]".
+**Công thức:** —
+**Âm thanh:** horn (còi xe), whoosh, success.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Xe khách nghi mất phanh ở Lào Cai | 1/11/2026, TL155 | Tiền Phong | chắc ("nghi") |
+| Xe tải nghi mất phanh đèo Đá Trắng (xã Mai Châu, Phú Thọ, QL6) | 1/2/2026, đâm vào vách núi, tài xế bị thương nhẹ | vietbao.vn (Công an xã Mai Châu) | chắc ("nghi") |
+| Năng lượng xe 30 t xuống 300 m | ≈ 88 MJ ≈ đun sôi ~260 L nước | tự tính | chắc (minh hoạ) |
+| Brake fade: tang trống nở ra, má phanh giảm ma sát | đúng | CDL manuals, Wikipedia | chắc |
+| Số thấp trước khi xuống dốc, phanh nhịp | đúng | CDL California/Georgia | chắc |
+| Đường cứu nạn: dốc ngược, bãi sỏi | đúng | FHWA, ADOT | chắc |
+| Đường cứu nạn ở Việt Nam | — | — | **cần kiểm** (chưa đưa vào voice) |
+
+## Hiểu sai phổ biến đã tránh
+- "Mất phanh = hỏng dây phanh": thường là phanh quá nóng (mỏi), vẫn còn nhưng không ăn.
+- "Thả trôi số 0 cho đỡ tốn": nguy hiểm vì mất phanh động cơ.
+- "Tưới nước vào phanh là xong": không đưa vào (tưới nước lên tang trống đang đỏ có thể làm nứt; không phải khuyến cáo chính thức).

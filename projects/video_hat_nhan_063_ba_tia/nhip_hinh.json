@@ -1,0 +1,158 @@
+[
+ [
+  [
+   0,
+   "Ba tia cùng xuất phát",
+   "Mô phỏng trong chân không",
+   ""
+  ],
+  [
+   5.1,
+   "Bật điện trường",
+   "Theo dấu từng vệt",
+   ""
+  ],
+  [
+   12.82,
+   "Đâu là alpha, beta trừ, gamma?",
+   "Chỉ xét ba ứng viên",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Bản trên âm, bản dưới dương",
+   "Điện trường hướng lên",
+   ""
+  ],
+  [
+   6.52,
+   "Hạt dương",
+   "Lực hướng lên",
+   ""
+  ],
+  [
+   11.04,
+   "Hạt âm",
+   "Lực hướng xuống",
+   ""
+  ],
+  [
+   14.12,
+   "Không mang điện",
+   "Không chịu lực điện này",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Vệt đi lên",
+   "Hạt alpha",
+   ""
+  ],
+  [
+   3.82,
+   "Hạt nhân helium-4",
+   "2 proton và 2 neutron",
+   ""
+  ],
+  [
+   6.28,
+   "Hạt nhân mẹ mất gì?",
+   "Số khối giảm 4, số proton giảm 2",
+   ""
+  ],
+  [
+   10.4,
+   "Số khối sau phân rã",
+   "Radium phát alpha",
+   "226-4=222"
+  ],
+  [
+   16.32,
+   "Số proton còn lại",
+   "Lùi hai ô",
+   "88-2=86"
+  ],
+  [
+   19.22,
+   "Từ radium đến radon",
+   "Bảo toàn số khối và điện tích",
+   "{}^{226}_{88}\\mathrm{Ra}\\to{}^{222}_{86}\\mathrm{Rn}+{}^4_2\\mathrm{He}"
+  ]
+ ],
+ [
+  [
+   0,
+   "Vệt đi xuống",
+   "Beta trừ là electron",
+   ""
+  ],
+  [
+   3.92,
+   "Thay đổi trong nhân",
+   "Kèm phản neutrino electron",
+   "n\\to p+e^-+\\bar{\\nu}_e"
+  ],
+  [
+   10.82,
+   "Số khối giữ nguyên",
+   "Số proton tăng 1",
+   "Z_{con}=Z+1"
+  ],
+  [
+   19.32,
+   "Electron vừa được tạo ra",
+   "Xuất phát từ biến đổi trong nhân",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Vệt thẳng",
+   "Photon gamma",
+   ""
+  ],
+  [
+   2.0,
+   "Từ mức cao xuống mức thấp",
+   "Năng lượng mang đi bởi photon",
+   ""
+  ],
+  [
+   8.14,
+   "Vẫn là nguyên tố cũ",
+   "Giữ số proton và neutron",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Đảo dấu hai bản",
+   "Xét các hạt mới đi vào",
+   ""
+  ],
+  [
+   2.2,
+   "Hai chùm đổi phía",
+   "Gamma vẫn thẳng",
+   ""
+  ],
+  [
+   8.12,
+   "Đường thẳng chưa đủ",
+   "Hạt trung hòa khác cũng có thể đi thẳng",
+   ""
+  ],
+  [
+   17.32,
+   "Ba cách biến đổi",
+   "Xét riêng ba tia đã chọn",
+   ""
+  ]
+ ]
+]

@@ -1,0 +1,28 @@
+{
+  "tag": "ĐƠN VỊ BỨC XẠ",
+  "moods": [
+    "bi_an",
+    "bi_an",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "pop",
+      -37
+    ],
+    "2": [
+      "tick",
+      -36
+    ],
+    "5": [
+      "glass_ping",
+      -40
+    ]
+  },
+  "photo": {},
+  "bg": 0,
+  "accent": "8af2d7"
+}

@@ -1,0 +1,118 @@
+# Thêm một neutron, carbon có còn là carbon? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 21 +. Bài tra cứu 015 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 120 giây · 6 khung · 408 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Số khối không xác định duy nhất nguyên tố. Nitrogen-13 là ví dụ về đồng vị phóng xạ, không nói đây là dạng nitrogen phổ biến.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Ba hộp kín
+- Cơ chế — Đếm proton → Hai ô cạnh nhau → Giải mã hộp ba → Bớt một electron
+- Kết — Câu đố mới
+- **Màu cố định:** Proton đỏ, neutron xám, electron xanh lam.
+- **Phong cách camera:** Nhìn xuống ba hộp, chuyển cận cảnh vào hộp thứ ba và vỏ hộp đầu.
+- **Trên hình:** ¹²₆C và ¹³₆C cùng Z = 6. Với ¹³₇N, số neutron bằng 13 − 7 = 6. Lấy đi 1 electron tạo C⁺. Với ¹⁴₆C, số khối bằng 6 + 8 = 14.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Ba hộp kín   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Trước mặt bạn có ba chiếc hộp đựng ba nguyên tử đã giấu tên. Chiếc thứ nhất có mười hai hạt trong lõi. Chiếc thứ hai có mười ba. Chiếc thứ ba cũng có mười ba. Nếu được chọn hai hộp chứa cùng một nguyên tố, bạn có đặt cược vào cặp cuối cùng không?
+
+**Kiến thức:** 12 • 13 • 13. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Giữ ba hộp cùng kích thước, ngăn chỉ báo hiện tổng số hạt trong mỗi lõi. Cho người xem chọn cặp.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** 12 • 13 • 13
+**Công thức:** —
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 02 — Đếm proton   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mở nắp nào. Mình tô đỏ proton mang điện dương, tô xám neutron trung hòa điện. Hộp đầu tiên có sáu viên đỏ và sáu viên xám. Sang hộp thứ hai, vẫn sáu đỏ nhưng có thêm một xám. Còn hộp cuối cùng chứa bảy đỏ và sáu xám. Bây giờ nhìn lại bảng tuần hoàn, bạn muốn đổi đáp án chứ?
+
+**Kiến thức:** Đỏ là proton. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Mở nắp, xếp hạt đỏ và xám thành hai nhóm riêng. Số proton lần lượt 6, 6, 7. Số neutron 6, 7, 6.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Đỏ là proton
+**Công thức:** A = Z + N
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 03 — Hai ô cạnh nhau   `[73 tiếng · ~21.4 s]`
+
+**Voice:** Ô số sáu là carbon. Ô số bảy là nitrogen. Số proton trong hạt nhân quyết định nguyên tố nằm ở ô nào. Thế nên hai hộp đầu cùng là carbon, dù tổng số hạt trong lõi khác nhau. Người ta gọi hai phiên bản này là hai đồng vị, lần lượt mang tên carbon mười hai và carbon mười ba. Còn hai chiếc hộp cùng ghi mười ba lúc đầu thì sao?
+
+**Kiến thức:** Cùng Z, khác số khối. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Từ mỗi hộp kéo đường tới ô 6 hoặc ô 7 của bảng tuần hoàn. Ghép hai đồng vị carbon thành một cặp.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Cùng Z, khác số khối
+**Công thức:** Z(¹²C) = Z(¹³C) = 6
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 04 — Giải mã hộp ba   `[72 tiếng · ~21.1 s]`
+
+**Voice:** Ta thử đọc kí hiệu của hộp thứ ba nhé. Số mười ba ở trên bên trái là tổng số proton và neutron. Số bảy ở dưới cho biết riêng số proton. Vậy có bao nhiêu neutron? Lấy mười ba trừ bảy, còn sáu. Đúng sáu viên xám lúc mở nắp. Hai hộp cuối chỉ giống nhau về số khối. Một bên là carbon mười ba, bên kia là nitrogen mười ba.
+
+**Kiến thức:** Nitrogen-13. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Dóng số trên của kí hiệu nitrogen-13 tới cả hai nhóm, số dưới tới hạt đỏ. Trừ và soi sáu hạt xám còn lại.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** Nitrogen-13
+**Công thức:** N = A − Z = 13 − 7 = 6
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 05 — Bớt một electron   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Giờ mình giữ nguyên hạt nhân của hộp đầu, nhưng lấy bớt một electron ở lớp vỏ. Cả nguyên tử ban đầu trung hòa điện nay mang điện dương. Nó có nhảy sang ô thứ bảy vì điện tích tăng lên không? Đếm lại những viên đỏ trong lõi. Vẫn là sáu. Ta vừa tạo ra một ion của carbon.
+
+**Kiến thức:** Ion carbon. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Rút một electron khỏi vỏ nguyên tử carbon trung hòa. Khóa bộ đếm proton ở 6, điện tích đổi từ 0 lên +1.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Ion carbon
+**Công thức:** 6 − 5 = 1
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 06 — Câu đố mới   `[84 tiếng · ~24.5 s]`
+
+**Voice:** Bây giờ mình trả electron về chỗ cũ và đổi câu đố. Nếu trong lõi có sáu proton và tám neutron thì đây là gì? Sáu proton vẫn cho ta carbon. Cộng thêm tám neutron, số khối bằng mười bốn. Đó là carbon mười bốn, đồng vị giúp người ta ước tính tuổi của gỗ cổ. Lần tới, nếu chỉ được mở một ngăn để đoán tên nguyên tố, bạn biết mình cần tìm ngăn đựng những viên màu nào rồi đấy.
+
+**Kiến thức:** Carbon-14. Đối chiếu nguồn 2, 3.
+**Hình ảnh & chuyển động:** Trả electron, chuyển sang một nhân khác có sáu proton và tám neutron. Chờ một nhịp trước khi hiện tên và mở ngăn đỏ.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Carbon-14
+**Công thức:** A = 6 + 8 = 14
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Số proton xác định nguyên tố, thêm neutron đổi đồng vị, bớt electron tạo ion. | ¹²C có 6p và 6n, ¹³C có 6p và 7n, ¹³N có 7p và 6n, ¹⁴C có 6p và 8n. C⁺ có 6p và 5e. | 1, 2, 3 | chắc |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Cấu tạo nguyên tử và ion | Purdue | 18/12/2026 | https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch6/ | 1–5 |
+| 2 | Các đồng vị và số hiệu nguyên tử | CIAAW | 18/12/2026 | https://www.ciaaw.org/isotopic-abundances.htm | 2–6 |
+| 3 | Carbon-14 và tuổi mẫu | Oxford | 18/12/2026 | https://c14.arch.ox.ac.uk/calibration.html | 6 |
+
+## Hiểu sai phổ biến đã tránh
+- Số khối không xác định duy nhất nguyên tố. Nitrogen-13 là ví dụ về đồng vị phóng xạ, không nói đây là dạng nitrogen phổ biến.

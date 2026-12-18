@@ -1,0 +1,119 @@
+# Alpha, beta và gamma qua điện trường, tia nào đi thẳng? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 23 +. Bài tra cứu 063 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 121 giây · 6 khung · 413 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Chỉ xét ba ứng viên, không so độ cong khi chưa biết động lượng. Hạt beta trừ sinh trong phân rã, không từ vỏ.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Đoán vệt
+- Cơ chế — Đọc dấu → Alpha → Beta trừ → Gamma
+- Kết — Đảo dấu
+- **Màu cố định:** Alpha cam, beta trừ lam, gamma vàng. Dấu điện cực hiện bằng kí hiệu.
+- **Phong cách camera:** Giữ trục ngang cố định, phóng riêng từng hạt rồi trở về hai bản.
+- **Trên hình:** Bản trên âm, bản dưới dương. ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. Số khối 226 − 4 = 222 và số proton 88 − 2 = 86. Beta trừ tăng Z thêm 1. Gamma giữ A, Z.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Đoán vệt   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Từ một chiếc hộp trong mô phỏng, ba chùm bức xạ hẹp cùng bay ra theo phương ngang. Mình bật điện trường giữa hai bản kim loại. Một vệt cong lên, một vệt cong xuống, vệt còn lại cứ thế đi thẳng. Chỉ từ hướng rẽ ấy, bạn có thể đoán đâu là tia alpha, đâu là beta trừ và đâu là gamma?
+
+**Kiến thức:** Tia nào đi thẳng? Đối chiếu nguồn 1, 4.
+**Hình ảnh & chuyển động:** Chùm từ trái qua hai bản. Bật điện trường trước khi chùm mới đi vào, lần theo ba nét không dùng màu để lộ đáp án ngay.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** Tia nào đi thẳng?
+**Công thức:** —
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 02 — Đọc dấu   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Trước tiên hãy đọc dấu trên hai bản. Bản phía trên mang điện âm, bản dưới mang điện dương. Một hạt mang điện dương đi ngang qua sẽ chịu lực hướng lên trên. Với hạt mang điện âm, hướng lực đảo lại. Còn bức xạ không mang điện sẽ không bị điện trường đều bẻ hướng theo cách này.
+
+**Kiến thức:** Trên âm, dưới dương. Đối chiếu nguồn 1, 4.
+**Hình ảnh & chuyển động:** Mũi tên điện trường hướng lên. Đặt điện tích thử dương rồi âm, đánh dấu hai chiều lực ngược nhau.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Trên âm, dưới dương
+**Công thức:** F⃗ = qE⃗
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 03 — Alpha   `[74 tiếng · ~21.6 s]`
+
+**Voice:** Vệt đi lên là hạt alpha, gồm hai proton và hai neutron. Đó chính là một hạt nhân helium bốn. Khi cụm này rời đi, số khối giảm bốn, số proton giảm hai. Hãy nhìn ví dụ radium trên màn hình. Hai trăm hai mươi sáu trừ bốn còn hai trăm hai mươi hai. Tám mươi tám proton trừ hai còn tám mươi sáu. Lùi hai ô trên bảng tuần hoàn, ta gặp radon.
+
+**Kiến thức:** Số khối giảm 4, Z giảm 2. Đối chiếu nguồn 1, 3.
+**Hình ảnh & chuyển động:** Tách cụm hai proton và hai neutron. Lần lượt trừ 226 − 4 = 222 rồi 88 − 2 = 86. Ghép kí hiệu sau khi có hai kết quả.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Số khối giảm 4, Z giảm 2
+**Công thức:** ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 04 — Beta trừ   `[72 tiếng · ~21.1 s]`
+
+**Voice:** Vệt đi xuống trong thí nghiệm này là beta trừ, tức electron phát ra khi một neutron trong hạt nhân biến đổi thành proton, đồng thời sinh ra electron và một phản neutrino. Tổng số proton cộng neutron vẫn giữ nguyên, nhưng số proton tăng thêm một. Vậy nguyên tố mới tiến một ô. Electron ấy được tạo ra trong quá trình biến đổi hạt nhân.
+
+**Kiến thức:** A giữ nguyên, Z tăng 1. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Một neutron chuyển thành proton. Cho electron và phản neutrino đi ra từ điểm biến đổi. Bám theo đường electron cong xuống.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** A giữ nguyên, Z tăng 1
+**Công thức:** n → p + e⁻ + ν̄ₑ
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 05 — Gamma   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Còn vệt đi thẳng là photon gamma. Hạt nhân đang ở trạng thái kích thích có thể chuyển về mức năng lượng thấp hơn và phát photon. Số proton, số neutron vẫn như cũ. Nếu chỉ nhìn tên nguyên tố và số khối trước sau, bạn có thể bỏ lỡ cả một lần phát bức xạ.
+
+**Kiến thức:** A và Z giữ nguyên. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Chuyển từ mức kích thích xuống mức thấp hơn, phát sóng photon. Đếm lại hai loại hạt trong nhân.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** A và Z giữ nguyên
+**Công thức:** X* → X + γ
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 06 — Đảo dấu   `[85 tiếng · ~24.8 s]`
+
+**Voice:** Bây giờ mình đảo dấu hai bản. Hai chùm hạt đi vào sau đó cong về phía ngược lại, còn đường của gamma vẫn thẳng. Ngoài ba loại đã chọn, còn có những hạt trung hòa khác cũng đi thẳng được, nên một đường thẳng riêng lẻ chưa đủ để nhận dạng mọi loại bức xạ. Nhưng với ba ứng viên đã biết hôm nay, hướng rẽ đã giúp ta đọc ra ba kiểu thay đổi hoàn toàn khác nhau trong lõi nguyên tử.
+
+**Kiến thức:** Hai vệt đổi phía. Đối chiếu nguồn 1, 4.
+**Hình ảnh & chuyển động:** Xóa dần đường cũ, đảo cực và phát loạt hạt mới. Ngoài vùng điện trường, quỹ đạo là đường thẳng tiếp tuyến. Nhắc giới hạn ba ứng viên.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Hai vệt đổi phía
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Dấu điện tích quyết định hướng lực, còn kiểu biến đổi hạt nhân quyết định A và Z. | Alpha giảm A đi 4, Z đi 2. Radium (226, 88) thành radon (222, 86). Beta trừ tăng Z thêm 1. Gamma giữ A và Z. | 1, 2, 3, 4 | chắc |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Đặc điểm các bức xạ | WPI | 18/12/2026 | https://www.wpi.edu/offices/environmental-health-safety/radiation/training/reference | 1–6 |
+| 2 | Phân rã beta trừ | DOE | 18/12/2026 | https://www.energy.gov/science/doe-explainsbeta-decay | 4 |
+| 3 | Từ radium-226 đến radon-222 | EPA | 18/12/2026 | https://www.epa.gov/sites/default/files/2015-05/documents/402-b-04-001b-14-final.pdf#page=148 | 3 |
+| 4 | Ba tia trong điện trường | UMass Boston | 18/12/2026 | https://alpha.chem.umb.edu/chemistry/ch115/carter/files/103overheads/Ch103BrownCh2ov2.pdf#page=13 | 1–2, 6 |
+
+## Hiểu sai phổ biến đã tránh
+- Chỉ xét ba ứng viên, không so độ cong khi chưa biết động lượng. Hạt beta trừ sinh trong phân rã, không từ vỏ.

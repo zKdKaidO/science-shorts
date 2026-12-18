@@ -1,0 +1,9 @@
+Chỉ một phân tử khí có tạo ra áp suất không?
+
+Nếu chỉ còn một hạt khí, giữa hai lần va chạm, vách hộp không nhận cú đẩy nào. Vậy đo trong một giây hay trong một phút có gì khác nhau? Cùng xem vì sao tăng gấp đôi tốc độ của hạt lại có thể làm lực trung bình tăng gấp bốn.
+
+Nguồn khoa học
+Áp suất và chuyển động phân tử, OpenStax • https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+Mô hình phân tử, OpenStax • https://openstax.org/books/university-physics-volume-2/pages/2-summary
+
+#VatLi12 #KhiLiTuong #KhoaHoc

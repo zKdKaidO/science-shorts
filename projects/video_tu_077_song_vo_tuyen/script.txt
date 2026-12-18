@@ -1,0 +1,132 @@
+# Sóng vô tuyến đi qua khoảng trống bằng cách nào? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #077, Vật lí 12 / Bài 19. Điện từ trường. Mô hình sóng điện từ (mở rộng). Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 123 giây · 7 khung · 417 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Không gán cho một sứ mệnh cụ thể. Nếu dùng phim NASA cho khung 1 thì ghi nguồn trên hình.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Mô phỏng anten phát và anten thu. Sang miền xa nguồn, vẽ E và B vuông góc, véc tơ chỉ hướng truyền, một đầu dò cố định. Hiện c = λf.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Giọng nói qua chân không
+- Phần 2 — Cơ chế (khung 2–6): Micro tới anten; Mũi tên đỏ, mũi tên xanh; Không phải quỹ đạo; Đầu dò cố định; Bước sóng 3 mét
+- Phần 3 — Kết (khung 7): Tạo lại ở đầu bên này
+- **Màu cố định:** Điện trường E: đỏ. Từ trường B: xanh lam. Hướng truyền: trắng. Anten: cam. Vùng có không khí: nền ấm; khoảng chân không: nền tối.
+- **Phong cách camera:** Từ tàu vũ trụ → anten phát → vùng xa nguồn nhìn 3/4 trục truyền → anten thu và căn phòng.
+
+---
+
+### Khung 01 — Giọng nói qua chân không   `[58 tiếng · ~17 s]`
+
+**Voice:** Bạn nhìn một đoạn phim tàu vũ trụ gửi về và nghe giọng người trong khoang. Nếu giữa các hành tinh gần như chẳng có không khí cho âm thanh lan truyền, giọng nói ấy đã đi qua khoảng trống bằng cách nào? Câu trả lời bắt đầu từ chỗ chiếc micro chấm dứt công việc của nó.
+
+**Kiến thức:** Âm thanh cần môi trường; sóng điện từ truyền được trong chân không.
+**Hình ảnh & chuyển động:** Tàu vũ trụ mô phỏng gửi tín hiệu về Trái Đất qua khoảng tối. Biểu tượng loa ở hai đầu, đoạn giữa ghi "gần như không có không khí".
+**Góc máy:** Toàn cảnh vũ trụ.
+**Chữ trên hình:** Không có không khí ở giữa
+**Công thức:** —
+**Âm thanh:** whoosh dài nhẹ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Micro tới anten   `[66 tiếng · ~19 s]`
+
+**Voice:** Trong khoang có không khí, tiếng nói làm màng micro rung và được chuyển thành tín hiệu điện. Thiết bị liên lạc dùng thông tin đó để điều khiển một tín hiệu cao tần đưa tới anten phát. Khi các điện tích trong anten dao động, điện trường và từ trường xung quanh thay đổi, một phần năng lượng được phát ra thành sóng điện từ.
+
+**Kiến thức:** Điện tích dao động trong anten phát ra sóng điện từ.
+**Hình ảnh & chuyển động:** Màng micro rung → tín hiệu điện → khối "cao tần" → anten cam. Chấm điện tích chạy lên xuống trong anten, các vòng trường lan ra.
+**Góc máy:** Cận thiết bị trong khoang.
+**Chữ trên hình:** Âm → điện → sóng điện từ
+**Công thức:** —
+**Âm thanh:** zap nhỏ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Mũi tên đỏ, mũi tên xanh   `[61 tiếng · ~18 s]`
+
+**Voice:** Ta đi ra đủ xa anten và chỉ xét một vùng nhỏ của mặt sóng. Mũi tên đỏ trên màn hình biểu diễn điện trường tại một điểm. Mũi tên xanh biểu diễn từ trường. Trong mô hình sóng phẳng truyền trong chân không, hai mũi tên vuông góc với nhau và cùng vuông góc với hướng lan truyền của sóng.
+
+**Kiến thức:** Sóng phẳng: E ⊥ B ⊥ phương truyền.
+**Hình ảnh & chuyển động:** Ra xa anten, cắt một mảng nhỏ của mặt sóng. Mũi tên đỏ E, mũi tên xanh B, mũi tên trắng hướng truyền; ba góc vuông được đánh dấu.
+**Góc máy:** 3/4 quanh trục truyền.
+**Chữ trên hình:** E ⊥ B ⊥ hướng truyền
+**Công thức:** —
+**Âm thanh:** pop cho mỗi mũi tên
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Không phải quỹ đạo   `[49 tiếng · ~14 s]`
+
+**Voice:** Để ý kĩ, những đường lượn sóng trong hình vẽ không phải quỹ đạo của hạt đang bơi ngoằn ngoèo ngoài vũ trụ. Đó là cách chúng ta biểu diễn độ lớn và chiều của trường tại từng vị trí. Dừng thời gian, bạn thấy một dãy mũi tên.
+
+**Kiến thức:** Đồ thị sóng biểu diễn trường tại từng vị trí.
+**Hình ảnh & chuyển động:** Đường lượn sóng quen thuộc có dấu gạch chữ "quỹ đạo hạt". Dừng thời gian: biến thành một dãy mũi tên đứng dọc trục.
+**Góc máy:** 3/4.
+**Chữ trên hình:** Không phải đường bay của hạt
+**Công thức:** —
+**Âm thanh:** tick khi dừng thời gian
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Đầu dò cố định   `[43 tiếng · ~13 s]`
+
+**Voice:** Giữ nguyên vị trí và cho thời gian chạy, bạn thấy hai trường tại đó cùng dao động. Còn nếu đi theo một đỉnh sóng, bạn phải liên tục đổi vị trí, vì đỉnh ấy cứ tiến về phía trước theo thời gian.
+
+**Kiến thức:** Tại một điểm, E và B dao động cùng pha; đỉnh sóng tiến theo thời gian.
+**Hình ảnh & chuyển động:** Đầu dò cố định: hai mũi tên tại đó co giãn cùng nhịp. Một đỉnh sóng tô vàng trượt về phía trước; điểm theo dõi phải đi theo.
+**Góc máy:** 3/4, cận đầu dò.
+**Chữ trên hình:** Đỉnh sóng tiến về phía trước
+**Công thức:** —
+**Âm thanh:** tick nhịp
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Bước sóng 3 mét   `[61 tiếng · ~18 s]`
+
+**Voice:** Trong chân không, sóng này truyền với tốc độ ánh sáng. Nếu lấy ví dụ một sóng có tần số một trăm triệu chu kì mỗi giây, chia ba trăm triệu mét mỗi giây cho con số ấy, bạn được bước sóng khoảng ba mét. Đó là khoảng cách giữa hai đỉnh liên tiếp trên bức hình mình vừa đóng băng.
+
+**Kiến thức:** λ = c/f.
+**Hình ảnh & chuyển động:** Đóng băng hình, thước đo giữa hai đỉnh liên tiếp. Phép tính 3 × 10⁸ ÷ 10⁸ hiện ra, kết quả 3 m.
+**Góc máy:** Nhìn ngang.
+**Chữ trên hình:** 100 MHz → λ ≈ 3 m
+**Công thức:** λ = c/f
+**Âm thanh:** ding khi ra kết quả
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Tạo lại ở đầu bên này   `[79 tiếng · ~23 s]`
+
+**Voice:** Khi sóng tới anten thu phù hợp, điện trường có thể làm các điện tích trong anten chuyển động. Mạch thu lấy lại thông tin và cuối cùng loa khiến không khí ở phòng bạn rung lên. Vậy giữa hai vùng có âm thanh đã có một chặng đường rất dài hoàn toàn im lặng. Thứ băng qua khoảng trống mang theo thông tin về giọng nói, còn chính tiếng nói chỉ được tạo lại ở đầu bên này.
+
+**Kiến thức:** Anten thu: điện trường làm điện tích dao động; loa tạo lại âm.
+**Hình ảnh & chuyển động:** Sóng tới anten thu, chấm điện tích chạy; mạch thu → loa trong căn phòng; không khí rung. Toàn cảnh: hai vùng ấm có âm, đoạn giữa dài tối và im lặng.
+**Góc máy:** Lùi ra toàn cảnh.
+**Chữ trên hình:** Thông tin đi qua, âm được tạo lại
+**Công thức:** —
+**Âm thanh:** shimmer khi kết
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Tốc độ ánh sáng trong chân không | 3 × 10⁸ m/s | OpenStax UP2 16.2 | chắc |
+| Tần số ví dụ | 100 MHz → λ ≈ 3 m | λ = c/f | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 16-2-plane-electromagnetic-waves | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves | 1–7 |
+| 2 | Anatomy of an Electromagnetic Wave | NASA Science | — | https://science.nasa.gov/ems/02_anatomy/ | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Đường lượn sóng là quỹ đạo hạt: đó là đồ thị độ lớn và chiều của trường.
+- Âm thanh truyền qua vũ trụ: chỉ sóng điện từ mang thông tin, âm được tạo lại ở đầu thu.

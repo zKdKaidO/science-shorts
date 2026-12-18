@@ -1,0 +1,23 @@
+Tư liệu đã đối chiếu ngày 18/12/2026, bản 2 đã duyệt. Mốc ghi theo timeline 60 fps.
+
+PIA17386.jpg — khung 04 và 08, 00:21.95–00:25.33 và 01:12.89–01:18.07
+Enhanced Color Mercury Map, 18/07/2013. Dữ liệu MESSENGER, bản đồ màu tăng cường.
+NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington
+https://science.nasa.gov/resource/enhanced-color-mercury-map/
+https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/p/i/a/1/PIA17386.jpg
+Hướng dẫn NASA về sử dụng hình ảnh cho mục đích thông tin và giáo dục, ghi nguồn, không hàm ý bảo trợ. Trang ảnh không có nhãn bản quyền bên thứ ba riêng.
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+Science Shorts giữ nguyên bản JPEG, chiếu trực giao, mô phỏng ánh sáng trên khối cầu và thay đổi cỡ hình. Trên hình ghi “Sao Thủy, màu tăng cường — NASA/JHUAPL/CIW” trong vùng an toàn.
+Ghi trong title.txt — Enhanced Color Mercury Map (PIA17386), MESSENGER. NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington. https://science.nasa.gov/resource/enhanced-color-mercury-map/
+
+olivine_usgs.png — khung 08, 01:06.78–01:10.29
+December 23, 2024 - Preparing Kīlauea's newest eruption samples. K. Lynn, USGS Hawaiian Volcano Observatory.
+https://www.usgs.gov/media/images/december-23-2024-preparing-kilaueas-newest-eruption-samples
+https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4161.png
+Public Domain theo mục Sources/Usage trên trang ảnh của USGS. Bản PNG gốc được Science Shorts thu nhỏ toàn ảnh và thêm lớp phóng đại cục bộ ở tâm, không đổi màu. Đây là ảnh mẫu từ Hawaii để minh họa olivine.
+Trên hình ghi “Ảnh minh họa, Hawaii — K. Lynn/USGS” trong vùng an toàn. Giữ tỷ lệ thước và vòng khoanh gốc.
+Ghi trong title.txt — Ảnh tinh thể olivine trong mẫu từ Kīlauea, 23/12/2024. K. Lynn/USGS Hawaiian Volcano Observatory, Public Domain. https://www.usgs.gov/media/images/december-23-2024-preparing-kilaueas-newest-eruption-samples
+
+Không dùng trong bản dựng
+Ảnh mẫu ghi DLR, chưa xác minh quyền dùng lại. https://www.esa.int/media/mercury-y-the-secret-simulant-of-mercury-s-surface https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos
+Trang Dyson chỉ dùng để kiểm chứng thiết kế. Chưa sử dụng hình sản phẩm.

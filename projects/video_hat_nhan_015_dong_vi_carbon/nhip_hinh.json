@@ -1,0 +1,164 @@
+[
+ [
+  [
+   0,
+   "Hai hộp nào cùng loại?",
+   "Chỉ biết số hạt trong lõi",
+   ""
+  ],
+  [
+   6.34,
+   "So ba số khối",
+   "Tổng số proton và neutron",
+   ""
+  ],
+  [
+   10.92,
+   "Bạn chọn cặp nào?",
+   "Hai số bằng nhau có đủ không?",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Mở nắp ba hộp",
+   "Proton đỏ, neutron xám",
+   ""
+  ],
+  [
+   5.06,
+   "Đếm từng loại hạt",
+   "6 proton và 6 neutron",
+   ""
+  ],
+  [
+   8.22,
+   "Thêm một neutron",
+   "Số proton vẫn là 6",
+   ""
+  ],
+  [
+   12.1,
+   "Nhìn nhóm màu đỏ",
+   "7 proton và 6 neutron",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Ô số 6 và ô số 7",
+   "Vị trí trong bảng tuần hoàn",
+   ""
+  ],
+  [
+   3.6,
+   "Số proton quyết định",
+   "Z là số hiệu nguyên tử",
+   ""
+  ],
+  [
+   12.0,
+   "Hai đồng vị carbon",
+   "Cùng Z, khác số khối",
+   ""
+  ],
+  [
+   18.08,
+   "Cùng số khối 13",
+   "Có cùng số proton không?",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Giải mã hộp thứ ba",
+   "Hai số bên trái kí hiệu",
+   ""
+  ],
+  [
+   1.94,
+   "Số khối",
+   "Proton và neutron",
+   "A=Z+N"
+  ],
+  [
+   5.7,
+   "Số hiệu nguyên tử",
+   "Chỉ đếm proton",
+   "Z=7"
+  ],
+  [
+   8.5,
+   "Còn bao nhiêu neutron?",
+   "Lấy số trên trừ số dưới",
+   "N=A-Z"
+  ],
+  [
+   10.06,
+   "Đếm lại hạt xám",
+   "Số neutron",
+   "N=13-7=6"
+  ],
+  [
+   14.34,
+   "Cùng 13 hạt",
+   "Hai nguyên tố khác nhau",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Bớt một electron",
+   "Theo dõi lớp vỏ",
+   ""
+  ],
+  [
+   4.66,
+   "Điện tích đổi",
+   "Còn 5 electron",
+   "6-5=1"
+  ],
+  [
+   11.96,
+   "Hạt nhân không đổi",
+   "Vẫn là carbon",
+   "{}^{12}_{6}\\mathrm{C}^{+}"
+  ]
+ ],
+ [
+  [
+   0,
+   "Thử đổi dữ kiện",
+   "Trả lại electron",
+   ""
+  ],
+  [
+   3.12,
+   "6 proton, 8 neutron",
+   "Đây là đồng vị nào?",
+   ""
+  ],
+  [
+   9.84,
+   "Cộng hai nhóm hạt",
+   "Số khối",
+   "A=6+8=14"
+  ],
+  [
+   12.88,
+   "Carbon-14",
+   "Đồng vị dùng định tuổi gỗ",
+   ""
+  ],
+  [
+   17.78,
+   "Chỉ cần đếm proton",
+   "Cùng số proton, cùng nguyên tố",
+   ""
+  ]
+ ]
+]

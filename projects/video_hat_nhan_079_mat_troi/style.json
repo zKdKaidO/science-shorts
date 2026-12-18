@@ -1,0 +1,29 @@
+{
+  "tag": "NĂNG LƯỢNG MẶT TRỜI",
+  "moods": [
+    "khong_gian",
+    "khong_gian",
+    "khong_gian",
+    "khong_gian",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "glass_ping",
+      -40
+    ],
+    "4": [
+      "pop",
+      -39
+    ]
+  },
+  "photo": {
+    "file": "Sun_-_SDO_-_2014-06-10_304.jpg",
+    "by": "NASA/SDO",
+    "scene": 1,
+    "desc": "Mặt Trời ở 30,4 nm, màu quy ước"
+  },
+  "bg": 3,
+  "accent": "ffd079"
+}

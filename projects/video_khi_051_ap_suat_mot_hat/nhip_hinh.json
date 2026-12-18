@@ -1,0 +1,134 @@
+[
+  [
+    [
+      0,
+      "ball",
+      "Lực đẩy có đều không?",
+      "Cảm giác khi bóp bóng"
+    ],
+    [
+      3,
+      "cloud",
+      "Phóng to thành bóng",
+      "Từng cú va chạm rời rạc"
+    ],
+    [
+      6,
+      "single",
+      "Chỉ còn một hạt",
+      "Theo dõi riêng vách phải"
+    ]
+  ],
+  [
+    [
+      0,
+      "single",
+      "Một vách có cảm biến",
+      "Mỗi lần chạm tạo một xung"
+    ],
+    [
+      4,
+      "single",
+      "Chờ hạt trở về",
+      "Phải đi cả chiều về và chiều đi"
+    ],
+    [
+      8,
+      "length",
+      "Hai lượt qua hộp",
+      "1 m + 1 m = 2 m"
+    ]
+  ],
+  [
+    [
+      0,
+      "slow",
+      "Tốc độ ban đầu",
+      "2 m ÷ 2 m/s = 1 s"
+    ],
+    [
+      2,
+      "fast",
+      "Tốc độ gấp đôi",
+      "2 m ÷ 4 m/s = 0,5 s"
+    ],
+    [
+      5,
+      "scope",
+      "Khoảng cách giữa hai xung",
+      "1 lần/s → 2 lần/s"
+    ]
+  ],
+  [
+    [
+      0,
+      "bounce",
+      "Trước và sau va chạm",
+      "Cùng tốc độ, ngược hướng"
+    ],
+    [
+      4,
+      "impulse",
+      "Xung lượng truyền cho vách",
+      "@mv-(-mv)=2mv"
+    ],
+    [
+      6,
+      "twice",
+      "Tăng tốc gấp đôi",
+      "@2m(2v)=4mv"
+    ],
+    [
+      8,
+      "four",
+      "Hai yếu tố cùng tăng",
+      "2 × 2 = 4 lần lực trung bình"
+    ]
+  ],
+  [
+    [
+      0,
+      "normal",
+      "Nếu bay xiên?",
+      "Chỉ xét thành phần vuông góc"
+    ],
+    [
+      3,
+      "cloud",
+      "Nhiều hạt cùng va chạm",
+      "Vạch ngang là mức trung bình"
+    ],
+    [
+      6,
+      "axes",
+      "Ba phương tương đương",
+      "@\\langle v_x^2\\rangle=\\frac{1}{3}\\langle v^2\\rangle"
+    ]
+  ],
+  [
+    [
+      0,
+      "wall",
+      "Từ lực đến áp suất",
+      "@p=\\frac{F_{\\mathrm{tb}}}{S}=\\frac{Nm\\langle v^2\\rangle}{3V}"
+    ],
+    [
+      2,
+      "gap",
+      "Giữa hai xung",
+      "Chưa có cú chạm mới"
+    ],
+    [
+      6,
+      "single",
+      "Xét đủ lâu",
+      "@F_{\\mathrm{tb}}=\\frac{2mv}{2L/v}=\\frac{mv^2}{L}"
+    ],
+    [
+      9,
+      "ball",
+      "Một trận mưa phân tử",
+      "Tay cảm nhận lực trung bình"
+    ]
+  ]
+]

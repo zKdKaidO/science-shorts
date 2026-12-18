@@ -1,0 +1,28 @@
+{
+  "tag": "VẬT LÍ TRONG Y HỌC",
+  "moods": [
+    "bi_an",
+    "bi_an",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "pop",
+      -37
+    ],
+    "3": [
+      "tick",
+      -36
+    ],
+    "5": [
+      "glass_ping",
+      -40
+    ]
+  },
+  "photo": {},
+  "bg": 4,
+  "accent": "89f1db"
+}

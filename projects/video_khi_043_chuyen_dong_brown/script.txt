@@ -1,0 +1,37 @@
+# Những chấm sáng nhảy múa dưới kính có phải phân tử khí? — Bản sản xuất theo lời đã duyệt
+
+418 tiếng, khoảng 121 giây trước khi thu. 6 khung. Mã tra cứu 043 chỉ dùng trong hồ sơ.
+
+### Khung 01 — Chấm sáng trong buồng kính   `[59 tiếng · ~17.1 s]`
+
+**Voice:** Bạn thấy những chấm sáng này không nhỉ? Hàng trăm chấm li ti nhảy múa trên nền tối. Mình đang nhìn qua kính hiển vi, vào một buồng kín có chứa chút khói. Nếu chọn một chấm và phóng to nó lên, liệu ta có được thấy một phân tử không khí đang bay lượn ngay trước mắt mình?
+
+### Khung 02 — Vì sao hạt sáng?   `[68 tiếng · ~19.7 s]`
+
+**Voice:** Nhìn từ bên hông của buồng kính nhé. Một chùm sáng đi ngang qua buồng. Khi gặp một hạt khói, một phần ánh sáng bị tán xạ về phía ống kính. Thế là mình thấy một chấm sáng. Một hạt khói như thế lớn hơn hẳn một phân tử không khí. Nhưng chính cách hạt khói di chuyển lại giúp ta tìm ra những thứ nhỏ hơn nó.
+
+### Khung 03 — Theo dấu một hạt   `[63 tiếng · ~18.2 s]`
+
+**Voice:** Mình chọn một hạt khói. Cứ mỗi phần mười giây, mình lại đánh dấu vị trí của nó. Nối các điểm này lại, ta được một nét gấp khúc, lúc ngoặt trái, lúc rẽ phải. Có khi nào trong buồng có một luồng gió nhỏ đang đẩy hạt khói đi? Muốn biết, mình sẽ theo dõi vài chục hạt ở ngay bên cạnh.
+
+### Khung 04 — Có phải do gió?   `[67 tiếng · ~19.4 s]`
+
+**Voice:** Giả sử cả đám đều trôi sang phải. Mình cho khung hình chạy theo đúng tốc độ trôi trung bình của cả đám. Bây giờ nhìn lại, cả nhóm gần như đứng yên tại chỗ. Thế mà từng hạt vẫn liên tục đổi hướng. Hai hạt sát nhau, một hạt vừa lệch lên, hạt kia đã rẽ xuống. Điều gì đang đẩy riêng từng hạt như vậy?
+
+### Khung 05 — Phóng to va chạm   `[75 tiếng · ~21.7 s]`
+
+**Voice:** Hãy phóng to mô hình thêm một lần nữa. Quanh hạt khói là vô số phân tử không khí luôn chuyển động và va vào nó từ mọi phía. Trong một khoảnh khắc, những cú đẩy từ bên trái có thể nhỉnh hơn một chút. Hạt khói lệch sang phải. Đến khoảnh khắc tiếp theo, phía khác lại thắng. Vì hạt khói rất nhỏ, chênh lệch nhỏ như thế cũng đủ làm nó rung rinh.
+
+### Khung 06 — Chuyển động Brown   `[86 tiếng · ~24.9 s]`
+
+**Voice:** Hiện tượng này gọi là chuyển động Brown. Một quả bóng đá trên sân cũng bị các phân tử khí va vào liên tục. Nhưng những cú đẩy ấy gần như bù nhau, mà quả bóng lại quá nặng để ta thấy nó rung lên theo cách này. Quay lại đường gấp khúc lúc đầu nhé. Giữa hai chấm mình ghi, vô số va chạm đã xảy ra. Ta thấy hạt khói. Cách nó chuyển động để lộ dấu vết của những phân tử vô hình.
+
+## Cách giải và giới hạn
+
+Chấm sáng là hạt khói tán xạ ánh sáng. So chuyển động chung với đường gấp khúc của từng hạt sau khi trừ độ trôi. Mô phỏng buồng kín, lấy mẫu mỗi 0,1 s trên đồng hồ mô hình.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Phạm vi |
+|---|---|---|
+| Buồng quan sát hạt khói, Harvard | https://sciencedemonstrations.fas.harvard.edu/presentations/brownian-motion-smoke-particles | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |
+| Mô hình phân tử, OpenStax | https://openstax.org/books/university-physics-volume-2/pages/2-summary | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |

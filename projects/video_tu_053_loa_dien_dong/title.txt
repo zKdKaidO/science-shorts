@@ -1,0 +1,10 @@
+Chiếc loa biến dòng điện thành giọng người bằng cách nào?
+
+Câu nói bạn đang nghe vừa đi qua một sợi dây dưới dạng dòng điện. Trong dây chẳng có không khí mang tiếng nói chạy đến tai bạn. Vậy ở đúng khoảnh khắc âm thanh rời chiếc loa, bộ phận nào đã lấy tín hiệu điện và dựng lại từng tiếng trong câu?
+
+Vật lí 12 • Bài 15 + • Từ trường
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/11-summary
+https://openstax.org/books/university-physics-volume-2/pages/11-5-force-and-torque-on-a-current-loop

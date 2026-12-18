@@ -1,0 +1,130 @@
+# Điện giật khi tắm: điện từ bình nóng lạnh đi vào người thế nào, và aptomat chống giật cứu bạn ra sao? — kịch bản (bản 1, đã duyệt 11/12)
+
+**Thời lượng:** khoảng 122 giây (2:02) · 7 khung · 413 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
+**Đọc:** "mA" đọc "mi-li-am-pe"; "115" đọc "một một năm".
+**Ranh giới nội dung:**
+- Vụ 2 vợ chồng tử vong đầu tháng 12/2026 báo ghi "nghi do rò điện": chỉ dùng làm móc, không kết luận, không nêu tên, địa chỉ.
+- Không hướng dẫn tự sửa điện, tự lắp aptomat; chỉ nói "nhờ thợ điện".
+- Giá aptomat chống giật là giá rao bán lẻ tham khảo, không nêu tên hãng.
+- Không nêu cách sơ cứu chi tiết (ép tim…); chỉ nói ngắt điện trước, không chạm tay trần, gọi 115.
+**Tin gốc (móc):**
+- https://vnexpress.net/vo-chong-tu-vong-nghi-do-dien-giat-5112068.html — **cần kiểm** nội dung, ngày
+- https://soha.vn/2-vo-chong-tu-vong-tren-tang-2-nguyen-nhan-duoc-cho-la-do-thoi-quen-thuong-thay-o-nhieu-gia-dinh-198261204074525561.htm (4/12/2026; nghi rò điện bình nước nóng)
+- https://vtcnews.vn/bat-binh-nong-lanh-ca-ngay-gia-dinh-ban-doi-mat-voi-nhung-rui-ro-nao-ar1044688.html (12/10/2026)
+
+## Phong cách hình và chữ
+- Khung 1 chỉ ảnh/video thật: bình nóng lạnh trong nhà tắm, vòi sen nước nóng bốc hơi, thanh đốt bị ăn mòn, aptomat trong tủ điện (Commons/Pexels). Phần cơ chế dựng 3D. Phụ đề như bản gas đã sửa.
+- **Màu cố định:** dòng điện: vàng chanh (chấm chạy); dòng rò: đỏ cam; nước: xanh trong; ion trong nước: chấm trắng nhỏ; dây pha: đỏ, dây trung tính: xanh dương, dây tiếp địa: vàng–xanh lá.
+- **Camera:** ảnh thật → nhà tắm 3D cắt ngang → xuyên vào bình và thanh đốt → theo dòng nước ra vòi sen → vào tủ điện, xuyên vào aptomat.
+
+## Ảnh/video thật dự kiến (tìm sau khi duyệt)
+- "Electric water heater" trong nhà tắm; "heating element corroded" (Commons).
+- "Residual-current device", "RCD test button" (Commons).
+- Vòi sen nước nóng (Pexels).
+
+## Bố cục
+- Phần 1 — Móc (khung 1).
+- Phần 2 — Cơ chế (khung 2–4): điện rò từ thanh đốt ra nước → nước và người ướt dẫn điện → vài chục mA qua tim là đủ nguy hiểm.
+- Phần 3 — Hai lớp bảo vệ (khung 5–6): dây tiếp địa, aptomat chống giật.
+- Phần 4 — Thói quen và việc cần làm (khung 7).
+
+---
+
+### Khung 01 — Mùa lạnh, nhà tắm thành bẫy điện   `[51 tiếng · ~15,1 s]`
+
+**Voice:** Hồi tháng tám, ở Hải Phòng, hai vợ chồng được phát hiện tử vong trong nhà, nghi bị điện giật do rò điện từ bình nước nóng có thanh đốt điện. Mùa lạnh, gần như nhà nào cũng bật bình nóng lạnh mỗi ngày. Vậy điện từ một chiếc bình kín đi vào người bằng cách nào?
+
+**Kiến thức:** đầu 12/2026: 2 vợ chồng tử vong, nghi rò điện từ hệ thống bình nước nóng (Soha 4/12/2026; VnExpress) — **cần kiểm** loại bình (có nguồn ghi bình năng lượng mặt trời có thanh đốt điện phụ). Mùa lạnh dùng bình nóng lạnh nhiều (VTC 12/10/2026).
+**Cảnh thật:** bình nóng lạnh treo tường trong nhà tắm, vòi sen nước nóng bốc hơi, thanh đốt bị ăn mòn. Dòng nguồn ghi "Ảnh minh hoạ".
+**Chữ trên hình:** "HẢI PHÒNG: [2 VỢ CHỒNG] TỬ VONG"; "[NGHI RÒ ĐIỆN] BÌNH NƯỚC NÓNG"; "ĐIỆN [VÀO NGƯỜI] BẰNG CÁCH NÀO?".
+**Âm thanh:** water_running, sub_drop, zap nhỏ, question.
+
+---
+
+### Khung 02 — Thanh đốt bị thủng   `[54 tiếng · ~15,9 s]`
+
+**Voice:** Trong bình có một thanh đốt: dây điện trở nằm trong ống kim loại, chèn đầy bột cách điện, ngâm thẳng trong nước. Sau nhiều năm, cặn và gỉ ăn thủng ống bọc. Nước ngấm vào, và điện bắt đầu rò ra cả khối nước trong bình, theo đường ống ra tới vòi sen.
+
+**Kiến thức:** thanh đốt kiểu ống bọc (sheathed heating element): dây điện trở nichrome trong ống kim loại, cách điện bằng bột magie ô-xít (MgO) nén (tài liệu kỹ thuật thiết bị nhiệt). Ăn mòn, đóng cặn, nứt ống bọc → giảm cách điện → dòng rò ra nước (khuyến cáo bảo dưỡng, thay thanh đốt; CafeF/VTC dẫn chuyên gia). Ống dẫn kim loại và cột nước dẫn dòng rò ra vòi.
+**Hình ảnh & chuyển động:** bình nóng lạnh 3D cắt đôi: thanh đốt chữ U ngâm trong nước xanh. Phóng vào mặt cắt thanh đốt: lõi dây xoắn đỏ, lớp bột trắng, ống bọc thép. Gỉ nâu lan ra, một lỗ thủng; nước thấm vào, chấm vàng của dòng điện chuyển sang đỏ cam lan ra khối nước, theo ống ra vòi sen.
+**Chữ trên hình:** "THANH ĐỐT [NGÂM TRONG NƯỚC]"; "GỈ [ĂN THỦNG] ỐNG BỌC"; "ĐIỆN [RÒ RA NƯỚC]".
+**Công thức:** —
+**Âm thanh:** bubble, electric_hum, hiss.
+
+---
+
+### Khung 03 — Nước và người ướt dẫn điện   `[54 tiếng · ~15,9 s]`
+
+**Voice:** Nước tinh khiết dẫn điện kém, nhưng nước máy có muối khoáng hoà tan, đầy những hạt mang điện. Khi tắm, da ướt, điện trở của cơ thể giảm đi nhiều lần. Người đứng trên sàn ướt, tay cầm vòi sen, trở thành một đoạn dây nối giữa nước có điện và mặt đất.
+
+**Kiến thức:** độ dẫn điện của nước do ion của muối hoà tan (hoá phổ thông). Trở kháng cơ thể giảm mạnh khi da ướt, diện tích tiếp xúc lớn (IEC 60479-1). Dòng đi từ tay (vòi sen) qua thân tới chân (sàn ướt nối đất) — đường đi qua tim (IEC 60479).
+**Hình ảnh & chuyển động:** phóng vào giọt nước: phân tử nước và các ion trắng (Na⁺, Cl⁻, Ca²⁺) trôi. Rồi người 3D giản lược đứng dưới vòi sen: đường chấm đỏ cam chạy từ vòi xuống tay, qua ngực, xuống chân, ra sàn. Đồng hồ "ĐIỆN TRỞ DA": khô cao → ướt thấp.
+**Chữ trên hình:** "NƯỚC MÁY CÓ [ION]"; "DA ƯỚT: [ĐIỆN TRỞ GIẢM]"; "DÒNG ĐIỆN [ĐI QUA TIM]".
+**Công thức:** "I = U / R" (nhỏ)
+**Âm thanh:** water_running, sparkle, zap.
+
+---
+
+### Khung 04 — Vài chục mi-li-am-pe là đủ   `[65 tiếng · ~19,1 s]`
+
+**Voice:** Chỉ khoảng một mi-li-am-pe, bạn đã thấy tê. Khoảng mười mi-li-am-pe, cơ tay co cứng, không buông được vòi sen. Vài chục mi-li-am-pe đi qua tim trong một phần ba giây có thể làm tim rung loạn, không còn bơm máu. Trong khi một chiếc quạt bàn đã dùng hơn hai trăm mi-li-am-pe.
+
+**Kiến thức:** ngưỡng tác động dòng xoay chiều 50 Hz (IEC 60479-1): cảm nhận ~0,5–1 mA; không buông được (let-go) ~5–10 mA; rung thất có thể xảy ra khi > ~30–50 mA trong vài trăm ms (đường cong C1, ~30 mA / 300 ms — ipd.com.au tóm tắt IEC 60479). Bóng đèn sợi đốt 40 W ở 220 V ≈ 180 mA; đèn LED 9 W ≈ 40 mA → so sánh bằng quạt bàn ~50 W ≈ 230 mA.
+**Hình ảnh & chuyển động:** thang dòng điện dọc (log): vạch "1 mA: TÊ", "10 mA: KHÔNG BUÔNG ĐƯỢC", "30–50 mA: TIM RUNG LOẠN". Kim trượt lên. Tim 3D co bóp đều → rung lộn xộn. Bên cạnh: biểu tượng quạt bàn "~230 mA".
+**Chữ trên hình:** "1 mA: [TÊ]"; "10 mA: [KHÔNG BUÔNG ĐƯỢC]"; "VÀI CHỤC mA: [TIM RUNG LOẠN]".
+**Công thức:** —
+**Âm thanh:** heartbeat → heartbeat_irregular, error_buzz.
+
+---
+
+### Khung 05 — Dây tiếp địa: lối thoát cho dòng rò   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Lớp bảo vệ thứ nhất là dây tiếp địa: một sợi dây nối vỏ bình và đường ống xuống đất. Khi điện rò ra, nó chạy theo sợi dây này, vì dễ đi hơn nhiều so với qua người. Nhưng nhiều nhà lắp bình mà không có dây tiếp địa, hoặc dây đã đứt từ lâu.
+
+**Kiến thức:** nối đất bảo vệ: vỏ kim loại thiết bị nối với hệ thống tiếp địa, dòng sự cố đi qua đường điện trở thấp xuống đất (và làm thiết bị bảo vệ ngắt) — nguyên lý an toàn điện (IEC 60364-4-41). Thực tế nhiều hộ không làm tiếp địa (các bài khuyến cáo trên báo) — nói "nhiều nhà" ở mức chung.
+**Hình ảnh & chuyển động:** nhà tắm 3D: dây vàng–xanh từ vỏ bình đi xuống cọc đồng cắm đất. Dòng rò đỏ cam phần lớn chảy theo dây xuống đất, chỉ vài chấm nhỏ qua người (mũi tên to/nhỏ). Rồi dây bị cắt đứt: toàn bộ dòng chuyển sang người.
+**Chữ trên hình:** "[DÂY TIẾP ĐỊA]"; "DÒNG RÒ [XUỐNG ĐẤT]"; "NHIỀU NHÀ [KHÔNG CÓ]".
+**Công thức:** —
+**Âm thanh:** click, whoosh, error_buzz (khi đứt).
+
+---
+
+### Khung 06 — Bên trong aptomat chống giật   `[58 tiếng · ~17,1 s]`
+
+**Voice:** Lớp thứ hai là aptomat chống giật. Bên trong, dây đi và dây về cùng luồn qua một vòng từ. Bình thường, dòng đi bằng dòng về, từ trường của chúng triệt tiêu nhau. Khi có điện rò qua người, dòng về bị hụt, vòng từ lệch đi, và aptomat ngắt điện trong chưa tới một phần ba giây.
+
+**Kiến thức:** RCD/RCCB/RCBO: biến dòng so lệch (lõi hình xuyến) có dây pha và trung tính đi qua; tổng dòng bằng 0 khi không rò; có rò → từ thông dư → cuộn thứ cấp có dòng → rơ-le nhả lẫy → ngắt (ABB RCD Technical Guide; Schneider). Loại 30 mA: phải ngắt ≤ 300 ms ở dòng rò định mức, ≤ 40 ms ở 5 lần (150 mA) theo IEC 61008/61009 — voice "vài phần trăm giây" ứng với dòng rò lớn; **cần kiểm** lại cách nói (có thể đổi thành "chưa tới một phần ba giây").
+**Hình ảnh & chuyển động:** tủ điện 3D, xuyên vào aptomat: vòng xuyến từ xám, 2 dây đỏ (đi) và xanh (về) xuyên qua; mũi tên từ trường hai chiều triệt tiêu (vòng trong suốt). Dòng rò: một phần chấm vàng rẽ đi qua người, dây về ít chấm hơn; vòng từ phát sáng tím, cuộn nhỏ có dòng, lẫy bật, cần gạt aptomat sập xuống "OFF". Đồng hồ ms đếm.
+**Chữ trên hình:** "DÒNG ĐI = [DÒNG VỀ]"; "RÒ ĐIỆN: [LỆCH 30 mA]"; "[NGẮT] TRONG TÍCH TẮC".
+**Công thức:** —
+**Âm thanh:** electric_hum, clack (aptomat nhảy), success.
+
+---
+
+### Khung 07 — Lắp gì, giá bao nhiêu, làm gì   `[75 tiếng · ~21,9 s]`
+
+**Voice:** Một aptomat chống giật ba mươi mi-li-am-pe giá khoảng ba trăm nghìn đến hơn một triệu đồng, nhờ thợ điện lắp cùng dây tiếp địa. Mỗi tháng bấm nút test một lần xem nó còn nhảy không. Tắt bình trước khi tắm, bảo dưỡng bình định kỳ. Thấy tê khi chạm vòi: ngắt điện ngay. Nếu có người bị giật: ngắt điện trước, không chạm tay trần, rồi gọi một một năm.
+
+**Kiến thức:** giá rao bán lẻ RCBO 30 mA (12/2026): ~309.000 đ (loại phổ thông, Lazada) đến ~1.040.000–1.190.000 đ (hãng lớn; vnecco, ABB VN). Nút test: nhà sản xuất khuyến nghị bấm định kỳ (thường hàng tháng; ABB/Schneider). Khuyến cáo ngắt bình trước khi tắm, bảo dưỡng định kỳ (CafeF, VTC). Cứu người bị điện giật: ngắt nguồn trước, không chạm trực tiếp, gọi cấp cứu.
+**Hình ảnh & chuyển động:** tủ điện 3D: aptomat có nút "T" được bấm → nhảy (đúng). Thẻ giá bật lên. Nhà tắm: công tắc bình gạt tắt trước khi mở vòi. Cuối: tay bấm cầu dao tổng, số 115 to.
+**Chữ trên hình:** "APTOMAT CHỐNG GIẬT [30 mA]"; "GIÁ ≈ [300.000–1.100.000 Đ]" (dòng nhỏ: "giá rao bán lẻ tham khảo, 12/2026"); "BẤM [NÚT TEST] MỖI THÁNG"; "[TẮT BÌNH] TRƯỚC KHI TẮM"; "NGẮT ĐIỆN TRƯỚC, GỌI [115]".
+**Công thức:** —
+**Âm thanh:** click, pop (giá), clack, success.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| 2 vợ chồng tử vong, nghi rò điện bình nước nóng | 21/8/2026, xã Vĩnh Hải, Hải Phòng; hệ thống bình nước nóng năng lượng mặt trời có thanh đốt điện; chưa kết luận | Soha 4/12/2026 (dẫn VnExpress) | chắc ("nghi") |
+| Thanh đốt: dây điện trở + bột MgO + ống bọc | đúng | tài liệu kỹ thuật | chắc |
+| Ngưỡng dòng 50 Hz | ~1 mA tê; ~10 mA không buông; ~30–50 mA rung thất (vài trăm ms) | IEC 60479-1 (qua ABB, ipd.com.au) | chắc |
+| RCD 30 mA: thời gian ngắt | ≤ 300 ms ở 30 mA; ≤ 40 ms ở 150 mA | IEC 61008/61009 (qua nguồn thứ cấp) | chắc; voice nói "chưa tới một phần ba giây" |
+| Quạt bàn ~50 W | ~230 mA ở 220 V | tự tính | chắc |
+| Giá RCBO 30 mA | ~300.000–1.190.000 đ | Lazada, vnecco, ABB VN | chắc ở mức tham khảo |
+
+## Hiểu sai phổ biến đã tránh
+- "Bình có rơ-le tự ngắt nên an toàn": rơ-le nhiệt chỉ ngắt theo nhiệt độ, không chống rò điện (VTC).
+- "Aptomat thường cũng chống giật": aptomat thường (MCB) chỉ ngắt quá tải/ngắn mạch, không phát hiện dòng rò vài chục mA.
+- "Có aptomat chống giật thì khỏi cần tiếp địa": cần cả hai.

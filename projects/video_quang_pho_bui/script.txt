@@ -1,0 +1,157 @@
+# Vì sao phải soi một nhúm bụi bằng nhiều loại ánh sáng? — kịch bản (bản 2, đã duyệt)
+
+**Thời lượng:** khoảng 80.8 giây · 8 khung · 269 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây nghỉ mỗi khung theo tools/dem_tieng.py. Công cụ đếm olivine là một từ, thời lượng thực chốt theo giọng đọc.
+**Đọc:** giữ chính tả gốc của olivine theo Phát âm C. Tên thiết bị và tên sứ mệnh chỉ hiện trên hình nếu cần.
+**Ranh giới nội dung:** đèn xanh giúp mắt nhận ra hạt bụi. Phân tích thành phần cần đo phổ. Kết quả dưới đây thuộc phép thử mù trong phòng thí nghiệm, chưa xác định khoáng vật tại một địa điểm thật trên Sao Thủy.
+**Tin gốc (móc):** https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments
+
+## Bố cục
+
+- Khung 01–03 đưa người xem từ mặt sàn vào câu hỏi về thành phần.
+- Khung 04–07 giải đề thi giấu công thức bằng những phép đo bổ sung cho nhau.
+- Khung 08 đối chiếu đáp án và trở về mục tiêu quan sát từ quỹ đạo.
+- **Màu cố định:** xanh lá cho đèn sàn, trắng ngà cho lọ mẫu, hổ phách cho tín hiệu nhiệt minh họa. Giữ màu tư liệu khoa học.
+- **Phong cách camera:** đi từ góc thấp đến cận hạt, giữ tĩnh khi đọc đồ thị rồi lùi ra Sao Thủy.
+
+---
+
+### Khung 01 — Sàn vừa sạch đã thấy bụi   `[19 tiếng · ~5.9 s]`
+
+**Voice:** Sàn trông sạch bong. Bật đèn xanh trên máy hút bụi lên, bụi ở đâu ra mà nhiều thế?
+
+**Kiến thức:** Một số đầu hút có đèn chiếu làm bụi sẵn có dễ thấy hơn [1].
+**Hình ảnh & chuyển động:** Cùng một nền gỗ, giữ nguyên hạt bụi. Ánh sáng xanh quét từ trái sang phải. Dùng minh họa, không lấy ảnh quảng cáo.
+**Góc máy:** Cận sàn, máy đứng yên.
+**Chữ trên hình:** Sạch rồi chứ?
+**Công thức:** —
+**Âm thanh:** whoosh
+**Tham chiếu engine:** core.visual
+
+---
+
+### Khung 02 — Ánh sáng lướt ngang   `[33 tiếng · ~9.9 s]`
+
+**Voice:** Ở một số đầu hút, ánh sáng chiếu sát mặt sàn khiến từng hạt bụi đổ bóng dài. Mắt ta lại rất nhạy với ánh sáng xanh lá, nên bụi càng nổi bật.
+
+**Kiến thức:** Góc chiếu thấp kéo dài bóng. Mắt người nhạy với xanh lá trong điều kiện sáng [1, 2].
+**Hình ảnh & chuyển động:** Hạ góc máy cho thấy một hạt và bóng của nó khi đổi góc chiếu. Giữ cùng màu đèn khi đổi góc, sau đó quay lại góc nhìn từ trên.
+**Góc máy:** Ngang tầm hạt rồi nhìn chéo.
+**Chữ trên hình:** Chiếu sát sàn | Bóng dài
+**Công thức:** —
+**Âm thanh:** tick
+**Tham chiếu engine:** core.visual
+
+---
+
+### Khung 03 — Từ vị trí đến thành phần   `[26 tiếng · ~7.9 s]`
+
+**Voice:** Đèn xanh giúp bạn thấy bụi ở đâu. Nhưng nếu muốn biết đấy là bụi gì, liệu chỉ nhìn ánh sáng từ nó có đủ không?
+
+**Kiến thức:** Chiếu sáng để tăng tương phản và đo phổ để suy ra thành phần là hai việc khác nhau [1, 3].
+**Hình ảnh & chuyển động:** Khoanh một hạt trong quầng sáng rồi chuyển sang dấu hỏi. Tắt màu xanh trước khi sang mẫu thí nghiệm.
+**Góc máy:** Đặc tả hạt bụi.
+**Chữ trên hình:** Bụi ở đâu? → Bụi gì?
+**Công thức:** —
+**Âm thanh:** riser
+**Tham chiếu engine:** core.visual
+
+---
+
+### Khung 04 — Đề thi giấu đáp án   `[37 tiếng · ~11.1 s]`
+
+**Voice:** Để thử cách tìm khoáng vật trên Sao Thủy, các nhà khoa học pha một loại bột mô phỏng bề mặt hành tinh này. Họ gửi mẫu đến nhiều phòng thí nghiệm, nhưng giấu kín công thức.
+
+**Kiến thức:** Mercury Y là hỗn hợp pha trên Trái Đất để thử phương pháp đo của sứ mệnh BepiColombo [3–5].
+**Hình ảnh & chuyển động:** Bản đồ thật của MESSENGER, ghi rõ màu tăng cường. Sang các lọ mẫu giấu thành phần. Ưu tiên ảnh chính xác từ [5] nếu xác minh được quyền, nếu thiếu thì vẽ lại quy trình và ghi minh họa.
+**Góc máy:** Lia nhẹ trên bản đồ rồi nhìn từ trên xuống các lọ.
+**Chữ trên hình:** Sao Thủy, màu tăng cường | Mercury Y, mẫu mô phỏng
+**Công thức:** —
+**Âm thanh:** pop
+**Tham chiếu engine:** core.tu_lieu, core.visual
+
+---
+
+### Khung 05 — Biết nguyên tố, chưa rõ khoáng vật   `[34 tiếng · ~10.2 s]`
+
+**Voice:** Dùng tia X, họ biết trong mẫu có rất ít sắt. Đo thêm ánh sáng hắt lại từ bụi, họ thu hẹp được danh sách, nhưng vẫn chưa gọi tên được từng khoáng vật.
+
+**Kiến thức:** Huỳnh quang tia X cho thành phần nguyên tố. Phổ phản xạ khả kiến đến cận hồng ngoại của mẫu này có đặc trưng yếu [3, 4].
+**Hình ảnh & chuyển động:** Cho kết quả ít sắt trước. Đến “hắt lại”, vẽ tia tới mẫu rồi bật về máy dò. Trên đồ thị phản xạ minh họa, đặt nhãn nhỏ dưới từng dải sóng. Danh sách ứng viên rút ngắn nhưng vẫn còn vài khả năng.
+**Góc máy:** Cố định để đọc đồ thị.
+**Chữ trên hình:** Ít sắt. Sau đó hiện nhãn nhỏ “Ánh sáng nhìn thấy” và “Cận hồng ngoại” trên đồ thị.
+**Công thức:** —
+**Âm thanh:** tick
+**Tham chiếu engine:** core.visual
+
+---
+
+### Khung 06 — Để mẫu tự phát bức xạ   `[29 tiếng · ~8.8 s]`
+
+**Voice:** Một nhóm khác làm nóng mẫu bụi rồi dùng máy dò để thu tia hồng ngoại do chính nó phát ra. Trên biểu đồ, những chỗ lõm hiện rõ.
+
+**Kiến thức:** Phép đo tương ứng MERTIS gồm cả phản xạ và phát xạ ở hồng ngoại giữa. Đo phát xạ khi gia nhiệt trong chân không [3, 5].
+**Hình ảnh & chuyển động:** Sang buồng gia nhiệt, bỏ tia chiếu tới. Minh họa tín hiệu hồng ngoại đi từ mẫu đến máy dò, giữ nguyên màu bột để tránh gợi ý bột phát sáng thấy được. Mở đồ thị độ phát xạ riêng, ghi minh họa. Đánh dấu từng hõm đúng lúc đọc “những chỗ lõm”, giữ sang đầu khung 07.
+**Góc máy:** Cận buồng đo rồi giữ tĩnh.
+**Chữ trên hình:** Nhãn nhỏ “Hồng ngoại giữa” trên đồ thị, “Độ phát xạ” và “Bước sóng” ở hai trục.
+**Công thức:** —
+**Âm thanh:** shimmer
+**Tham chiếu engine:** core.visual
+
+---
+
+### Khung 07 — Dấu vân tay hồng ngoại   `[42 tiếng · ~12.5 s]`
+
+**Voice:** Vì sao lại lõm? Trong mỗi khoáng vật, các nguyên tử sắp xếp và rung động theo cách riêng. Vì thế, khoáng vật phát xạ kém hơn ở một số bước sóng. Những chỗ lõm ấy tạo thành một dấu vân tay.
+
+**Kiến thức:** Dao động của mạng tinh thể silicat tạo các dải đặc trưng. So độ phát xạ với vật đen cùng nhiệt độ ở từng bước sóng. Phổ hỗn hợp có thể chồng lấp [3].
+**Hình ảnh & chuyển động:** Hai cấu trúc nguyên tử dao động, rồi lần lượt đánh dấu các hõm trên đường cong. Biểu diễn khác biệt về vị trí và hình dạng, không đưa số đo giả.
+**Góc máy:** Phóng vào hạt rồi lùi về đồ thị.
+**Chữ trên hình:** Bước sóng | Dấu vân tay hồng ngoại
+**Công thức:** —
+**Âm thanh:** tick
+**Tham chiếu engine:** core.visual
+
+---
+
+### Khung 08 — Mở đáp án   `[49 tiếng · ~14.5 s]`
+
+**Voice:** So những chỗ lõm ấy với các mẫu đã biết, họ nhận ra olivine, một khoáng vật thường có màu xanh lục. Mở đáp án ra, đúng là có! Bằng cách ấy, ta có thể tìm khoáng vật trên Sao Thủy mà chẳng cần mang bụi về Trái Đất.
+
+**Kiến thức:** Kết quả phối hợp phù hợp với hỗn hợp giàu plagioclase có pyroxene, olivine và thủy tinh [3, 4]. Màu xanh lục thường gặp của olivine [7] giúp hình dung khoáng vật. Nhóm nghiên cứu dựa vào nhiều dải phổ để nhận diện.
+**Hình ảnh & chuyển động:** So các hõm với thư viện phổ. Khi đọc “olivine”, hiện ảnh kính hiển vi USGS, giữ vòng khoanh và thước đo. Đặt nhãn cạnh tinh thể trong lúc đọc “thường có màu xanh lục”, giữ màu gốc và ghi rõ ảnh minh họa từ Hawaii. Mở phong bì đồ họa, đánh dấu olivine trên thẻ công thức đúng lúc “đúng là có”. Kết ở bản đồ MESSENGER kèm nhãn màu tăng cường.
+**Góc máy:** Cận tinh thể rồi lùi ra toàn hành tinh.
+**Chữ trên hình:** Olivine | Thường có màu xanh lục. Nguồn nhỏ “Ảnh minh họa, Hawaii — K. Lynn/USGS”.
+**Công thức:** —
+**Âm thanh:** ding
+**Tham chiếu engine:** core.tu_lieu, core.visual
+
+## Số liệu dùng trong kịch bản
+
+| Nội dung | Kết quả | Nguồn | Trạng thái |
+|---|---|---|---|
+| Đèn đầu hút | Ánh sáng xanh lá ở góc thấp trên một số mẫu | [1, 2] | chắc |
+| Mẫu bí mật | Mô phỏng bề mặt Sao Thủy, pha trên Trái Đất | [3–5] | chắc |
+| Hàm lượng sắt | Thấp theo phép đo huỳnh quang tia X | [3, 4] | chắc |
+| Nhận diện olivine | Có trong kết quả phân tích và công thức thật | [3, 4] | chắc |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Cordless vacuums with illumination | Dyson | Truy cập 18/12/2026 | https://www.dyson.com/vacuum-cleaners/cordless/illumination | 01–03 |
+| 2 | Fluffy Optic cleaner head | Dyson | Truy cập 18/12/2026 | https://www.dyson.com/support/journey/tools/972522-01 | 02 |
+| 3 | Barraud và cộng sự, Mercury Y | Planetary and Space Science, 106363 | 2026 | https://doi.org/10.1016/j.pss.2026.106363 và https://elib.dlr.de/228956/ | 03–08 |
+| 4 | International Laboratory Consortium Supports BepiColombo’s Science Explorations at Mercury | PSI | 24/11/2026 | https://www.psi.edu/blog/laboratory-supports-bepicolombos-science-mercury/ | 04–08 |
+| 5 | How did a secret dust help blindly test BepiColombo’s instruments? | ESA | 14/12/2026 | https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments | 04, 06 |
+| 6 | Enhanced Color Mercury Map, PIA17386 | NASA | 18/07/2013 | https://science.nasa.gov/resource/enhanced-color-mercury-map/ | 04, 08 |
+| 7 | Preparing Kīlauea's newest eruption samples | USGS | 23/12/2024 | https://www.usgs.gov/media/images/december-23-2024-preparing-kilaueas-newest-eruption-samples | 08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Không có trình tự bắt buộc từ đèn trắng đến xanh lá. Màu và góc chiếu cùng góp phần giúp nhìn rõ bụi.
+- Các nhóm thực hiện phép đo độc lập. Thứ tự kể chuyện không hàm ý cùng một máy lần lượt đổi đèn.
+- Tín hiệu phát xạ phải được xét theo nhiệt độ. Đồ thị dùng độ phát xạ, không suy vật liệu từ độ sáng thô.
+- Có thể nhận ra nhiều khoáng vật nhưng dấu hiệu của graphite trong thí nghiệm này là gián tiếp. Đồ thị minh họa không được gắn nhãn dữ liệu đo.
+- Ảnh Hawaii chỉ minh họa olivine. Ảnh Sao Thủy là màu tăng cường. Cả hai khác với ảnh của mẫu Mercury Y.
+

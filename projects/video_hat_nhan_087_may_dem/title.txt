@@ -1,0 +1,9 @@
+Lùi xa gấp đôi, số đếm bức xạ có giảm đúng 4 lần?
+
+Máy đếm ảo báo 420 xung mỗi phút. Nếu lùi ra xa gấp đôi, bạn sẽ chia con số nào cho bốn? Ví dụ giả định để học cách tách nền, không dùng để chọn khoảng cách an toàn.
+
+Nguồn khoa học
+Trừ nền và quy luật nghịch đảo bình phương, UT Arlington • https://cdn.web.uta.edu/-/media/project/website/science/physics/documents/degree-programs/physics-lab/nuclear-lab/lab-shelf-ratio.ashx#page=2
+Thời gian, khoảng cách và che chắn, EPA • https://www.epa.gov/radiation/protecting-yourself-radiation
+
+#VatLi12 #VatLiHatNhan #KhoaHoc

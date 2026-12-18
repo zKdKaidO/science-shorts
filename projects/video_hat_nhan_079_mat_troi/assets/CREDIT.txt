@@ -1,0 +1,9 @@
+Đồ họa mô phỏng do dự án tự dựng. Nhạc và hiệu ứng tổng hợp bằng mã của dự án.
+
+Ảnh minh họa • Sun_-_SDO_-_2014-06-10_304.jpg • Khung 01, mốc theo nhip_hinh.json và build/timeline.json
+Mặt Trời ở 30,4 nm, màu quy ước • NASA/SDO • 10/06/2014
+Trang gốc và bằng chứng quyền https://commons.wikimedia.org/wiki/File:Sun_-_SDO_-_2014-06-10_304.jpg • xem mục Licensing, tra ngày 2026-12-18
+Public domain (NASA) • https://commons.wikimedia.org/wiki/File:Sun_-_SDO_-_2014-06-10_304.jpg#Licensing
+SHA-256 f8692e74e0a29bf23c85d868b296a321a6dc99b96260ca6eb19d9a5e50bbdacc
+Nguồn ngắn dưới ảnh suốt lúc hiện. Nhóm dựng điều chỉnh cỡ, giữ tỉ lệ, bo viền. Ảnh không chứng minh sự kiện cụ thể.
+Sun - SDO - 2014-06-10 304 • NASA/SDO • Public domain (NASA) • https://commons.wikimedia.org/wiki/File:Sun_-_SDO_-_2014-06-10_304.jpg • Thu phóng, giữ tỉ lệ.

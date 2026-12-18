@@ -1,0 +1,27 @@
+from pathlib import Path
+from .captions import phu_de_theo_khung, co_phu_de
+from .scenes.scene_01 import khung1
+from .scenes.scene_02 import khung2
+from .scenes.scene_03 import khung3
+from .scenes.scene_04 import khung4
+from .scenes.scene_05 import khung5
+from .scenes.scene_06 import khung6
+from .scenes.scene_07 import khung7
+TEN = 'Hai dây điện song song biết hút hay đẩy nhau bằng cách nào?'
+CORE_MIN = (1,0,1)
+TU_DONG_AM = False
+CANH = [
+    (1, 'Hút rồi đẩy', khung1, 18.8, False, False),
+    (2, 'Nhìn từ trên cao', khung2, 13.066666666666666, 0.18, False),
+    (3, 'Chấm và dấu nhân', khung3, 13.133333333333333, 0.18, False),
+    (4, 'Trường tại dây phải', khung4, 18.716666666666665, 0.18, False),
+    (5, 'Cùng chiều thì hút', khung5, 18.483333333333334, 0.18, False),
+    (6, 'Đảo cả hai', khung6, 18.433333333333334, 0.18, False),
+    (7, 'Gần hơn, mạnh hơn', khung7, 21.55, 0.18, True),
+]
+CHIA_CUM = {1: [('Hai sợi dây kim\nloại mảnh treo', 0, 1.47), ('song song, cách\nnhau một khoảng nhỏ.', 1.47, 4.17), ('Mình bật [dòng điện],\nhai dây cong', 4.17, 6.25), ('vào giữa\nnhư muốn chạm nhau.', 6.25, 8.07), ('Đảo chiều dòng\ntrong đúng một dây,', 8.07, 10.09), ('cả hai\nlại tránh xa.', 10.09, 12.27), ('Nếu đảo chiều đồng\nthời cả hai dây', 12.27, 14.35), ('ngay từ đầu, chúng\nsẽ [hút] hay đẩy?', 14.35, 16.63), ('Hãy giữ đáp án\ntới cuối.', 16.63, 18.8)], 2: [('Ta tạm tắt\ndây bên phải,', 0, 1.27), ('chỉ giữ\n[dòng điện] đi lên', 1.27, 2.59), ('trong dây bên trái.', 2.59, 4.39), ('Nhìn từ trên cao,', 4.39, 5.55), ('sợi dây trái biến\nthành một chấm', 5.55, 7.55), ('giữa những\n[đường tròn] đồng tâm.', 7.55, 9.63), ('Đó là cách vẽ', 9.63, 10.71), ('[từ trường] quanh\nmột dây thẳng dài.', 10.71, 13.066666666666666)], 3: [('Khum các ngón\n[tay phải] quanh dây,', 0, 1.73), ('ngón cái\ntheo chiều [dòng điện],', 1.73, 3.63), ('bạn sẽ đọc được chiều\ncủa từng vòng.', 3.63, 5.89), ('Để khỏi nhầm góc nhìn,\n[chấm tròn]', 5.89, 8.43), ('là đầu mũi tên\nhướng về bạn,', 8.43, 10.21), ('[dấu nhân] là phần đuôi\nđang đi xa.', 10.21, 13.133333333333333)], 4: [('Bây giờ đánh dấu đúng\nvị trí dây bên phải.', 0, 2.31), ('Dù dây này chưa\ncó dòng,', 2.31, 4.17), ('tại chỗ nó đứng\nđã có', 4.17, 5.93), ('[từ trường] do\ndây trái tạo ra.', 5.93, 8.25), ('Ta vẽ riêng một mũi\ntên nhỏ tiếp tuyến', 8.25, 10.75), ('với [đường tròn] đi\nqua điểm ấy.', 10.75, 12.75), ('Tắt hết những vòng khác\ntrên hình,', 12.75, 14.61), ('ta có ngay bài toán\nmột dây dẫn đặt', 14.61, 17.01), ('trong [từ\ntrường] ngoài.', 17.01, 18.716666666666665)], 5: [('Cho dòng ở dây phải\ncũng hướng lên.', 0, 2.19), ('Theo quy tắc\nxác định lực từ,', 2.19, 4.05), ('lực tác dụng', 4.05, 4.89), ('lên nó hướng về\nphía dây trái.', 4.89, 6.81), ('Đổi vai hai dây\nvà làm lại,', 6.81, 8.83), ('ta thấy dây trái', 8.83, 10.13), ('cũng bị kéo về\nphía dây phải.', 10.13, 12.1), ('Hai dòng [cùng chiều]\nhút nhau.', 12.1, 14.25), ('Nếu chỉ đảo dòng\nở một dây,', 14.25, 16.11), ('chiều lực\ntrên cả hai đổi ngược.', 16.11, 18.483333333333334)], 6: [('Vậy chuyện gì xảy\nra khi đảo cả hai?', 0, 2.37), ('Ở vị trí dây phải,', 2.37, 3.87), ('[từ trường] do\ndây trái tạo', 3.87, 5.67), ('ra bây giờ ngược\nvới ban đầu.', 5.67, 7.53), ('Nhưng dòng\ntrong chính dây phải', 7.53, 9.05), ('cũng đã đảo.', 9.05, 9.97), ('Hai lần [đổi dấu]\nbù nhau,', 9.97, 11.65), ('lực lại hướng\nvào giữa như cũ.', 11.65, 14.05), ('Chỉ cần nhìn\nchiều tương đối', 14.05, 15.63), ('của hai dòng,', 15.63, 16.33), ('bạn đã đoán\nđược kết quả.', 16.33, 18.433333333333334)], 7: [('Còn độ mạnh\nthì sao?', 0, 1.11), ('Với hai dây\nthẳng dài trong', 1.11, 2.49), ('không khí,\ngiữ dòng như cũ', 2.49, 4.57), ('và giảm [khoảng cách]\nmột nửa,', 4.57, 6.21), ('lực trên mỗi mét dây\ntăng gần [gấp đôi].', 6.21, 9.33), ('Đó là lí do trong', 9.33, 10.41), ('những hệ thống mang\n[dòng điện] lớn,', 10.41, 12.09), ('người thiết kế\ncòn phải tính cả', 12.09, 13.81), ('khả năng cố định\ndây về mặt cơ học.', 13.81, 16.27), ('Hai sợi kim\nloại tưởng', 16.27, 17.69), ('chỉ bận dẫn\nđiện vẫn', 17.69, 18.99), ('có thể kéo [đẩy] nhau\nqua khoảng trống.', 18.99, 21.55)]}
+CUES = {}
+CUM = phu_de_theo_khung(Path(__file__).parent,CANH,CHIA_CUM)
+KHUNG = [(k,name,co_phu_de(fn,CUM[k]),D,fin,fout) for k,name,fn,D,fin,fout in CANH]
+CUE_AM = [{'khung': 1, 't_hh': 4.17, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Hút nhau', 'lech_dinh': 0}, {'khung': 2, 't_hh': 4.39, 'am': 'tick', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Nhìn từ trên cao', 'lech_dinh': 0}, {'khung': 3, 't_hh': 5.89, 'am': 'glass_ping', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Chấm và dấu nhân', 'lech_dinh': 0}, {'khung': 4, 't_hh': 8.25, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Từ trường tại dây phải', 'lech_dinh': 0}, {'khung': 5, 't_hh': 6.81, 'am': 'tick', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Cùng chiều thì hút', 'lech_dinh': 0}, {'khung': 6, 't_hh': 9.97, 'am': 'glass_ping', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Hai lần đổi dấu', 'lech_dinh': 0}, {'khung': 7, 't_hh': 9.33, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Kẹp chắc thanh dẫn', 'lech_dinh': 0}]
+AM_THANH = dict(phien_ban=2, giong="ban_B", xuat_stem=True, nhac=dict(mood={1: 'bi_an', 2: 'bi_an', 3: 'kham_pha', 4: 'kham_pha', 5: 'kham_pha', 6: 'nhe_nhang', 7: 'nhe_nhang'},duck_db=-13,muc_db=-2.5), ambience=None, master=dict(lufs=-14.,tran_db=-2.7), khep_cuoi_s=.65, sfx=dict(cue=CUE_AM,duck_db=-4))

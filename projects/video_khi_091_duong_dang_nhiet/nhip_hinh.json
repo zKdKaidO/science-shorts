@@ -1,0 +1,146 @@
+[
+  [
+    [
+      0,
+      "two",
+      "Hai lần đọc giống nhau",
+      "Nhiệt độ đầu và cuối đều là 300 K"
+    ],
+    [
+      3,
+      "straight",
+      "Nối bằng thước thẳng",
+      "Có chắc nhiệt độ không đổi?"
+    ],
+    [
+      6,
+      "mystery",
+      "Ở giữa có thể tới 400 K?",
+      "Theo dõi cả đường đi"
+    ]
+  ],
+  [
+    [
+      0,
+      "axes",
+      "Đọc hai trục",
+      "Thể tích V • Áp suất tuyệt đối p"
+    ],
+    [
+      3,
+      "pointA",
+      "Trạng thái A",
+      "1 L • 300 kPa"
+    ],
+    [
+      5,
+      "pointB",
+      "Trạng thái B",
+      "3 L • 100 kPa"
+    ]
+  ],
+  [
+    [
+      0,
+      "law",
+      "Cùng một lượng khí",
+      "@T=\\frac{pV}{nR}"
+    ],
+    [
+      3,
+      "areaA",
+      "Ở đầu đoạn thẳng",
+      "1 L × 300 kPa = 300 J"
+    ],
+    [
+      5,
+      "areaB",
+      "Ở cuối đoạn thẳng",
+      "3 L × 100 kPa = 300 J"
+    ],
+    [
+      7,
+      "straight",
+      "Cùng tích ở hai đầu",
+      "@p_AV_A=p_BV_B"
+    ]
+  ],
+  [
+    [
+      0,
+      "mid",
+      "Tìm trung điểm M",
+      "V = 2 L • p = 200 kPa"
+    ],
+    [
+      3,
+      "areaM",
+      "Diện tích ở giữa",
+      "2 L × 200 kPa = 400 J"
+    ],
+    [
+      4,
+      "compare",
+      "So với trạng thái A",
+      "@\\frac{T_M}{T_A}=\\frac{400}{300}=\\frac{4}{3}"
+    ],
+    [
+      7,
+      "result",
+      "Nhân với nhiệt độ ban đầu",
+      "@T_M=300\\times\\frac{4}{3}=400\\ \\mathrm{K}"
+    ],
+    [
+      9,
+      "along",
+      "Nóng lên rồi nguội đi",
+      "300 K → 400 K → 300 K"
+    ]
+  ],
+  [
+    [
+      0,
+      "target",
+      "Giữ nhiệt độ ở 300 K",
+      "pV = 300 J"
+    ],
+    [
+      4,
+      "lower",
+      "Ở cùng thể tích 2 L",
+      "300 J ÷ 2 L = 150 kPa"
+    ],
+    [
+      6,
+      "curve",
+      "Đường đẳng nhiệt",
+      "@p=\\frac{300\\ \\mathrm{J}}{V}"
+    ]
+  ],
+  [
+    [
+      0,
+      "rect",
+      "Hạ hai đường vuông góc",
+      "Hai trục đều bắt đầu từ 0"
+    ],
+    [
+      4,
+      "rect",
+      "Chiều ngang và chiều cao",
+      "Diện tích ứng với tích pV"
+    ],
+    [
+      7,
+      "iso",
+      "Diện tích giữ nguyên",
+      "1 × 300 = 2 × 150 = 3 × 100"
+    ],
+    [
+      10,
+      "hot",
+      "Nhìn diện tích đoán nhiệt độ",
+      "Hình lớn nhất ở giữa đoạn thẳng"
+    ]
+  ]
+]

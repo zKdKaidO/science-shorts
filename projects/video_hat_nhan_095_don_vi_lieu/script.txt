@@ -1,0 +1,117 @@
+# Có thể đổi thẳng từ becquerel sang sievert không? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 23 +. Bài tra cứu 095 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 120 giây · 6 khung · 410 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức. Đọc joule là “jun”, hiển thị J.
+**Ranh giới nội dung:** Không có hệ số đổi Bq sang Sv dùng chung. Hai ví dụ không liên hệ bằng một phép tính. Không đưa ngưỡng sức khỏe cá nhân.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Một nhãn mẫu
+- Cơ chế — Hoạt độ → Năng lượng tới đâu → Liều hấp thụ → Trọng số
+- Kết — Trở về nhãn
+- **Màu cố định:** Bq hổ phách, Gy lam, Sv tím, mỗi màu đi kèm nhãn.
+- **Phong cách camera:** Đi dọc ba vị trí nguồn, vật hấp thụ, đánh giá liều rồi trở lại nhãn.
+- **Trên hình:** 1 000 Bq tương ứng trung bình 1 000 phân rã mỗi giây. Ví dụ độc lập về hấp thụ 1 J / 1 kg = 1 Gy rồi 1 J / 2 kg = 0,5 Gy. Không đổi trực tiếp Bq sang Sv.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Một nhãn mẫu   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Trên nhãn của một mẫu vật trong tài liệu có ghi một nghìn becquerel. Một người đọc xong hỏi ngay, vậy đứng cạnh nó thì cơ thể nhận bao nhiêu bức xạ? Nếu bạn đang tìm một phép đổi đơn vị giống như đổi kilômét sang mét, hãy tạm cất máy tính. Chúng ta còn thiếu gần như toàn bộ hành trình từ nguồn đến người.
+
+**Kiến thức:** Đã biết liều chưa? Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Đặt nhãn 1 000 Bq ở phía nguồn, để trống hai đồng hồ hấp thụ và liều có trọng số. Không nối bằng dấu bằng.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** Đã biết liều chưa?
+**Công thức:** —
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 02 — Hoạt độ   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bắt đầu với chiếc đồng hồ thứ nhất đặt ngay tại nguồn. Một becquerel tương ứng với trung bình một phân rã hạt nhân mỗi giây. Vậy mẫu có hoạt độ một nghìn becquerel đang có tốc độ phân rã trung bình một nghìn lần mỗi giây ở thời điểm xét. Con số ấy mô tả những gì diễn ra bên trong mẫu.
+
+**Kiến thức:** Tại nguồn. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Vòng thời gian một giây, các chớp biểu diễn biến đổi hạt nhân. Bộ đếm chỉ tốc độ trung bình, không phải số photon máy ghi.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Tại nguồn
+**Công thức:** 1 000 Bq = 1 000 phân rã/s (trung bình)
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 03 — Năng lượng tới đâu   `[72 tiếng · ~21.1 s]`
+
+**Voice:** Mỗi kiểu phân rã có thể phát ra những loại hạt hoặc photon với năng lượng khác nhau. Một phần bức xạ đi về hướng khác, một phần bị vật liệu xung quanh giữ lại. Ngay cả phần đi tới cơ thể cũng có thể truyền một phần năng lượng rồi tiếp tục đi. Đếm sự kiện ở nguồn vẫn chưa cho biết bao nhiêu năng lượng dừng lại trong mô.
+
+**Kiến thức:** Phát ra và hấp thụ. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Tách đường hạt đi lệch, bị cản, xuyên qua và truyền một phần năng lượng. Chỉ giữ phần năng lượng để lại trong vật.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Phát ra và hấp thụ
+**Công thức:** —
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 04 — Liều hấp thụ   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Đồng hồ thứ hai đo liều hấp thụ. Ta lấy năng lượng mà một phần vật chất hấp thụ chia cho khối lượng của phần đó. Một gray nghĩa là mỗi kilôgam hấp thụ một joule. Thử chia đều cùng một joule cho hai kilôgam vật chất xem. Mỗi kilôgam giờ nhận nửa joule, nên liều hấp thụ trung bình cũng chỉ còn nửa gray.
+
+**Kiến thức:** Cùng 1 J chia cho hai khối lượng. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Dùng ví dụ độc lập. 1 J trên 1 kg cho 1 Gy, giữ nguyên 1 J và gấp đôi khối lượng. Chỉ ghi J, đọc jun.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** Cùng 1 J chia cho hai khối lượng
+**Công thức:** 1 J / 2 kg = 0,5 Gy
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 05 — Trọng số   `[73 tiếng · ~21.4 s]`
+
+**Voice:** Tới chiếc đồng hồ thứ ba, ta cần cân nhắc thêm loại bức xạ. Cùng liều hấp thụ, những loại bức xạ khác nhau có thể gây tác động sinh học khác nhau. Trong bảo vệ bức xạ, người ta tính đến loại bức xạ khi xác định liều tương đương. Khi tính liều hiệu dụng, người ta còn xét độ nhạy của từng mô. Các đại lượng ấy dùng đơn vị sievert.
+
+**Kiến thức:** Hai đại lượng dùng Sv. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Từ liều hấp thụ thêm trọng số bức xạ cho liều tương đương. Thêm trọng số mô cho liều hiệu dụng. Không minh họa một hệ số cố định.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Hai đại lượng dùng Sv
+**Công thức:** —
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 06 — Trở về nhãn   `[71 tiếng · ~20.8 s]`
+
+**Voice:** Quay lại nhãn ban đầu, một nghìn becquerel chỉ trả lời câu hỏi nguồn đang biến đổi nhanh chừng nào. Muốn đi tiếp cần biết đồng vị, đường phơi nhiễm, khoảng cách, thời gian và nhiều điều kiện khác. Lần tới thấy hai bản tin đưa hai con số bức xạ rất khác nhau, hãy xem tên chiếc đồng hồ mà mỗi bản tin đang đọc trước khi so độ lớn.
+
+**Kiến thức:** Bq không đủ để suy ra Sv. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Đặt nhãn Bq trở lại phía nguồn. Từng dữ kiện còn thiếu hiện theo nhịp đọc. Để dấu hỏi ở phía cơ thể.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Bq không đủ để suy ra Sv
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Phân biệt hoạt độ nguồn, năng lượng hấp thụ trên khối lượng và liều có trọng số. | Mẫu giả định 1 000 Bq. Ví dụ độc lập 1 J trên 1 kg bằng 1 Gy. Cùng 1 J trên 2 kg bằng 0,5 Gy. Liều tương đương và hiệu dụng dùng Sv. | 1, 2 | chắc trong ví dụ giả định |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Đơn vị hoạt độ và liều | EPA | 18/12/2026 | https://www.epa.gov/radiation/radiation-terms-and-units | 1–6 |
+| 2 | Liều hấp thụ và trọng số bức xạ | IAEA | 18/12/2026 | https://www-pub.iaea.org/mtcd/publications/pdf/prtm-3r1_web.pdf#page=18 | 4–5 |
+
+## Hiểu sai phổ biến đã tránh
+- Không có hệ số đổi Bq sang Sv dùng chung. Hai ví dụ không liên hệ bằng một phép tính. Không đưa ngưỡng sức khỏe cá nhân.

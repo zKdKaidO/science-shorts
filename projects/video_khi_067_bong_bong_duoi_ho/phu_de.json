@@ -1,0 +1,284 @@
+[
+  [
+    {
+      "loi": "Một bọt khí nổi lên từ đáy hồ.",
+      "chu": "Một bọt khí nổi lên\ntừ đáy hồ.",
+      "co": 53
+    },
+    {
+      "loi": "Càng gần mặt nước,",
+      "chu": "Càng gần mặt nước,",
+      "co": 53
+    },
+    {
+      "loi": "bọt càng phình to.",
+      "chu": "bọt càng phình to.",
+      "co": 53
+    },
+    {
+      "loi": "Có phải nó vừa nuốt thêm không khí trên đường đi?",
+      "chu": "Có phải nó vừa nuốt thêm\nkhông khí trên đường đi?",
+      "co": 47
+    },
+    {
+      "loi": "Mình sẽ đánh dấu đúng một bọt,",
+      "chu": "Mình sẽ đánh dấu\nđúng một bọt,",
+      "co": 53
+    },
+    {
+      "loi": "giả sử từ đầu đến cuối chẳng có phân tử khí nào",
+      "chu": "giả sử từ đầu đến cuối\nchẳng có phân tử khí nào",
+      "co": 47
+    },
+    {
+      "loi": "đi vào hay thoát ra.",
+      "chu": "đi vào hay thoát ra.",
+      "co": 53
+    },
+    {
+      "loi": "Để xem chỉ riêng việc nổi lên gần mặt nước",
+      "chu": "Để xem chỉ riêng việc\nnổi lên gần mặt nước",
+      "co": 53
+    },
+    {
+      "loi": "đã khiến nó lớn thêm bao nhiêu nhé.",
+      "chu": "đã khiến nó lớn thêm\nbao nhiêu nhé.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Hãy nhìn thước đo bên cạnh bọt khí.",
+      "chu": "Hãy nhìn thước đo\nbên cạnh bọt khí.",
+      "co": 53
+    },
+    {
+      "loi": "Ở độ sâu mười mét trong nước ngọt,",
+      "chu": "Ở độ sâu mười mét\ntrong nước ngọt,",
+      "co": 53
+    },
+    {
+      "loi": "có hai phần sức ép cộng lại với nhau.",
+      "chu": "có hai phần sức ép\ncộng lại với nhau.",
+      "co": 53
+    },
+    {
+      "loi": "Phần màu vàng là áp suất khí quyển,",
+      "chu": "Phần màu vàng\nlà áp suất khí quyển,",
+      "co": 53
+    },
+    {
+      "loi": "gần một trăm kilopascal.",
+      "chu": "gần 100 kPa.",
+      "co": 53
+    },
+    {
+      "loi": "Phần màu xanh do cột nước phía trên,",
+      "chu": "Phần màu xanh\ndo cột nước phía trên,",
+      "co": 53
+    },
+    {
+      "loi": "cũng gần một trăm kilopascal.",
+      "chu": "cũng gần 100 kPa.",
+      "co": 53
+    },
+    {
+      "loi": "Bỏ qua sức căng bề mặt,",
+      "chu": "Bỏ qua sức căng bề mặt,",
+      "co": 49
+    },
+    {
+      "loi": "áp suất tuyệt đối trong bọt lúc này",
+      "chu": "áp suất tuyệt đối\ntrong bọt lúc này",
+      "co": 53
+    },
+    {
+      "loi": "xấp xỉ hai trăm kilopascal.",
+      "chu": "xấp xỉ 200 kPa.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Bây giờ cho bọt nổi lên.",
+      "chu": "Bây giờ cho bọt nổi lên.",
+      "co": 51
+    },
+    {
+      "loi": "Cột nước phía trên ngắn dần đi.",
+      "chu": "Cột nước phía trên\nngắn dần đi.",
+      "co": 53
+    },
+    {
+      "loi": "Nhìn phần màu xanh đang co lại kìa.",
+      "chu": "Nhìn phần màu xanh\nđang co lại kìa.",
+      "co": 53
+    },
+    {
+      "loi": "Ngay sát mặt hồ,",
+      "chu": "Ngay sát mặt hồ,",
+      "co": 53
+    },
+    {
+      "loi": "phần ấy gần như biến mất.",
+      "chu": "phần ấy gần như biến mất.",
+      "co": 47
+    },
+    {
+      "loi": "Còn phần màu vàng vẫn nguyên như cũ.",
+      "chu": "Còn phần màu vàng\nvẫn nguyên như cũ.",
+      "co": 53
+    },
+    {
+      "loi": "Áp suất quanh bọt giảm từ hai trăm",
+      "chu": "Áp suất quanh bọt\ngiảm từ 200 kPa",
+      "co": 53
+    },
+    {
+      "loi": "xuống còn một trăm kilopascal.",
+      "chu": "xuống còn 100 kPa.",
+      "co": 53
+    },
+    {
+      "loi": "Nói cách khác, sức ép của môi trường",
+      "chu": "Nói cách khác,\nsức ép của môi trường",
+      "co": 53
+    },
+    {
+      "loi": "chỉ còn khoảng một nửa.",
+      "chu": "chỉ còn khoảng một nửa.",
+      "co": 49
+    }
+  ],
+  [
+    {
+      "loi": "Nếu nhiệt độ giữ nguyên,",
+      "chu": "Nếu nhiệt độ giữ nguyên,",
+      "co": 49
+    },
+    {
+      "loi": "áp suất giảm một nửa thì thể tích tăng gấp đôi.",
+      "chu": "áp suất giảm một nửa\nthì thể tích tăng gấp đôi.",
+      "co": 47
+    },
+    {
+      "loi": "Một bọt khí một mililít sẽ thành hai mililít.",
+      "chu": "Một bọt khí một mililít\nsẽ thành hai mililít.",
+      "co": 53
+    },
+    {
+      "loi": "Nhưng giả sử nước sát đáy mát hơn nước trên mặt.",
+      "chu": "Nhưng giả sử nước sát đáy\nmát hơn nước trên mặt.",
+      "co": 45
+    },
+    {
+      "loi": "Khí trong bọt kịp ấm lên từ hai trăm chín mươi",
+      "chu": "Khí trong bọt kịp ấm lên\ntừ 290 K",
+      "co": 49
+    },
+    {
+      "loi": "đến ba trăm kelvin.",
+      "chu": "đến 300 K.",
+      "co": 53
+    },
+    {
+      "loi": "Ta lấy hai mililít vừa rồi,",
+      "chu": "Ta lấy hai mililít vừa rồi,",
+      "co": 47
+    },
+    {
+      "loi": "nhân thêm với ba trăm chia cho hai trăm chín mươi.",
+      "chu": "nhân thêm với ba trăm\nchia cho hai trăm chín mươi.",
+      "co": 43
+    },
+    {
+      "loi": "Kết quả xấp xỉ hai phẩy không bảy mililít.",
+      "chu": "Kết quả xấp xỉ 2,07 mL.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Khoan, nếu đo trên phim,",
+      "chu": "Khoan, nếu đo trên phim,",
+      "co": 49
+    },
+    {
+      "loi": "bạn có thấy bọt rộng ra gấp đôi đâu?",
+      "chu": "bạn có thấy bọt rộng ra\ngấp đôi đâu?",
+      "co": 49
+    },
+    {
+      "loi": "Thứ chiếc thước đo được là đường kính.",
+      "chu": "Thứ chiếc thước đo được\nlà đường kính.",
+      "co": 49
+    },
+    {
+      "loi": "Thể tích hình cầu tỉ lệ với lập phương đường kính.",
+      "chu": "Thể tích hình cầu tỉ lệ\nvới lập phương đường kính.",
+      "co": 45
+    },
+    {
+      "loi": "Thử lấy trường hợp thể tích tăng đúng gấp đôi.",
+      "chu": "Thử lấy trường hợp\nthể tích tăng đúng gấp đôi.",
+      "co": 43
+    },
+    {
+      "loi": "Lấy căn bậc ba của hai,",
+      "chu": "Lấy căn bậc ba của hai,",
+      "co": 51
+    },
+    {
+      "loi": "ta được khoảng một phẩy hai sáu.",
+      "chu": "ta được khoảng 1,26.",
+      "co": 53
+    },
+    {
+      "loi": "Đường kính chỉ tăng khoảng hai mươi sáu phần trăm.",
+      "chu": "Đường kính chỉ tăng\nkhoảng 26 %.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Với bọt vừa nổi lên vừa ấm thêm lúc nãy,",
+      "chu": "Với bọt vừa nổi lên\nvừa ấm thêm lúc nãy,",
+      "co": 53
+    },
+    {
+      "loi": "đường kính tăng khoảng hai mươi bảy phần trăm.",
+      "chu": "đường kính tăng\nkhoảng 27 %.",
+      "co": 53
+    },
+    {
+      "loi": "Ngoài hồ, bọt thật có thể méo đi,",
+      "chu": "Ngoài hồ, bọt thật\ncó thể méo đi,",
+      "co": 53
+    },
+    {
+      "loi": "nhập với bọt khác hoặc trao đổi khí với nước.",
+      "chu": "nhập với bọt khác\nhoặc trao đổi khí với nước.",
+      "co": 43
+    },
+    {
+      "loi": "Mình đã tạm bỏ qua những chuyện ấy.",
+      "chu": "Mình đã tạm bỏ qua\nnhững chuyện ấy.",
+      "co": 53
+    },
+    {
+      "loi": "Vậy lần sau thấy một bọt khí lớn dần,",
+      "chu": "Vậy lần sau thấy\nmột bọt khí lớn dần,",
+      "co": 53
+    },
+    {
+      "loi": "hãy nhớ chiếc thước chỉ đo được một chiều,",
+      "chu": "hãy nhớ chiếc thước\nchỉ đo được một chiều,",
+      "co": 53
+    },
+    {
+      "loi": "còn khí đang nở ra theo cả ba chiều.",
+      "chu": "còn khí đang nở ra\ntheo cả ba chiều.",
+      "co": 53
+    }
+  ]
+]

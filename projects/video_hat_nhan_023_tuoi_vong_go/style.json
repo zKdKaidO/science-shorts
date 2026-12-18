@@ -1,0 +1,33 @@
+{
+  "tag": "ĐỒNG HỒ CARBON",
+  "moods": [
+    "lich_su",
+    "lich_su",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "pop",
+      -37
+    ],
+    "3": [
+      "tick",
+      -36
+    ],
+    "5": [
+      "glass_ping",
+      -40
+    ]
+  },
+  "photo": {
+    "file": "Sect4_Red_oak.jpg",
+    "by": "Brya",
+    "scene": 3,
+    "desc": "Vi ảnh gỗ sồi đỏ"
+  },
+  "bg": 4,
+  "accent": "ffda8f"
+}

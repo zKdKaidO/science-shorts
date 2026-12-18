@@ -1,0 +1,204 @@
+# Tàu Odyssey ngừng hoạt động: vì sao một bánh xe nhỏ kết thúc 25 năm? — kịch bản (bản 3, chờ duyệt: cảnh thật NASA đã tải, phụ đề tiếng Việt)
+
+**Thời lượng:** khoảng 109 giây (1:49) · 6 khung · 371 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python cong_cu/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình, không đọc. Trong câu Voice viết sẵn "Ô-đi-sê" (Odyssey), "hy-đra-zin" (hydrazine). Thêm `NASA = Na-sa` vào `phien_am.txt` nếu giọng đọc sai.
+**Ranh giới nội dung:**
+- Không đoán vì sao bánh đà hỏng (NASA chưa công bố cơ chế hỏng).
+- Không nói tàu sẽ rơi vào khí quyển khi nào (không có mốc chính thức).
+- Không nêu năm hỏng của bánh đà đầu tiên (các nguồn lệch nhau 2012/2013) → chỉ nói "nhiều năm trước".
+- Không nói về chuyện Perseverance hỏng radio (tin phụ, dễ làm rối).
+**Tin gốc (móc):**
+- https://vnexpress.net/tau-vu-tru-bay-lau-nhat-quanh-sao-hoa-ngung-hoat-dong-5154697.html
+- https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/
+
+## Phong cách hình và chữ (bản 2, theo góp ý 11/12)
+- **Xen kẽ cảnh thật và cảnh code.** Cảnh thật (ảnh/video của NASA/JPL, thuộc phạm vi công cộng theo hướng dẫn dùng media của NASA, nguồn từng file ở `assets/CREDIT.txt`) dùng cho phần "chuyện có thật": con tàu, lúc phóng, bản đồ băng, xe tự hành. Cảnh code 3D chỉ dùng cho phần "bên trong / cơ chế" mà máy quay thật không quay được: bánh đà, mômen, bình nhiên liệu không trọng lượng.
+- Ảnh tĩnh chạy Ken Burns (phóng nhẹ + lia), có lớp tối mờ phía dưới để phụ đề dễ đọc. Video thật cắt đoạn 2–4 s.
+- Không dùng logo NASA trên hình, không để hình gợi ý NASA bảo trợ video.
+- **Ghi nguồn rõ ràng:** mỗi lần cảnh thật hiện, góc dưới trái có dòng chữ nhỏ (trắng, viền mờ, ~30 px) đúng theo `assets/CREDIT.txt`, ví dụ "Ảnh: NASA/JPL-Caltech/MSSS", "Video: NASA/JPL-Caltech". Mô tả trong `tieu_de.txt` ghi đủ từng file.
+- **Phụ đề kiểu mới** (`the_chu.phu_de` + `phu_de_in`): chữ tiếng Việt đậm IN HOA, giãn dòng rộng, trắng, viền tối và bóng đổ; từ cần nhấn đổi sang vàng. Mỗi lần hiện 1 cụm ngắn (≤ 2 dòng) bật nhanh, thay cho ribbon/chip cũ. Không dùng dấu "·" ngăn chữ.
+- Nhãn chỉ vào vật trong cảnh 3D (ví dụ "BÁNH ĐÀ") vẫn giữ, nhưng cùng font và kiểu viền với phụ đề.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): NASA gửi lệnh cuối cho tàu bay lâu nhất quanh Sao Hỏa → vì sao một bánh xe nhỏ lại kết thúc nó?
+- Phần 2 — Cơ chế (khung 2–5):
+  - Khung 2: 25 năm tàu đã làm gì (băng nước dưới đất, trạm chuyển tiếp).
+  - Khung 3: trong vũ trụ xoay mình bằng cách nào → bánh đà, bảo toàn mômen động lượng.
+  - Khung 4: cần ít nhất 3 bánh cho 3 chiều; Odyssey còn 2.
+  - Khung 5: phương án dự phòng là động cơ đẩy, nhưng nhiên liệu gần cạn; vì sao không có "đồng hồ xăng".
+- Phần 3 — Kết (khung 6): lệnh kết thúc 7/12, tàu im lặng bay tiếp; nhắc lại định luật đã giữ hướng cho tàu.
+- **Màu cố định:**
+  - tàu Odyssey: thân vàng đồng (lá cách nhiệt), tấm pin xanh đậm
+  - Sao Hỏa: đỏ cam
+  - bánh đà còn tốt: xanh ngọc; bánh hỏng: đỏ, ngừng quay
+  - mômen / chiều quay: mũi tên vàng (bánh) và trắng xanh (thân tàu)
+  - nhiên liệu hy-đra-zin: tím nhạt
+  - sóng liên lạc: trắng xanh
+- **Phong cách camera:** toàn cảnh quỹ đạo → cận bề mặt → xuyên vào bên trong tàu (bánh đà) → kéo ra quỹ đạo lúc kết.
+
+---
+
+### Khung 01 — Lệnh cuối cùng   `[56 tiếng · ~16,5 s]`
+
+**Voice:** Ngày bảy tháng mười hai, NASA gửi chuỗi lệnh cuối cùng tới tàu Ô-đi-sê. Sau hai mươi lăm năm và hơn một trăm nghìn vòng quanh Sao Hỏa, con tàu bay lâu nhất ở đó đã ngừng làm việc. Thủ phạm là một chiếc bánh xe nhỏ bên trong. Vì sao lại như vậy?
+
+**Kiến thức:** NASA gửi chuỗi lệnh kết thúc nhiệm vụ ngày 7/12/2026, công bố 8/12. Tàu phóng tháng 4/2001, vào quỹ đạo Sao Hỏa tháng 10/2001, hơn 100.000 vòng, kỷ lục nhiệm vụ hoạt động liên tục lâu nhất quanh một hành tinh khác Trái Đất (NASA).
+**Cảnh thật:** mở bằng 3 s video Odyssey bay trên rìa Sao Hỏa (`odyssey_mars_report_2023.mp4` giây 60–63), cắt sang ảnh minh hoạ con tàu `odyssey_minh_hoa.jpg` (Ken Burns). Sau đó mới chuyển sang cảnh code: quỹ đạo 3D + bộ đếm vòng, xuyên vào bánh đà.
+**Hình ảnh & chuyển động:**
+- Sao Hỏa 3D xoay chậm, quỹ đạo mảnh vòng quanh, tàu Odyssey 3D nhỏ (hộp vàng đồng + tấm pin + ăng-ten đĩa) bay theo quỹ đạo, để lại vệt mờ.
+- Bộ đếm vòng chạy vọt lên tới 100,000+.
+- Một tia sóng từ Trái Đất (chấm xanh xa) bay tới tàu; đèn trên tàu tắt dần.
+- Cuối khung: camera xuyên vào thân tàu, thấy bánh đà màu đỏ khựng lại.
+**Góc máy:** toàn cảnh quỹ đạo, cam_dolly vào cận tàu.
+**Chữ trên hình:**
+- phụ đề "TÀU ODYSSEY [2001 ĐẾN 2026]"
+- dòng ghi nguồn nhỏ góc dưới trái suốt lúc cảnh thật hiện (xem cột "Ghi nguồn trên hình" trong `assets/CREDIT.txt`)
+- count "HƠN 100.000 VÒNG" (cùng font và viền với phụ đề)
+- phụ đề "TÀU [BAY LÂU NHẤT] QUANH SAO HỎA"
+- cuối khung, phụ đề "VÌ SAO LÀ [MỘT CHIẾC BÁNH XE]?"
+**Công thức:** —
+**Âm thanh:** drone nhỏ, sonar (tín hiệu), count_up, tape_stop (bánh khựng), question.
+**Tham chiếu engine:** planet (texture Sao Hỏa), Mesh3D box_mesh + cylinder_mesh + lathe (đĩa ăng-ten), Scene3 strip (quỹ đạo), count, phu_de, ảnh thật (blit Ken Burns), clip video thật.
+
+---
+
+### Khung 02 — 25 năm làm gì   `[63 tiếng · ~18,5 s]`
+
+**Voice:** Suốt một phần tư thế kỷ, Ô-đi-sê đo các tia và hạt phát ra từ mặt đất Sao Hỏa, và phát hiện rất nhiều băng nước nằm ngay dưới lớp đất mặt, nhất là ở vùng gần hai cực. Nó còn làm trạm chuyển tiếp, nhận dữ liệu từ các xe tự hành dưới mặt đất rồi gửi về Trái Đất.
+
+**Kiến thức:**
+- Bộ phổ kế tia gamma (GRS) đo tia gamma và nơtron phát ra từ lớp đất mặt (khoảng 1 m trên cùng) khi bị tia vũ trụ bắn phá. Nơtron bị hiđro hãm lại → bản đồ hiđro → băng nước dồi dào ở vĩ độ cao (công bố 2002; NASA, Science 2002 – Boynton và cộng sự).
+- Trạm chuyển tiếp UHF cho Spirit, Opportunity, Curiosity, Perseverance (NASA; VnExpress theo Space.com).
+**Cảnh thật:** video Odyssey quét bằng chùm thiết bị (giây 74–78); bản đồ nước từ phổ kế nơtron `ban_do_nuoc_PIA04907.jpg` (bỏ thang chữ tiếng Anh bằng cách cắt, chỉ giữ bản đồ); ảnh Curiosity tự chụp `curiosity_tu_chup.jpg` cho câu "trạm chuyển tiếp". Cảnh code chỉ dùng cho lát cắt đất lộ lớp băng và đường sóng xe → tàu → Trái Đất.
+**Hình ảnh & chuyển động:**
+- Cận bề mặt Sao Hỏa: tia vũ trụ (vệt sáng) rơi xuống, hạt nơtron nhỏ bật lên về phía tàu.
+- Mặt đất "bóc" ra một lát cắt: dưới lớp đất đỏ là lớp băng trắng xanh lấp lánh; trên bản đồ cầu, hai vùng cực tô xanh dần.
+- Chuyển cảnh: xe tự hành 3D (hộp + 6 bánh) dưới mặt đất gửi sóng lên tàu, tàu gửi tiếp về chấm xanh Trái Đất.
+**Góc máy:** hạ thấp sát mặt đất, rồi ngẩng lên theo sóng lên tới tàu.
+**Chữ trên hình:**
+- phụ đề "[BĂNG NƯỚC] NGAY DƯỚI LỚP ĐẤT MẶT"
+- dòng ghi nguồn nhỏ góc dưới trái suốt lúc cảnh thật hiện (xem cột "Ghi nguồn trên hình" trong `assets/CREDIT.txt`)
+- nhãn "NƠTRON", "BĂNG"
+- phụ đề "[TRẠM CHUYỂN TIẾP] CHO XE TỰ HÀNH"
+**Công thức:** —
+**Âm thanh:** sparkle (tia vũ trụ), reveal (lộ băng), blip / sonar (sóng chuyển tiếp).
+**Tham chiếu engine:** planet + lớp tô vùng cực, heightfield mặt đất (kiểu video_ret_sau_mot_dem), box_mesh lát cắt, Scene3 glow / beam, callout.
+
+---
+
+### Khung 03 — Xoay mình giữa hư không   `[59 tiếng · ~17,4 s]`
+
+**Voice:** Nhưng giữa vũ trụ không có gì để bám hay đẩy vào, vậy tàu xoay mình bằng cách nào? Bên trong có những bánh đà quay rất nhanh. Khi động cơ làm bánh đà quay nhanh hơn theo một chiều, thân tàu sẽ từ từ xoay theo chiều ngược lại. Đó là định luật bảo toàn mômen động lượng.
+
+**Kiến thức:**
+- Hệ cô lập (không ngoại lực đáng kể) có tổng mômen động lượng không đổi. Động cơ điện tăng tốc bánh đà theo một chiều → thân tàu nhận mômen động lượng ngược chiều và quay theo chiều ngược lại. Thân tàu nặng, mômen quán tính lớn nên quay chậm (Britannica: conservation of angular momentum; NASA: reaction wheel).
+- Không cần đốt nhiên liệu, chỉ cần điện từ tấm pin.
+**Cảnh thật:** 2 s video mô hình Odyssey trên nền đen (giây 38–39) ở câu hỏi mở đầu; cảnh ghế xoay và bánh đà là cảnh code. Phần bánh đà trong tàu là cảnh code.
+**Hình ảnh & chuyển động:**
+- Cảnh 1 (ví dụ đời thường bằng mô hình 3D, không người que): một chiếc ghế xoay có bánh xe đạp gắn trên trục; bánh quay → ghế xoay ngược lại.
+- Cảnh 2: tàu Odyssey cắt lớp trong suốt, một bánh đà xanh ngọc ở giữa. Bánh tăng tốc (mũi tên vàng cong), thân tàu quay chậm ngược chiều (mũi tên trắng xanh cong), ăng-ten đĩa từ từ hướng về Trái Đất.
+**Góc máy:** orbit chậm quanh tàu cắt lớp, camera cố định khi tàu quay để thấy rõ chiều ngược.
+**Chữ trên hình:**
+- phụ đề "GIỮA VŨ TRỤ, [XOAY MÌNH] THẾ NÀO?"
+- dòng ghi nguồn nhỏ góc dưới trái suốt lúc cảnh thật hiện (xem cột "Ghi nguồn trên hình" trong `assets/CREDIT.txt`)
+- nhãn "BÁNH ĐÀ"
+- phụ đề "BÁNH QUAY MỘT CHIỀU, [TÀU XOAY CHIỀU NGƯỢC]"
+**Công thức:** formula_card("L = Iω", 56, "mômen động lượng không đổi") — hiện lúc tàu quay ngược, đặt dưới. (Kiểm glyph ω trong Inter bằng fonttools trước khi code.)
+**Âm thanh:** electric_hum rất nhỏ (bánh quay), whoosh nhẹ khi thân tàu xoay, ding khi ăng-ten khớp hướng Trái Đất.
+**Tham chiếu engine:** cylinder_mesh (bánh đà), arrow3d / tube_along cung tròn (mũi tên quay), Mesh3D alpha cho vỏ trong suốt, formula_card.
+
+---
+
+### Khung 04 — Cần ba, còn hai   `[60 tiếng · ~17,6 s]`
+
+**Voice:** Không gian có ba chiều, nên tàu cần ít nhất ba bánh đà đặt theo các hướng khác nhau mới xoay được theo mọi phía. Ô-đi-sê mang theo bốn bánh, một bánh để dự phòng. Một bánh đã hỏng từ nhiều năm trước. Đầu tháng mười một vừa rồi, thêm một bánh trục trặc, chỉ còn lại hai.
+
+**Kiến thức:**
+- Ba trục quay độc lập (lắc ngang, chúc ngóc, xoay tròn) → cần ≥ 3 bánh có trục không cùng mặt phẳng để điều khiển đủ ba trục. NASA nói Odyssey cần ít nhất ba bánh hoạt động.
+- Odyssey phóng với 4 bánh; 1 bánh hỏng từ trước (năm: các nguồn lệch 2012/2013 → không nêu); bánh thứ hai hỏng đầu tháng 11/2026, NASA kết luận không cứu được → còn 2 (NASA blog 19/11 và 8/12/2026).
+**Cảnh thật:** — (khung cơ chế, toàn bộ là cảnh code; có thể chèn 1–2 s ảnh bánh đà phản lực thật của NASA nếu tìm được ảnh phạm vi công cộng).
+**Hình ảnh & chuyển động:**
+- Ba trục X, Y, Z (đỏ/xanh lá/xanh dương nhạt) mọc ra từ thân tàu, tàu lắc thử quanh từng trục.
+- Bốn bánh đà xếp quanh tâm tàu, mỗi bánh gắn với một trục. Lần lượt: bánh 1 chuyển đỏ, khựng lại (năm cũ, mờ); bánh 2 chuyển đỏ, có đèn cảnh báo nhấp nháy.
+- Hai bánh xanh còn lại quay; tàu cố xoay quanh trục thứ ba nhưng bị chao, không giữ được hướng.
+**Góc máy:** cận bên trong tàu, orbit quanh cụm bánh đà.
+**Chữ trên hình:**
+- phụ đề "3 CHIỀU CẦN [ÍT NHẤT 3 BÁNH]"
+- badge đếm "4" → "3" → "2"
+- phụ đề "THÁNG 11/2026: [CHỈ CÒN 2]"
+**Công thức:** —
+**Âm thanh:** pop (mỗi trục), error_buzz + tape_stop (bánh hỏng), monitor_beep (cảnh báo).
+**Tham chiếu engine:** arrow3d (trục), cylinder_mesh (bánh), badge, chip_at, stagger.
+
+---
+
+### Khung 05 — Bình nhiên liệu không có kim   `[79 tiếng · ~23,1 s]`
+
+**Voice:** Phương án còn lại là các động cơ đẩy nhỏ, phun khí nóng tạo ra khi phân hủy nhiên liệu hy-đra-zin. Nhưng sau hai mươi lăm năm, bình đã gần cạn. Trong trạng thái không trọng lượng, chất lỏng lơ lửng khắp bình, không đo mức được như bình xăng xe máy, nên kỹ sư chỉ có thể ước tính. Ngày sáu tháng mười hai, áp suất trong bình tụt xuống, dấu hiệu nhiên liệu sắp hết.
+
+**Kiến thức:**
+- Động cơ đẩy một thành phần: hy-đra-zin bị chất xúc tác phân hủy thành khí nóng, phụt ra tạo lực đẩy (NASA, Britannica: hydrazine monopropellant).
+- Khi thiếu bánh đà, tàu phải dùng động cơ đẩy để định hướng → tốn nhiên liệu. Tàu không có đồng hồ đo nhiên liệu; đội ước tính gián tiếp. Sụt áp suất bình đẩy quan sát ngày 6/12 — dấu hiệu đã dự đoán khi gần hết. NASA ước tính chỉ còn khoảng 1–2 ngày nhiên liệu (NASA blog 8/12/2026).
+- Không trọng lượng: chất lỏng không lắng xuống đáy nên không có "mặt thoáng" để đo mức.
+**Cảnh thật:** video thử động cơ đẩy nhỏ của NASA nếu tìm được (2 s); còn lại là cảnh code (bình xăng so với bình trong không trọng lượng, đồng hồ áp suất).
+**Hình ảnh & chuyển động:**
+- Cận một động cơ đẩy nhỏ trên góc tàu phụt luồng khí sáng, tàu nhích xoay.
+- So sánh nửa màn hình: bình xăng xe máy (mô hình 3D) có mặt chất lỏng phẳng và phao đo; bên kia bình cầu của tàu, chất lỏng tím vỡ thành các giọt lơ lửng khắp bình.
+- Đồng hồ áp suất 3D, kim tụt mạnh vào vùng đỏ.
+**Góc máy:** cận động cơ đẩy → kéo ra chia đôi màn hình → dolly vào đồng hồ áp suất.
+**Chữ trên hình:**
+- phụ đề "PHƯƠNG ÁN CUỐI: [ĐỘNG CƠ ĐẨY]"
+- nhãn "HYDRAZINE"  (tên chất giữ dạng quốc tế)
+- phụ đề "KHÔNG TRỌNG LƯỢNG: [KHÔNG ĐO ĐƯỢC MỨC]"
+- phụ đề "NGÀY 6/12: [ÁP SUẤT TỤT]"
+**Công thức:** —
+**Âm thanh:** whoosh ngắn (động cơ đẩy), bubble (giọt lơ lửng), downlifter (kim tụt), monitor_beep.
+**Tham chiếu engine:** lathe (vòi động cơ, bình cầu), sphere_mesh (giọt), Scene3 strip/glow (luồng khí), kim đồng hồ quay bằng Rz.
+
+---
+
+### Khung 06 — Im lặng trên quỹ đạo   `[54 tiếng · ~15,9 s]`
+
+**Voice:** Vậy là ngày bảy tháng mười hai, NASA gửi lệnh kết thúc. Ô-đi-sê vẫn lặng lẽ bay quanh Sao Hỏa. Nhiệm vụ chính của nó chỉ khoảng hai năm rưỡi, nhưng nó đã làm việc suốt hai mươi lăm năm, nhờ một định luật vật lí đơn giản giữ hướng cho nó.
+
+**Kiến thức:**
+- Lệnh kết thúc 7/12/2026 (NASA). Nhiệm vụ khoa học chính 2/2002 – 8/2004 (NASA Odyssey mission page). Tàu vẫn còn trên quỹ đạo.
+**Cảnh thật:** 2 s video phóng tên lửa 7/4/2001 (giây 84–86, cắt dọc giữa để bỏ chữ in sẵn) hoặc ảnh `phong_tau_2001.jpg` khi nhắc "hai mươi lăm năm"; kết bằng đường chân trời Sao Hỏa do chính Odyssey chụp (giây 29–34) mờ dần. Trục thời gian là cảnh code.
+**Hình ảnh & chuyển động:**
+- Ăng-ten tàu phát tín hiệu cuối, các đèn trên tàu tắt lần lượt; tấm pin vẫn đón nắng.
+- Camera kéo xa: tàu nhỏ dần trên quỹ đạo, Sao Hỏa xoay, mặt trời lóe ở rìa.
+- Dòng thời gian 2001 → 2004 (đoạn ngắn sáng) rồi kéo dài tới 2026.
+**Góc máy:** cam_dolly lùi xa, drift nhẹ, mờ ra đen.
+**Chữ trên hình:**
+- mốc năm 2001, 2004, 2026 trên trục thời gian (mỗi mốc một nhãn riêng, không dùng dấu chấm ngăn)
+- phụ đề "DỰ KIẾN [2,5 NĂM]" rồi "ĐÃ LÀM [25 NĂM]"
+- dòng ghi nguồn nhỏ góc dưới trái suốt lúc cảnh thật hiện (xem cột "Ghi nguồn trên hình" trong `assets/CREDIT.txt`)
+- phụ đề "CẢM ƠN, [ODYSSEY]"
+**Công thức:** —
+**Âm thanh:** sonar xa, shimmer, gong nhẹ ở cuối.
+**Tham chiếu engine:** planet, Mesh3D tàu (tái dùng khung 1), Scene3 strip quỹ đạo, phu_de, ảnh thật.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Lệnh kết thúc | 7/12/2026 (công bố 8/12) | NASA Mars blog 8/12/2026; VnExpress 10/12 | chắc |
+| Số vòng | hơn 100.000 | NASA mission page; VnExpress | chắc |
+| Kỷ lục | nhiệm vụ hoạt động liên tục lâu nhất quanh một hành tinh khác | NASA | chắc |
+| Phóng / tới Sao Hỏa | 4/2001 / 10/2001 | VnExpress; NASA | chắc |
+| 25 năm | 2001 → 2026 | NASA, Space.com (tiêu đề "25-year mission") | chắc |
+| Bánh đà | phóng với 4; cần ≥ 3; còn 2 sau sự cố đầu 11/2026 | NASA blog 19/11 & 8/12/2026 | chắc |
+| Bánh hỏng đầu tiên | "nhiều năm trước" (nguồn ghi 2012 hoặc 2013) | VnExpress (2013), tổng hợp khác | cần kiểm → nên không nêu năm |
+| Nhiên liệu | hy-đra-zin; không có đồng hồ đo; sụt áp 6/12; còn ~1–2 ngày | NASA blog 8/12/2026 | chắc |
+| Nhiệm vụ chính | 2/2002 – 8/2004 (~2,5 năm) | NASA Odyssey mission page | chắc |
+| Băng nước | băng dồi dào trong lớp đất mặt ở vĩ độ cao, phát hiện qua GRS | NASA, Science 2002 | chắc |
+| Chuyển tiếp | Spirit, Opportunity, Curiosity, Perseverance | NASA; VnExpress | chắc |
+
+## Hiểu sai phổ biến đã tránh
+- "Tàu hết pin / hết điện": không, tàu vẫn có pin mặt trời; vấn đề là không giữ được hướng.
+- "Tàu rơi xuống Sao Hỏa ngay": không, nó vẫn ở trên quỹ đạo.
+- "Bánh đà đẩy tàu đi": bánh đà chỉ làm tàu xoay, không đổi quỹ đạo.
+- "Đo nhiên liệu như ở mặt đất": trong không trọng lượng chất lỏng không lắng xuống, nên không có mức để đo.
+- "Odyssey là tàu duy nhất còn lại": NASA vẫn còn tàu MRO; không nói gì về chuyện này trong video.

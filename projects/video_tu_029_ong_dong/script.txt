@@ -1,0 +1,133 @@
+# Vì sao nam châm rơi chậm trong ống đồng? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #029, Vật lí 12 / Bài 16. Từ thông. Hiện tượng cảm ứng điện từ (mở rộng). Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 121 giây · 7 khung · 411 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Không nêu thời gian rơi cụ thể. Nhiệt độ tăng rất ít, không nói "ống nóng lên rõ".
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Mô phỏng ba lượt rơi bên nhau với ống nhựa, ống đồng liền, ống đồng xẻ dọc. Phóng đại vòng dòng điện ở trên và dưới nam châm. Gắn mũi tên lực hãm.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Ống đồng im lặng
+- Phần 2 — Cơ chế (khung 2–6): Nhìn vào trong ống; Vòng phía dưới; Cực cùng tên; Vòng phía trên; Năng lượng đi đâu
+- Phần 3 — Kết (khung 7): Ống xẻ dọc
+- **Màu cố định:** Ống nhựa: trắng mờ. Ống đồng: cam đồng. Nam châm: cực Bắc đỏ, cực Nam xanh lam. Dòng cảm ứng: vàng. Lực hãm: tím.
+- **Phong cách camera:** Ba ống đứng cạnh nhau, nhìn ngang; cắt vào bên trong ống; cận một vòng dây; lùi ra ba ống ở khung kết.
+
+---
+
+### Khung 01 — Ống đồng im lặng   `[66 tiếng · ~19 s]`
+
+**Voice:** Hai ống dài bằng nhau được dựng đứng trên bàn. Một ống bằng nhựa, một ống bằng đồng. Cùng lúc, mình thả hai nam châm giống nhau vào hai miệng ống. Bên nhựa đã nghe tiếng chạm đáy. Bên đồng vẫn im lặng. Lạ ở chỗ nếu đem nam châm dí vào thành ống đồng, bạn lại chẳng thấy nó dính như trên cửa tủ lạnh.
+
+**Kiến thức:** Hãm điện từ do dòng Foucault trong vật dẫn.
+**Hình ảnh & chuyển động:** Hai ống cao bằng nhau, mỗi ống có một đồng hồ bấm giây ở trên. Thả hai nam châm cùng lúc: ống nhựa chạm đáy, đồng hồ dừng; ống đồng vẫn chạy. Nam châm áp vào thành ống đồng rồi tuột ra, không dính.
+**Góc máy:** Nhìn ngang, hai ống chiếm cả khung.
+**Chữ trên hình:** Nhựa và đồng
+**Công thức:** —
+**Âm thanh:** impact nhỏ khi chạm đáy
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Nhìn vào trong ống   `[55 tiếng · ~16 s]`
+
+**Voice:** Để xem có phải nam châm mắc kẹt, mình xoay góc nhìn vào bên trong ống. Vẫn còn một khe hở quanh nó. Ta thay thành ống đặc bằng hình vẽ rất nhiều vòng dây đồng xếp sát nhau. Bây giờ chỉ tập trung vào một vòng nằm ngay bên dưới nam châm đang rơi.
+
+**Kiến thức:** Thay ống đặc bằng mô hình nhiều vòng dây kín xếp chồng.
+**Hình ảnh & chuyển động:** Mặt cắt dọc ống đồng: nam châm rơi với khe hở quanh. Thành ống biến dần thành chồng vòng dây đồng. Một vòng ngay dưới nam châm sáng lên.
+**Góc máy:** Cắt dọc, phóng vào vòng sáng.
+**Chữ trên hình:** Có khe hở, không kẹt
+**Công thức:** —
+**Âm thanh:** whoosh khi cắt
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Vòng phía dưới   `[37 tiếng · ~11 s]`
+
+**Voice:** Khi nam châm đến gần, từ thông xuyên qua vòng thay đổi. Vì đồng dẫn điện và có đường vòng kín, một dòng điện cảm ứng xuất hiện. Dòng điện này lại tạo ra từ trường riêng.
+
+**Kiến thức:** Từ thông qua vòng biến thiên nên có dòng điện cảm ứng.
+**Hình ảnh & chuyển động:** Nam châm tiến gần vòng dưới: số đường sức xuyên vòng tăng, dòng vàng chạy quanh vòng, vòng sinh đường sức riêng.
+**Góc máy:** Cận vòng dưới, nghiêng 3/4.
+**Chữ trên hình:** Dòng cảm ứng
+**Công thức:** —
+**Âm thanh:** zap nhỏ khi dòng xuất hiện
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Cực cùng tên   `[53 tiếng · ~16 s]`
+
+**Voice:** Ở phía trước nam châm đang tiến tới, tác dụng từ của vòng có xu hướng đẩy nó ra, làm chậm quá trình đến gần. Tô đậm mặt vòng đang đối diện cực của nam châm, bạn sẽ thấy nó đang cư xử như một cực từ cùng tên với cực tiến tới.
+
+**Kiến thức:** Định luật Lenz: dòng cảm ứng chống lại sự biến thiên từ thông.
+**Hình ảnh & chuyển động:** Mặt vòng đối diện cực Bắc tô đỏ, chữ B nhỏ: hai cực cùng tên đẩy nhau. Mũi tên tím hướng lên đặt trên nam châm.
+**Góc máy:** Cận.
+**Chữ trên hình:** Cùng tên: đẩy
+**Công thức:** —
+**Âm thanh:** pop
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Vòng phía trên   `[62 tiếng · ~18 s]`
+
+**Voice:** Đến lúc nam châm đã đi qua, cùng chiếc vòng ấy bây giờ nằm ở phía trên. Từ thông qua vòng đang biến đổi theo chiều ngược lại. Dòng cảm ứng cũng đảo chiều, và vòng có xu hướng kéo nam châm đang rời xa trở lại. Phía dưới đẩy lên, phía trên kéo lên. Cả hai cùng cản chuyển động rơi.
+
+**Kiến thức:** Khi nam châm đi qua, dòng trong vòng đảo chiều và kéo nam châm lại.
+**Hình ảnh & chuyển động:** Nam châm đi qua vòng; vòng giờ ở trên. Dòng vàng đổi chiều, mặt dưới vòng thành cực hút. Hai mũi tên tím: dưới đẩy lên, trên kéo lên.
+**Góc máy:** Lùi ra thấy cả hai vòng.
+**Chữ trên hình:** Dưới đẩy, trên kéo
+**Công thức:** —
+**Âm thanh:** pop cho mỗi mũi tên
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Năng lượng đi đâu   `[65 tiếng · ~19 s]`
+
+**Voice:** Đây là cách định luật Lenz xuất hiện ngay trước mắt. Nhưng phần thế năng mà nam châm mất đi đâu? Dòng điện chạy trong đồng gặp điện trở, khiến ống nhận năng lượng dưới dạng nội năng. Với một lần rơi nhỏ, độ tăng nhiệt độ thường quá ít để bạn cảm nhận bằng tay. Chiếc đồng hồ lại nhận ra tác dụng ngay.
+
+**Kiến thức:** Định luật Lenz; điện năng chuyển thành nội năng qua điện trở.
+**Hình ảnh & chuyển động:** Thanh thế năng của nam châm giảm, thanh nội năng của ống tăng nhẹ; nhiệt kế gần như không nhích. Đồng hồ bấm giây trên ống đồng chạy chậm rõ so với ống nhựa.
+**Góc máy:** Chia màn hình: thanh năng lượng và đồng hồ.
+**Chữ trên hình:** Thế năng → nội năng
+**Công thức:** —
+**Âm thanh:** tick đồng hồ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Ống xẻ dọc   `[73 tiếng · ~21 s]`
+
+**Voice:** Bây giờ hãy xem ống thứ ba. Nó cũng bằng đồng, kích thước gần như cũ, chỉ thêm một đường xẻ chạy dọc từ trên xuống. Những đường vòng quanh ống bị cắt ngang, dòng điện phải tìm các lối đi khác và hiệu ứng hãm giảm rõ rệt. Vậy một vết xẻ rất mảnh đã thay đổi thời gian rơi của vật, dù gần như toàn bộ khối đồng vẫn còn nguyên.
+
+**Kiến thức:** Cắt đường vòng kín làm dòng cảm ứng yếu đi, hãm giảm.
+**Hình ảnh & chuyển động:** Ống thứ ba bằng đồng có khe xẻ dọc. Các vòng dòng vàng bị cắt, chỉ còn xoáy nhỏ. Ba đồng hồ: nhựa nhanh nhất, ống xẻ ở giữa, ống liền chậm nhất.
+**Góc máy:** Nhìn ngang ba ống.
+**Chữ trên hình:** Một vết xẻ đổi thời gian rơi
+**Công thức:** —
+**Âm thanh:** ding khi so ba đồng hồ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Thời gian rơi | Không nêu số, chỉ so sánh nhanh chậm | OpenStax UP2 ch.13 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 13-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/13-summary | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Đồng hút nam châm: đồng không nhiễm từ, hãm là do dòng cảm ứng.
+- Năng lượng biến mất: thế năng chuyển thành nội năng của ống qua điện trở.
+
+## Cần bạn xem khi duyệt
+- Khung 06 đọc "Chiếc đồng hồ lại nhận ra tác dụng ngay" mà lời trước đó chưa nhắc tới đồng hồ. Kế hoạch hình đặt đồng hồ bấm giây trên mỗi ống từ khung 01 để câu này có chỗ dựa.

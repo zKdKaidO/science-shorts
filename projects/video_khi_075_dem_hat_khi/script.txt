@@ -1,0 +1,37 @@
+# Bình khí nặng gấp bảy có chứa nhiều hạt hơn không? — Bản sản xuất theo lời đã duyệt
+
+411 tiếng, khoảng 119 giây trước khi thu. 6 khung. Mã tra cứu 075 chỉ dùng trong hồ sơ.
+
+### Khung 01 — Cân hai bình khí   `[64 tiếng · ~18.5 s]`
+
+**Voice:** Trên bàn có hai bình giống hệt nhau, mỗi bình chứa đúng một lít khí. Mình đã trừ đi khối lượng vỏ bình. Bên trái là helium, bên phải là nitrogen. Số đo bên nitrogen lớn gần gấp bảy lần. Nếu mỗi hạt khí được tính là một, bạn có dám cá bình nặng hơn cũng chứa số hạt nhiều gấp bảy lần không?
+
+### Khung 02 — Mở đồng hồ   `[67 tiếng · ~19.4 s]`
+
+**Voice:** Trước khi đếm, mình mở hai chiếc đồng hồ lúc đầu đã che đi. Áp suất tuyệt đối của cả hai bình đều là một trăm kilopascal. Nhiệt độ cùng bằng ba trăm kelvin. Bây giờ ta có đủ ba dữ kiện, áp suất, thể tích và nhiệt độ. Nếu coi hai khí là lí tưởng, chỉ ba con số ấy đã đủ để tính số hạt.
+
+### Khung 03 — Từ một lít đến số mol   `[75 tiếng · ~21.7 s]`
+
+**Voice:** Mình sẽ tính số mol trước. Một trăm kilopascal là một trăm nghìn pascal. Một lít bằng một phần nghìn mét khối. Nhân hai số ấy với nhau, ta được một trăm joule. Tiếp theo, lấy hằng số khí xấp xỉ tám phẩy ba một, nhân với nhiệt độ ba trăm kelvin. Lấy một trăm chia cho kết quả vừa tính, ta được khoảng không phẩy không bốn mol. Cả hai bình đều như vậy.
+
+### Khung 04 — Đếm từng hạt   `[71 tiếng · ~20.6 s]`
+
+**Voice:** Một mol chứa khoảng sáu phẩy không hai nhân mười mũ hai mươi ba hạt. Nhân với số mol vừa tính, mỗi bình có khoảng hai phẩy bốn nhân mười mũ hai mươi hai hạt khí. Bây giờ hãy phóng to từng hạt một. Bên helium, mỗi hạt là một nguyên tử riêng lẻ. Bên nitrogen, mỗi hạt lại là một phân tử gồm hai nguyên tử liên kết với nhau.
+
+### Khung 05 — Quay lại bàn cân   `[69 tiếng · ~20.0 s]`
+
+**Voice:** Vậy chiếc cân có sai không? Một mol helium nặng khoảng bốn gam. Một mol nitrogen nặng khoảng hai mươi tám gam. Nhân với cùng số mol, bên helium có khoảng không phẩy mười sáu gam, còn bên nitrogen có khoảng một phẩy mười hai gam. Lấy số lớn chia số nhỏ, ta được gần bảy. Hai bên cùng số hạt, nhưng từng hạt bên phải lại nặng hơn.
+
+### Khung 06 — Hạt hay nguyên tử?   `[65 tiếng · ~18.8 s]`
+
+**Voice:** Đó là nguyên lí Avogadro. Cùng thể tích, cùng áp suất và cùng nhiệt độ, hai khí lí tưởng có cùng số hạt. Giờ mình đổi câu hỏi nhé. Nếu đếm từng nguyên tử, bình nào sẽ thắng? Cứ một chấm bên helium, ta thấy một cặp ở bên nitrogen. Bình nặng gần gấp bảy lại chỉ có số nguyên tử gấp đôi bình kia.
+
+## Cách giải và giới hạn
+
+Mỗi bình 1 L ở 100 kPa, 300 K. pV = 100 J. n ≈ 0,040 mol, N ≈ 2,4 × 10²² hạt. Với M làm tròn 4 và 28 g/mol, khối lượng 0,16 và 1,12 g. Phân biệt số hạt với số nguyên tử.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Phạm vi |
+|---|---|---|
+| Phương trình trạng thái và đơn vị, OpenStax | https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |
+| Mô hình phân tử, OpenStax | https://openstax.org/books/university-physics-volume-2/pages/2-summary | Đối chiếu nguyên lí, các số ví dụ do người viết chọn |

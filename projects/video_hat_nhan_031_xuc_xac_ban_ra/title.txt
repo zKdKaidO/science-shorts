@@ -1,0 +1,9 @@
+120 viên xúc xắc giúp ta hiểu chu kì bán rã thế nào?
+
+Thử theo dõi một viên màu vàng giữa 120 viên xúc xắc. Trò chơi mô phỏng cho thấy sự khác nhau giữa dự đoán một lần phân rã và dự đoán cả nhóm.
+
+Nguồn khoa học
+Mô hình phân rã ngẫu nhiên, Exploratorium • https://www.exploratorium.edu/snacks/radioactive-decay-model
+Xúc xắc và đồ thị phân rã, University of York • https://www.york.ac.uk/media/physics/publicandschools/Modelling%20Nuclear%20Decay%20-%20Google%20Spreadsheet.pdf#page=1
+
+#VatLi12 #VatLiHatNhan #KhoaHoc

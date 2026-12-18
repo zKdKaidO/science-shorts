@@ -1,0 +1,362 @@
+[
+ [
+  {
+   "loi": "Trên nhãn của một mẫu vật trong tài liệu",
+   "chu": "Trên nhãn của\nmột mẫu vật trong tài liệu",
+   "co": 44,
+   "t": 0.0
+  },
+  {
+   "loi": "có ghi một nghìn becquerel.",
+   "chu": "có ghi 1 000 Bq.",
+   "co": 58,
+   "t": 1.76
+  },
+  {
+   "loi": "Một người đọc xong hỏi ngay,",
+   "chu": "Một người đọc\nxong hỏi ngay,",
+   "co": 54,
+   "t": 4.1
+  },
+  {
+   "loi": "vậy đứng cạnh nó",
+   "chu": "vậy đứng cạnh nó",
+   "co": 57,
+   "t": 5.82
+  },
+  {
+   "loi": "thì cơ thể nhận bao nhiêu bức xạ?",
+   "chu": "thì cơ thể nhận\nbao nhiêu bức xạ?",
+   "co": 53,
+   "t": 6.72
+  },
+  {
+   "loi": "Nếu bạn đang tìm một phép đổi đơn vị",
+   "chu": "Nếu bạn đang tìm\nmột phép đổi đơn vị",
+   "co": 53,
+   "t": 9.22
+  },
+  {
+   "loi": "giống như đổi kilômét sang mét,",
+   "chu": "giống như đổi\nkilômét sang mét,",
+   "co": 53,
+   "t": 11.28
+  },
+  {
+   "loi": "hãy tạm cất máy tính.",
+   "chu": "hãy tạm cất máy tính.",
+   "co": 55,
+   "t": 13.4
+  },
+  {
+   "loi": "Chúng ta còn thiếu gần như toàn bộ",
+   "chu": "Chúng ta còn thiếu\ngần như toàn bộ",
+   "co": 54,
+   "t": 15.96
+  },
+  {
+   "loi": "hành trình từ nguồn đến người.",
+   "chu": "hành trình\ntừ nguồn đến người.",
+   "co": 54,
+   "t": 17.7
+  }
+ ],
+ [
+  {
+   "loi": "Bắt đầu với chiếc đồng hồ thứ nhất",
+   "chu": "Bắt đầu với chiếc\nđồng hồ thứ nhất",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "đặt ngay tại nguồn.",
+   "chu": "đặt ngay tại nguồn.",
+   "co": 58,
+   "t": 1.44
+  },
+  {
+   "loi": "Một becquerel tương ứng với trung bình",
+   "chu": "Một becquerel\ntương ứng với trung bình",
+   "co": 47,
+   "t": 3.18
+  },
+  {
+   "loi": "một phân rã hạt nhân mỗi giây.",
+   "chu": "một phân rã hạt nhân\nmỗi giây.",
+   "co": 53,
+   "t": 5.58
+  },
+  {
+   "loi": "Vậy mẫu có hoạt độ một nghìn becquerel",
+   "chu": "Vậy mẫu có hoạt độ\n1 000 Bq",
+   "co": 53,
+   "t": 7.8
+  },
+  {
+   "loi": "đang có tốc độ phân rã trung bình",
+   "chu": "đang có tốc độ\nphân rã trung bình",
+   "co": 53,
+   "t": 10.14
+  },
+  {
+   "loi": "một nghìn lần mỗi giây ở thời điểm xét.",
+   "chu": "1 000 lần mỗi giây\nở thời điểm xét.",
+   "co": 53,
+   "t": 12.32
+  },
+  {
+   "loi": "Con số ấy mô tả những gì",
+   "chu": "Con số ấy mô tả\nnhững gì",
+   "co": 53,
+   "t": 15.0
+  },
+  {
+   "loi": "diễn ra bên trong mẫu.",
+   "chu": "diễn ra bên trong mẫu.",
+   "co": 52,
+   "t": 16.94
+  }
+ ],
+ [
+  {
+   "loi": "Mỗi kiểu phân rã có thể",
+   "chu": "Mỗi kiểu phân rã có thể",
+   "co": 52,
+   "t": 0.0
+  },
+  {
+   "loi": "phát ra những loại hạt hoặc photon",
+   "chu": "phát ra những loại\nhạt hoặc photon",
+   "co": 54,
+   "t": 1.6
+  },
+  {
+   "loi": "với năng lượng khác nhau.",
+   "chu": "với năng lượng\nkhác nhau.",
+   "co": 54,
+   "t": 3.52
+  },
+  {
+   "loi": "Một phần bức xạ đi về hướng khác,",
+   "chu": "Một phần bức xạ\nđi về hướng khác,",
+   "co": 54,
+   "t": 5.72
+  },
+  {
+   "loi": "một phần bị vật liệu xung quanh giữ lại.",
+   "chu": "một phần bị vật liệu\nxung quanh giữ lại.",
+   "co": 54,
+   "t": 7.62
+  },
+  {
+   "loi": "Ngay cả phần đi tới cơ thể cũng có thể truyền",
+   "chu": "Ngay cả phần đi tới cơ thể\ncũng có thể truyền",
+   "co": 46,
+   "t": 10.28
+  },
+  {
+   "loi": "một phần năng lượng rồi tiếp tục đi.",
+   "chu": "một phần năng lượng\nrồi tiếp tục đi.",
+   "co": 54,
+   "t": 13.06
+  },
+  {
+   "loi": "Đếm sự kiện ở nguồn vẫn chưa cho biết",
+   "chu": "Đếm sự kiện ở nguồn\nvẫn chưa cho biết",
+   "co": 54,
+   "t": 15.78
+  },
+  {
+   "loi": "bao nhiêu năng lượng dừng lại trong mô.",
+   "chu": "bao nhiêu năng lượng\ndừng lại trong mô.",
+   "co": 54,
+   "t": 18.0
+  }
+ ],
+ [
+  {
+   "loi": "Đồng hồ thứ hai đo liều hấp thụ.",
+   "chu": "Đồng hồ thứ hai đo\nliều hấp thụ.",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "Ta lấy năng lượng",
+   "chu": "Ta lấy năng lượng",
+   "co": 57,
+   "t": 2.14
+  },
+  {
+   "loi": "mà một phần vật chất hấp thụ",
+   "chu": "mà một phần vật chất\nhấp thụ",
+   "co": 53,
+   "t": 3.32
+  },
+  {
+   "loi": "chia cho khối lượng của phần đó.",
+   "chu": "chia cho khối lượng\ncủa phần đó.",
+   "co": 53,
+   "t": 4.8
+  },
+  {
+   "loi": "Một gray nghĩa là mỗi kilôgam hấp thụ một joule.",
+   "chu": "1 Gy nghĩa là\nmỗi kilôgam hấp thụ 1 J.",
+   "co": 51,
+   "t": 7.06
+  },
+  {
+   "loi": "Thử chia đều cùng một joule cho hai kilôgam vật chất xem.",
+   "chu": "Thử chia đều cùng 1 J\ncho 2 kg vật chất xem.",
+   "co": 53,
+   "t": 10.6
+  },
+  {
+   "loi": "Mỗi kilôgam giờ nhận nửa joule,",
+   "chu": "Mỗi kilôgam\ngiờ nhận 0,5 J,",
+   "co": 54,
+   "t": 14.68
+  },
+  {
+   "loi": "nên liều hấp thụ trung bình",
+   "chu": "nên liều hấp thụ\ntrung bình",
+   "co": 54,
+   "t": 16.68
+  },
+  {
+   "loi": "cũng chỉ còn nửa gray.",
+   "chu": "cũng chỉ còn 0,5 Gy.",
+   "co": 58,
+   "t": 18.24
+  }
+ ],
+ [
+  {
+   "loi": "Tới chiếc đồng hồ thứ ba,",
+   "chu": "Tới chiếc đồng hồ thứ ba,",
+   "co": 48,
+   "t": 0.0
+  },
+  {
+   "loi": "ta cần cân nhắc thêm loại bức xạ.",
+   "chu": "ta cần cân nhắc\nthêm loại bức xạ.",
+   "co": 54,
+   "t": 1.14
+  },
+  {
+   "loi": "Cùng liều hấp thụ,",
+   "chu": "Cùng liều hấp thụ,",
+   "co": 58,
+   "t": 3.86
+  },
+  {
+   "loi": "những loại bức xạ khác nhau có thể",
+   "chu": "những loại bức xạ\nkhác nhau có thể",
+   "co": 54,
+   "t": 5.1
+  },
+  {
+   "loi": "gây tác động sinh học khác nhau.",
+   "chu": "gây tác động\nsinh học khác nhau.",
+   "co": 54,
+   "t": 6.88
+  },
+  {
+   "loi": "Trong bảo vệ bức xạ,",
+   "chu": "Trong bảo vệ bức xạ,",
+   "co": 56,
+   "t": 9.12
+  },
+  {
+   "loi": "người ta tính đến loại bức xạ",
+   "chu": "người ta tính đến\nloại bức xạ",
+   "co": 53,
+   "t": 10.46
+  },
+  {
+   "loi": "khi xác định liều tương đương.",
+   "chu": "khi xác định\nliều tương đương.",
+   "co": 53,
+   "t": 12.24
+  },
+  {
+   "loi": "Khi tính liều hiệu dụng,",
+   "chu": "Khi tính liều hiệu dụng,",
+   "co": 53,
+   "t": 14.62
+  },
+  {
+   "loi": "người ta còn xét độ nhạy của từng mô.",
+   "chu": "người ta còn xét\nđộ nhạy của từng mô.",
+   "co": 54,
+   "t": 16.14
+  },
+  {
+   "loi": "Các đại lượng ấy dùng đơn vị sievert.",
+   "chu": "Các đại lượng ấy\ndùng đơn vị sievert.",
+   "co": 54,
+   "t": 18.82
+  }
+ ],
+ [
+  {
+   "loi": "Quay lại nhãn ban đầu,",
+   "chu": "Quay lại nhãn ban đầu,",
+   "co": 52,
+   "t": 0.0
+  },
+  {
+   "loi": "một nghìn becquerel chỉ trả lời câu hỏi",
+   "chu": "1 000 Bq chỉ trả lời\ncâu hỏi",
+   "co": 53,
+   "t": 0.9
+  },
+  {
+   "loi": "nguồn đang biến đổi nhanh chừng nào.",
+   "chu": "nguồn đang biến đổi\nnhanh chừng nào.",
+   "co": 53,
+   "t": 3.52
+  },
+  {
+   "loi": "Muốn đi tiếp cần biết đồng vị,",
+   "chu": "Muốn đi tiếp\ncần biết đồng vị,",
+   "co": 54,
+   "t": 5.72
+  },
+  {
+   "loi": "đường phơi nhiễm, khoảng cách,",
+   "chu": "đường phơi nhiễm,\nkhoảng cách,",
+   "co": 54,
+   "t": 7.68
+  },
+  {
+   "loi": "thời gian và nhiều điều kiện khác.",
+   "chu": "thời gian và nhiều\nđiều kiện khác.",
+   "co": 54,
+   "t": 9.58
+  },
+  {
+   "loi": "Lần tới thấy hai bản tin",
+   "chu": "Lần tới thấy hai bản tin",
+   "co": 51,
+   "t": 12.34
+  },
+  {
+   "loi": "đưa hai con số bức xạ rất khác nhau,",
+   "chu": "đưa hai con số bức xạ\nrất khác nhau,",
+   "co": 53,
+   "t": 14.1
+  },
+  {
+   "loi": "hãy xem tên chiếc đồng hồ",
+   "chu": "hãy xem tên chiếc đồng hồ",
+   "co": 45,
+   "t": 16.24
+  },
+  {
+   "loi": "mà mỗi bản tin đang đọc trước khi so độ lớn.",
+   "chu": "mà mỗi bản tin đang đọc\ntrước khi so độ lớn.",
+   "co": 49,
+   "t": 18.1
+  }
+ ]
+]

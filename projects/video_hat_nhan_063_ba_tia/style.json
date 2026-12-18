@@ -1,0 +1,28 @@
+{
+  "tag": "BỨC XẠ TRONG ĐIỆN TRƯỜNG",
+  "moods": [
+    "bi_an",
+    "bi_an",
+    "kham_pha",
+    "kham_pha",
+    "kham_pha",
+    "nhe_nhang"
+  ],
+  "cues": {
+    "1": [
+      "pop",
+      -37
+    ],
+    "2": [
+      "tick",
+      -36
+    ],
+    "5": [
+      "glass_ping",
+      -40
+    ]
+  },
+  "photo": {},
+  "bg": 2,
+  "accent": "ffb778"
+}

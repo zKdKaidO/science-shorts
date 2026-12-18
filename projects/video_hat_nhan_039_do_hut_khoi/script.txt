@@ -1,0 +1,117 @@
+# Hạt nhân helium có đủ 4 hạt, vì sao cân lại nhẹ hơn? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Chương:** Vật lí hạt nhân, Vật lí 12, Bài 22 +. Bài tra cứu 039 chỉ dùng nội bộ.
+**Thời lượng:** khoảng 120 giây · 6 khung · 411 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây và 0,5 giây cho mỗi khung. Mốc sơ bộ, chốt theo giọng sau duyệt.
+**Đọc:** Giữ chính tả thuật ngữ. Chỉ đọc dòng Voice. Không đọc kí hiệu công thức.
+**Ranh giới nội dung:** Không trộn khối lượng nguyên tử với khối lượng nhân. Bi trong hõm chỉ minh họa mức năng lượng. Năng lượng toàn hệ bảo toàn.
+**Tin gốc (móc):** Bài học theo chủ đề. Xem nguồn chuyên môn ở cuối bài.
+
+## Bố cục
+- Mở đầu — Hai bàn cân
+- Cơ chế — Tách hạt → Viên bi và hõm → Khoanh phần được cân → Độ hụt khối
+- Kết — Đọc tiêu đề cột
+- **Màu cố định:** Proton đỏ, neutron xám, chênh lệch hổ phách.
+- **Phong cách camera:** Cân trực diện, cắt ngang hõm rồi trở lại hai số cân.
+- **Trên hình:** Khối lượng hạt rời ≈ 4,031883 u. Hạt nhân ≈ 4,001506 u. Lấy hiệu ≈ 0,030377 u. Nhân 931,494 MeV/u được khoảng 28,3 MeV. Dùng số chưa làm tròn khi tính.
+- Phụ đề nguyên cụm ý, đổi cỡ theo bề rộng. Giữ số cùng đơn vị và từ ghép cùng dòng. Mỗi thời điểm chỉ một phép tính, để đủ hai toán hạng đến lúc có kết quả. Không đưa số thứ tự bài lên video.
+
+---
+
+### Khung 01 — Hai bàn cân   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Trên một chiếc cân tưởng tượng, mình đặt hai proton và hai neutron cách xa nhau, tất cả đều đứng yên. Ghi lại tổng khối lượng. Trên chiếc cân thứ hai là hạt nhân của đồng vị helium bốn gồm đúng hai proton và hai neutron ấy đã liên kết với nhau. Bốn hạt vẫn đủ, thế mà bên thứ hai lại nhẹ hơn. Có phải chiếc cân bị lỗi?
+
+**Kiến thức:** Cùng hai proton, hai neutron. Đối chiếu nguồn 1.
+**Hình ảnh & chuyển động:** Đặt bốn hạt cách xa trên cân trái, một hạt nhân helium-4 trên cân phải. Hai chỉ số dùng u, chỉ cân hạt nhân.
+**Góc máy:** Toàn cảnh mở câu hỏi.
+**Chữ trên hình:** Cùng hai proton, hai neutron
+**Công thức:** 2mₚ + 2mₙ ≈ 4,031883 u
+**Âm thanh:** Nhấn nhẹ khi đặt câu hỏi.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 02 — Tách hạt   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Trước khi trả lời, mình sẽ đổi sang một câu hỏi khác. Nếu muốn tháo hạt nhân helium ấy thành bốn hạt tự do rồi đưa chúng ra xa nhau, bạn có phải cung cấp năng lượng không? Câu trả lời là có. Khi các hạt ở rất gần nhau trong hạt nhân bền, tương tác hạt nhân giữ chúng trong một trạng thái có năng lượng thấp.
+
+**Kiến thức:** Tách ra cần năng lượng. Đối chiếu nguồn 2.
+**Hình ảnh & chuyển động:** Nhấc từng hạt khỏi cụm theo sơ đồ mức năng lượng. Mũi tên đi lên biểu diễn năng lượng cần cấp.
+**Góc máy:** Cận chi tiết đối chiếu.
+**Chữ trên hình:** Tách ra cần năng lượng
+**Công thức:** —
+**Âm thanh:** Tách nhịp khi đổi trạng thái.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 03 — Viên bi và hõm   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Hãy hình dung một viên bi nằm dưới đáy hõm. Bạn phải bỏ công đưa nó lên mặt bàn. Chiều ngược lại, khi bi lăn xuống và nằm yên dưới đáy, phần năng lượng chênh lệch phải truyền đi đâu đó. Hình ảnh này giúp ta theo dõi mức năng lượng, dù lực giữ các hạt trong lõi nguyên tử khác hẳn trọng lực kéo viên bi.
+
+**Kiến thức:** Mức năng lượng thấp hơn. Đối chiếu nguồn 2.
+**Hình ảnh & chuyển động:** Bi lăn vào hõm rồi dừng sau khi truyền năng lượng ra ngoài. Muốn nâng trở lại phải cung cấp năng lượng. Ghi rõ phép ví von.
+**Góc máy:** Cắt vào mô hình.
+**Chữ trên hình:** Mức năng lượng thấp hơn
+**Công thức:** —
+**Âm thanh:** Giảm nhạc dưới phần giải thích.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+### Khung 04 — Khoanh phần được cân   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Khi hình thành hạt nhân, bức xạ hoặc các hạt khác có thể mang năng lượng đi. Lúc cân, ta chỉ đặt hạt nhân lên đĩa. Năng lượng nghỉ của nó thấp hơn tổng năng lượng nghỉ của bốn hạt rời. Nếu tính cả phần đã truyền ra ngoài, năng lượng toàn hệ vẫn được bảo toàn.
+
+**Kiến thức:** Năng lượng truyền ra ngoài. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Vẽ biên quanh hạt nhân, giữ sóng bức xạ ở phía ngoài. Mở rộng biên cho thấy tổng năng lượng vẫn còn đủ.
+**Góc máy:** Chính diện, giữ điểm neo.
+**Chữ trên hình:** Năng lượng truyền ra ngoài
+**Công thức:** mα ≈ 4,001506 u
+**Âm thanh:** Để lời dẫn rõ, không chồng hiệu ứng.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 05 — Độ hụt khối   `[79 tiếng · ~23.1 s]`
+
+**Voice:** Giờ nhìn hai số trên cân, cùng tính bằng đơn vị khối lượng nguyên tử. Lấy tổng khối lượng bốn hạt rời trừ đi khối lượng hạt nhân, ta được độ hụt khối, xấp xỉ không phẩy không ba đơn vị khối lượng nguyên tử. Theo hệ thức của Einstein, nhân phần chênh lệch này với bình phương tốc độ ánh sáng, ta được năng lượng liên kết, khoảng hai mươi tám phẩy ba triệu electron volt.
+
+**Kiến thức:** Khối lượng hạt rời trừ khối lượng nhân. Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Giữ hai số cân cùng lúc. Thay số vào phép trừ, được 0,030377 u rồi đổi bằng 931,494 MeV/u. Hiện từng bước trên cùng một dòng công thức.
+**Góc máy:** Cận kết quả.
+**Chữ trên hình:** Hạt rời trừ hạt nhân
+**Công thức:** Eₗₖ = (2mₚ + 2mₙ − mα)c² ≈ 28,3 MeV
+**Âm thanh:** Một nhịp xác nhận kết quả.
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula.
+
+---
+
+### Khung 06 — Đọc tiêu đề cột   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Nếu bạn bấm ra một số hơi khác, hãy xem lại tên cột trong bảng tra. Khối lượng nguyên tử helium trung hòa còn tính cả hai electron. Chiếc cân của mình chỉ so các hạt trong lõi nên phải dùng đúng khối lượng hạt nhân. Bốn hạt vẫn đủ. Chính độ lệch trên cân cho biết năng lượng tối thiểu cần để tách chúng ra xa nhau.
+
+**Kiến thức:** Khối lượng nhân hay nguyên tử? Đối chiếu nguồn 1, 2.
+**Hình ảnh & chuyển động:** Đưa hai electron vào rồi ra khỏi đường biên. Chọn đúng cột hạt nhân. Quay về độ lệch của cân và mũi tên tách hạt.
+**Góc máy:** Trở lại bố cục mở đầu.
+**Chữ trên hình:** Khối lượng nhân hay nguyên tử?
+**Công thức:** —
+**Âm thanh:** Hạ nền sau câu chốt.
+**Tham chiếu engine:** core.visual, core.the_chu.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Nội dung | Giá trị và điều kiện | Nguồn | Trạng thái |
+|---|---|---|---|
+| Năng lượng liên kết qua chênh lệch khối lượng nghỉ của các hạt rời và nhân helium-4. | mₚ = 1,0072764665789 u, mₙ = 1,00866491606 u, mα = 4,001506179129 u. Chênh ≈ 0,030376586 u. 1 u c² ≈ 931,494104 MeV. Kết quả ≈ 28,29561 MeV. | 1, 2 | chắc |
+
+## Bảng nguồn
+| # | Nội dung đối chiếu | Đơn vị | Ngày tra cứu | Link | Khung |
+|---|---|---|---|---|---|
+| 1 | Hằng số CODATA 2022 và khối lượng hạt | NIST | 18/12/2026 | https://physics.nist.gov/cuu/pdf/all.pdf#page=6 | 1, 4–6 |
+| 2 | Năng lượng liên kết của helium-4 | UMass Amherst | 18/12/2026 | https://people.umass.edu/kastor/energy/pdflectures/Lecture-21.pdf#page=22 | 2–6 |
+
+## Hiểu sai phổ biến đã tránh
+- Không trộn khối lượng nguyên tử với khối lượng nhân. Bi trong hõm chỉ minh họa mức năng lượng. Năng lượng toàn hệ bảo toàn.

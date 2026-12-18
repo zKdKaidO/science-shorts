@@ -1,0 +1,350 @@
+[
+ [
+  {
+   "loi": "Trên khay có một trăm hai mươi viên xúc xắc.",
+   "chu": "Trên khay có\n120 viên xúc xắc.",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "Mình đánh dấu một viên màu vàng",
+   "chu": "Mình đánh dấu\nmột viên màu vàng",
+   "co": 53,
+   "t": 2.14
+  },
+  {
+   "loi": "rồi nhờ bạn đoán",
+   "chu": "rồi nhờ bạn đoán",
+   "co": 57,
+   "t": 3.9
+  },
+  {
+   "loi": "sau mấy lần lắc nó sẽ biến mất.",
+   "chu": "sau mấy lần lắc\nnó sẽ biến mất.",
+   "co": 53,
+   "t": 5.1
+  },
+  {
+   "loi": "Luật chơi chỉ có một dòng.",
+   "chu": "Luật chơi\nchỉ có một dòng.",
+   "co": 54,
+   "t": 7.68
+  },
+  {
+   "loi": "Sau mỗi lần lắc,",
+   "chu": "Sau mỗi lần lắc,",
+   "co": 58,
+   "t": 10.02
+  },
+  {
+   "loi": "viên nào ra mặt sáu sẽ bị lấy khỏi khay.",
+   "chu": "viên nào ra mặt sáu\nsẽ bị lấy khỏi khay.",
+   "co": 54,
+   "t": 11.1
+  },
+  {
+   "loi": "Những viên còn lại được lắc tiếp.",
+   "chu": "Những viên còn lại\nđược lắc tiếp.",
+   "co": 54,
+   "t": 13.96
+  },
+  {
+   "loi": "Bạn chọn lượt nào cho viên màu vàng?",
+   "chu": "Bạn chọn lượt nào\ncho viên màu vàng?",
+   "co": 54,
+   "t": 16.12
+  }
+ ],
+ [
+  {
+   "loi": "Lượt đầu, dự kiến khoảng",
+   "chu": "Lượt đầu,\ndự kiến khoảng",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "hai mươi viên rời cuộc chơi.",
+   "chu": "20 viên rời cuộc chơi.",
+   "co": 56,
+   "t": 1.7
+  },
+  {
+   "loi": "Nhưng ở lượt tiếp theo",
+   "chu": "Nhưng ở lượt tiếp theo",
+   "co": 52,
+   "t": 3.22
+  },
+  {
+   "loi": "ta chỉ còn khoảng một trăm viên để lắc,",
+   "chu": "ta chỉ còn khoảng\n100 viên để lắc,",
+   "co": 53,
+   "t": 4.84
+  },
+  {
+   "loi": "nên số bị lấy đi trung bình",
+   "chu": "nên số bị lấy đi\ntrung bình",
+   "co": 54,
+   "t": 7.06
+  },
+  {
+   "loi": "giảm xuống còn gần mười bảy.",
+   "chu": "giảm xuống còn gần 17.",
+   "co": 52,
+   "t": 9.12
+  },
+  {
+   "loi": "Nếu bạn cứ trừ đều hai mươi viên mỗi lượt,",
+   "chu": "Nếu bạn cứ trừ đều\n20 viên mỗi lượt,",
+   "co": 54,
+   "t": 11.02
+  },
+  {
+   "loi": "đến lần thứ sáu",
+   "chu": "đến lần thứ sáu",
+   "co": 57,
+   "t": 13.76
+  },
+  {
+   "loi": "chiếc khay đáng lẽ phải trống trơn.",
+   "chu": "chiếc khay đáng lẽ\nphải trống trơn.",
+   "co": 54,
+   "t": 14.98
+  },
+  {
+   "loi": "Nhìn xem, vẫn còn khá nhiều.",
+   "chu": "Nhìn xem, vẫn còn\nkhá nhiều.",
+   "co": 54,
+   "t": 17.22
+  }
+ ],
+ [
+  {
+   "loi": "Mỗi viên có năm cơ hội trên sáu",
+   "chu": "Mỗi viên có\nnăm cơ hội trên sáu",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "để ở lại sau một lượt.",
+   "chu": "để ở lại\nsau một lượt.",
+   "co": 53,
+   "t": 1.62
+  },
+  {
+   "loi": "Muốn tính số còn lại trung bình,",
+   "chu": "Muốn tính số còn lại\ntrung bình,",
+   "co": 54,
+   "t": 3.68
+  },
+  {
+   "loi": "mình cứ nhân tiếp với năm phần sáu.",
+   "chu": "mình cứ nhân tiếp\nvới năm phần sáu.",
+   "co": 54,
+   "t": 5.46
+  },
+  {
+   "loi": "Sau bốn lượt, dự kiến còn khoảng năm mươi tám viên,",
+   "chu": "Sau bốn lượt, dự kiến\ncòn khoảng 58 viên,",
+   "co": 54,
+   "t": 8.04
+  },
+  {
+   "loi": "gần một nửa ban đầu.",
+   "chu": "gần một nửa ban đầu.",
+   "co": 56,
+   "t": 11.52
+  },
+  {
+   "loi": "Sau tám lượt, còn chừng hai mươi tám viên.",
+   "chu": "Sau tám lượt,\ncòn chừng 28 viên.",
+   "co": 54,
+   "t": 13.3
+  },
+  {
+   "loi": "Thử lại với mười hai nghìn viên,",
+   "chu": "Thử lại với 12 000 viên,",
+   "co": 55,
+   "t": 16.42
+  },
+  {
+   "loi": "đường biểu diễn tỉ lệ còn lại thường bám",
+   "chu": "đường biểu diễn tỉ lệ\ncòn lại thường bám",
+   "co": 54,
+   "t": 18.48
+  },
+  {
+   "loi": "sát đường dự kiến hơn.",
+   "chu": "sát đường dự kiến hơn.",
+   "co": 53,
+   "t": 21.02
+  }
+ ],
+ [
+  {
+   "loi": "Chúng ta vừa mô phỏng một đặc tính quan trọng",
+   "chu": "Chúng ta vừa mô phỏng\nmột đặc tính quan trọng",
+   "co": 47,
+   "t": 0.0
+  },
+  {
+   "loi": "của phân rã phóng xạ.",
+   "chu": "của phân rã phóng xạ.",
+   "co": 53,
+   "t": 2.18
+  },
+  {
+   "loi": "Với rất nhiều hạt nhân",
+   "chu": "Với rất nhiều hạt nhân",
+   "co": 53,
+   "t": 4.2
+  },
+  {
+   "loi": "cùng loại, ta có thể dự báo",
+   "chu": "cùng loại,\nta có thể dự báo",
+   "co": 54,
+   "t": 5.6
+  },
+  {
+   "loi": "khá tốt phần còn lại sau một khoảng thời gian.",
+   "chu": "khá tốt phần còn lại sau\nmột khoảng thời gian.",
+   "co": 48,
+   "t": 7.56
+  },
+  {
+   "loi": "Khoảng thời gian để số hạt nhân",
+   "chu": "Khoảng thời gian\nđể số hạt nhân",
+   "co": 54,
+   "t": 10.14
+  },
+  {
+   "loi": "chưa phân rã trung bình giảm còn",
+   "chu": "chưa phân rã\ntrung bình giảm còn",
+   "co": 54,
+   "t": 11.86
+  },
+  {
+   "loi": "một nửa được gọi là chu kì bán rã.",
+   "chu": "một nửa được gọi\nlà chu kì bán rã.",
+   "co": 54,
+   "t": 14.32
+  }
+ ],
+ [
+  {
+   "loi": "Giờ chỉ còn một nhóm nhỏ",
+   "chu": "Giờ chỉ còn\nmột nhóm nhỏ",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "và viên vàng vẫn ở trên khay.",
+   "chu": "và viên vàng\nvẫn ở trên khay.",
+   "co": 53,
+   "t": 1.34
+  },
+  {
+   "loi": "Nó đã thoát tám lượt liên tiếp.",
+   "chu": "Nó đã thoát\ntám lượt liên tiếp.",
+   "co": 54,
+   "t": 2.94
+  },
+  {
+   "loi": "Có phải lần sau cơ hội",
+   "chu": "Có phải lần sau cơ hội",
+   "co": 55,
+   "t": 5.16
+  },
+  {
+   "loi": "xuất hiện mặt sáu sẽ cao hơn để bù lại?",
+   "chu": "xuất hiện mặt sáu\nsẽ cao hơn để bù lại?",
+   "co": 54,
+   "t": 6.94
+  },
+  {
+   "loi": "Với xúc xắc cân đối, mỗi lượt độc lập,",
+   "chu": "Với xúc xắc cân đối,\nmỗi lượt độc lập,",
+   "co": 54,
+   "t": 9.7
+  },
+  {
+   "loi": "cơ hội vẫn là một phần sáu.",
+   "chu": "cơ hội vẫn là\nmột phần sáu.",
+   "co": 54,
+   "t": 11.96
+  },
+  {
+   "loi": "Một hạt nhân thuộc loại đang xét",
+   "chu": "Một hạt nhân thuộc\nloại đang xét",
+   "co": 54,
+   "t": 14.4
+  },
+  {
+   "loi": "cũng chẳng có chiếc đồng hồ đếm ngược",
+   "chu": "cũng chẳng có chiếc\nđồng hồ đếm ngược",
+   "co": 54,
+   "t": 16.16
+  },
+  {
+   "loi": "riêng để báo nó đã quá hạn.",
+   "chu": "riêng để báo\nnó đã quá hạn.",
+   "co": 54,
+   "t": 17.82
+  }
+ ],
+ [
+  {
+   "loi": "Ngoài tự nhiên, phân rã xảy ra liên tục",
+   "chu": "Ngoài tự nhiên,\nphân rã xảy ra liên tục",
+   "co": 51,
+   "t": 0.0
+  },
+  {
+   "loi": "trong thời gian, chẳng cần ai lắc khay.",
+   "chu": "trong thời gian,\nchẳng cần ai lắc khay.",
+   "co": 52,
+   "t": 2.26
+  },
+  {
+   "loi": "Hãy chạy lại trò chơi lần nữa.",
+   "chu": "Hãy chạy lại\ntrò chơi lần nữa.",
+   "co": 53,
+   "t": 5.26
+  },
+  {
+   "loi": "Viên vàng có thể biến mất ngay ở lượt đầu,",
+   "chu": "Viên vàng có thể biến mất\nngay ở lượt đầu,",
+   "co": 47,
+   "t": 7.3
+  },
+  {
+   "loi": "trong khi hình dáng đường cong",
+   "chu": "trong khi hình dáng\nđường cong",
+   "co": 54,
+   "t": 9.8
+  },
+  {
+   "loi": "của cả khay vẫn rất quen thuộc.",
+   "chu": "của cả khay\nvẫn rất quen thuộc.",
+   "co": 54,
+   "t": 11.48
+  },
+  {
+   "loi": "Bạn có thể thắng khi dự báo số đông",
+   "chu": "Bạn có thể thắng\nkhi dự báo số đông",
+   "co": 54,
+   "t": 13.94
+  },
+  {
+   "loi": "mà chẳng có cách nào bảo đảm đoán",
+   "chu": "mà chẳng có cách nào\nbảo đảm đoán",
+   "co": 53,
+   "t": 16.68
+  },
+  {
+   "loi": "đúng số phận của riêng một viên.",
+   "chu": "đúng số phận\ncủa riêng một viên.",
+   "co": 54,
+   "t": 18.96
+  }
+ ]
+]

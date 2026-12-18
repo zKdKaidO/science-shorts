@@ -1,0 +1,146 @@
+[
+ [
+  [
+   0,
+   "Chọn lượt cho viên vàng",
+   "120 viên xúc xắc",
+   ""
+  ],
+  [
+   10.02,
+   "Ra mặt 6 là rời khay",
+   "Các lượt độc lập",
+   ""
+  ],
+  [
+   16.12,
+   "Thử đoán trước",
+   "Theo dõi viên màu vàng",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Lượt đầu",
+   "Số rời khay dự kiến",
+   "120\\times\\frac{1}{6}=20"
+  ],
+  [
+   3.22,
+   "Chỉ còn khoảng 100 viên",
+   "Số rời khay dự kiến",
+   "100\\times\\frac{1}{6}\\approx 17"
+  ],
+  [
+   11.02,
+   "Trừ đều 20 viên?",
+   "Dự đoán sai",
+   "120-6\\times20=0"
+  ],
+  [
+   17.22,
+   "Vẫn còn nhiều viên",
+   "Lượt 6, một lần mô phỏng",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Cơ hội ở lại",
+   "Năm mặt được giữ",
+   "1-\\frac{1}{6}=\\frac{5}{6}"
+  ],
+  [
+   8.04,
+   "Lượt thứ tư",
+   "Số viên còn lại trung bình",
+   "120(5/6)^4\\approx58"
+  ],
+  [
+   13.3,
+   "Lượt thứ tám",
+   "Số viên còn lại trung bình",
+   "120(5/6)^8\\approx28"
+  ],
+  [
+   16.42,
+   "Khi khay lớn hơn",
+   "So tỉ lệ còn lại",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Từ xúc xắc đến phân rã",
+   "Biến đổi ngẫu nhiên",
+   ""
+  ],
+  [
+   4.2,
+   "Quy luật của cả nhóm",
+   "Kì vọng theo thời gian",
+   ""
+  ],
+  [
+   9.22,
+   "Chu kì bán rã",
+   "Mỗi chu kì giảm một nửa",
+   "N=N_0\\,2^{-t/T}"
+  ]
+ ],
+ [
+  [
+   0,
+   "Tám lượt chưa ra 6",
+   "Viên vàng vẫn còn",
+   ""
+  ],
+  [
+   5.16,
+   "Có cần bù lại?",
+   "Lượt tiếp theo",
+   ""
+  ],
+  [
+   9.7,
+   "Lượt mới, cơ hội cũ",
+   "Xác suất rời khay",
+   "P(6)=\\frac{1}{6}"
+  ],
+  [
+   14.4,
+   "Không có hạn chót",
+   "Ngẫu nhiên với từng hạt",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Thời gian liên tục",
+   "Lượt lắc chỉ là mô hình",
+   ""
+  ],
+  [
+   5.26,
+   "Đổi lần mô phỏng",
+   "Viên vàng có thể rời ngay",
+   ""
+  ],
+  [
+   9.8,
+   "Ba lần chơi",
+   "Đường cong tương tự",
+   ""
+  ],
+  [
+   13.94,
+   "Dự báo được số đông",
+   "Còn một viên thì sao?",
+   ""
+  ]
+ ]
+]

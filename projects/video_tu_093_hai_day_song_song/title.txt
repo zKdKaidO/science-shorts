@@ -1,0 +1,10 @@
+Hai dây điện song song biết hút hay đẩy nhau bằng cách nào?
+
+Hai sợi dây kim loại mảnh treo song song, cách nhau một khoảng nhỏ. Mình bật dòng điện, hai dây cong vào giữa như muốn chạm nhau. Đảo chiều dòng trong đúng một dây, cả hai lại tránh xa. Nếu đảo chiều đồng thời cả hai dây ngay từ đầu, chúng sẽ hút hay đẩy? Hãy giữ đáp án tới cuối.
+
+Vật lí 12 • Bài 15 + • Từ trường
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/12-summary
+https://openstax.org/books/university-physics-volume-2/pages/12-3-magnetic-force-between-two-parallel-currents

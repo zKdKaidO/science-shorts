@@ -1,0 +1,350 @@
+[
+ [
+  {
+   "loi": "Trên màn hình là một nguồn",
+   "chu": "Trên màn hình\nlà một nguồn",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "phát bức xạ giả lập và một máy đếm nhỏ.",
+   "chu": "phát bức xạ giả lập\nvà một máy đếm nhỏ.",
+   "co": 54,
+   "t": 1.14
+  },
+  {
+   "loi": "Ở vị trí đầu tiên, máy ghi trung bình",
+   "chu": "Ở vị trí đầu tiên,\nmáy ghi trung bình",
+   "co": 54,
+   "t": 3.58
+  },
+  {
+   "loi": "bốn trăm hai mươi xung trong một phút.",
+   "chu": "420 xung\ntrong một phút.",
+   "co": 54,
+   "t": 6.16
+  },
+  {
+   "loi": "Mình kéo đầu dò ra xa gấp đôi.",
+   "chu": "Mình kéo đầu dò\nra xa gấp đôi.",
+   "co": 54,
+   "t": 8.66
+  },
+  {
+   "loi": "Có bạn đoán còn hai trăm mười xung.",
+   "chu": "Có bạn đoán\ncòn 210 xung.",
+   "co": 54,
+   "t": 10.98
+  },
+  {
+   "loi": "Có bạn chia bốn, ra một trăm lẻ năm.",
+   "chu": "Có bạn chia bốn, ra 105.",
+   "co": 51,
+   "t": 13.16
+  },
+  {
+   "loi": "Điều thú vị là cả hai đều chưa trúng.",
+   "chu": "Điều thú vị là\ncả hai đều chưa trúng.",
+   "co": 52,
+   "t": 15.88
+  }
+ ],
+ [
+  {
+   "loi": "Trước tiên, ta bỏ nguồn",
+   "chu": "Trước tiên,\nta bỏ nguồn",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "ra khỏi mô phỏng.",
+   "chu": "ra khỏi mô phỏng.",
+   "co": 58,
+   "t": 1.4
+  },
+  {
+   "loi": "Chiếc máy vẫn ghi trung bình",
+   "chu": "Chiếc máy vẫn ghi\ntrung bình",
+   "co": 53,
+   "t": 2.48
+  },
+  {
+   "loi": "hai mươi xung mỗi phút.",
+   "chu": "20 xung mỗi phút.",
+   "co": 57,
+   "t": 3.92
+  },
+  {
+   "loi": "Trong những phép đo thật,",
+   "chu": "Trong những\nphép đo thật,",
+   "co": 54,
+   "t": 5.64
+  },
+  {
+   "loi": "tín hiệu nền có thể đến từ bức xạ tự nhiên",
+   "chu": "tín hiệu nền có thể\nđến từ bức xạ tự nhiên",
+   "co": 54,
+   "t": 7.06
+  },
+  {
+   "loi": "và những đóng góp khác của hệ đo.",
+   "chu": "và những đóng góp\nkhác của hệ đo.",
+   "co": 54,
+   "t": 9.74
+  },
+  {
+   "loi": "Ta lấy bốn trăm hai mươi trừ hai mươi,",
+   "chu": "Ta lấy 420 trừ 20,",
+   "co": 52,
+   "t": 12.36
+  },
+  {
+   "loi": "còn bốn trăm xung mỗi phút do riêng nguồn này.",
+   "chu": "còn 400 xung mỗi phút\ndo riêng nguồn này.",
+   "co": 53,
+   "t": 14.76
+  }
+ ],
+ [
+  {
+   "loi": "Giờ hãy tưởng tượng nguồn này rất nhỏ,",
+   "chu": "Giờ hãy tưởng tượng\nnguồn này rất nhỏ,",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "phát photon đều theo mọi hướng",
+   "chu": "phát photon đều\ntheo mọi hướng",
+   "co": 54,
+   "t": 2.26
+  },
+  {
+   "loi": "và môi trường gần như không hấp thụ chúng.",
+   "chu": "và môi trường gần như\nkhông hấp thụ chúng.",
+   "co": 53,
+   "t": 4.18
+  },
+  {
+   "loi": "Mình vẽ một mặt cầu bao quanh nguồn.",
+   "chu": "Mình vẽ một mặt cầu\nbao quanh nguồn.",
+   "co": 54,
+   "t": 6.96
+  },
+  {
+   "loi": "Các photon tỏa ra khắp mặt cầu.",
+   "chu": "Các photon\ntỏa ra khắp mặt cầu.",
+   "co": 54,
+   "t": 9.64
+  },
+  {
+   "loi": "Đầu dò chỉ hứng được phần lọt vào",
+   "chu": "Đầu dò chỉ hứng được\nphần lọt vào",
+   "co": 53,
+   "t": 12.12
+  },
+  {
+   "loi": "diện tích nhỏ nó chiếm.",
+   "chu": "diện tích nhỏ nó chiếm.",
+   "co": 52,
+   "t": 14.04
+  },
+  {
+   "loi": "Mình giữ nguyên ô vuông đánh dấu",
+   "chu": "Mình giữ nguyên\nô vuông đánh dấu",
+   "co": 54,
+   "t": 15.98
+  },
+  {
+   "loi": "diện tích đầu dò trên cả hai mặt cầu",
+   "chu": "diện tích đầu dò\ntrên cả hai mặt cầu",
+   "co": 54,
+   "t": 18.28
+  },
+  {
+   "loi": "để bạn có thể so ngay bằng mắt.",
+   "chu": "để bạn có thể so\nngay bằng mắt.",
+   "co": 54,
+   "t": 20.3
+  }
+ ],
+ [
+  {
+   "loi": "Khi bán kính tăng gấp đôi,",
+   "chu": "Khi bán kính\ntăng gấp đôi,",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "diện tích mặt cầu tăng gấp bốn.",
+   "chu": "diện tích mặt cầu\ntăng gấp bốn.",
+   "co": 54,
+   "t": 1.28
+  },
+  {
+   "loi": "Cùng số photon giờ trải ra diện tích lớn gấp bốn,",
+   "chu": "Cùng số photon giờ trải\nra diện tích lớn gấp bốn,",
+   "co": 48,
+   "t": 3.46
+  },
+  {
+   "loi": "nên một đầu dò nhỏ đặt vuông góc",
+   "chu": "nên một đầu dò nhỏ\nđặt vuông góc",
+   "co": 53,
+   "t": 7.08
+  },
+  {
+   "loi": "với hướng tới sẽ nhận",
+   "chu": "với hướng tới sẽ nhận",
+   "co": 55,
+   "t": 9.12
+  },
+  {
+   "loi": "trung bình khoảng một phần tư",
+   "chu": "trung bình khoảng\nmột phần tư",
+   "co": 53,
+   "t": 10.52
+  },
+  {
+   "loi": "tín hiệu ban đầu.",
+   "chu": "tín hiệu ban đầu.",
+   "co": 57,
+   "t": 11.92
+  },
+  {
+   "loi": "Bốn trăm chia bốn còn một trăm.",
+   "chu": "400 chia 4 còn 100.",
+   "co": 52,
+   "t": 13.3
+  },
+  {
+   "loi": "Vậy màn hình sẽ hiện một trăm ư?",
+   "chu": "Vậy màn hình\nsẽ hiện 100 ư?",
+   "co": 52,
+   "t": 15.78
+  },
+  {
+   "loi": "Nhớ cột màu xám lúc đầu nhé.",
+   "chu": "Nhớ cột màu xám\nlúc đầu nhé.",
+   "co": 54,
+   "t": 18.22
+  }
+ ],
+ [
+  {
+   "loi": "Cộng hai mươi xung nền vào một trăm,",
+   "chu": "Cộng 20 xung nền vào 100,",
+   "co": 45,
+   "t": 0.0
+  },
+  {
+   "loi": "ta dự kiến khoảng một trăm hai mươi xung mỗi phút.",
+   "chu": "ta dự kiến khoảng\n120 xung mỗi phút.",
+   "co": 54,
+   "t": 1.7
+  },
+  {
+   "loi": "Chạy đồng hồ vài lượt, số đếm thực tế",
+   "chu": "Chạy đồng hồ vài lượt,\nsố đếm thực tế",
+   "co": 52,
+   "t": 4.62
+  },
+  {
+   "loi": "lên xuống quanh mức ấy do tính ngẫu nhiên.",
+   "chu": "lên xuống quanh mức ấy\ndo tính ngẫu nhiên.",
+   "co": 48,
+   "t": 7.12
+  },
+  {
+   "loi": "Nếu nguồn rộng, có tường làm tán xạ",
+   "chu": "Nếu nguồn rộng,\ncó tường làm tán xạ",
+   "co": 54,
+   "t": 10.0
+  },
+  {
+   "loi": "hoặc môi trường hấp thụ đáng kể,",
+   "chu": "hoặc môi trường\nhấp thụ đáng kể,",
+   "co": 54,
+   "t": 12.74
+  },
+  {
+   "loi": "quy luật đơn giản của mặt cầu",
+   "chu": "quy luật đơn giản\ncủa mặt cầu",
+   "co": 54,
+   "t": 14.64
+  },
+  {
+   "loi": "còn cần điều chỉnh.",
+   "chu": "còn cần điều chỉnh.",
+   "co": 58,
+   "t": 16.6
+  }
+ ],
+ [
+  {
+   "loi": "Khoảng cách là một trong ba nguyên tắc",
+   "chu": "Khoảng cách là một\ntrong ba nguyên tắc",
+   "co": 53,
+   "t": 0.0
+  },
+  {
+   "loi": "giảm chiếu xạ ngoài,",
+   "chu": "giảm chiếu xạ ngoài,",
+   "co": 57,
+   "t": 1.76
+  },
+  {
+   "loi": "bên cạnh rút ngắn thời gian",
+   "chu": "bên cạnh rút ngắn\nthời gian",
+   "co": 53,
+   "t": 2.84
+  },
+  {
+   "loi": "và che chắn phù hợp.",
+   "chu": "và che chắn phù hợp.",
+   "co": 57,
+   "t": 4.76
+  },
+  {
+   "loi": "Đây là bài mô phỏng để đọc số liệu,",
+   "chu": "Đây là bài mô phỏng\nđể đọc số liệu,",
+   "co": 54,
+   "t": 6.6
+  },
+  {
+   "loi": "không dùng nó để tự quyết định",
+   "chu": "không dùng nó\nđể tự quyết định",
+   "co": 54,
+   "t": 8.72
+  },
+  {
+   "loi": "khoảng cách an toàn với vật nghi có phóng xạ.",
+   "chu": "khoảng cách an toàn\nvới vật nghi có phóng xạ.",
+   "co": 47,
+   "t": 10.94
+  },
+  {
+   "loi": "Chi tiết khiến cả hai dự đoán đầu phim",
+   "chu": "Chi tiết khiến cả hai\ndự đoán đầu phim",
+   "co": 53,
+   "t": 13.96
+  },
+  {
+   "loi": "trượt đáp án chính là",
+   "chu": "trượt đáp án chính là",
+   "co": 54,
+   "t": 16.28
+  },
+  {
+   "loi": "hai mươi tiếng đếm vẫn có mặt",
+   "chu": "20 tiếng đếm\nvẫn có mặt",
+   "co": 52,
+   "t": 17.72
+  },
+  {
+   "loi": "ngay cả khi nguồn đã được đưa đi.",
+   "chu": "ngay cả khi nguồn\nđã được đưa đi.",
+   "co": 54,
+   "t": 19.46
+  }
+ ]
+]

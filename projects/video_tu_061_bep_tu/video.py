@@ -1,0 +1,25 @@
+from pathlib import Path
+from .captions import phu_de_theo_khung, co_phu_de
+from .scenes.scene_01 import khung1
+from .scenes.scene_02 import khung2
+from .scenes.scene_03 import khung3
+from .scenes.scene_04 import khung4
+from .scenes.scene_05 import khung5
+from .scenes.scene_06 import khung6
+TEN = 'Bếp từ làm nóng đáy nồi qua tấm kính ra sao?'
+CORE_MIN = (1,0,1)
+TU_DONG_AM = False
+CANH = [
+    (1, 'Bếp chọn nồi', khung1, 19.883333333333333, False, False),
+    (2, 'Dưới tấm kính', khung2, 25.0, 0.18, False),
+    (3, 'Dòng xoáy', khung3, 19.8, 0.18, False),
+    (4, 'Nóng ngay trong nồi', khung4, 20.35, 0.18, False),
+    (5, 'Đáy nồi quyết định', khung5, 19.25, 0.18, False),
+    (6, 'Camera nhiệt', khung6, 20.6, 0.18, True),
+]
+CHIA_CUM = {1: [('Trên mặt bếp chỉ', 0, 0.77), ('có một [tấm kính]\ntối màu,', 0.77, 1.99), ('chẳng thấy\nngọn lửa cũng', 1.99, 3.89), ('chẳng có vòng\ndây đỏ rực.', 3.89, 5.51), ('Đặt một [chiếc nồi]\nphù hợp lên,', 5.51, 7.55), ('nước bên\ntrong bắt đầu nóng.', 7.55, 9.45), ('Đổi sang [chiếc nồi]\nkhác cùng', 9.45, 11.23), ('kích thước,\nbếp lại [báo lỗi].', 11.23, 14.03), ('Nếu bếp\nchỉ truyền nhiệt lên', 14.03, 15.67), ('như một tấm sắt nóng,\nlàm sao', 15.67, 17.73), ('nó phân biệt được\nhai [chiếc nồi]?', 17.73, 19.883333333333333)], 2: [('Ta nhấc mặt kính', 0, 0.67), ('lên trong\nhình cắt lớp.', 0.67, 2.55), ('Ngay bên dưới\nlà một [cuộn dây] dẹt,', 2.55, 4.55), ('nhiều vòng\nxếp sát nhau.', 4.55, 6.61), ('Mạch điện tử\ncho dòng điện', 6.61, 8.25), ('đổi chiều rất nhanh chạy\nqua cuộn.', 8.25, 10.81), ('Kết quả là một\n[từ trường biến thiên]', 10.81, 12.83), ('có thể xuyên\nqua lớp kính', 12.83, 14.25), ('và vươn\ntới phần đáy nồi phía trên.', 14.25, 17.65), ('Mình cho thời\ngian chậm', 17.65, 18.97), ('lại hàng chục\nnghìn lần để', 18.97, 20.63), ('bạn thấy\nnhững mũi tên', 20.63, 21.79), ('từ trường lần\nlượt đổi chiều', 21.79, 23.71), ('qua đáy nồi.', 23.71, 25.0)], 3: [('Bây giờ tưởng tượng\ntrên đáy nồi', 0, 1.55), ('có rất nhiều đường\nvòng khép kín.', 1.55, 4.65), ('Khi [từ thông]\nxuyên qua', 4.65, 6.01), ('các đường vòng\nấy thay đổi,', 6.01, 7.43), ('điện trường cảm ứng\ncó thể làm', 7.43, 9.31), ('các điện tích\nchuyển động ngay', 9.31, 10.79), ('trong kim loại.', 10.79, 12.25), ('Thay vì bị giới hạn', 12.25, 13.59), ('trong một sợi\ndây quấn sẵn,', 13.59, 14.97), ('dòng điện\ncó thể chạy thành', 14.97, 17.03), ('những [vòng xoáy]\nphân bố', 17.03, 18.49), ('trong vật liệu.', 18.49, 19.8)], 4: [('Vật liệu làm đáy nồi\ncó [điện trở].', 0, 2.19), ('Khi dòng điện chạy,', 2.19, 3.43), ('năng lượng điện chuyển\nthành [nội năng],', 3.43, 5.37), ('khiến đáy\nnồi nóng lên', 5.37, 6.81), ('rồi truyền nhiệt\ncho nước.', 6.81, 8.89), ('Tùy vật liệu,\nsự thay đổi trạng thái', 8.89, 11.39), ('từ hóa cũng\ncó thể góp thêm tổn hao.', 11.39, 13.93), ('Điểm đặc biệt', 13.93, 14.91), ('là phần tử được\nlàm nóng trực tiếp', 14.91, 16.8), ('lại nằm\ntrong chính [chiếc nồi]', 16.8, 18.87), ('có thể nhấc đi.', 18.87, 20.35)], 5: [('Phần lớn bếp\ntừ gia đình được thiết kế', 0, 1.87), ('để làm việc hiệu quả\nvới đáy', 1.87, 3.45), ('có lớp vật liệu\n[nhiễm từ] phù hợp.', 3.45, 6.19), ('Một [chiếc\nnồi] nhôm', 6.19, 7.33), ('có thể dùng được\nnếu bên dưới', 7.33, 9.17), ('đã ghép thêm\nlớp tương thích.', 9.17, 11.45), ('Bởi thế,\nchỉ nhìn màu kim loại', 11.45, 13.61), ('hay đọc tên vật liệu làm\nthành nồi,', 13.61, 15.73), ('bạn chưa chắc\nđoán được bếp', 15.73, 17.69), ('có nhận nó\nhay không.', 17.69, 19.25)], 6: [('Nếu xem\nbằng [camera nhiệt]', 0, 1.31), ('sau một lúc nấu,\nbạn vẫn thấy', 1.31, 3.21), ('vùng kính dưới\nnồi nóng rõ rệt.', 3.21, 5.69), ('[Chiếc nồi] vừa được\nlàm nóng đã truyền', 5.69, 7.77), ('ngược một phần nhiệt\nxuống kính.', 7.77, 9.83), ('Thế nên đừng chạm tay\nđể thử.', 9.83, 12.61), ('Dù năng lượng\nban đầu đi', 12.61, 14.11), ('qua kính\nbằng trường điện từ,', 14.11, 15.77), ('hành trình quay về', 15.77, 16.91), ('của một phần\nnăng lượng lại', 16.91, 18.59), ('là [dẫn nhiệt]\nrất quen thuộc.', 18.59, 20.6)]}
+CUES = {}
+CUM = phu_de_theo_khung(Path(__file__).parent,CANH,CHIA_CUM)
+KHUNG = [(k,name,co_phu_de(fn,CUM[k]),D,fin,fout) for k,name,fn,D,fin,fout in CANH]
+CUE_AM = [{'khung': 1, 't_hh': 5.51, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Nồi phù hợp', 'lech_dinh': 0}, {'khung': 2, 't_hh': 6.61, 'am': 'tick', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Dòng đổi chiều nhanh', 'lech_dinh': 0}, {'khung': 3, 't_hh': 4.65, 'am': 'glass_ping', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Dòng điện xoáy', 'lech_dinh': 0}, {'khung': 4, 't_hh': 13.93, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Nhấc nồi lên', 'lech_dinh': 0}, {'khung': 6, 't_hh': 9.83, 'am': 'tick', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Đừng chạm tay', 'lech_dinh': 0}]
+AM_THANH = dict(phien_ban=2, giong="ban_B", xuat_stem=True, nhac=dict(mood={1: 'bi_an', 2: 'bi_an', 3: 'kham_pha', 4: 'kham_pha', 5: 'nhe_nhang', 6: 'nhe_nhang'},duck_db=-13,muc_db=-2.5), ambience=None, master=dict(lufs=-14.,tran_db=-2.7), khep_cuoi_s=.65, sfx=dict(cue=CUE_AM,duck_db=-4))

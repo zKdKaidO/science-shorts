@@ -1,0 +1,142 @@
+# NÓNG 34 °C GIỮA ĐÔNG, RỒI RÉT SAU MỘT ĐÊM — kịch bản (bản 2, đã duyệt 09/12)
+
+**Thời lượng:** khoảng 1 phút 37 giây · 7 khung · 326 tiếng (96,6 s, đếm bằng `cong_cu/dem_tieng.py`)
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s.
+**Đọc:** công thức chỉ hiện trên hình, không đọc. "Si-bê-ri-a" = Siberia, "Eo Ni-nô" = El Niño, "frông" = front (người dùng chốt cách đọc 09/12). Chữ trên hình tiếng Anh.
+**Ranh giới nội dung:** không quy đợt nóng cho biến đổi khí hậu (cơ quan khí tượng nói cần nghiên cứu riêng); El Niño chỉ "góp phần". Không dự báo thay cơ quan khí tượng; không nói ngày rét cụ thể sắp tới. Không chính sách, không địa danh ngoài số liệu trạm.
+**Tin gốc (móc):**
+- VnExpress 07/12/2026 — 42 trạm đạt/vượt kỷ lục tháng 12, Hòa Bình 34,6 °C: https://vnexpress.net/giua-dong-mien-bac-nong-ky-luc-5153246.html
+- Công Luận — Hòa Bình 34,6 °C, kỷ lục tháng 12: https://congluan.vn/mien-bac-ghi-nhan-muc-nhiet-cao-ky-luc-trong-thang-12-co-noi-gan-35-do-c-post370226.html
+- SGGP — 39/87 trạm miền Bắc vượt kỷ lục: https://www.sggp.org.vn/mien-bac-co-3987-tram-khi-tuong-ghi-nhan-nhiet-do-vuot-ky-luc-post885576.html
+- VnExpress 08/12 — nguyên nhân (TS Trương Bá Kiên, Viện KH KTTV & BĐKH): https://vnexpress.net/vi-sao-mua-dong-mien-bac-lai-nong-nhu-mua-he-5153456.html
+- VnExpress 09/12 — không khí lạnh về từ tối 9/12: https://vnexpress.net/mien-bac-don-khong-khi-lanh-cham-dut-dot-nong-nhu-mua-he-5154054.html
+
+## Bố cục
+- **Phần 1 — Móc (khung 1):** 34 °C giữa tháng 12, rồi rét sau một đêm.
+- **Phần 2 — Vì sao nóng (khung 2–4):** giằng co hai khối khí · khí chìm xuống bị nén nên nóng lên, mây tan · trời quang, đêm vẫn ấm.
+- **Phần 3 — Vì sao rét ập về (khung 5–6):** khí lạnh nặng hơn luồn dưới như cái nêm (frông lạnh) · thay cả khối không khí nên hạ nhiệt rất nhanh.
+- **Phần 4 — Kết (khung 7):** El Niño góp phần, nhưng mùa đông ấm vẫn có thể có rét đậm (ví dụ 1/2016).
+- **Màu cố định:** khí lạnh xanh lam băng (#7FC8FF), khí ấm cam (#FF9A4D), khí bị nén nóng lên chuyển cam → đỏ cam, hơi nước / mây trắng xám, mặt đất Bắc Bộ xanh rêu, biển xanh đậm, nhiệt kế đỏ khi nóng / xanh khi lạnh.
+- **Phong cách camera:** mở từ toàn cảnh bản đồ 3D Bắc Bộ (nghiêng như nhìn từ vệ tinh) → hạ xuống lát cắt khí quyển (mặt cắt đứng) cho khung 3 và 5 → trở lại toàn cảnh ở khung 7.
+- **Mô hình dùng lại xuyên video:** "bản đồ nổi" Bắc Bộ (lưới địa hình thấp, đồng bằng + núi phía bắc/tây, đường bờ biển), một nhiệt kế 3D cố định góc phải, các "bó khí" là khối mềm bán trong suốt có hạt trôi bên trong.
+
+---
+
+### Khung 01 — Mở đầu: 34 độ giữa tháng 12   `[41 tiếng · ~12,2 s]`
+
+**Voice:** Đầu tháng mười hai, Hà Nội nóng ba mươi tư độ, hàng chục trạm khí tượng phá kỷ lục nóng của tháng. Rồi chỉ sau một đêm, gió lạnh tràn về, nhiệt độ tụt xuống. Không khí đã làm gì vậy?
+
+**Kiến thức:** Ngày 6/12/2026, 42 trạm đạt hoặc vượt kỷ lục nhiệt độ tháng 12 (TT Dự báo KTTV quốc gia, qua VnExpress); Láng 34 °C ngày 7/12; không khí lạnh ảnh hưởng từ tối 9/12.
+**Hình ảnh & chuyển động:** Mở bằng lịch bàn 3D lật tới trang `DECEMBER`, nhiệt kế 3D cạnh lịch, cột đỏ dâng lên vượt vạch `34 °C` (đếm số chạy). Máy quay lùi ra: bản đồ nổi Bắc Bộ, các chấm trạm khí tượng lần lượt bật đỏ (stagger) kèm nhãn `RECORD`. Ở giây cuối, một làn sương xanh băng tràn từ mép trên khung xuống, cột nhiệt kế tụt nhanh, chữ chuyển sang câu hỏi.
+**Góc máy:** cận lịch + nhiệt kế → cam_dolly lùi lên cao nhìn bản đồ (pitch 0.6), hơi xoay yaw 0 → 0.25.
+**Chữ trên hình:** ribbon `34 °C IN DECEMBER?`; chip `42 STATIONS: RECORD HEAT` (6/12); cuối khung zigzag `THEN… ONE NIGHT LATER`
+**Công thức:** —
+**Âm thanh:** count_up theo nhiệt kế, pop mỗi chấm trạm, whoosh_rev khi sương lạnh tràn vào, question cuối khung
+**Tham chiếu engine:** typography.count, the_chu.ribbon / zigzag / chip, Mesh3D (lịch: box_mesh; nhiệt kế: cylinder_mesh + sphere_mesh), stagger
+
+---
+
+### Khung 02 — Cuộc giằng co của hai khối khí   `[51 tiếng · ~15,1 s]`
+
+**Voice:** Mùa đông miền Bắc là cuộc giằng co giữa hai khối khí. Một khối lạnh và khô, sinh ra trên vùng Si-bê-ri-a. Một khối ấm hơn ở phía nam và phía tây. Đợt này, khối lạnh yếu, còn vùng áp thấp phía tây kéo khí ấm tràn về.
+
+**Kiến thức:** Áp cao Siberia là nguồn chính của khối khí lạnh, khô đẩy xuống phía nam vào mùa đông (Britannica — Siberian anticyclone). Nguyên nhân đợt nóng: vùng áp thấp phía tây đưa khí ấm về, không khí lạnh chưa tăng cường đủ mạnh (TS Trương Bá Kiên, qua VnExpress 08/12).
+**Hình ảnh & chuyển động:** Toàn cảnh bản đồ châu Á thu nhỏ rồi zoom về Bắc Bộ. Phía trên (Siberia) một khối khí xanh băng lớn, nặng nề, có hạt tuyết li ti trôi bên trong; phía tây nam một khối cam ấm. Hai khối đẩy qua đẩy lại ở ranh giới trên Bắc Bộ (đường ranh gợn sóng). Mũi tên xanh từ phía bắc co ngắn lại (yếu đi); một vòng xoáy nhãn `LOW` phía tây quay và "hút" mũi tên cam phủ dần lên Bắc Bộ.
+**Góc máy:** cam_path từ cao (dist 22, pitch 0.9) hạ xuống (dist 14, pitch 0.55), yaw cố định.
+**Chữ trên hình:** chip `COLD, DRY AIR — SIBERIA`; chip `WARM AIR`; nhãn `LOW PRESSURE`; ribbon `TUG OF WAR`
+**Công thức:** —
+**Âm thanh:** drone rất nhỏ làm nền, swoop khi mỗi khối khí trượt vào, electric_hum không dùng; suck khi vòng áp thấp hút khí ấm
+**Tham chiếu engine:** Scene3.sphere (glassy) cho khối khí, Scene3.glow, arrow3d, tube_along cho dòng gió; chip_at kẹp lề
+
+---
+
+### Khung 03 — Không khí chìm xuống thì nóng lên   `[46 tiếng · ~13,6 s]`
+
+**Voice:** Thêm nữa, không khí trên cao đang chìm dần xuống. Càng xuống thấp, áp suất càng lớn, khối khí bị nén lại và nóng lên, cứ mỗi ki-lô-mét chừng mười độ. Khí ấm lên thì hơi nước khó ngưng tụ, nên mây tan dần.
+
+**Kiến thức:** Khí khô (chưa bão hoà) khi chìm xuống bị nén đoạn nhiệt, nóng lên khoảng 9,8 °C mỗi km (dry adiabatic lapse rate — Britannica; UCAR MetEd). Khí ấm lên thì độ ẩm tương đối giảm, mây khó hình thành (VnExpress 08/12: "không khí ở tầng cao hạ xuống… nóng lên, hạn chế hình thành mây").
+**Hình ảnh & chuyển động:** Chuyển sang mặt cắt đứng khí quyển: trục độ cao bên trái `3 km · 2 km · 1 km · 0`. Một "bó khí" (khối mềm hình giọt, có các hạt phân tử bên trong) từ 3 km chìm xuống; theo độ cao, các mũi tên áp suất bốn phía dài dần và ép bó khí nhỏ lại, hạt bên trong chạy nhanh hơn, màu chuyển xanh nhạt → cam → đỏ cam. Nhiệt kế nhỏ gắn cạnh bó khí đếm lên `+10 °C` mỗi lần qua một vạch km. Bên phải, đám mây trắng mỏng dần rồi tan thành vài sợi.
+**Góc máy:** máy quay bám theo bó khí đi xuống (cam_path sy dịch theo), cuối khung lùi ra thấy cả cột khí.
+**Chữ trên hình:** chip `SINKING AIR IS SQUEEZED`; nhãn `≈ +10 °C per km`; chip `CLOUDS EVAPORATE`
+**Công thức:** `ΔT ≈ 9.8 °C / km` (nhãn: `dry air, sinking`)
+**Âm thanh:** downlifter khi bó khí chìm, tick mỗi vạch km, shimmer khi mây tan
+**Tham chiếu engine:** loft / lathe cho bó khí (co theo thời gian, cache theo bước), arrow3d áp suất, typography.count, formula_card (≤ 1)
+
+---
+
+### Khung 04 — Trời quang, đêm vẫn ấm   `[42 tiếng · ~12,5 s]`
+
+**Voice:** Trời gần như không còn mây, nắng chiếu thẳng xuống mặt đất suốt buổi trưa. Đến đêm, khối khí ấm vẫn phủ kín, nên nhiệt độ chỉ hạ xuống khoảng hai mươi bốn độ, cao hơn bình thường bốn đến sáu độ.
+
+**Kiến thức:** Ít mây → bức xạ Mặt Trời tới mặt đất nhiều hơn → nóng nhanh ban ngày. Đêm 6/12: Láng 24,5 °C; nhiều trạm 23–25 °C, cao hơn mức thường gặp tháng 12 khoảng 4–6 °C (VnExpress 07–08/12).
+**Hình ảnh & chuyển động:** Phố Hà Nội tượng trưng (khối nhà low-poly, không biển hiệu thật) dưới bầu trời xanh trong; tia nắng vàng chiếu xiên, mặt đường loé sáng (glow). Đồng hồ 3D quay nhanh từ trưa sang đêm: trời tối, sao hiện, nhưng một lớp "chăn" cam mờ vẫn phủ trên mái nhà; nhiệt kế dừng ở `24 °C`, nhãn `+4 to 6 °C above normal`.
+**Góc máy:** góc thấp nhìn lên trời → cam_dolly lên ngang mái nhà khi chuyển đêm.
+**Chữ trên hình:** chip `CLEAR SKY = MORE SUNSHINE`; số đếm `24 °C AT NIGHT`; nhãn `+4 to 6 °C above normal`
+**Công thức:** —
+**Âm thanh:** sparkle khi nắng chiếu, clock_tick khi đồng hồ quay, drone đêm rất nhỏ
+**Tham chiếu engine:** box_mesh cho nhà, Scene3.beam cho tia nắng, add_glow, typography.count
+
+---
+
+### Khung 05 — Khí lạnh luồn xuống như cái nêm   `[46 tiếng · ~13,6 s]`
+
+**Voice:** Rồi khối khí lạnh mạnh lên và tràn xuống. Khí lạnh đặc hơn, nặng hơn, nên nó luồn xuống dưới như một cái nêm, đẩy khí ấm bốc lên cao. Hơi nước nguội đi, ngưng thành mây và mưa. Ranh giới ấy gọi là frông lạnh.
+
+**Kiến thức:** Ở frông lạnh, khí lạnh đặc hơn đẩy vào và chui dưới khí ấm, buộc khí ấm bốc lên (NWS — Basic fronts; UCAR SciJinks; NASA "a textbook weather front"). Khí ấm bốc lên lạnh đi, hơi nước ngưng tụ thành mây, mưa (VnExpress 09/12: không khí lạnh gây mưa rải rác).
+**Hình ảnh & chuyển động:** Mặt cắt đứng: khối xanh băng hình nêm trượt từ trái sang phải sát mặt đất, mũi nêm nhọn; khối cam phía trước bị nâng dọc mặt nghiêng của nêm (mũi tên cam cong lên). Khi khí cam lên cao, các hạt hơi nước chuyển trắng và gom thành mây tích dày, vài vệt mưa rơi xuống. Đường ranh nêm sáng lên, nhãn `COLD FRONT` bám theo mũi nêm.
+**Góc máy:** mặt cắt nhìn ngang, máy quay trượt cùng mũi nêm (cam_dolly x), cuối khung hơi xoay yaw để thấy chiều sâu của frông.
+**Chữ trên hình:** chip `COLD AIR = DENSER`; nhãn `WARM AIR FORCED UP`; ribbon `COLD FRONT`
+**Công thức:** —
+**Âm thanh:** whoosh mạnh khi nêm tràn vào, riser khi khí ấm bị nâng, crackle nhỏ / bubble cho mưa, impact nhẹ khi nhãn COLD FRONT hiện
+**Tham chiếu engine:** loft cho khối nêm (biên dạng tam giác bo tròn), tube_along cho mũi tên cong, Scene3.sphere glassy cho mây, impact_shake nhẹ
+
+---
+
+### Khung 06 — Không nguội dần, mà đổi cả khối khí   `[41 tiếng · ~12,2 s]`
+
+**Voice:** Vì vậy nhiệt độ không nguội dần từ từ. Cả khối không khí trên đầu bạn được thay bằng một khối khác. Gió chuyển sang hướng đông bắc, và chỉ qua một đêm, nhiệt độ có thể giảm cả chục độ.
+
+**Kiến thức:** Khi frông lạnh đi qua, khối khí phía sau thay thế khối khí ấm (NWS). Dự báo đợt này: gió đông bắc cấp 2–3 trên đất liền; Hà Nội thấp nhất dự báo 17–19 °C (TT Dự báo KTTV quốc gia, qua VnExpress 09/12). Voice nói "có thể giảm cả chục độ" (dự báo, đúng mức); hình ghi rõ `FORECAST`.
+**Hình ảnh & chuyển động:** Trở lại bản đồ nổi Bắc Bộ, chia đôi màn hình theo thời gian: hai bản đồ giống nhau, trên ghi `DEC 9 · 9 PM`, dưới `DEC 10 · 6 AM`. Lớp khí cam phủ trên bản đồ trên bị lớp xanh băng phía dưới trượt vào thay thế từ đông bắc; mũi tên gió xoay sang hướng NE. Nhiệt kế giữa hai bản đồ tụt từ đỏ xuống xanh, số đếm ngược.
+**Góc máy:** nhìn xiên từ trên (pitch 0.7), drift rất chậm.
+**Chữ trên hình:** chip `WHOLE AIR MASS REPLACED`; mũi tên + nhãn `NORTHEAST WIND`; nhiệt kế đếm ngược `34 °C (DEC 7 HIGH)` → `17–19 °C (DEC 10 LOW, FORECAST)`
+**Công thức:** —
+**Âm thanh:** swish khi lớp xanh trượt vào, countdown_beep nhẹ theo nhiệt kế, thud khi dừng
+**Tham chiếu engine:** typography.count (đếm ngược), wipe, arrow3d, cam drift
+
+---
+
+### Khung 07 — Kết: El Niño góp phần, nhưng đừng cất áo ấm   `[59 tiếng · ~17,4 s]`
+
+**Voice:** Ngoài Thái Bình Dương, Eo Ni-nô đang rất mạnh, góp phần làm mùa đông năm nay ấm hơn. Nhưng đông ấm không có nghĩa là hết rét đậm. Tháng một năm hai nghìn không trăm mười sáu, giữa một mùa đông Eo Ni-nô, miền Bắc vẫn có băng giá và tuyết. Đừng vội cất áo ấm nhé.
+
+**Kiến thức:** El Niño rất mạnh "góp phần tạo bối cảnh thuận lợi cho những giai đoạn ấm bất thường", là nguyên nhân gián tiếp; hình thế thời tiết là nguyên nhân trực tiếp. Mùa đông El Niño rất mạnh 2015–2016 vẫn có đợt rét nghiêm trọng cuối tháng 1/2016, gây băng giá và tuyết nhiều nơi (TS Trương Bá Kiên, qua VnExpress 08/12).
+**Hình ảnh & chuyển động:** Quả địa cầu 3D xoay về Thái Bình Dương, vùng nước ấm xích đạo phát sáng cam (chip `EL NIÑO`). Cắt về núi phía bắc: cảnh đỉnh núi phủ băng giá trắng, tuyết rơi lất phất, nhãn năm `JAN 2016`. Cuối cùng một chiếc áo khoác 3D treo trên móc lắc nhẹ, nhiệt kế góc phải xanh, chữ kết hiện.
+**Góc máy:** cam_orbit quanh địa cầu (yaw 0 → 0.8) → cắt thẳng sang núi, dolly vào áo khoác.
+**Chữ trên hình:** chip `EL NIÑO: A WARMER WINTER`; nhãn `JAN 2016: FROST & SNOW`; ribbon cuối `WARM WINTER ≠ NO COLD SNAP`
+**Công thức:** —
+**Âm thanh:** warp khi xoay địa cầu, glass_ping khi băng hiện, sparkle cho tuyết, reveal cho ribbon cuối
+**Tham chiếu engine:** planet() hoặc sphere_mesh có texture cho địa cầu, Scene3.glow, lathe cho núi, the_chu.ribbon
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Số trạm đạt/vượt kỷ lục tháng 12 ngày 6/12 | 42 (cả nước); 39/87 trạm miền Bắc vượt | TT Dự báo KTTV quốc gia qua VnExpress 07/12; SGGP | chắc (voice chỉ nói "hàng chục trạm") |
+| Kỷ lục Hòa Bình | 34,6 °C, kỷ lục cũ 33,2 °C (2/12/1998) | VnExpress 07/12; Công Luận | chắc (không dùng trong voice) |
+| Hà Nội (Láng) cao nhất | 34 °C ngày 7/12 | VnExpress 08–09/12 | chắc |
+| Nhiệt độ đêm | 23–25 °C, Láng 24,5 °C đêm 6/12; cao hơn thường gặp 4–6 °C | VnExpress 07–08/12 (dẫn TT Dự báo KTTV) | chắc |
+| Nguồn khối khí lạnh | áp cao Siberia | Britannica — Siberian anticyclone | chắc |
+| Khí khô chìm xuống nóng lên | ≈ 9,8 °C/km (voice: "chừng mười độ") | Britannica — adiabatic lapse rate; UCAR MetEd (NOAA SPC ghi ≈ 9,6 °C/km) | chắc |
+| Cơ chế frông lạnh | khí lạnh đặc hơn chui dưới, nâng khí ấm | NWS basic fronts; UCAR SciJinks; NASA | chắc (mô hình "cái nêm" là mô hình giảng dạy chuẩn, đã giản lược) |
+| Mức giảm nhiệt sau khi khí lạnh về | Hà Nội thấp nhất 17–19 °C; "giảm hơn 10 °C" | NCHMF qua VnExpress 09/12 | chắc ở mức "dự báo" — hình ghi FORECAST, voice nói "có thể" |
+| Vai trò El Niño | góp phần, nguyên nhân gián tiếp | TS Trương Bá Kiên qua VnExpress 08/12 | chắc (nói đúng mức) |
+| Rét 1/2016 trong mùa đông El Niño 2015–16 | băng giá, tuyết nhiều nơi | VnExpress 08/12 | chắc |
+
+## Hiểu sai phổ biến đã tránh
+- "Nóng vì biến đổi khí hậu": không quy một đợt nóng cụ thể cho biến đổi khí hậu khi chưa có nghiên cứu quy kết riêng.
+- "El Niño gây ra đợt nóng": El Niño chỉ tạo bối cảnh; nguyên nhân trực tiếp là hình thế thời tiết.
+- "Bê tông đô thị làm nóng": có góp phần giữ nhiệt ở Hà Nội nhưng **không** phải nguyên nhân chính của nóng diện rộng (TS Kiên) — không đưa vào video để khỏi lạc ý.
+- "Khí chìm xuống nóng lên vì ma sát / vì gần mặt đất": sai — nóng lên do bị nén (áp suất tăng), không cần nhận thêm nhiệt.
+- "Mùa đông ấm thì không rét": sai — ví dụ 1/2016.

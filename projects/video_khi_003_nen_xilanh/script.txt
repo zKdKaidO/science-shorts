@@ -1,0 +1,34 @@
+# Ép nửa ống khí, áp suất tăng mấy lần? — Bài 9, Khí lí tưởng. Bản sản xuất từ bản lời đọc 18.12.2026 (#003), chia khung giữ nguyên lời.
+
+### Khung 01 — Ép nửa ống khí
+**Voice:** Trong chiếc xilanh này có bốn mươi mililít không khí. Mình nối đầu ống với một cảm biến, rồi đẩy piston vào đúng nửa quãng đường.
+
+### Khung 02 — Hai dự đoán
+**Voice:** Một bạn đoán áp suất tăng gấp đôi. Bạn khác nhìn màn hình và bảo, khoan đã, con số vừa nhảy cao hơn gấp đôi cơ mà. Hai bạn có thể cùng quan sát đúng không?
+
+### Khung 03 — Xem quay chậm
+**Voice:** Hãy xem lại đoạn quay chậm. Ngay sau cú đẩy nhanh, cảm biến vọt lên, sau đó cứ từ từ hạ xuống dù tay vẫn giữ piston ở nguyên vị trí. Chiếc ống có thể bị hở. Nhưng trước khi kết luận, ta còn một đại lượng cần theo dõi. Đó là nhiệt độ của khí trong ống.
+
+### Khung 04 — Nén nhanh, khí nóng lên
+**Voice:** Khi nén nhanh, ta thực hiện công lên khối khí. Trong thời gian rất ngắn ấy, khí chưa kịp truyền nhiều năng lượng ra ngoài nên nóng lên. Giữ nguyên thể tích, chờ khí nguội về nhiệt độ phòng, số đo áp suất mới ổn định. Bây giờ ta mới có thể so sánh hai trạng thái ở cùng nhiệt độ.
+
+### Khung 05 — Bộ số liệu lí tưởng
+**Voice:** Đây là một bộ số liệu lí tưởng để bạn tính nhẩm. Lúc đầu, bốn mươi mililít khí có áp suất tuyệt đối một trăm kilopascal. Khi thể tích còn hai mươi mililít, áp suất là hai trăm. Nếu chỉ ép xuống ba mươi mililít thì sao? Lấy bốn nghìn chia cho ba mươi, ta được khoảng một trăm ba mươi ba.
+
+### Khung 06 — Định luật Boyle
+**Voice:** Hãy nhân từng cặp số trên bảng. Tích của áp suất và thể tích gần như giữ nguyên. Đó là định luật Boyle với một lượng khí xác định ở nhiệt độ không đổi. Vẽ áp suất theo thể tích, bạn được đường cong. Thay trục ngang bằng nghịch đảo của thể tích, các điểm lại xếp thành một đường thẳng.
+
+### Khung 07 — Đoán điểm bị che
+**Voice:** Bạn còn có thể thử giấu đi một điểm đo. Nối các điểm còn lại trên đồ thị thứ hai rồi đọc giá trị bị che. Nếu dự đoán trúng, mối quan hệ này đã giúp mình làm được nhiều hơn việc mô tả một lần nén.
+
+### Khung 08 — Khí trốn trong ống nối
+**Voice:** Giờ nhìn xuống đầu xilanh. Giữa vạch số không và cảm biến còn một đoạn ống nối cũng chứa khí. Nếu bỏ quên phần thể tích này, bạn có thể nén đúng nửa số ghi trên vạch mà vẫn chưa giảm một nửa thể tích thật. Một đường cong tưởng đơn giản hóa ra còn giúp mình tìm ra cả những chỗ chứa khí mà mắt thường dễ bỏ qua.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Ép nửa ống khí, áp suất tăng mấy lần? | https://openstax.org/books/university-physics-volume-2/pages/2-summary | Đối chiếu cơ chế, công thức và đơn vị |
+
+Các số đo là số liệu minh họa tính theo mô hình, không phải số đo hiện trường.
+## Ghi chú biên tập
+Bộ số 40 mL, 100 kPa, 20 mL, 200 kPa và 30 mL, khoảng 133 kPa là số liệu lí tưởng để tính nhẩm (pV = 4000 kPa·mL).

@@ -1,0 +1,9 @@
+Quả bóng co trong ngăn lạnh có bị mất khí?
+
+Một quả bóng được buộc chặt trông căng tròn lúc ở trong phòng. Đem nó vào chỗ lạnh, bề mặt bỗng nhăn lại như vừa bị xì hơi. Điều lạ là khi đặt lại trên bàn một lúc, nó tự căng lên dù chẳng ai bơm thêm chút khí nào. Có cách nào dự đoán nó co bao nhiêu không?
+
+Vật lí 12 • Bài 10 + • Khí lí tưởng
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/2-summary

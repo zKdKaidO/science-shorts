@@ -1,0 +1,11 @@
+Jean V2 • 17/12/2026
+
+Toàn bộ hình động được dựng bằng code của dự án và toolkit production. Không sử dụng ảnh hoặc clip bên ngoài. Thuyết minh sử dụng lại 8 WAV đã duyệt. Nhạc, không gian nền và 25 hiệu ứng được tổng hợp bằng hệ audio v2.
+
+Hai hiệu ứng thư viện nội bộ, giấy phép CC0 1.0 theo hồ sơ trong am_thanh/thu_vien/_nhap/freesound, đã có sẵn ngày 15/12/2026. Cân mức và phối dưới lời.
+• Khung 02, 26,50 s — Water Droplets, Legnalegna55, fs543649
+  https://freesound.org/people/Legnalegna55/sounds/543649/
+• Khung 08, 128,60 s — Glassy transition, cabled_mess, fs360734
+  https://freesound.org/people/cabled_mess/sounds/360734/
+Điều khoản https://creativecommons.org/publicdomain/zero/1.0/
+

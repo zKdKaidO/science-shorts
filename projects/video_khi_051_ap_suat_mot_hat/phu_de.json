@@ -1,0 +1,304 @@
+[
+  [
+    {
+      "loi": "Bóp nhẹ một quả bóng,",
+      "chu": "Bóp nhẹ một quả bóng,",
+      "co": 53
+    },
+    {
+      "loi": "bạn cảm thấy nó đẩy tay mình trở lại.",
+      "chu": "bạn cảm thấy nó\nđẩy tay mình trở lại.",
+      "co": 53
+    },
+    {
+      "loi": "Lực đẩy ấy có vẻ đều đặn đến lạ.",
+      "chu": "Lực đẩy ấy có vẻ\nđều đặn đến lạ.",
+      "co": 53
+    },
+    {
+      "loi": "Vì nếu nhìn thật gần,",
+      "chu": "Vì nếu nhìn thật gần,",
+      "co": 53
+    },
+    {
+      "loi": "mỗi phân tử khí chỉ chạm vào thành bóng",
+      "chu": "mỗi phân tử khí\nchỉ chạm vào thành bóng",
+      "co": 47
+    },
+    {
+      "loi": "trong một thoáng rồi bật đi ngay.",
+      "chu": "trong một thoáng\nrồi bật đi ngay.",
+      "co": 53
+    },
+    {
+      "loi": "Vậy nếu trong hộp chỉ còn đúng một hạt,",
+      "chu": "Vậy nếu trong hộp\nchỉ còn đúng một hạt,",
+      "co": 53
+    },
+    {
+      "loi": "ta có đo được áp suất do nó gây ra không?",
+      "chu": "ta có đo được áp suất\ndo nó gây ra không?",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Hãy theo dõi chấm vàng trong chiếc hộp này.",
+      "chu": "Hãy theo dõi chấm vàng\ntrong chiếc hộp này.",
+      "co": 51
+    },
+    {
+      "loi": "Mình đặt một cảm biến trên vách bên phải.",
+      "chu": "Mình đặt một cảm biến\ntrên vách bên phải.",
+      "co": 53
+    },
+    {
+      "loi": "Hạt chạm vách,",
+      "chu": "Hạt chạm vách,",
+      "co": 53
+    },
+    {
+      "loi": "màn hình nhô lên một vạch nhọn.",
+      "chu": "màn hình nhô lên\nmột vạch nhọn.",
+      "co": 53
+    },
+    {
+      "loi": "Rồi im lặng.",
+      "chu": "Rồi im lặng.",
+      "co": 53
+    },
+    {
+      "loi": "Hạt phải bay sang trái,",
+      "chu": "Hạt phải bay sang trái,",
+      "co": 51
+    },
+    {
+      "loi": "chạm vách bên kia rồi quay trở về,",
+      "chu": "chạm vách bên kia\nrồi quay trở về,",
+      "co": 53
+    },
+    {
+      "loi": "ta mới thấy vạch tiếp theo.",
+      "chu": "ta mới thấy vạch tiếp theo.",
+      "co": 43
+    },
+    {
+      "loi": "Nếu hộp dài một mét,",
+      "chu": "Nếu hộp dài một mét,",
+      "co": 53
+    },
+    {
+      "loi": "giữa hai lần đập vào cùng vách phải,",
+      "chu": "giữa hai lần đập\nvào cùng vách phải,",
+      "co": 53
+    },
+    {
+      "loi": "hạt đi tổng cộng hai mét.",
+      "chu": "hạt đi tổng cộng hai mét.",
+      "co": 47
+    }
+  ],
+  [
+    {
+      "loi": "Cho hạt bay với tốc độ hai mét mỗi giây.",
+      "chu": "Cho hạt bay với tốc độ\nhai mét mỗi giây.",
+      "co": 53
+    },
+    {
+      "loi": "Đi hai mét mất một giây.",
+      "chu": "Đi hai mét mất một giây.",
+      "co": 51
+    },
+    {
+      "loi": "Bây giờ tăng tốc lên bốn mét mỗi giây.",
+      "chu": "Bây giờ tăng tốc\nlên bốn mét mỗi giây.",
+      "co": 53
+    },
+    {
+      "loi": "Quãng đường vẫn như cũ,",
+      "chu": "Quãng đường vẫn như cũ,",
+      "co": 47
+    },
+    {
+      "loi": "nhưng hạt chỉ mất nửa giây để quay lại.",
+      "chu": "nhưng hạt chỉ mất\nnửa giây để quay lại.",
+      "co": 53
+    },
+    {
+      "loi": "Cứ nhìn khoảng cách giữa các vạch nhọn,",
+      "chu": "Cứ nhìn khoảng cách\ngiữa các vạch nhọn,",
+      "co": 53
+    },
+    {
+      "loi": "bạn sẽ thấy số lần chạm vách trong mỗi giây",
+      "chu": "bạn sẽ thấy số lần\nchạm vách trong mỗi giây",
+      "co": 45
+    },
+    {
+      "loi": "đã tăng lên gấp đôi.",
+      "chu": "đã tăng lên gấp đôi.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Còn một điều nữa.",
+      "chu": "Còn một điều nữa.",
+      "co": 53
+    },
+    {
+      "loi": "Khi hạt bật ngược lại với cùng tốc độ,",
+      "chu": "Khi hạt bật ngược lại\nvới cùng tốc độ,",
+      "co": 53
+    },
+    {
+      "loi": "động lượng của nó đổi từ hướng sang phải",
+      "chu": "động lượng của nó\nđổi từ hướng sang phải",
+      "co": 53
+    },
+    {
+      "loi": "thành hướng sang trái.",
+      "chu": "thành hướng sang trái.",
+      "co": 51
+    },
+    {
+      "loi": "Độ thay đổi ấy cho ta biết mỗi cú va",
+      "chu": "Độ thay đổi ấy\ncho ta biết mỗi cú va",
+      "co": 53
+    },
+    {
+      "loi": "truyền cho tường bao nhiêu xung lượng.",
+      "chu": "truyền cho tường\nbao nhiêu xung lượng.",
+      "co": 53
+    },
+    {
+      "loi": "Tốc độ gấp đôi,",
+      "chu": "Tốc độ gấp đôi,",
+      "co": 53
+    },
+    {
+      "loi": "xung lượng mỗi lần cũng gấp đôi.",
+      "chu": "xung lượng mỗi lần\ncũng gấp đôi.",
+      "co": 53
+    },
+    {
+      "loi": "Số lần đã gấp hai,",
+      "chu": "Số lần đã gấp hai,",
+      "co": 53
+    },
+    {
+      "loi": "mỗi lần lại gấp hai.",
+      "chu": "mỗi lần lại gấp hai.",
+      "co": 53
+    },
+    {
+      "loi": "Vậy lực trung bình tăng tới bốn lần.",
+      "chu": "Vậy lực trung bình\ntăng tới bốn lần.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Nếu hạt bay xiên,",
+      "chu": "Nếu hạt bay xiên,",
+      "co": 53
+    },
+    {
+      "loi": "chỉ phần vận tốc vuông góc với vách",
+      "chu": "chỉ phần vận tốc\nvuông góc với vách",
+      "co": 53
+    },
+    {
+      "loi": "quyết định lực ép lên vách.",
+      "chu": "quyết định lực ép lên vách.",
+      "co": 43
+    },
+    {
+      "loi": "Giờ thả vào hộp thật nhiều hạt khí.",
+      "chu": "Giờ thả vào hộp\nthật nhiều hạt khí.",
+      "co": 53
+    },
+    {
+      "loi": "Các vạch nhọn chen nhau dày đến mức",
+      "chu": "Các vạch nhọn chen nhau\ndày đến mức",
+      "co": 47
+    },
+    {
+      "loi": "đường tín hiệu trung bình trông gần như phẳng.",
+      "chu": "đường tín hiệu trung bình\ntrông gần như phẳng.",
+      "co": 47
+    },
+    {
+      "loi": "Khi mọi hướng đều như nhau,",
+      "chu": "Khi mọi hướng\nđều như nhau,",
+      "co": 53
+    },
+    {
+      "loi": "mỗi trục trong không gian đóng góp trung bình",
+      "chu": "mỗi trục trong không gian\nđóng góp trung bình",
+      "co": 45
+    },
+    {
+      "loi": "một phần ba vào bình phương tốc độ.",
+      "chu": "một phần ba vào\nbình phương tốc độ.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Để tính áp suất,",
+      "chu": "Để tính áp suất,",
+      "co": 53
+    },
+    {
+      "loi": "ta lấy lực trung bình chia cho diện tích vách.",
+      "chu": "ta lấy lực trung bình\nchia cho diện tích vách.",
+      "co": 51
+    },
+    {
+      "loi": "Thử che bớt đồ thị,",
+      "chu": "Thử che bớt đồ thị,",
+      "co": 53
+    },
+    {
+      "loi": "chỉ nhìn một khoảng cực ngắn giữa hai cú chạm",
+      "chu": "chỉ nhìn một khoảng\ncực ngắn giữa hai cú chạm",
+      "co": 45
+    },
+    {
+      "loi": "của hạt đầu tiên nhé.",
+      "chu": "của hạt đầu tiên nhé.",
+      "co": 53
+    },
+    {
+      "loi": "Lúc đó vách chẳng nhận cú đẩy nào cả.",
+      "chu": "Lúc đó vách chẳng nhận\ncú đẩy nào cả.",
+      "co": 49
+    },
+    {
+      "loi": "Nhưng đo đủ lâu,",
+      "chu": "Nhưng đo đủ lâu,",
+      "co": 53
+    },
+    {
+      "loi": "ngay cả một hạt cũng tạo được áp suất",
+      "chu": "ngay cả một hạt\ncũng tạo được áp suất",
+      "co": 53
+    },
+    {
+      "loi": "trung bình lên vách ấy.",
+      "chu": "trung bình lên vách ấy.",
+      "co": 51
+    },
+    {
+      "loi": "Còn bàn tay bạn đang cảm nhận cùng lúc",
+      "chu": "Còn bàn tay bạn\nđang cảm nhận cùng lúc",
+      "co": 49
+    },
+    {
+      "loi": "vô số cú chạm như thế.",
+      "chu": "vô số cú chạm như thế.",
+      "co": 53
+    }
+  ]
+]

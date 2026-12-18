@@ -1,0 +1,146 @@
+[
+ [
+  [
+   0,
+   "Hai đèn cùng sáng",
+   "Điểm phát nằm ở đâu?",
+   ""
+  ],
+  [
+   5.86,
+   "Ở chính giữa?",
+   "Chưa đủ dữ kiện",
+   ""
+  ],
+  [
+   10.62,
+   "Vẫn là hai đầu dò ấy",
+   "Vị trí có thể thay đổi",
+   ""
+  ],
+  [
+   14.96,
+   "Từ hai đèn đến cả bức ảnh",
+   "Mô phỏng máy PET",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Một vòng đầu dò",
+   "Mô hình máy PET",
+   ""
+  ],
+  [
+   1.44,
+   "Chất đánh dấu",
+   "Được đưa vào theo chỉ định",
+   ""
+  ],
+  [
+   8.08,
+   "Đồng vị phát positron",
+   "Hạt mang điện dương",
+   ""
+  ],
+  [
+   12.88,
+   "Phân bố trong mô",
+   "Dữ liệu giả lập",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Sau khi phát positron",
+   "Đi một đoạn ngắn trong mô",
+   ""
+  ],
+  [
+   5.9,
+   "Hai điện tích trái dấu",
+   "Cùng khối lượng",
+   ""
+  ],
+  [
+   10.46,
+   "Gặp electron",
+   "Có thể xảy ra hủy cặp",
+   ""
+  ],
+  [
+   14.9,
+   "Hai photon gần đối nhau",
+   "Hủy cặp gần như đứng yên",
+   "E_{\\gamma}\\approx511\\,\\mathrm{keV}"
+  ]
+ ],
+ [
+  [
+   0,
+   "Chỉ một đầu dò",
+   "Nhiều hướng tới",
+   ""
+  ],
+  [
+   6.76,
+   "Ghép hai tín hiệu",
+   "Cùng cửa sổ thời gian",
+   ""
+  ],
+  [
+   11.24,
+   "Hai điều kiện",
+   "Thời gian và năng lượng",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Đường đáp ứng",
+   "Điểm hủy cặp ở gần đường nối",
+   ""
+  ],
+  [
+   9.82,
+   "So thời gian đến",
+   "Khoanh vùng hẹp hơn",
+   ""
+  ],
+  [
+   14.96,
+   "Tích lũy nhiều sự kiện",
+   "Các góc khác nhau",
+   ""
+  ],
+  [
+   22.9,
+   "Còn phải xử lí nhiễu",
+   "Loại bớt tín hiệu ghép nhầm",
+   ""
+  ]
+ ],
+ [
+  [
+   0,
+   "Bản đồ chất đánh dấu",
+   "Ảnh mô phỏng",
+   ""
+  ],
+  [
+   3.56,
+   "Vùng sáng có nhiều cách hiểu",
+   "Cần thêm bối cảnh",
+   ""
+  ],
+  [
+   8.98,
+   "Một cặp cho một đường",
+   "Nhiều hướng mới thành ảnh",
+   ""
+  ]
+ ]
+]

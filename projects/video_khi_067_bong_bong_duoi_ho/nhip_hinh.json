@@ -1,0 +1,134 @@
+[
+  [
+    [
+      0,
+      "rise",
+      "Bong bóng phình ra",
+      "Áp suất giảm khi lên cao"
+    ],
+    [
+      4,
+      "lock",
+      "Giữ nguyên số phân tử",
+      "Theo dõi cùng một bọt khí"
+    ]
+  ],
+  [
+    [
+      0,
+      "depth",
+      "Ở độ sâu 10 m",
+      "Nước ngọt • Số liệu làm tròn"
+    ],
+    [
+      3,
+      "air",
+      "Sức ép của không khí",
+      "Khí quyển ≈ 100 kPa"
+    ],
+    [
+      5,
+      "water",
+      "Thêm cột nước 10 m",
+      "@\\rho gh\\approx100\\ \\mathrm{kPa}"
+    ],
+    [
+      7,
+      "sum",
+      "Cộng hai phần áp suất",
+      "100 + 100 ≈ 200 kPa"
+    ]
+  ],
+  [
+    [
+      0,
+      "climb",
+      "Cột nước ngắn dần",
+      "Vạch xanh co lại theo độ sâu"
+    ],
+    [
+      3,
+      "top",
+      "Ngay dưới mặt hồ",
+      "100 + 0 ≈ 100 kPa"
+    ],
+    [
+      6,
+      "half",
+      "Áp suất giảm một nửa",
+      "100 ÷ 200 = 0,5"
+    ]
+  ],
+  [
+    [
+      0,
+      "boyle",
+      "Nếu nhiệt độ không đổi",
+      "@p_1V_1=p_2V_2"
+    ],
+    [
+      2,
+      "double",
+      "Thể tích tăng gấp đôi",
+      "@V_2=1\\times\\frac{200}{100}=2\\ \\mathrm{mL}"
+    ],
+    [
+      3,
+      "warm",
+      "Nếu bọt ấm lên",
+      "@\\frac{p_1V_1}{T_1}=\\frac{p_2V_2}{T_2}"
+    ],
+    [
+      6,
+      "adjust",
+      "Thêm hệ số nhiệt độ",
+      "@V_2=2\\times\\frac{300}{290}\\approx2{,}07\\ \\mathrm{mL}"
+    ]
+  ],
+  [
+    [
+      0,
+      "diameter",
+      "Thước đang đo gì?",
+      "Đường kính khác thể tích"
+    ],
+    [
+      3,
+      "cube",
+      "Quan hệ của hình cầu",
+      "@V=\\frac{\\pi d^3}{6}"
+    ],
+    [
+      5,
+      "root",
+      "Thể tích gấp đúng hai lần",
+      "@\\frac{d_2}{d_1}=\\sqrt[3]{2}\\approx1{,}26"
+    ],
+    [
+      7,
+      "percent",
+      "Tăng bao nhiêu phần trăm?",
+      "(1,26 − 1) × 100 % = 26 %"
+    ]
+  ],
+  [
+    [
+      0,
+      "real",
+      "Với thể tích gấp 2,07 lần",
+      "@\\sqrt[3]{2{,}07}\\approx1{,}27"
+    ],
+    [
+      2,
+      "merge",
+      "Bọt thực có thể nhập lại",
+      "Lúc này lượng khí có thể thay đổi"
+    ],
+    [
+      5,
+      "diameter",
+      "Thước chỉ đo một chiều",
+      "Thể tích phụ thuộc cả ba chiều"
+    ]
+  ]
+]

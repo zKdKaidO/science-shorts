@@ -1,0 +1,131 @@
+# Hai dây điện song song biết hút hay đẩy nhau bằng cách nào? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #093, Vật lí 12 / Bài 15. Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ (mở rộng). Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 123 giây · 7 khung · 418 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Hai nguồn có giới hạn dòng trong mô phỏng. Không nêu dòng cụ thể.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Hai dây thẳng dài mô phỏng, hai nguồn dòng giới hạn. Cắt ngang bằng kí hiệu chấm và dấu nhân. Vẽ B của dây thứ nhất tại dây thứ hai. Hiện F/ℓ = μ₀I₁I₂/(2πd).
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Hút rồi đẩy
+- Phần 2 — Cơ chế (khung 2–6): Nhìn từ trên cao; Chấm và dấu nhân; Trường tại dây phải; Cùng chiều thì hút; Đảo cả hai
+- Phần 3 — Kết (khung 7): Gần hơn, mạnh hơn
+- **Màu cố định:** Dây trái: cam. Dây phải: xanh ngọc. Từ trường của dây trái: xanh lam. Lực: vàng.
+- **Phong cách camera:** Nhìn chính diện hai dây treo → nhìn từ trên xuống (dây thành chấm) → quay lại chính diện.
+
+---
+
+### Khung 01 — Hút rồi đẩy   `[61 tiếng · ~18 s]`
+
+**Voice:** Hai sợi dây kim loại mảnh treo song song, cách nhau một khoảng nhỏ. Mình bật dòng điện, hai dây cong vào giữa như muốn chạm nhau. Đảo chiều dòng trong đúng một dây, cả hai lại tránh xa. Nếu đảo chiều đồng thời cả hai dây ngay từ đầu, chúng sẽ hút hay đẩy? Hãy giữ đáp án tới cuối.
+
+**Kiến thức:** Hai dòng điện song song tương tác qua từ trường.
+**Hình ảnh & chuyển động:** Hai dây mảnh treo song song. Bật dòng cùng chiều: hai dây cong vào. Đảo một dây: cong ra. Thẻ câu hỏi "đảo cả hai thì sao?" ghim ở góc đến cuối video.
+**Góc máy:** Chính diện.
+**Chữ trên hình:** Đảo cả hai: hút hay đẩy?
+**Công thức:** —
+**Âm thanh:** tick khi bật, pop cho thẻ câu hỏi
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Nhìn từ trên cao   `[44 tiếng · ~13 s]`
+
+**Voice:** Ta tạm tắt dây bên phải, chỉ giữ dòng điện đi lên trong dây bên trái. Nhìn từ trên cao, sợi dây trái biến thành một chấm giữa những đường tròn đồng tâm. Đó là cách vẽ từ trường quanh một dây thẳng dài.
+
+**Kiến thức:** Từ trường quanh dây thẳng dài là các đường tròn đồng tâm.
+**Hình ảnh & chuyển động:** Tắt dây phải (mờ). Camera lên trên: dây trái thành chấm cam giữa các vòng tròn xanh lam.
+**Góc máy:** Chuyển từ chính diện lên trên xuống.
+**Chữ trên hình:** Đường sức quanh dây trái
+**Công thức:** —
+**Âm thanh:** whoosh khi đổi góc
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Chấm và dấu nhân   `[43 tiếng · ~13 s]`
+
+**Voice:** Khum các ngón tay phải quanh dây, ngón cái theo chiều dòng điện, bạn sẽ đọc được chiều của từng vòng. Để khỏi nhầm góc nhìn, chấm tròn là đầu mũi tên hướng về bạn, dấu nhân là phần đuôi đang đi xa.
+
+**Kiến thức:** Quy tắc nắm tay phải; kí hiệu chiều dòng vuông góc mặt hình.
+**Hình ảnh & chuyển động:** Bàn tay phải khum quanh chấm, mũi tên trên các vòng. Chú thích: chấm là đầu mũi tên đi ra, dấu nhân là đuôi đi vào.
+**Góc máy:** Trên xuống.
+**Chữ trên hình:** • hướng về bạn   × đi xa
+**Công thức:** —
+**Âm thanh:** pop
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Trường tại dây phải   `[65 tiếng · ~19 s]`
+
+**Voice:** Bây giờ đánh dấu đúng vị trí dây bên phải. Dù dây này chưa có dòng, tại chỗ nó đứng đã có từ trường do dây trái tạo ra. Ta vẽ riêng một mũi tên nhỏ tiếp tuyến với đường tròn đi qua điểm ấy. Tắt hết những vòng khác trên hình, ta có ngay bài toán một dây dẫn đặt trong từ trường ngoài.
+
+**Kiến thức:** Dây phải nằm trong từ trường ngoài của dây trái.
+**Hình ảnh & chuyển động:** Đánh dấu vị trí dây phải. Vẽ một mũi tên B nhỏ tiếp tuyến tại đó, mờ các vòng khác.
+**Góc máy:** Trên xuống, cận dây phải.
+**Chữ trên hình:** Từ trường của dây trái tại dây phải
+**Công thức:** —
+**Âm thanh:** tick
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Cùng chiều thì hút   `[63 tiếng · ~18 s]`
+
+**Voice:** Cho dòng ở dây phải cũng hướng lên. Theo quy tắc xác định lực từ, lực tác dụng lên nó hướng về phía dây trái. Đổi vai hai dây và làm lại, ta thấy dây trái cũng bị kéo về phía dây phải. Hai dòng cùng chiều hút nhau. Nếu chỉ đảo dòng ở một dây, chiều lực trên cả hai đổi ngược.
+
+**Kiến thức:** Lực từ lên dây phải hướng về dây trái; đổi vai cho kết quả đối xứng.
+**Hình ảnh & chuyển động:** Bật dòng dây phải cùng chiều: mũi tên vàng chỉ về dây trái. Đổi vai: mũi tên trên dây trái chỉ về dây phải. Đảo một dây: cả hai mũi tên quay ra ngoài.
+**Góc máy:** Trên xuống.
+**Chữ trên hình:** Cùng chiều: hút
+**Công thức:** —
+**Âm thanh:** pop cho mỗi mũi tên
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Đảo cả hai   `[64 tiếng · ~19 s]`
+
+**Voice:** Vậy chuyện gì xảy ra khi đảo cả hai? Ở vị trí dây phải, từ trường do dây trái tạo ra bây giờ ngược với ban đầu. Nhưng dòng trong chính dây phải cũng đã đảo. Hai lần đổi dấu bù nhau, lực lại hướng vào giữa như cũ. Chỉ cần nhìn chiều tương đối của hai dòng, bạn đã đoán được kết quả.
+
+**Kiến thức:** Hai lần đổi dấu bù nhau: vẫn hút.
+**Hình ảnh & chuyển động:** B tại dây phải đổi chiều (dấu −), dòng dây phải đổi chiều (dấu −); hai dấu gặp nhau thành +. Mũi tên vẫn hướng vào giữa. Thẻ câu hỏi ở góc được trả lời: "Vẫn hút".
+**Góc máy:** Trên xuống.
+**Chữ trên hình:** Đảo cả hai: vẫn hút
+**Công thức:** —
+**Âm thanh:** ding khi trả lời
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Gần hơn, mạnh hơn   `[78 tiếng · ~23 s]`
+
+**Voice:** Còn độ mạnh thì sao? Với hai dây thẳng dài trong không khí, giữ dòng như cũ và giảm khoảng cách một nửa, lực trên mỗi mét dây tăng gần gấp đôi. Đó là lí do trong những hệ thống mang dòng điện lớn, người thiết kế còn phải tính cả khả năng cố định dây về mặt cơ học. Hai sợi kim loại tưởng chỉ bận dẫn điện vẫn có thể kéo đẩy nhau qua khoảng trống.
+
+**Kiến thức:** Lực trên mỗi mét tỉ lệ nghịch với khoảng cách.
+**Hình ảnh & chuyển động:** Khoảng cách d co còn d/2; thanh lực tăng gấp đôi. Kết: thanh dẫn điện lớn trong tủ điện được kẹp chắc bằng giá cách điện.
+**Góc máy:** Chính diện.
+**Chữ trên hình:** d giảm một nửa → lực ≈ gấp đôi
+**Công thức:** F/ℓ = μ₀I₁I₂/(2πd)
+**Âm thanh:** shimmer khi kết
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Giảm khoảng cách một nửa | Lực trên mỗi mét ≈ gấp đôi | F/ℓ = μ₀I₁I₂/(2πd), OpenStax UP2 12.3 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 12-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-summary | 1–7 |
+| 2 | OpenStax, University Physics Volume 2, mục 12-3-magnetic-force-between-two-parallel-currents | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-3-magnetic-force-between-two-parallel-currents | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Hai dây hút nhau vì tĩnh điện: lực do từ trường của dòng điện.
+- Đảo cả hai dòng thì đổi thành đẩy: hai lần đổi dấu bù nhau, vẫn hút.

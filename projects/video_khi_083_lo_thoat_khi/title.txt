@@ -1,0 +1,9 @@
+Helium thoát nhiều hạt hơn, sao bình argon lại nhẹ đi nhanh hơn?
+
+Đếm số hạt và cân khối lượng khí thoát ra cho hai đáp án khác nhau. Cùng thử định luật Graham khi hai khí có cùng áp suất và nhiệt độ ban đầu, thoát qua hai lỗ cực nhỏ giống nhau vào chân không.
+
+Nguồn khoa học
+Định luật Graham, OpenStax • https://openstax.org/books/chemistry-2e/pages/9-4-effusion-and-diffusion-of-gases
+Áp suất và chuyển động phân tử, OpenStax • https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+
+#VatLi12 #KhiLiTuong #KhoaHoc

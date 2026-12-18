@@ -1,0 +1,9 @@
+Đồ họa mô phỏng do dự án tự dựng. Nhạc và hiệu ứng tổng hợp bằng mã của dự án.
+
+Ảnh minh họa • Sect4_Red_oak.jpg • Khung 03, mốc theo nhip_hinh.json và build/timeline.json
+Vi ảnh gỗ sồi đỏ • Brya • 23/01/2024
+Trang gốc và bằng chứng quyền https://commons.wikimedia.org/wiki/File:Sect4_Red_oak.jpg • xem mục Licensing, tra ngày 2026-12-18
+CC0 1.0 • https://creativecommons.org/publicdomain/zero/1.0/
+SHA-256 89c6d55911d25aae044993049c7ec62e88f50b6cb0a0b209c24c1aab51a596e2
+Nguồn ngắn dưới ảnh suốt lúc hiện. Nhóm dựng điều chỉnh cỡ, giữ tỉ lệ, bo viền. Ảnh không chứng minh sự kiện cụ thể.
+Sect4 Red oak • Brya • CC0 1.0 • https://commons.wikimedia.org/wiki/File:Sect4_Red_oak.jpg • https://creativecommons.org/publicdomain/zero/1.0/ • Thu phóng, giữ tỉ lệ.

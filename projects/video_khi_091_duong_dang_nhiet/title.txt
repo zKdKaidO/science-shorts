@@ -1,0 +1,9 @@
+Đầu và cuối đều 300 K, vì sao ở giữa khí nóng tới 400 K?
+
+Trên đồ thị áp suất và thể tích, nối hai trạng thái cùng nhiệt độ bằng một đoạn thẳng. Chỉ cần nhìn diện tích một hình chữ nhật, bạn có thể biết khí nóng nhất ở đâu.
+
+Nguồn khoa học
+Phương trình trạng thái và đơn vị, OpenStax • https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+Mô hình phân tử, OpenStax • https://openstax.org/books/university-physics-volume-2/pages/2-summary
+
+#VatLi12 #KhiLiTuong #KhoaHoc

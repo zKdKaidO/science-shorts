@@ -1,0 +1,34 @@
+# Helium hay nitrogen có hạt chạy nhanh hơn ở cùng nhiệt độ? — Bài 8 +, Khí lí tưởng. Bản sản xuất từ bản lời đọc 18.12.2026 (#035), chia khung giữ nguyên lời.
+
+### Khung 01 — Cuộc đua hai quả bóng
+**Voice:** Trong một quả bóng là helium. Quả còn lại chứa nitrogen. Cả hai nằm cạnh nhau suốt buổi và nhiệt kế báo cùng nhiệt độ. Nếu có thể mở một cuộc đua giữa các hạt khí trong hai quả bóng, đội nào sẽ nhanh hơn? Cẩn thận nhé, câu trả lời còn phụ thuộc vào cách bạn chọn người thi.
+
+### Khung 02 — Một cặp ngẫu nhiên
+**Voice:** Mình rút ngẫu nhiên một nguyên tử helium và một phân tử nitrogen. Nhấn nút chạy chậm, hạt nhẹ hơn đang bay vèo qua màn hình thì bất ngờ đổi hướng sau một cú va chạm. Hạt nặng hơn vừa nhận thêm năng lượng, có lúc lại vượt lên. Từ duy nhất một cặp, ta khó lòng trao cúp cho cả đội.
+
+### Khung 03 — Đo cả đám đông
+**Voice:** Thay vì theo hai hạt, hãy đo độ lớn vận tốc của rất nhiều hạt tại cùng một thời điểm. Mỗi hạt được xếp vào một ô theo khoảng tốc độ. Khi các cột hiện ra, bạn thấy hai dải rộng chồng lên nhau một phần. Ngay bên trong một bình khí đang cân bằng nhiệt, các hạt cũng không hề chạy cùng tốc độ.
+
+### Khung 04 — Nhiệt độ cho biết gì
+**Voice:** Mấu chốt nằm ở thứ mà nhiệt độ cho ta biết. Trong mô hình khí lí tưởng, ở cùng nhiệt độ tuyệt đối, động năng tịnh tiến trung bình của một hạt là như nhau cho hai đội.
+
+### Khung 05 — Nhẹ thì phải nhanh
+**Voice:** Nhưng động năng tịnh tiến lại phụ thuộc cả khối lượng lẫn bình phương tốc độ. Hạt nhẹ cần chuyển động nhanh hơn về mặt thống kê để đạt cùng giá trị ấy. Nếu khối lượng chỉ còn một phần tư thì tốc độ đặc trưng cần tăng gấp đôi để bù lại.
+
+### Khung 06 — Căn của bảy
+**Voice:** Ta dùng một cách tính gọn. Bình phương tốc độ từng hạt, lấy trung bình rồi khai căn. Phân tử nitrogen nặng khoảng gấp bảy lần nguyên tử helium. Vì thế tốc độ tính theo cách vừa rồi của helium lớn gấp căn bậc hai của bảy, tức khoảng hai phẩy sáu lần. Trên biểu đồ, đường của helium vươn xa hơn về bên phải.
+
+### Khung 07 — Nhiệt kế vẫn như nhau
+**Voice:** Nếu bây giờ đặt thêm một nhiệt kế vào bình helium, bạn vẫn nhận đúng số đo như bình nitrogen. Chuyển động quay của phân tử nitrogen còn có thể góp vào nội năng, nên ta đã cẩn thận chỉ so phần tịnh tiến.
+
+### Khung 08 — Đội thắng, hạt bất ngờ
+**Voice:** Cuộc đua có đội thắng rõ khi xét cả đám đông, còn với hai hạt chọn ngẫu nhiên lúc đầu, một cú vượt bất ngờ vẫn hoàn toàn có thể xảy ra.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Helium hay nitrogen có hạt chạy nhanh hơn ở cùng nhiệt độ? | https://openstax.org/books/university-physics-volume-2/pages/2-summary | Đối chiếu cơ chế, công thức và đơn vị |
+
+Các số đo là số liệu minh họa tính theo mô hình, không phải số đo hiện trường.
+## Ghi chú biên tập
+M(N₂)/M(He) = 28/4 = 7; v_rms(He)/v_rms(N₂) = √7 ≈ 2,65. Chỉ so động năng tịnh tiến.

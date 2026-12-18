@@ -1,0 +1,10 @@
+Động cơ điện vượt qua nửa vòng khó nhất ra sao?
+
+Một đoạn dây có dòng điện đặt trong từ trường có thể bị đẩy sang bên. Gấp dây thành một cái khung, ta còn có thể khiến nó quay. Nhưng hãy thử lắp một động cơ đơn giản tới đúng bước ấy rồi bật điện. Khung quay được một đoạn, lắc lư vài cái và dừng. Vì sao nó chẳng chịu quay mãi như cánh quạt trên bàn?
+
+Vật lí 12 • Bài 15 + • Từ trường
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/11-summary
+https://openstax.org/books/physics/pages/20-2-motors-generators-and-transformers

@@ -1,0 +1,134 @@
+# Nam châm nằm giữa cuộn dây, sao kim điện kế lại về không? — kịch bản (bản 1, đã duyệt 18.12.2026)
+
+**Nguồn lời:** bản lời đọc 18.12.2026, #021, Vật lí 12 / Bài 16. Từ thông. Hiện tượng cảm ứng điện từ. Lời đọc giữ nguyên từng chữ, chỉ chia khung.
+**Thời lượng:** khoảng 122 giây · 7 khung · 415 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây; thời lượng khung = số tiếng / 3,5 + 0,5 s (`python tools/dem_tieng.py`).
+**Đọc:** công thức chỉ hiện trên hình. Giữ chính tả tiếng Anh theo Phát âm C, chỉ sửa cách đọc riêng sau khi nghe thấy lỗi.
+**Ranh giới nội dung:** Số "gấp bốn" là trung bình trong mô hình đơn giản, ghi rõ trên hình.
+**Tin gốc (móc):** không dùng tin thời sự; móc là một thí nghiệm hoặc tình huống quen thuộc.
+**Hình dự kiến (bản lời):** Bố trí cuộn dây nối điện kế có số không ở giữa. Đồng bộ vị trí thanh nam châm với đồ thị điện áp theo thời gian. Hiện e = −NΔΦ/Δt cho khoảng đo.
+
+## Bố cục
+- Phần 1 — Móc (khung 1): Kim về số không
+- Phần 2 — Cơ chế (khung 2–6): Làm lại thật chậm; Màng tưởng tượng; Đó là từ thông; Khung cửa đón nắng; Nhanh gấp bốn
+- Phần 3 — Kết (khung 7): Định luật Faraday
+- **Màu cố định:** Nam châm: cực Bắc đỏ, cực Nam xanh lam. Đường sức xuyên màng: xanh lam. Màng tưởng tượng: trắng mờ. Kim điện kế: vàng.
+- **Phong cách camera:** Nhìn ngang bàn thí nghiệm; cận vào một vòng dây khi nói về từ thông; chia màn hình khi so hai lần chuyển động.
+
+---
+
+### Khung 01 — Kim về số không   `[62 tiếng · ~18 s]`
+
+**Voice:** Đây là một cuộn dây đồng nối với điện kế, hoàn toàn không có pin. Mình đưa một thanh nam châm vào, kim điện kế bật sang phải. Đẩy thanh nam châm đến tận giữa cuộn rồi giữ lại, kim trở về số không. Lạ thật, lúc từ trường xuyên qua cuộn dây rất mạnh thì dòng điện lại biến đâu mất?
+
+**Kiến thức:** Dòng điện cảm ứng chỉ xuất hiện khi từ thông qua mạch biến thiên.
+**Hình ảnh & chuyển động:** Cuộn dây nối điện kế có số 0 ở giữa, không có pin. Đưa nam châm vào: kim bật phải. Giữ nam châm giữa cuộn: kim về 0.
+**Góc máy:** Nhìn ngang, cận điện kế ở góc.
+**Chữ trên hình:** Không có pin
+**Công thức:** —
+**Âm thanh:** tick khi kim bật
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 02 — Làm lại thật chậm   `[63 tiếng · ~18 s]`
+
+**Voice:** Mình làm lại thật chậm. Đầu tiên đặt nam châm đứng yên ở xa. Kim nằm giữa. Khi cực bắc tiến về phía cuộn dây, kim lệch. Mình dừng tay giữa chừng, kim lại trở về. Rút nam châm ra theo đúng đường vừa đi, lần này kim lệch sang trái. Cứ mỗi lần đổi chiều chuyển động, dòng điện cũng đổi chiều.
+
+**Kiến thức:** Chiều dòng cảm ứng đổi khi chiều chuyển động đổi.
+**Hình ảnh & chuyển động:** Thanh trượt thời gian chạy chậm. Nam châm ở xa: kim giữa. Tiến tới: kim lệch phải. Dừng: kim về. Rút ra: kim lệch trái. Mũi tên chuyển động và mũi tên kim cùng màu.
+**Góc máy:** Nhìn ngang, nam châm và kim cùng khung hình.
+**Chữ trên hình:** Đổi chiều chuyển động → đổi chiều dòng
+**Công thức:** —
+**Âm thanh:** tick cho mỗi lần kim lệch
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 03 — Màng tưởng tượng   `[50 tiếng · ~15 s]`
+
+**Voice:** Để theo dõi thứ đang thay đổi, ta tô một màng tưởng tượng căng bên trong một vòng dây. Trên hình, mỗi đường màu xanh tượng trưng cho một phần từ trường xuyên qua màng. Khi nam châm tới gần, số đường xuyên qua theo cùng một chiều tăng lên.
+
+**Kiến thức:** Mô tả số đường sức xuyên qua diện tích giới hạn bởi vòng dây.
+**Hình ảnh & chuyển động:** Tách một vòng dây, căng màng trắng mờ. Nam châm tiến tới: số đường xanh xuyên màng tăng dần, có bộ đếm nhỏ.
+**Góc máy:** Cận một vòng dây, nghiêng 3/4.
+**Chữ trên hình:** Đường sức xuyên qua màng
+**Công thức:** —
+**Âm thanh:** pop nhỏ cho mỗi đường mới
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 04 — Đó là từ thông   `[39 tiếng · ~12 s]`
+
+**Voice:** Đại lượng vật lí mô tả điều này gọi là từ thông. Giữ thanh nam châm đứng yên, các đường xanh vẫn ở đó. Chỉ có lượng xuyên qua màng trong bức hình kế tiếp là chẳng thay đổi.
+
+**Kiến thức:** Từ thông Φ; dòng cảm ứng phụ thuộc sự thay đổi của Φ chứ không phải độ lớn Φ.
+**Hình ảnh & chuyển động:** Chữ "từ thông" hiện lên. Nam châm dừng: hai ảnh chụp liên tiếp đặt cạnh nhau có cùng số đường xanh; dấu "=" giữa hai ảnh.
+**Góc máy:** Chia đôi màn hình.
+**Chữ trên hình:** Từ thông Φ
+**Công thức:** —
+**Âm thanh:** ding khi hiện chữ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 05 — Khung cửa đón nắng   `[58 tiếng · ~17 s]`
+
+**Voice:** Bạn có thể hình dung từ thông giống lượng ánh sáng đi qua một khung cửa. Cùng ánh nắng ấy, nghiêng khung đi thì phần đón được cũng khác. Vì vậy ngay cả khi nam châm đứng yên, nếu xoay cuộn dây sao cho từ thông thay đổi, ta vẫn có thể khiến kim điện kế chuyển động.
+
+**Kiến thức:** Từ thông phụ thuộc góc giữa mặt vòng dây và đường sức.
+**Hình ảnh & chuyển động:** Khung cửa đón các tia nắng song song; nghiêng khung, số tia lọt qua giảm. Chuyển sang cuộn dây xoay trước nam châm đứng yên, kim điện kế lại nhúc nhích.
+**Góc máy:** Nghiêng 3/4.
+**Chữ trên hình:** Nghiêng khung: từ thông đổi
+**Công thức:** —
+**Âm thanh:** whoosh khi chuyển ví dụ
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 06 — Nhanh gấp bốn   `[67 tiếng · ~20 s]`
+
+**Voice:** Giờ mình kẻ hai vạch cố định trên bàn. Lần đầu di chuyển nam châm từ vạch nọ đến vạch kia trong hai giây. Lần sau chỉ mất nửa giây. Độ thay đổi từ thông giữa hai đầu như nhau, nhưng diễn ra nhanh gấp bốn. Độ lớn suất điện động cảm ứng trung bình trong lần sau vì thế lớn gấp bốn trong mô hình này.
+
+**Kiến thức:** Suất điện động trung bình tỉ lệ với ΔΦ/Δt.
+**Hình ảnh & chuyển động:** Hai vạch cố định trên bàn. Hai làn chạy song song: lần 1 mất 2 s, lần 2 mất 0,5 s. Cột suất điện động lần 2 cao gấp bốn.
+**Góc máy:** Chia đôi màn hình trên dưới.
+**Chữ trên hình:** 2 s và 0,5 s → gấp 4
+**Công thức:** |e| = NΔΦ/Δt
+**Âm thanh:** tick cho đồng hồ, ding khi so
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+### Khung 07 — Định luật Faraday   `[76 tiếng · ~22 s]`
+
+**Voice:** Đó là nội dung của định luật Faraday. Nếu ngắt một đầu dây, giữa hai đầu cuộn vẫn có thể xuất hiện điện áp cảm ứng nhưng chẳng còn đường kín cho dòng điện chạy liên tục. Vậy bí mật của màn biểu diễn đầu tiên nằm trong đoạn phim chuyển động. Chỉ chụp một tấm ảnh nam châm đang ở đâu, bạn chưa có đủ dữ kiện để đoán kim sẽ lệch về phía nào.
+
+**Kiến thức:** Định luật Faraday; hở mạch vẫn có suất điện động nhưng không có dòng liên tục.
+**Hình ảnh & chuyển động:** Ngắt một đầu dây: vôn kế vẫn nhảy khi nam châm chạy, nhưng không có chấm dòng chạy vòng. Kết: một ảnh tĩnh của nam châm có dấu "?" ; một đoạn phim có mũi tên chuyển động thì kim có hướng.
+**Góc máy:** Nhìn ngang, lùi ra toàn cảnh.
+**Chữ trên hình:** Cần biết chuyển động, không chỉ vị trí
+**Công thức:** e = −NΔΦ/Δt
+**Âm thanh:** shimmer khi kết
+**Tham chiếu engine:** Stage 2D trong scenes/common.py (như loạt video_khi_*), Stage.math cho công thức.
+
+---
+
+## Số liệu dùng trong kịch bản
+| Số liệu | Giá trị | Nguồn (tầng 2–3) | Trạng thái |
+|---|---|---|---|
+| Hai lần di chuyển | 2 s và 0,5 s | Ví dụ minh họa | chắc |
+| Tỉ số suất điện động trung bình | 2 / 0,5 = 4 | Định luật Faraday, OpenStax UP2 ch.13 | chắc |
+
+## Bảng nguồn
+| # | Nguồn | Đơn vị phát hành | Ngày | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | OpenStax, University Physics Volume 2, mục 13-summary | OpenStax, Rice University | 2016 | https://openstax.org/books/university-physics-volume-2/pages/13-summary | 1–7 |
+
+## Hiểu sai phổ biến đã tránh
+- Từ trường mạnh thì có dòng điện: dòng chỉ xuất hiện khi từ thông thay đổi.
+- Hở mạch thì không có gì: vẫn có suất điện động, chỉ không có dòng liên tục.
+
+## Cần bạn xem khi duyệt
+- Khung 04 có câu "Chỉ có lượng xuyên qua màng trong bức hình kế tiếp là chẳng thay đổi" hơi khó nghe. Hình đặt hai ảnh liên tiếp cạnh nhau để làm rõ. Có thể sửa lời thành "Chỉ có điều, sang bức hình kế tiếp, lượng xuyên qua màng chẳng thay đổi".

@@ -1,0 +1,289 @@
+[
+  [
+    {
+      "loi": "Trong phòng thí nghiệm, bạn nén một bình khí.",
+      "chu": "Trong phòng thí nghiệm,\nbạn nén một bình khí.",
+      "co": 49
+    },
+    {
+      "loi": "Đồng hồ báo một con số,",
+      "chu": "Đồng hồ báo một con số,",
+      "co": 49
+    },
+    {
+      "loi": "còn công thức vừa học lại cho một con số khác.",
+      "chu": "còn công thức vừa học\nlại cho một con số khác.",
+      "co": 48
+    },
+    {
+      "loi": "Bạn kiểm tra nhiệt kế,",
+      "chu": "Bạn kiểm tra nhiệt kế,",
+      "co": 53
+    },
+    {
+      "loi": "đọc lại thể tích, thử cả đồng hồ áp suất.",
+      "chu": "đọc lại thể tích,\nthử cả đồng hồ áp suất.",
+      "co": 50
+    },
+    {
+      "loi": "Tất cả vẫn hoạt động tốt.",
+      "chu": "Tất cả vẫn hoạt động tốt.",
+      "co": 45
+    },
+    {
+      "loi": "Vậy nén đến mức nào",
+      "chu": "Vậy nén đến mức nào",
+      "co": 53
+    },
+    {
+      "loi": "thì mô hình khí lí tưởng bắt đầu sai đáng kể?",
+      "chu": "thì mô hình khí lí tưởng\nbắt đầu sai đáng kể?",
+      "co": 52
+    }
+  ],
+  [
+    {
+      "loi": "Hãy nhìn hai hạt khí trên màn hình.",
+      "chu": "Hãy nhìn hai hạt khí\ntrên màn hình.",
+      "co": 53
+    },
+    {
+      "loi": "Mình vẽ chúng như hai chấm nhỏ.",
+      "chu": "Mình vẽ chúng\nnhư hai chấm nhỏ.",
+      "co": 53
+    },
+    {
+      "loi": "Khi chúng ở rất xa nhau,",
+      "chu": "Khi chúng ở rất xa nhau,",
+      "co": 49
+    },
+    {
+      "loi": "kích thước của mỗi hạt nhỏ đến mức",
+      "chu": "kích thước của mỗi hạt\nnhỏ đến mức",
+      "co": 52
+    },
+    {
+      "loi": "ta có thể bỏ qua",
+      "chu": "ta có thể bỏ qua",
+      "co": 53
+    },
+    {
+      "loi": "khi so với khoảng cách giữa hai hạt.",
+      "chu": "khi so với khoảng cách\ngiữa hai hạt.",
+      "co": 52
+    },
+    {
+      "loi": "Ta cũng tạm bỏ qua lực hút và lực đẩy",
+      "chu": "Ta cũng tạm bỏ qua\nlực hút và lực đẩy",
+      "co": 53
+    },
+    {
+      "loi": "giữa những lần va chạm.",
+      "chu": "giữa những lần va chạm.",
+      "co": 49
+    },
+    {
+      "loi": "Đó là hai cách đơn giản hóa giúp công thức khí lí tưởng",
+      "chu": "Đó là hai cách đơn giản hóa\ngiúp công thức khí lí tưởng",
+      "co": 43
+    },
+    {
+      "loi": "trở nên gọn như vậy.",
+      "chu": "trở nên gọn như vậy.",
+      "co": 53
+    }
+  ],
+  [
+    {
+      "loi": "Bây giờ giữ nguyên lượng khí và nhiệt độ,",
+      "chu": "Bây giờ giữ nguyên\nlượng khí và nhiệt độ,",
+      "co": 53
+    },
+    {
+      "loi": "rồi nén thật chậm.",
+      "chu": "rồi nén thật chậm.",
+      "co": 53
+    },
+    {
+      "loi": "Tại mỗi vị trí piston,",
+      "chu": "Tại mỗi vị trí piston,",
+      "co": 53
+    },
+    {
+      "loi": "mình so áp suất đo được với áp suất lí tưởng",
+      "chu": "mình so áp suất đo được\nvới áp suất lí tưởng",
+      "co": 49
+    },
+    {
+      "loi": "tính cho cùng thể tích ấy.",
+      "chu": "tính cho cùng thể tích ấy.",
+      "co": 45
+    },
+    {
+      "loi": "Lấy số đo chia cho kết quả tính toán,",
+      "chu": "Lấy số đo chia cho\nkết quả tính toán,",
+      "co": 53
+    },
+    {
+      "loi": "ta được một tỉ số gọi là hệ số nén.",
+      "chu": "ta được một tỉ số\ngọi là hệ số nén.",
+      "co": 53
+    },
+    {
+      "loi": "Nếu hai bên khớp nhau,",
+      "chu": "Nếu hai bên khớp nhau,",
+      "co": 53
+    },
+    {
+      "loi": "tỉ số bằng một.",
+      "chu": "tỉ số bằng một.",
+      "co": 53
+    },
+    {
+      "loi": "Mình kẻ một đường ngang ngay tại vạch này.",
+      "chu": "Mình kẻ một đường ngang\nngay tại vạch này.",
+      "co": 47
+    }
+  ],
+  [
+    {
+      "loi": "Với một số khí ở nhiệt độ phù hợp,",
+      "chu": "Với một số khí\nở nhiệt độ phù hợp,",
+      "co": 53
+    },
+    {
+      "loi": "khi các phân tử xích lại gần nhau,",
+      "chu": "khi các phân tử\nxích lại gần nhau,",
+      "co": 53
+    },
+    {
+      "loi": "lực hút bắt đầu thể hiện rõ.",
+      "chu": "lực hút bắt đầu\nthể hiện rõ.",
+      "co": 53
+    },
+    {
+      "loi": "Hãy nhìn hạt sắp đập vào thành bình.",
+      "chu": "Hãy nhìn hạt sắp đập\nvào thành bình.",
+      "co": 53
+    },
+    {
+      "loi": "Những hạt phía trong có thể kéo nó lại,",
+      "chu": "Những hạt phía trong\ncó thể kéo nó lại,",
+      "co": 53
+    },
+    {
+      "loi": "khiến lực ép lên thành nhỏ hơn dự đoán.",
+      "chu": "khiến lực ép lên thành\nnhỏ hơn dự đoán.",
+      "co": 53
+    },
+    {
+      "loi": "Áp suất đo được thấp hơn áp suất lí tưởng.",
+      "chu": "Áp suất đo được\nthấp hơn áp suất lí tưởng.",
+      "co": 45
+    },
+    {
+      "loi": "Thế là đường cong võng xuống dưới vạch một.",
+      "chu": "Thế là đường cong\nvõng xuống dưới vạch một.",
+      "co": 43
+    }
+  ],
+  [
+    {
+      "loi": "Tiếp tục nén, các hạt đã sát nhau.",
+      "chu": "Tiếp tục nén,\ncác hạt đã sát nhau.",
+      "co": 53
+    },
+    {
+      "loi": "Lúc này thử thay những chấm nhỏ ban đầu",
+      "chu": "Lúc này thử thay\nnhững chấm nhỏ ban đầu",
+      "co": 49
+    },
+    {
+      "loi": "bằng các quả cầu có kích thước rõ ràng.",
+      "chu": "bằng các quả cầu\ncó kích thước rõ ràng.",
+      "co": 51
+    },
+    {
+      "loi": "Tâm của một hạt đâu thể tùy ý chui vào",
+      "chu": "Tâm của một hạt\nđâu thể tùy ý chui vào",
+      "co": 53
+    },
+    {
+      "loi": "giữa một hạt khác.",
+      "chu": "giữa một hạt khác.",
+      "co": 53
+    },
+    {
+      "loi": "Ép chúng quá gần, lực đẩy tăng rất mạnh.",
+      "chu": "Ép chúng quá gần,\nlực đẩy tăng rất mạnh.",
+      "co": 51
+    },
+    {
+      "loi": "Áp suất có thể tăng nhanh hơn công thức dự đoán,",
+      "chu": "Áp suất có thể tăng nhanh\nhơn công thức dự đoán,",
+      "co": 45
+    },
+    {
+      "loi": "và đường cong vượt lên trên vạch một.",
+      "chu": "và đường cong\nvượt lên trên vạch một.",
+      "co": 49
+    }
+  ],
+  [
+    {
+      "loi": "Vậy công thức dùng được đến áp suất nào?",
+      "chu": "Vậy công thức dùng được\nđến áp suất nào?",
+      "co": 47
+    },
+    {
+      "loi": "Thử chấp nhận sai lệch tối đa hai phần trăm",
+      "chu": "Thử chấp nhận sai lệch\ntối đa hai phần trăm",
+      "co": 52
+    },
+    {
+      "loi": "so với dự đoán lí tưởng.",
+      "chu": "so với dự đoán lí tưởng.",
+      "co": 50
+    },
+    {
+      "loi": "Nếu tính ra một trăm mà đo được chín mươi chín,",
+      "chu": "Nếu tính ra một trăm\nmà đo được chín mươi chín,",
+      "co": 45
+    },
+    {
+      "loi": "ta mới lệch một phần trăm.",
+      "chu": "ta mới lệch một phần trăm.",
+      "co": 43
+    },
+    {
+      "loi": "Đo được chín mươi bảy, ta đã lệch ba phần trăm,",
+      "chu": "Đo được chín mươi bảy,\nta đã lệch ba phần trăm,",
+      "co": 47
+    },
+    {
+      "loi": "vượt mức vừa chọn.",
+      "chu": "vượt mức vừa chọn.",
+      "co": 53
+    },
+    {
+      "loi": "Đổi loại khí hay nhiệt độ, đường cong cũng đổi.",
+      "chu": "Đổi loại khí hay nhiệt độ,\nđường cong cũng đổi.",
+      "co": 49
+    },
+    {
+      "loi": "Có khi khí còn hóa lỏng.",
+      "chu": "Có khi khí còn hóa lỏng.",
+      "co": 49
+    },
+    {
+      "loi": "Vì vậy chẳng có một mốc áp suất chung",
+      "chu": "Vì vậy chẳng có\nmột mốc áp suất chung",
+      "co": 51
+    },
+    {
+      "loi": "cho tất cả các khí.",
+      "chu": "cho tất cả các khí.",
+      "co": 53
+    }
+  ]
+]

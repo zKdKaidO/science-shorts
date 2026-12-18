@@ -1,0 +1,9 @@
+Vì sao cùng số hạt mà khí trong bình này nặng gấp 7 lần?
+
+Cùng thể tích, áp suất và nhiệt độ, hai bình helium và nitrogen có số hạt gần như nhau. Thử đổi cách đếm từ phân tử sang nguyên tử, bạn sẽ thấy một kết quả khác.
+
+Nguồn khoa học
+Phương trình trạng thái và đơn vị, OpenStax • https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+Mô hình phân tử, OpenStax • https://openstax.org/books/university-physics-volume-2/pages/2-summary
+
+#VatLi12 #KhiLiTuong #KhoaHoc

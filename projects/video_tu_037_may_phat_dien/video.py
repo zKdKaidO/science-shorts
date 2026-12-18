@@ -1,0 +1,27 @@
+from pathlib import Path
+from .captions import phu_de_theo_khung, co_phu_de
+from .scenes.scene_01 import khung1
+from .scenes.scene_02 import khung2
+from .scenes.scene_03 import khung3
+from .scenes.scene_04 import khung4
+from .scenes.scene_05 import khung5
+from .scenes.scene_06 import khung6
+from .scenes.scene_07 import khung7
+TEN = 'Máy phát điện quay đến vị trí nào thì điện áp lớn nhất?'
+CORE_MIN = (1,0,1)
+TU_DONG_AM = False
+CANH = [
+    (1, 'Bấm chụp lúc nào', khung1, 18.8, False, False),
+    (2, 'Sơn mặt cam', khung2, 12.7, 0.18, False),
+    (3, 'Thu thành một vạch', khung3, 14.166666666666666, 0.18, False),
+    (4, 'Đường sóng từ thông', khung4, 20.55, 0.18, False),
+    (5, 'Phẳng ở đỉnh, dốc ở số 0', khung5, 19.133333333333333, 0.18, False),
+    (6, 'Đồ thị điện áp', khung6, 16.833333333333332, 0.18, False),
+    (7, 'Quay gấp đôi', khung7, 21.85, 0.18, True),
+]
+CHIA_CUM = {1: [('Mình có một\n[khung dây]', 0, 0.89), ('đang quay đều\ngiữa hai cực nam châm.', 0.89, 3.67), ('Bạn được quyền\nbấm nút chụp đúng', 3.67, 5.45), ('lúc [điện áp]\ngiữa hai đầu dây', 5.45, 7.11), ('có độ lớn cao nhất.', 7.11, 8.57), ('Một bạn chọn\nkhi khung mở rộng hết cỡ,', 8.57, 11.21), ('đón được nhiều đường sức\ntừ nhất.', 11.21, 13.75), ('Kết quả chiếc đồng hồ\ntrên bức ảnh', 13.75, 15.79), ('lại hiện gần bằng\nkhông. Tại sao?', 15.79, 18.8)], 2: [('Đầu tiên, ta sơn một\nmặt khung màu cam', 0, 2.23), ('để nhận biết nó đang\nquay về phía nào.', 2.23, 5.37), ('Dọc theo hướng\ntừ trường, đặt', 5.37, 7.29), ('thêm một [camera]\nnhìn thẳng vào khung.', 7.29, 9.43), ('Lúc đầu bạn nhìn thấy\ntoàn bộ hình chữ nhật.', 9.43, 12.7)], 3: [('Khi khung quay được\n[một phần tư vòng],', 0, 1.85), ('hình chữ nhật thu\nthành một vạch.', 1.85, 4.17), ('Quay thêm chút nữa,', 4.17, 5.23), ('mặt sau bắt\nđầu hiện ra.', 5.23, 7.29), ('Ta còn gắn một\nmũi tên vuông góc', 7.29, 9.69), ('với khung để\nkhông bị lẫn hai thời', 9.69, 11.83), ('điểm cùng thấy hình\nchữ nhật lớn nhất.', 11.83, 14.166666666666666)], 4: [('Diện tích\nmà [camera] nhìn thấy gợi', 0, 1.95), ('cho ta cách\ntheo dõi [từ thông].', 1.95, 4.27), ('Trong một\ntừ trường đều,', 4.27, 5.67), ('[từ thông]\nqua khung phụ thuộc', 5.67, 7.25), ('vào diện tích hình\nchiếu vuông góc', 7.25, 8.89), ('với đường sức.', 8.89, 10.37), ('Mặt trước và mặt', 10.37, 11.55), ('sau tương ứng hai\ndấu ngược nhau.', 11.55, 14.15), ('Vẽ theo thời gian,', 14.15, 15.35), ('ta có một\n[đường sóng] trơn,', 15.35, 16.97), ('đi từ đỉnh dương', 16.97, 18.21), ('xuống đáy âm\nrồi trở lên.', 18.21, 20.55)], 5: [('Hãy chia vòng quay', 0, 0.87), ('thành nhiều khoảng\nthời gian bằng nhau', 0.87, 2.79), ('và nhìn độ\ncao thay đổi', 2.79, 4.43), ('giữa hai chấm\nliên tiếp.', 4.43, 6.51), ('Ngay sát đỉnh,', 6.51, 7.61), ('đường biểu\ndiễn khá phẳng.', 7.61, 9.91), ('[Từ thông] lớn thật đấy,\nnhưng trong một', 9.91, 12.27), ('khoảnh khắc ngắn\nnó thay đổi rất ít.', 12.27, 14.21), ('Còn khi [đường sóng]\ncắt ngang vạch số', 14.21, 16.75), ('không, nó lại\nđang [dốc nhất].', 16.75, 19.133333333333333)], 6: [('Theo định luật\ncảm ứng điện từ,', 0, 1.21), ('độ lớn của suất\nđiện động phụ thuộc', 1.21, 3.51), ('vào tốc độ biến thiên\n[từ thông].', 3.51, 5.67), ('Đó là lí do đồ\nthị [điện áp] hở', 5.67, 7.57), ('mạch đạt [cực đại]\nvề độ lớn lúc camera', 7.57, 10.15), ('chỉ nhìn thấy\ncạnh khung.', 10.15, 12.53), ('Thêm nửa vòng nữa,\nta lại', 12.53, 14.17), ('có một đỉnh\nlớn tương tự', 14.17, 15.45), ('nhưng [ngược dấu].', 15.45, 16.833333333333332)], 7: [('Bây giờ cho khung\nquay nhanh [gấp đôi]', 0, 1.95), ('mà vẫn giữ nguyên\nsố vòng dây', 1.95, 3.89), ('và nam châm.', 3.89, 5.21), ('Trong mỗi giây,', 5.21, 6.17), ('đồng hồ ghi được\n[gấp đôi] số chu kì,', 6.17, 8.29), ('đồng thời\ncác đỉnh [điện áp]', 8.29, 9.89), ('cũng cao [gấp đôi]', 9.89, 10.91), ('trong mô hình\nlí tưởng.', 10.91, 12.79), ('Nếu được chụp lại,', 12.79, 13.95), ('bạn cứ nhắm khoảnh\nkhắc khung gần', 13.95, 15.79), ('như biến mất.', 15.79, 17.15), ('Đó chính\nlà lúc đường biểu diễn', 17.15, 18.75), ('[từ thông]\nđang lao nhanh nhất', 18.75, 20.43), ('qua [số không].', 20.43, 21.85)]}
+CUES = {}
+CUM = phu_de_theo_khung(Path(__file__).parent,CANH,CHIA_CUM)
+KHUNG = [(k,name,co_phu_de(fn,CUM[k]),D,fin,fout) for k,name,fn,D,fin,fout in CANH]
+CUE_AM = [{'khung': 1, 't_hh': 8.57, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Bấm chụp lúc nào?', 'lech_dinh': 0}, {'khung': 2, 't_hh': 5.37, 'am': 'tick', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Camera dọc đường sức', 'lech_dinh': 0}, {'khung': 3, 't_hh': 7.29, 'am': 'glass_ping', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Mũi tên pháp tuyến', 'lech_dinh': 0}, {'khung': 4, 't_hh': 14.15, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Đường sóng từ thông', 'lech_dinh': 0}, {'khung': 5, 't_hh': 14.21, 'am': 'tick', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Dốc nhất ở số 0', 'lech_dinh': 0}, {'khung': 6, 't_hh': 12.53, 'am': 'glass_ping', 'muc': -34, 'ly_do': 'Nhấn khi chuyển sang Đỉnh ngược dấu', 'lech_dinh': 0}, {'khung': 7, 't_hh': 12.79, 'am': 'pop', 'muc': -32, 'ly_do': 'Nhấn khi chuyển sang Lúc nên bấm chụp', 'lech_dinh': 0}]
+AM_THANH = dict(phien_ban=2, giong="ban_B", xuat_stem=True, nhac=dict(mood={1: 'bi_an', 2: 'bi_an', 3: 'kham_pha', 4: 'kham_pha', 5: 'kham_pha', 6: 'nhe_nhang', 7: 'nhe_nhang'},duck_db=-13,muc_db=-2.5), ambience=None, master=dict(lufs=-14.,tran_db=-2.7), khep_cuoi_s=.65, sfx=dict(cue=CUE_AM,duck_db=-4))

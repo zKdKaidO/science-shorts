@@ -1,0 +1,9 @@
+Nam châm nằm giữa cuộn dây, sao kim điện kế lại về không?
+
+Đây là một cuộn dây đồng nối với điện kế, hoàn toàn không có pin. Mình đưa một thanh nam châm vào, kim điện kế bật sang phải. Đẩy thanh nam châm đến tận giữa cuộn rồi giữ lại, kim trở về số không. Lạ thật, lúc từ trường xuyên qua cuộn dây rất mạnh thì dòng điện lại biến đâu mất?
+
+Vật lí 12 • Bài 16 • Từ trường
+Thí nghiệm minh họa bằng đồ họa, số liệu minh họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/13-summary

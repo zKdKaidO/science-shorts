@@ -1,0 +1,350 @@
+[
+ [
+  {
+   "loi": "Khi úp chiếc cốc lên một ngọn nến,",
+   "chu": "Khi úp chiếc cốc\nlên một ngọn nến,",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "ngọn lửa yếu dần rồi tắt vì không còn đủ oxygen",
+   "chu": "ngọn lửa yếu dần rồi tắt\nvì không còn đủ oxygen",
+   "co": 48,
+   "t": 1.92
+  },
+  {
+   "loi": "cho sự cháy tiếp tục.",
+   "chu": "cho sự cháy tiếp tục.",
+   "co": 57,
+   "t": 4.9
+  },
+  {
+   "loi": "Vậy trên Mặt Trời, thứ gì đang cấp oxygen",
+   "chu": "Vậy trên Mặt Trời,\nthứ gì đang cấp oxygen",
+   "co": 51,
+   "t": 7.08
+  },
+  {
+   "loi": "để một quả cầu lửa khổng lồ có thể",
+   "chu": "để một quả cầu lửa\nkhổng lồ có thể",
+   "co": 54,
+   "t": 9.72
+  },
+  {
+   "loi": "sáng suốt hàng tỉ năm?",
+   "chu": "sáng suốt hàng tỉ năm?",
+   "co": 51,
+   "t": 12.18
+  },
+  {
+   "loi": "Nếu bạn đang tìm một bình khí thật to,",
+   "chu": "Nếu bạn đang tìm\nmột bình khí thật to,",
+   "co": 54,
+   "t": 13.96
+  },
+  {
+   "loi": "hãy cùng nhìn sâu vào trong ngôi sao này.",
+   "chu": "hãy cùng nhìn sâu\nvào trong ngôi sao này.",
+   "co": 49,
+   "t": 16.2
+  }
+ ],
+ [
+  {
+   "loi": "Trong ngọn nến, các phân tử nhiên liệu",
+   "chu": "Trong ngọn nến,\ncác phân tử nhiên liệu",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "phản ứng với oxygen.",
+   "chu": "phản ứng với oxygen.",
+   "co": 56,
+   "t": 1.9
+  },
+  {
+   "loi": "Những nguyên tử được sắp xếp lại thành",
+   "chu": "Những nguyên tử\nđược sắp xếp lại thành",
+   "co": 52,
+   "t": 3.78
+  },
+  {
+   "loi": "các phân tử mới, chủ yếu liên quan",
+   "chu": "các phân tử mới,\nchủ yếu liên quan",
+   "co": 54,
+   "t": 5.88
+  },
+  {
+   "loi": "tới lớp electron bên ngoài.",
+   "chu": "tới lớp electron\nbên ngoài.",
+   "co": 54,
+   "t": 7.86
+  },
+  {
+   "loi": "Còn ở sâu trong lõi Mặt Trời,",
+   "chu": "Còn ở sâu trong\nlõi Mặt Trời,",
+   "co": 53,
+   "t": 10.3
+  },
+  {
+   "loi": "nơi nhiệt độ lên tới hàng triệu độ,",
+   "chu": "nơi nhiệt độ lên tới\nhàng triệu độ,",
+   "co": 53,
+   "t": 12.16
+  },
+  {
+   "loi": "vật chất ở trạng thái",
+   "chu": "vật chất ở trạng thái",
+   "co": 53,
+   "t": 14.24
+  },
+  {
+   "loi": "mà electron đã tách khỏi nhiều hạt nhân.",
+   "chu": "mà electron đã tách\nkhỏi nhiều hạt nhân.",
+   "co": 54,
+   "t": 16.1
+  }
+ ],
+ [
+  {
+   "loi": "Ở đây có rất nhiều proton,",
+   "chu": "Ở đây có rất nhiều proton,",
+   "co": 44,
+   "t": 0.0
+  },
+  {
+   "loi": "tức hạt nhân của dạng hydrogen phổ biến nhất.",
+   "chu": "tức hạt nhân của dạng\nhydrogen phổ biến nhất.",
+   "co": 48,
+   "t": 1.4
+  },
+  {
+   "loi": "Hai proton đều mang điện dương",
+   "chu": "Hai proton đều\nmang điện dương",
+   "co": 54,
+   "t": 4.48
+  },
+  {
+   "loi": "nên đẩy nhau.",
+   "chu": "nên đẩy nhau.",
+   "co": 58,
+   "t": 6.7
+  },
+  {
+   "loi": "Mặc dù chuyển động rất nhanh,",
+   "chu": "Mặc dù chuyển động\nrất nhanh,",
+   "co": 54,
+   "t": 8.1
+  },
+  {
+   "loi": "phần lớn các lần chúng tiến gần",
+   "chu": "phần lớn các lần\nchúng tiến gần",
+   "co": 53,
+   "t": 9.9
+  },
+  {
+   "loi": "vẫn kết thúc bằng việc tách xa.",
+   "chu": "vẫn kết thúc\nbằng việc tách xa.",
+   "co": 53,
+   "t": 11.7
+  },
+  {
+   "loi": "Nhưng trong điều kiện của lõi sao,",
+   "chu": "Nhưng trong điều kiện\ncủa lõi sao,",
+   "co": 54,
+   "t": 14.4
+  },
+  {
+   "loi": "có một hiện tượng gọi là xuyên hầm lượng tử.",
+   "chu": "có một hiện tượng gọi\nlà xuyên hầm lượng tử.",
+   "co": 51,
+   "t": 16.26
+  },
+  {
+   "loi": "Nhờ đó, dù chưa đủ năng lượng để vượt rào",
+   "chu": "Nhờ đó, dù chưa đủ\nnăng lượng để vượt rào",
+   "co": 49,
+   "t": 19.44
+  },
+  {
+   "loi": "theo cách thông thường,",
+   "chu": "theo cách thông thường,",
+   "co": 46,
+   "t": 22.34
+  },
+  {
+   "loi": "hai proton vẫn có một cơ hội",
+   "chu": "hai proton\nvẫn có một cơ hội",
+   "co": 54,
+   "t": 23.48
+  },
+  {
+   "loi": "rất nhỏ để tiến đủ gần và kết hợp.",
+   "chu": "rất nhỏ để tiến\nđủ gần và kết hợp.",
+   "co": 54,
+   "t": 25.44
+  },
+  {
+   "loi": "Trong lõi sao có vô số hạt",
+   "chu": "Trong lõi sao\ncó vô số hạt",
+   "co": 54,
+   "t": 28.1
+  },
+  {
+   "loi": "tham gia nên dù cơ hội riêng lẻ rất thấp,",
+   "chu": "tham gia nên dù cơ hội\nriêng lẻ rất thấp,",
+   "co": 54,
+   "t": 30.22
+  },
+  {
+   "loi": "tổng số phản ứng vẫn lớn.",
+   "chu": "tổng số phản ứng vẫn lớn.",
+   "co": 45,
+   "t": 32.74
+  }
+ ],
+ [
+  {
+   "loi": "Qua một chuỗi phản ứng gồm nhiều bước,",
+   "chu": "Qua một chuỗi phản ứng\ngồm nhiều bước,",
+   "co": 50,
+   "t": 0.0
+  },
+  {
+   "loi": "kết quả tổng cộng là bốn hạt nhân hydrogen",
+   "chu": "kết quả tổng cộng là\nbốn hạt nhân hydrogen",
+   "co": 50,
+   "t": 1.76
+  },
+  {
+   "loi": "có thể tạo thành một hạt nhân helium,",
+   "chu": "có thể tạo thành\nmột hạt nhân helium,",
+   "co": 54,
+   "t": 4.18
+  },
+  {
+   "loi": "cùng các hạt khác và năng lượng.",
+   "chu": "cùng các hạt khác\nvà năng lượng.",
+   "co": 54,
+   "t": 6.68
+  },
+  {
+   "loi": "Trong quá trình đó",
+   "chu": "Trong quá trình đó",
+   "co": 57,
+   "t": 9.6
+  },
+  {
+   "loi": "có những proton chuyển thành neutron.",
+   "chu": "có những proton\nchuyển thành neutron.",
+   "co": 50,
+   "t": 10.64
+  },
+  {
+   "loi": "Bạn đừng hình dung bốn viên bi phải đâm trúng",
+   "chu": "Bạn đừng hình dung\nbốn viên bi phải đâm trúng",
+   "co": 45,
+   "t": 13.42
+  },
+  {
+   "loi": "cùng một chỗ trong cùng một khoảnh khắc.",
+   "chu": "cùng một chỗ trong\ncùng một khoảnh khắc.",
+   "co": 51,
+   "t": 16.4
+  }
+ ],
+ [
+  {
+   "loi": "Thử cộng khối lượng nghỉ",
+   "chu": "Thử cộng\nkhối lượng nghỉ",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "của tất cả các hạt trước và sau cả chuỗi.",
+   "chu": "của tất cả các hạt\ntrước và sau cả chuỗi.",
+   "co": 52,
+   "t": 1.38
+  },
+  {
+   "loi": "Tổng phía sau nhỏ hơn một chút.",
+   "chu": "Tổng phía sau\nnhỏ hơn một chút.",
+   "co": 54,
+   "t": 4.1
+  },
+  {
+   "loi": "Phần chênh lệch ứng với năng lượng giải phóng.",
+   "chu": "Phần chênh lệch ứng với\nnăng lượng giải phóng.",
+   "co": 49,
+   "t": 6.98
+  },
+  {
+   "loi": "Các hạt neutrino mang đi một phần.",
+   "chu": "Các hạt neutrino\nmang đi một phần.",
+   "co": 54,
+   "t": 9.26
+  },
+  {
+   "loi": "Phần còn lại góp vào dòng năng lượng",
+   "chu": "Phần còn lại góp vào\ndòng năng lượng",
+   "co": 53,
+   "t": 12.22
+  },
+  {
+   "loi": "truyền dần ra các lớp ngoài của Mặt Trời.",
+   "chu": "truyền dần ra\ncác lớp ngoài của Mặt Trời.",
+   "co": 42,
+   "t": 14.22
+  }
+ ],
+ [
+  {
+   "loi": "Hình ảnh Mặt Trời ta thấy là ánh sáng",
+   "chu": "Hình ảnh Mặt Trời\nta thấy là ánh sáng",
+   "co": 54,
+   "t": 0.0
+  },
+  {
+   "loi": "phát ra từ lớp gọi là quang cầu.",
+   "chu": "phát ra từ lớp\ngọi là quang cầu.",
+   "co": 54,
+   "t": 2.18
+  },
+  {
+   "loi": "Năng lượng đã đi cả một chặng đường dài",
+   "chu": "Năng lượng đã đi\ncả một chặng đường dài",
+   "co": 49,
+   "t": 4.48
+  },
+  {
+   "loi": "từ lõi ra tới đó.",
+   "chu": "từ lõi ra tới đó.",
+   "co": 57,
+   "t": 6.84
+  },
+  {
+   "loi": "Vậy chiếc bình oxygen ban đầu có thể cất đi rồi.",
+   "chu": "Vậy chiếc bình oxygen\nban đầu có thể cất đi rồi.",
+   "co": 47,
+   "t": 8.44
+  },
+  {
+   "loi": "Ở ngọn nến, các nguyên tử",
+   "chu": "Ở ngọn nến,\ncác nguyên tử",
+   "co": 54,
+   "t": 11.66
+  },
+  {
+   "loi": "đổi cách ghép thành phân tử.",
+   "chu": "đổi cách ghép\nthành phân tử.",
+   "co": 54,
+   "t": 13.64
+  },
+  {
+   "loi": "Còn trong Mặt Trời, chính hạt nhân biến đổi.",
+   "chu": "Còn trong Mặt Trời,\nchính hạt nhân biến đổi.",
+   "co": 50,
+   "t": 15.28
+  }
+ ]
+]
