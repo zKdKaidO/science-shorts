@@ -1,0 +1,40 @@
+# Mặt hộp nóng rực, sao camera nhiệt lại thấy lạnh? — Bài 1 +, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Khối Leslie
+**Voice:** Đây là khối Leslie, một chiếc hộp kim loại có các mặt được xử lí khác nhau. Trong mô phỏng, bên trong chứa nước nóng và bốn đầu dò tiếp xúc đều chỉ khoảng chín mươi độ C. Mình lần lượt xoay hộp. Một mặt sơn đen nhám, một mặt sơn trắng, một mặt mờ và một mặt đánh bóng như gương.
+
+### Khung 02 — Đổi sang camera nhiệt
+**Voice:** Chuyển sang chế độ ảnh nhiệt, giữ nguyên cài đặt camera. Mặt đen sáng rực, còn mặt kim loại bóng có thể hiện màu xanh, cứ như vừa lấy ra khỏi tủ lạnh. Nếu bốn đầu dò đều chỉ cùng nhiệt độ thì máy ảnh đang nhìn thấy thứ gì? Hãy nhớ, camera nhiệt chẳng chạm vào hộp.
+
+### Khung 03 — Bức xạ nhiệt
+**Voice:** Mọi vật có nhiệt độ lớn hơn không kelvin đều phát bức xạ nhiệt. Ở nhiệt độ thường, phần lớn năng lượng ấy nằm trong vùng hồng ngoại, mắt chúng ta không nhìn thấy. Camera thu bức xạ trong một dải bước sóng rồi ước tính nhiệt độ bề mặt. Muốn ước tính đúng, nó cần biết bề mặt phát xạ hiệu quả đến đâu.
+
+### Khung 04 — Độ phát xạ
+**Voice:** Đại lượng mô tả khả năng ấy được gọi là độ phát xạ. Giá trị nằm từ không đến một, so với vật đen lí tưởng ở cùng nhiệt độ. Lấy ví dụ lớp sơn đen nhám có độ phát xạ khoảng không phẩy chín mươi lăm. Phần lớn tín hiệu camera nhận ở đây có thể do chính mặt sơn phát ra.
+
+### Khung 05 — Kim loại đánh bóng
+**Voice:** Còn một bề mặt kim loại đánh bóng có thể có độ phát xạ thấp, chẳng hạn từ không phẩy không năm đến không phẩy một. Dù rất nóng, nó đóng góp ít bức xạ tự phát hơn. Đổi lại nó phản xạ rất tốt. Hãy nhìn những tia từ bức tường chỉ khoảng hai mươi lăm độ C đi vào camera qua mặt bóng.
+
+### Khung 06 — Phòng mát hiện trong gương
+**Voice:** Nếu camera vẫn coi đây là mặt có độ phát xạ cao, nó có thể diễn giải tín hiệu ấy thành một nhiệt độ thấp hơn nhiều so với nhiệt độ thật của kim loại. Đổi vị trí một tấm chắn ấm ở gần, bạn còn có thể thấy mảng sáng di chuyển trong ảnh phản xạ dù nhiệt độ của hộp gần như không đổi.
+
+### Khung 07 — Màu sơn chưa nói hết
+**Voice:** Vậy mặt sơn trắng có luôn hiện lạnh hơn mặt sơn đen không? Hai lớp sơn nhìn khác hẳn nhau bằng mắt mà vẫn có thể phát hồng ngoại khá giống nhau. Khi so khả năng hấp thụ và phát xạ ở cân bằng nhiệt, phải so ở cùng bước sóng và cùng hướng. Đừng suy từ màu mắt nhìn thấy sang mọi vùng bức xạ.
+
+### Khung 08 — Bên trong bình giữ nhiệt
+**Voice:** Vì kim loại bóng có thể phản xạ tốt và phát xạ yếu trong vùng hồng ngoại, nhiều bình giữ nhiệt có lớp phản xạ sáng bóng bên trong. Khoảng chân không giữa hai vách hạn chế dẫn nhiệt qua khí và đối lưu. Lớp tráng bạc lại giúp giảm phần năng lượng trao đổi bằng bức xạ qua khoảng trống ấy.
+
+### Khung 09 — Đo trên vùng đã biết độ phát xạ
+**Voice:** Trong phép đo chuyên môn, người ta có thể dùng một miếng vật liệu có độ phát xạ đã biết, phù hợp nhiệt độ, rồi chờ nó cân bằng với bề mặt và đặt đúng thông số máy. Mặt hộp trông lạnh nhất trên ảnh vẫn có thể rất nóng. Hãy kiểm tra cách đo, đừng dùng tay thử nhiệt độ của nó.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Mặt hộp nóng rực, sao camera nhiệt lại thấy lạnh? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Mặt hộp nóng rực, sao camera nhiệt lại thấy lạnh? | https://openstax.org/books/college-physics/pages/14-7-radiation | Đối chiếu cơ chế và đơn vị |
+| Mặt hộp nóng rực, sao camera nhiệt lại thấy lạnh? | https://instructional-resources.physics.uiowa.edu/4b4030-leslies-cube | Đối chiếu cơ chế và đơn vị |
+| Mặt hộp nóng rực, sao camera nhiệt lại thấy lạnh? | https://www.flir.com/en-ca/discover/rd-science/use-low-cost-materials-to-increase-target-emissivity/ | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Ảnh nhiệt mô phỏng, màu quy ước. Không sờ mặt nóng. Độ phát xạ là ví dụ phụ thuộc dải đo. Tệp ảnh Leslie từ Commons bị chặn tải, không dùng ảnh ngoài.

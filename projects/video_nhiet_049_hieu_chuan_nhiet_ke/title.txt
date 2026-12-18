@@ -1,0 +1,11 @@
+Chiếc nhiệt kế mất hết số còn đo được không?
+
+Giả sử chiếc nhiệt kế chất lỏng trong phòng thí nghiệm bị mờ sạch hết các vạch số. Ống vẫn nguyên vẹn, cột chất lỏng màu đỏ bên trong vẫn lên xuống. Trước mặt bạn là một cốc nước ấm. Với một cây thước kẻ, liệu bạn có khôi phục được thang đo và đọc ra nhiệt độ của cốc nước ấy không?
+
+Vật lí 12 • Bài 3
+Thí nghiệm minh họa bằng đồ họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/1-summary
+https://openstax.org/books/university-physics-volume-2/pages/1-2-thermometers-and-temperature-scales
+https://www.nist.gov/pml/owm/si-units-temperature

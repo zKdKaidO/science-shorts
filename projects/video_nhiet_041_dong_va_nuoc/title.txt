@@ -1,0 +1,10 @@
+Thả đồng nóng vào nước, nhiệt độ có nằm đúng giữa?
+
+Trong thí nghiệm mô phỏng, mình có một miếng đồng nặng đúng một kilôgam, đang ở một trăm độ C. Bên cạnh là một bình cách nhiệt. Trong bình có một kilôgam nước ở hai mươi độ C. Khi thả miếng đồng vào, bạn đoán hai bên sẽ gặp nhau ở nhiệt độ nào?
+
+Vật lí 12 • Bài 4
+Thí nghiệm minh họa bằng đồ họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/1-summary
+https://gchem.cm.utexas.edu/data/section2.php?target=heat-transition.php

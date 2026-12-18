@@ -1,0 +1,39 @@
+# Vì sao đá khô biến mất mà chẳng để lại vũng nước? — Bài 1 +, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Hai khối trắng
+**Voice:** Đặt cạnh nhau một viên nước đá và một khối đá khô trong đoạn mô phỏng. Viên nước đá tan ra thành vũng. Còn khối đá khô cứ nhỏ dần, xung quanh có làn sương trắng. Sau cùng, chẳng có vũng chất lỏng tương ứng nào nằm dưới khối thứ hai. Có phải chất lỏng đã kịp bay hơi trước khi camera nhìn thấy?
+
+### Khung 02 — Carbon dioxide rắn
+**Voice:** Đá khô chính là carbon dioxide ở thể rắn. Muốn biết nó có đi qua thể lỏng hay không, mình cần một tấm bản đồ đặc biệt của nhiệt học. Tên của nó là giản đồ pha. Đi sang phải là tăng nhiệt độ. Đi lên trên là tăng áp suất. Mỗi vùng màu cho biết trạng thái bền của chất trong điều kiện tương ứng.
+
+### Khung 03 — Ba vùng trên giản đồ
+**Voice:** Trên bản đồ, vùng thể rắn, thể lỏng và thể khí được ngăn nhau bởi các đường biên. Đi dọc một đường biên, hai pha có thể cùng tồn tại cân bằng. Nhìn chỗ ba đường gặp nhau. Đó là điểm ba, nơi cả ba thể có thể cùng tồn tại ở một nhiệt độ và áp suất đặc biệt.
+
+### Khung 04 — Giản đồ của nước
+**Voice:** Với nước, áp suất ở điểm ba chỉ khoảng sáu phần nghìn atmosphere, thấp hơn rất nhiều so với áp suất không khí thông thường. Ta vẽ một đường ngang tại áp suất một atmosphere. Khi tăng nhiệt độ từ vùng băng, đường đi cắt qua miền nước lỏng rồi mới sang miền hơi. Đó là hành trình quen thuộc của viên nước đá.
+
+### Khung 05 — Giản đồ của CO₂
+**Voice:** Bây giờ đổi sang bản đồ của carbon dioxide. Điểm ba của nó nằm ở áp suất khoảng năm phẩy một atmosphere. Cao hơn năm lần áp suất trong phòng. Hãy giữ nguyên đường ngang ở một atmosphere. Tăng nhiệt độ bao nhiêu, đường này cũng không thể cắt qua vùng chất lỏng. Nó nằm thấp hơn điểm ba.
+
+### Khung 06 — Khoảng −78,5 °C
+**Voice:** Khi nhận nhiệt ở áp suất khí quyển tiêu chuẩn, đá khô chuyển trực tiếp từ thể rắn sang thể khí ở khoảng âm bảy mươi tám phẩy năm độ C. Quá trình này gọi là sự thăng hoa. Các phân tử rời tinh thể rồi phân tán vào môi trường mà chẳng cần tạo thành vũng chất lỏng ở giữa.
+
+### Khung 07 — Làn trắng trên sân khấu
+**Voice:** Thế còn làn khói trắng trên sân khấu? Nhiều người tưởng mình đang nhìn thấy khí carbon dioxide. Thật ra khí ấy không màu. Không khí quanh viên đá khô bị làm lạnh mạnh. Hơi nước có sẵn trong không khí có thể ngưng tụ thành những giọt nước li ti. Chính các giọt nhỏ tán xạ ánh sáng tạo nên đám sương.
+
+### Khung 08 — Sương lạnh sát mặt bàn
+**Voice:** Hỗn hợp khí lạnh đậm đặc hơn không khí ấm xung quanh, nên đám sương có thể tràn sát mặt bàn. Còn nếu có chút nước đọng trên đĩa thì nó có thể đến từ độ ẩm trong phòng. Ở áp suất và nhiệt độ thích hợp, trên bản đồ vẫn có cả một vùng carbon dioxide lỏng.
+
+### Khung 09 — Áp suất quyết định đường đi
+**Voice:** Tăng áp suất thôi chưa đủ, còn phải xét cả nhiệt độ. Đừng thử nhốt đá khô trong bình kín, vì khí tạo ra có thể khiến áp suất tăng nguy hiểm. Điều cần nhớ là ở áp suất thường, đường đi trên giản đồ đã bỏ qua miền lỏng. Đá khô biến mất bằng sự thăng hoa.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Vì sao đá khô biến mất mà chẳng để lại vũng nước? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Vì sao đá khô biến mất mà chẳng để lại vũng nước? | https://openstax.org/books/chemistry/pages/10-4-phase-diagrams | Đối chiếu cơ chế và đơn vị |
+| Vì sao đá khô biến mất mà chẳng để lại vũng nước? | https://www.cdc.gov/vaccines/covid-19/info-by-product/pfizer/downloads/dry-ice-safety-hcp.pdf#page=1 | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Đường pha định tính, tọa độ không theo tỉ lệ. Không hướng dẫn tự nén CO₂, không coi áp suất là điều kiện duy nhất.

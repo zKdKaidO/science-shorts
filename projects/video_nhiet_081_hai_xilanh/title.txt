@@ -1,0 +1,11 @@
+Cùng nhận một trăm joule, vì sao hai bình khí nóng khác nhau?
+
+Đây là hai xilanh chứa cùng một lượng khí lí tưởng, cùng loại khí và cùng nhiệt độ ban đầu. Hai piston bắt đầu ở cùng một độ cao. Chỉ có một điểm khác. Piston bên trái được khóa chặt. Piston bên phải trượt tự do dưới áp suất ngoài không đổi.
+
+Vật lí 12 • Bài 2
+Thí nghiệm minh họa bằng đồ họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/3-summary
+https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes
+https://openstax.org/books/university-physics-volume-2/pages/3-key-equations

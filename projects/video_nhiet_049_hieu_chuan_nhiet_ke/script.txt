@@ -1,0 +1,39 @@
+# Chiếc nhiệt kế mất hết số còn đo được không? — Bài 3, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Nhiệt kế mất vạch
+**Voice:** Giả sử chiếc nhiệt kế chất lỏng trong phòng thí nghiệm bị mờ sạch hết các vạch số. Ống vẫn nguyên vẹn, cột chất lỏng màu đỏ bên trong vẫn lên xuống. Trước mặt bạn là một cốc nước ấm. Với một cây thước kẻ, liệu bạn có khôi phục được thang đo và đọc ra nhiệt độ của cốc nước ấy không?
+
+### Khung 02 — Sự nở vì nhiệt
+**Voice:** Khi nhiệt độ tăng, chất lỏng trong bầu thường nở nhiều hơn phần vỏ thủy tinh. Phần thể tích tăng thêm đẩy cột chất lỏng lên trong ống mao dẫn rất nhỏ. Giả sử tiết diện ống đều và chiều cao thay đổi gần tuyến tính theo nhiệt độ. Để xác định một đường thẳng, ta cần hai điểm.
+
+### Khung 03 — Mốc thứ nhất
+**Voice:** Trong mô phỏng, ta dùng nhiệt kế phù hợp với cả hai mốc. Nhúng bầu vào hỗn hợp nước tinh khiết và đá đang tan ở áp suất khí quyển tiêu chuẩn. Đợi cho cột chất lỏng ổn định, đặt mắt ngang với đầu cột rồi đánh dấu độ cao. Mình đọc được hai centimét. Vị trí ấy ứng với không độ C.
+
+### Khung 04 — Mốc thứ hai
+**Voice:** Sang mốc cao, bầu nhiệt kế được đặt trong hơi nước bão hòa ngay trên mặt nước tinh khiết đang sôi ở áp suất một atmosphere tiêu chuẩn. Chờ cân bằng, ta đánh dấu vị trí mới ở hai mươi hai centimét. Đây là mốc một trăm độ C theo phép hiệu chuẩn gần đúng của bài học.
+
+### Khung 05 — Đo khoảng cách
+**Voice:** Khoảng cách giữa hai vạch là hai mươi hai trừ hai, bằng hai mươi centimét. Ta chia đoạn này thành một trăm phần bằng nhau. Đổi hai mươi centimét thành hai trăm milimét. Vậy cứ mỗi lần cột chất lỏng dâng thêm hai milimét, nhiệt độ tương ứng tăng thêm một độ C.
+
+### Khung 06 — Cốc nước bí ẩn
+**Voice:** Bây giờ đặt đầu dò vào cốc nước ấm. Sau khi chờ, bạn đọc được chiều cao chín centimét. Có bạn lấy luôn chín chia cho hai mươi rồi nhân một trăm. Nhưng vạch không của nhiệt kế lại nằm ở centimét thứ hai trên thước. Quãng đường cột chất lỏng đi được mới chỉ là bảy centimét.
+
+### Khung 07 — Đáp án 35 °C
+**Voice:** Lấy bảy chia hai mươi rồi nhân với một trăm, ta được ba mươi lăm độ C. Hãy kiểm lại bằng cách đếm ba mươi lăm khoảng, mỗi khoảng hai milimét. Đó là cách nội suy tuyến tính. Nếu tiết diện ống thay đổi hoặc độ nở không đều, cần kiểm thêm những mốc ở giữa.
+
+### Khung 08 — Thang kelvin
+**Voice:** Trong Vật lí lớp mười hai ta còn gặp thang nhiệt độ tuyệt đối, đơn vị kelvin. Gốc không kelvin ứng với âm hai trăm bảy mươi ba phẩy mười lăm độ C. Để chuyển một số đo từ độ C sang kelvin, ta cộng hai trăm bảy mươi ba phẩy mười lăm, hoặc cộng gần đúng hai trăm bảy mươi ba.
+
+### Khung 09 — Độ tăng nhiệt độ
+**Voice:** Nếu cốc nước từ ba mươi lăm lên bốn mươi độ C, nhiệt độ tăng năm độ C, cũng đúng bằng năm kelvin. Hai thang có bước chia bằng nhau. Khi lấy hiệu, phần chênh giữa hai gốc tự triệt tiêu. Vì vậy hãy cộng khi đổi số đo nhiệt độ, còn khi tính độ tăng thì đừng cộng thừa nhé.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Chiếc nhiệt kế mất hết số còn đo được không? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Chiếc nhiệt kế mất hết số còn đo được không? | https://openstax.org/books/university-physics-volume-2/pages/1-2-thermometers-and-temperature-scales | Đối chiếu cơ chế và đơn vị |
+| Chiếc nhiệt kế mất hết số còn đo được không? | https://www.nist.gov/pml/owm/si-units-temperature | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Dùng mô phỏng nhiệt kế chất lỏng phù hợp thang đo. Hiệu chuẩn gần đúng, không thao tác với thủy ngân.

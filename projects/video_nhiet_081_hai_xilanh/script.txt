@@ -1,0 +1,39 @@
+# Cùng nhận một trăm joule, vì sao hai bình khí nóng khác nhau? — Bài 2, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Hai bình khí giống nhau
+**Voice:** Đây là hai xilanh chứa cùng một lượng khí lí tưởng, cùng loại khí và cùng nhiệt độ ban đầu. Hai piston bắt đầu ở cùng một độ cao. Chỉ có một điểm khác. Piston bên trái được khóa chặt. Piston bên phải trượt tự do dưới áp suất ngoài không đổi.
+
+### Khung 02 — Cùng nhận 100 J
+**Voice:** Mình truyền cho mỗi bình đúng một trăm joule nhiệt lượng. Bỏ qua những phần thất thoát và coi dụng cụ không nhận nhiệt đáng kể. So lại hai nhiệt kế, khí trong bình bên trái nóng lên nhiều hơn bên phải. Cùng nhận một trăm joule, khoản năng lượng chênh lệch đã đi đâu?
+
+### Khung 03 — Định luật I
+**Voice:** Theo định luật thứ nhất của nhiệt động lực học, độ biến thiên nội năng bằng tổng nhiệt lượng và công mà khí nhận. Khí bị nén thì công nhận vào dương. Khi chính khí đẩy vật khác và sinh công, công mà khí nhận mang dấu âm. Hai cách gọi này dễ khiến chúng ta nhầm dấu khi giải bài.
+
+### Khung 04 — Theo dõi 100 J
+**Voice:** Để dễ nhìn, mình chuyển công sang phía bên kia. Nhiệt lượng cấp vào bằng phần làm tăng nội năng cộng với công do khí thực hiện. Nhìn bình bên trái trước. Thể tích giữ nguyên nên ta gọi là quá trình đẳng tích. Khí vẫn đẩy lên piston nhưng piston chẳng hề nhúc nhích.
+
+### Khung 05 — Có lực, không dịch chuyển
+**Voice:** Mình vẽ một mũi tên biểu diễn lực đẩy. Lực có thể lớn dần khi áp suất tăng, nhưng quãng đường dịch chuyển của piston bằng không. Công làm thay đổi thể tích bằng không. Thế là cả một trăm joule nhiệt lượng đều dùng để làm tăng nội năng của khí trong bình này.
+
+### Khung 06 — Bình B đẳng áp
+**Voice:** Sang bên phải, piston trượt chậm để áp suất khí gần như không đổi. Ta có quá trình đẳng áp. Khi nhận nhiệt, khí nở ra và đẩy piston đi lên. Muốn vậy, nó phải thực hiện công chống lại áp suất ngoài. Hãy theo dõi khoảng trống vừa được mở thêm trong xilanh.
+
+### Khung 07 — Công do khí thực hiện
+**Voice:** Khi áp suất ngoài không đổi, công do khí sinh ra bằng áp suất ngoài nhân với thể tích tăng thêm. Nếu dùng pascal và mét khối, kết quả ra joule. Chẳng hạn, ở một trăm nghìn pascal, nếu thể tích tăng ba phần mười lít, khí đã thực hiện ba mươi joule công.
+
+### Khung 08 — Bình B còn 70 J
+**Voice:** Lấy một trăm trừ ba mươi, chỉ còn bảy mươi joule làm tăng nội năng bên phải. Trong khi bên trái vẫn nhận đủ một trăm joule vào nội năng. Với cùng một lượng khí lí tưởng, nội năng chỉ phụ thuộc nhiệt độ. Vì thế bên trái tăng nhiệt độ nhiều hơn.
+
+### Khung 09 — Hai nhiệt dung riêng
+**Voice:** Đó là lí do khi tra bảng nhiệt dung riêng của khí, bạn gặp hai cột, một cột đẳng áp và một cột đẳng tích. Để tăng cùng một độ, bên đẳng áp cần nhận thêm nhiệt để sinh công. Lần sau gặp một bài về khí, trước khi thay số, hãy nhìn xem piston có được phép di chuyển hay không.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Cùng nhận một trăm joule, vì sao hai bình khí nóng khác nhau? | https://openstax.org/books/university-physics-volume-2/pages/3-summary | Đối chiếu cơ chế và đơn vị |
+| Cùng nhận một trăm joule, vì sao hai bình khí nóng khác nhau? | https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes | Đối chiếu cơ chế và đơn vị |
+| Cùng nhận một trăm joule, vì sao hai bình khí nóng khác nhau? | https://openstax.org/books/university-physics-volume-2/pages/3-key-equations | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Quy ước A là công nhận, A sinh mang dấu ngược lại. 30 J công là giả định minh họa chuyển đổi đơn vị.

@@ -1,0 +1,40 @@
+# Làm kem bằng đá lạnh, sao phải thêm muối ở bên ngoài? — Bài 5 +, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Làm kem không cần tủ đông
+**Voice:** Muốn làm kem, người ta cho hỗn hợp sữa vào một túi nhỏ, rồi đặt vào giữa hộp đầy đá. Nhưng nếu đá và nước trong hộp đang cân bằng ở không độ C, túi sữa có thể chỉ lạnh mà chưa đông. Bí quyết nằm ở một thứ nghe rất lạ với món ngọt.
+
+### Khung 02 — Thêm muối bên ngoài
+**Voice:** Rắc muối ăn vào lớp đá bên ngoài. Muối chẳng hề chạm vào sữa. Vậy mà nhiệt độ hỗn hợp quanh túi có thể xuống tới âm mười lăm độ C trong điều kiện thích hợp. Hãy để ý nhiệt kế. Chính lúc đá đang tan thêm, bên ngoài túi kem lại lạnh đi. Vì sao vậy?
+
+### Khung 03 — Phóng to mặt băng
+**Voice:** Trước khi thêm muối, ta có băng và nước tinh khiết ở không độ C dưới áp suất thường. Các phân tử vẫn liên tục trao đổi ở mặt tiếp xúc. Có phân tử rời khỏi mạng tinh thể để vào nước lỏng. Cũng có những phân tử từ nước quay lại gắn vào tinh thể băng.
+
+### Khung 04 — Hai chiều bằng nhau
+**Voice:** Khi tốc độ hai quá trình bằng nhau, lượng băng gần như giữ nguyên. Đó gọi là cân bằng động. Nhìn ngoài thấy đứng yên, nhưng bên trong vẫn có người ra, người vào. Bây giờ thêm muối. Các ion dương và âm của muối phân tán vào phần nước lỏng quanh viên đá.
+
+### Khung 05 — Cân bằng bị thay đổi
+**Voice:** Khi có chất tan, nước trong dung dịch khó trở lại pha băng như trước. Ở nhiệt độ cũ, lượng băng tan ra nhiều hơn lượng nước đóng băng trở lại. Muốn nước muối và băng cùng tồn tại cân bằng, cần nhiệt độ thấp hơn. Đó là hiện tượng hạ điểm đông đặc của dung dịch.
+
+### Khung 06 — Băng tan cần năng lượng
+**Voice:** Muốn băng tan phải có năng lượng. Mỗi gam nước đá ở điểm nóng chảy cần khoảng ba trăm ba mươi tư joule để chuyển thành nước lỏng. Hộp không được đun. Một phần năng lượng cần thiết lấy từ chính hỗn hợp trong hộp, làm nó nguội đi. Khi đủ lạnh, nó tiếp tục nhận nhiệt từ túi sữa.
+
+### Khung 07 — Tùy nồng độ muối
+**Voice:** Nhiệt độ thực tế còn tùy tỉ lệ muối, nước, đá và nhiệt từ bên ngoài. Với muối ăn và nước, mức thấp nhất để còn dung dịch lỏng ở cân bằng vào khoảng âm hai mươi mốt độ C. Còn trong túi, đường và các chất hòa tan cũng hạ điểm đông của hỗn hợp sữa.
+
+### Khung 08 — Tản đều nhiệt
+**Voice:** Bởi vậy nước đá đang tan ở không độ thường chưa đủ lạnh. Khi túi kem được bao quanh bởi hỗn hợp lạnh hơn, một phần nước trong sữa bắt đầu kết tinh. Chuyển động nhẹ của túi giúp làm lạnh đều, hạn chế tinh thể lớn tập trung sát mép. Nhờ vậy thìa kem có thể mịn hơn.
+
+### Khung 09 — Vì sao rắc muối lên đường?
+**Voice:** Ở những nơi có mùa đông lạnh, người ta còn rắc muối lên đường để giúp băng tan ngay cả khi nhiệt độ dưới không độ, trong một khoảng nhiệt độ phù hợp. Một bên muốn bớt băng trên đường, bên kia muốn tạo thêm băng trong túi kem. Cả hai cùng tận dụng việc muối làm hạ điểm đông của nước.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Làm kem bằng đá lạnh, sao phải thêm muối ở bên ngoài? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Làm kem bằng đá lạnh, sao phải thêm muối ở bên ngoài? | https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties | Đối chiếu cơ chế và đơn vị |
+| Làm kem bằng đá lạnh, sao phải thêm muối ở bên ngoài? | https://garfield.extension.colostate.edu/wp-content/uploads/sites/43/2025/12/Ice-Cream-in-a-Bag.pdf#page=1 | Đối chiếu cơ chế và đơn vị |
+| Làm kem bằng đá lạnh, sao phải thêm muối ở bên ngoài? | https://cimss.ssec.wisc.edu/sage/oceanography/lesson3/ocean/ll_scream.htm | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Phân biệt đá rất lạnh và nước đá đang cân bằng. Mốc −21 °C là gần điểm cùng tinh, không phải kết quả mọi lần trộn.

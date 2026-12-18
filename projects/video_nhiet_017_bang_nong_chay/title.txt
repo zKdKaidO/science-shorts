@@ -1,0 +1,10 @@
+Điện vẫn chạy, sao nhiệt kế đứng yên khi băng tan?
+
+Đây là một phễu chứa đầy đá vụn ở không độ C. Giữa đám đá có một dây đun điện công suất nhỏ. Bên dưới là một chiếc cốc đặt trên cân điện tử. Mình bật công tắc. Kim công suất chỉ đều, nước nhỏ từng giọt vào cốc, nhưng nhiệt kế vẫn đứng im ở không độ. Điện năng đã đi đâu?
+
+Vật lí 12 • Bài 5
+Thí nghiệm minh họa bằng đồ họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/1-summary
+https://gchem.cm.utexas.edu/data/section2.php?target=heat-transition.php

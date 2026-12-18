@@ -1,0 +1,38 @@
+# Thả đồng nóng vào nước, nhiệt độ có nằm đúng giữa? — Bài 4, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Đồng nóng
+**Voice:** Trong thí nghiệm mô phỏng, mình có một miếng đồng nặng đúng một kilôgam, đang ở một trăm độ C. Bên cạnh là một bình cách nhiệt. Trong bình có một kilôgam nước ở hai mươi độ C. Khi thả miếng đồng vào, bạn đoán hai bên sẽ gặp nhau ở nhiệt độ nào?
+
+### Khung 02 — Dự đoán 60 °C
+**Voice:** Nhiều bạn cộng một trăm với hai mươi rồi chia đôi. Hai khối lượng bằng nhau, khoảng cách nhiệt độ tám mươi độ, lấy chính giữa là sáu mươi độ C. Nghe rất hợp lí. Thế nhưng trong mô hình này, nhiệt kế chỉ dừng ở khoảng hai mươi sáu phẩy sáu độ C. Tại sao kết quả lại gần phía nước lạnh đến thế?
+
+### Khung 03 — Một kilôgam đồng
+**Voice:** Bí mật nằm ở nhiệt dung riêng. Để làm một kilôgam đồng tăng thêm một kelvin, ta cần khoảng ba trăm tám mươi joule theo số liệu của bài này. Còn muốn một kilôgam nước tăng thêm một kelvin, phải cung cấp tới khoảng bốn nghìn hai trăm joule. Con số này lớn gấp khoảng mười một lần.
+
+### Khung 04 — Một độ của nước
+**Voice:** Nếu toàn bộ nhiệt đồng tỏa ra đều được nước nhận, mỗi khi nước nóng lên một độ, đồng phải nguội đi khoảng mười một độ. Hãy nhìn hai vạch chạy cạnh nhau. Giờ thử kiểm tra đáp án sáu mươi. Đồng giảm bốn mươi độ thì chỉ tỏa ra mười lăm nghìn hai trăm joule.
+
+### Khung 05 — Nước cần nhiều hơn
+**Voice:** Để nước cũng tăng bốn mươi độ, nó lại cần đến một trăm sáu mươi tám nghìn joule. Phần thiếu lấy ở đâu nếu bình được cách nhiệt và không có nguồn khác? Ta cần tìm một nhiệt độ khiến nhiệt lượng đồng tỏa ra vừa bằng nhiệt lượng nước thu vào. Tạm bỏ qua cả nhiệt dung của bình.
+
+### Khung 06 — Phía miếng đồng
+**Voice:** Gọi nhiệt độ cuối là giá trị ta đang tìm. Với đồng, lấy một trăm trừ đi nhiệt độ cuối rồi nhân với ba trăm tám mươi. Với nước, lấy nhiệt độ cuối trừ hai mươi rồi nhân với bốn nghìn hai trăm. Hai vật cùng khối lượng nên ta đã giản ước được thừa số chung.
+
+### Khung 07 — Tìm điểm cân bằng
+**Voice:** Đặt hai biểu thức bằng nhau. Chuyển các số hạng về cùng một phía rồi thực hiện phép chia, ta được khoảng hai mươi sáu phẩy sáu độ. Nhìn lại, nước chỉ tăng hơn sáu độ, còn đồng phải giảm tới hơn bảy mươi ba độ. Hai khoản năng lượng bây giờ vừa khớp.
+
+### Khung 08 — Nhiệt dung của cả vật
+**Voice:** Đại lượng quyết định ở đây là nhiệt dung của cả vật, bằng khối lượng nhân với nhiệt dung riêng. Bên có nhiệt dung lớn hơn sẽ thay đổi nhiệt độ ít hơn. Với hai nhiệt độ ban đầu khác nhau, trong mô hình này, chỉ khi hai nhiệt dung bằng nhau ta mới được lấy trung bình cộng.
+
+### Khung 09 — Biển điều hòa nhiệt
+**Voice:** Nhiệt dung riêng lớn cũng giúp biển hấp thụ và nhả nhiều năng lượng mà nhiệt độ thay đổi tương đối ít. Nhờ đó khí hậu ven biển thường ôn hòa hơn. Còn trong phòng thi, trước khi chia đôi nhiệt độ, hãy nhìn lại cả khối lượng và nhiệt dung riêng. Hai đĩa cân ngang nhau vẫn chưa đủ.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Thả đồng nóng vào nước, nhiệt độ có nằm đúng giữa? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Thả đồng nóng vào nước, nhiệt độ có nằm đúng giữa? | https://gchem.cm.utexas.edu/data/section2.php?target=heat-transition.php | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Thống nhất nghiệm 26,64 °C theo giá trị 380 và 4200 trong bản gửi, hiển thị 26,6 °C. Giả thiết cách nhiệt và nhiệt dung không đổi.

@@ -1,0 +1,38 @@
+# Cân được bao nhiêu năng lượng trong một gam hơi nước? — Bài 6 +, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Nước đang sôi
+**Voice:** Khi nước tinh khiết đã sôi ở một trăm độ C dưới áp suất khí quyển tiêu chuẩn, bạn tăng công suất bếp. Bọt khí nổi lên dồn dập, tiếng nước nghe to hơn hẳn. Nhưng nhìn nhiệt kế, vạch đỏ vẫn nằm gần một trăm độ. Nước chẳng nóng thêm bao nhiêu. Vậy từng joule năng lượng mà bếp cấp thêm đã đi đâu?
+
+### Khung 02 — Cân dưới bình đun
+**Voice:** Câu trả lời nằm trên chiếc cân dưới bình đun trong thí nghiệm mô phỏng này. Khối lượng nước giảm dần, và khi tăng công suất, con số chạy xuống nhanh hơn. Để tách khỏi những phân tử lân cận và chuyển sang thể hơi, nước cần năng lượng ngay cả khi nhiệt độ không đổi.
+
+### Khung 03 — Nhiệt hóa hơi riêng
+**Voice:** Nhiệt lượng cần để hóa hơi hoàn toàn một kilôgam chất lỏng ở nhiệt độ sôi, dưới áp suất xác định, gọi là nhiệt hóa hơi riêng. Đại lượng này có đơn vị joule trên kilôgam. Nhân với khối lượng nước chuyển thành hơi, ta tính được năng lượng cần thiết cho riêng quá trình chuyển thể.
+
+### Khung 04 — Bình cũng mất nhiệt
+**Voice:** Nếu lấy toàn bộ điện năng chia cho khối lượng nước mất đi, ta lại quên rằng bình đang truyền nhiệt cho căn phòng. Một phần công suất phải bù cho khoản đó. Ta dùng cùng một bình, đo khối lượng giảm bao nhiêu trong mỗi giây ở hai mức công suất khác nhau, khi nước đã sôi ổn định.
+
+### Khung 05 — Lượt một
+**Voice:** Đây là số liệu minh họa. Ở công suất hai trăm watt, trong một phút cân báo giảm bốn gam. Chia bốn gam cho sáu mươi giây, ta có tốc độ hóa hơi lần đầu. Trên đồ thị khối lượng theo thời gian, bạn sẽ thấy một đường dốc xuống. Độ lớn của độ dốc cho biết tốc độ mất nước.
+
+### Khung 06 — Lượt hai
+**Voice:** Tăng công suất lên bốn trăm hai mươi sáu watt. Vẫn đo trong một phút, lần này nước giảm mười gam. Đường thứ hai dốc hơn. Hai lần đều ở cùng nhiệt độ sôi, với cùng môi trường, nên ta tạm coi công suất thất thoát gần như nhau.
+
+### Khung 07 — Trừ hai công suất
+**Voice:** Khi lấy hiệu hai phép đo, công suất tăng thêm hai trăm hai mươi sáu watt. Mỗi phút có thêm sáu gam nước hóa hơi, tức một phần mười gam mỗi giây. Lấy phần công suất tăng thêm chia cho phần tốc độ tăng thêm, ta được hai nghìn hai trăm sáu mươi joule cho mỗi gam nước.
+
+### Khung 08 — Đổi sang một kilôgam
+**Voice:** Tính cho một kilôgam, đó là hai triệu hai trăm sáu mươi nghìn joule. Con số này lớn đến đâu? Hãy so ba cột trên hình. Nhiệt để hóa hơi lượng nước đang sôi lớn gần bảy lần nhiệt làm tan cùng khối lượng băng, và hơn năm lần nhiệt đun nước từ không lên một trăm độ C.
+
+### Khung 09 — Khi hơi ngưng tụ
+**Voice:** Đổi chiều quá trình, khi hơi nước ngưng tụ, nó tỏa ra một lượng nhiệt lớn ngay trước khi phần nước lỏng nguội thêm. Vì vậy hơi nước nóng có thể gây bỏng nặng. Khi mở nắp nồi, hãy tránh đường hơi thoát ra. Chính phần năng lượng mà nhiệt kế không thể hiện lúc nước sôi lại xuất hiện khi hơi ngưng tụ.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Cân được bao nhiêu năng lượng trong một gam hơi nước? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Cân được bao nhiêu năng lượng trong một gam hơi nước? | https://extension.okstate.edu/fact-sheets/steam-basics-for-food-processors | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Công suất tổn hao được coi gần bằng. Bỏ khẳng định mức độ bỏng luôn như nhau. Không đồng nhất sương trắng với hơi nước vô hình.

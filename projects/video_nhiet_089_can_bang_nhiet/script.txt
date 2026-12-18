@@ -1,0 +1,38 @@
+# Làm sao so nhiệt độ hai vật không được chạm nhau? — Bài 3 +, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Hai cốc ở hai đầu bàn
+**Voice:** Đặt hai cốc nước ở hai đầu bàn. Quy ước tuyệt đối không được đổ chúng vào nhau hoặc để hai cốc chạm nhau. Có cách nào so sánh nhiệt độ của chúng không? Bạn chỉ cần một chiếc nhiệt kế. Đầu tiên nhúng vào cốc thứ nhất, đợi số đo ổn định rồi ghi lại.
+
+### Khung 02 — Đo cốc thứ hai
+**Voice:** Sau đó lau khô đầu dò, đưa sang cốc thứ hai rồi đọc số khi ổn định. Giả sử cả hai lần cùng chỉ ba mươi độ C. Vậy là bạn kết luận hai cốc có cùng nhiệt độ trong độ chính xác của phép đo. Đằng sau thao tác quen thuộc ấy là một định luật nền tảng của nhiệt học.
+
+### Khung 03 — Cân bằng nhiệt với C
+**Voice:** Gọi hai cốc là hai vật cần so sánh. Chiếc nhiệt kế đóng vai trò vật thứ ba, mình đánh dấu bằng chữ C màu vàng. Nếu vật thứ nhất và vật thứ hai đều cân bằng nhiệt với cùng một vật thứ ba ở cùng trạng thái nhiệt, thì hai vật ấy cũng cân bằng nhiệt với nhau.
+
+### Khung 04 — Định luật số không
+**Voice:** Nguyên lí ấy được gọi là định luật số không của nhiệt động lực học. Nếu bây giờ cho hai cốc tiếp xúc nhiệt với nhau, ta không thấy có sự truyền nhiệt ròng từ cốc này sang cốc kia. Các phân tử vẫn chuyển động, vẫn trao đổi năng lượng ở cấp độ vi mô. Chỉ là hai chiều trao đổi bù nhau.
+
+### Khung 05 — Chiếc nhiệt kế cũng nhận nhiệt
+**Voice:** Nhưng có một cái bẫy. Hãy nhìn chiếc nhiệt kế trước khi nhúng vào nước. Giả sử đầu dò đang ở hai mươi độ, lạnh hơn nước trong cốc. Nước truyền năng lượng cho đầu dò, làm nó ấm lên. Số chỉ chạy nhanh lúc đầu, sau đó chậm dần rồi ổn định khi đầu dò gần đạt nhiệt độ chung.
+
+### Khung 06 — Thay cốc bằng một giọt
+**Voice:** Giờ mình thay cả cốc bằng đúng một giọt nước ấm. Vẫn cùng nhiệt độ ban đầu của nước, nhưng lần này lại dùng một đầu dò kim loại lớn và lạnh. Chỉ cần mất một lượng nhiệt nhỏ, nhiệt độ của giọt đã thay đổi đáng kể. Số đo cuối có thể gần nhiệt độ ban đầu của đầu dò hơn của nước.
+
+### Khung 07 — Điều kiện thứ nhất
+**Voice:** Chiếc nhiệt kế vẫn đo nhiệt độ khi hai bên cân bằng. Nhưng đó có thể là một nhiệt độ rất khác so với lúc chưa đo. Vì thế điều kiện thứ nhất là chọn đầu dò có nhiệt dung nhỏ so với mẫu. Khi ấy nó cần nhận rất ít năng lượng để thay đổi nhiệt độ, nên ít ảnh hưởng tới mẫu hơn.
+
+### Khung 08 — Điều kiện thứ hai
+**Voice:** Điều kiện thứ hai là chờ đủ lâu cho đầu dò đạt cân bằng với vật cần đo. Trong một cốc nước, còn phải bảo đảm nước được trộn đều. Nếu đầu dò chạm thành cốc đang nóng, kết quả có thể chịu ảnh hưởng của thành cốc. Đợi số đứng yên thôi vẫn chưa khắc phục được chuyện đó.
+
+### Khung 09 — Vì sao là số không?
+**Voice:** Định luật này được phát biểu rõ sau khi các định luật đầu tiên đã có tên, nhưng lại đặt nền tảng cho khái niệm nhiệt độ. Bởi thế nó được xếp trước định luật thứ nhất. Nhờ một chuẩn chung, ta có thể so hai cốc ở hai đầu bàn, thậm chí ở hai căn phòng, mà chẳng cần mang chúng tới gần nhau.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Làm sao so nhiệt độ hai vật không được chạm nhau? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Làm sao so nhiệt độ hai vật không được chạm nhau? | https://openstax.org/books/physics/pages/12-1-zeroth-law-of-thermodynamics-thermal-equilibrium | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Hai lần đo dùng cùng trạng thái nhiệt của vật trung gian. Không coi đứng số là điều kiện đủ hoặc định luật số không quan trọng hơn mọi định luật khác.

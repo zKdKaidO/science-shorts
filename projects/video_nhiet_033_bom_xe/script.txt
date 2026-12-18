@@ -1,0 +1,37 @@
+# Không đun mà bơm xe vẫn nóng, năng lượng từ đâu? — Bài 2, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Hai mươi nhịp bơm
+**Voice:** Bơm chừng hai chục nhát liên tiếp cho chiếc lốp xe đạp, bạn có thể nhận ra thành ống bơm ấm lên. Chẳng có ngọn lửa nào ở đây, bên trong cũng chẳng hề có dây điện trở. Ma sát có thể góp phần. Nhưng nếu piston trượt hoàn hảo, không có ma sát, liệu khí bên trong có nóng lên được không?
+
+### Khung 02 — Chỉ xét khí trong xilanh
+**Voice:** Để tìm câu trả lời, mình tách riêng một lượng khí trong xilanh kín, có piston trượt nhẹ. Mọi chuyển động bạn thấy trên hình từ đây đều thuộc mô hình ấy. Theo định luật thứ nhất của nhiệt động lực học, độ biến thiên nội năng bằng tổng công và nhiệt lượng mà hệ nhận được.
+
+### Khung 03 — Nội năng
+**Voice:** Nội năng bao gồm động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật. Mình sẽ đứng về phía khí để ghi sổ năng lượng. Khí nhận nhiệt, ta ghi nhiệt lượng dương. Khí truyền nhiệt ra ngoài, ta ghi âm. Nếu thành cách nhiệt tốt, khoản này có thể gần bằng không.
+
+### Khung 04 — Khí nhận công
+**Voice:** Công cũng có quy ước dấu. Tay bạn ấn piston xuống, khí bị nén và nhận công. Trong công thức trên sách, công lúc này mang dấu dương. Đến lượt khí đẩy piston đi lên, khí thực hiện công lên vật bên ngoài. Theo cùng quy ước, công khí nhận mang dấu âm.
+
+### Khung 05 — Cú đánh của mặt vợt
+**Voice:** Hãy hình dung một quả bóng tennis đang bay tới. Giữ mặt vợt đứng yên, bóng bật ngược trở lại. Bây giờ vung vợt về phía bóng. Nó có thể bật ra nhanh hơn nhiều. Trong xilanh, phân tử khí gặp mặt piston đang tiến lại cũng có thể nhận thêm động năng qua cú va chạm.
+
+### Khung 06 — Nén nhanh
+**Voice:** Qua rất nhiều va chạm, năng lượng được chia sẻ trong khối khí. Với khí lí tưởng, động năng tịnh tiến trung bình của phân tử tỉ lệ với nhiệt độ tuyệt đối. Cú nén diễn ra nhanh, khí chưa kịp trao đổi nhiều nhiệt với bên ngoài. Công tay bạn thực hiện làm nội năng tăng. Khí nóng lên.
+
+### Khung 07 — Nhận 30 J công
+**Voice:** Thử đặt vào ba mươi joule công. Nếu bỏ qua trao đổi nhiệt trong lúc nén, nội năng tăng ba mươi joule. Sau đó giữ cố định piston. Giả sử khí nóng truyền mười joule ra thành ống. So với ban đầu, nội năng còn tăng hai mươi joule. Còn thành ống vừa nhận được năng lượng.
+
+### Khung 08 — Đảo chiều quá trình
+**Voice:** Bây giờ cách nhiệt xilanh và cho khí đẩy piston nâng một quả cân. Khí phải dùng năng lượng để đưa vật lên cao. Nếu không kịp nhận nhiệt bù, nội năng của khí lí tưởng giảm và nó nguội đi. Điều kiện quan trọng là khí có thực hiện công lên vật khác.
+
+### Khung 09 — Trở lại chiếc bơm
+**Voice:** Bơm xe thật còn có van và khí ra vào, nên nhiệt độ vỏ chịu ảnh hưởng của nhiều yếu tố. Nhưng riêng việc nén nhanh đã giải thích được cách khí nóng lên. Muốn thay đổi nội năng, bạn có thể truyền nhiệt, hoặc thực hiện công. Và lần này chính cánh tay đã đưa năng lượng vào chiếc bơm.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Không đun mà bơm xe vẫn nóng, năng lượng từ đâu? | https://openstax.org/books/university-physics-volume-2/pages/3-summary | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Dùng hệ kín nâng tải để minh họa giãn đoạn nhiệt sinh công, tránh hướng dẫn xả nhiên liệu và tránh áp dụng tùy tiện cho hệ hở.

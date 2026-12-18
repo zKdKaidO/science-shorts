@@ -1,0 +1,38 @@
+# Đá tan nhanh trên tấm nào, gỗ hay nhôm? — Bài 1 +, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Viên nào tan trước?
+**Voice:** Đặt hai viên đá giống hệt nhau lên một tấm gỗ và một tấm nhôm, cả hai đều đã để trong phòng từ tối qua. Trước khi đặt đá, nếu chạm nhẹ ngón tay lên mặt nhôm, bạn thấy lạnh hơn hẳn. Còn gỗ lại khá ấm.
+
+### Khung 02 — Nhôm về đích trước
+**Voice:** Thế nhưng chính tấm kim loại có vẻ lạnh đó lại làm đá tan trước. Nhìn kìa, bên nhôm đã xuất hiện cả một vành nước. Khoan đã, hai đầu dò đều chỉ hai mươi lăm độ C. Vì sao cảm giác và tốc độ tan lại ngược hẳn nhau?
+
+### Khung 03 — Hai con đường truyền nhiệt
+**Voice:** Hãy tưởng tượng năng lượng truyền qua vật liệu giống như dòng xe đi qua cầu. Trong nhôm, những electron có thể di chuyển góp phần vận chuyển năng lượng rất hiệu quả. Giống như có một đường cao tốc nhiều làn. Khi tay bạn ấm hơn chạm vào nhôm, năng lượng từ da truyền sang kim loại rất nhanh.
+
+### Khung 04 — Đầu ngón tay nguội đi
+**Voice:** Các thụ thể trên da phản ứng với nhiệt độ tại chỗ và sự thay đổi của nó. Da nguội nhanh khiến bạn thấy lạnh. Còn gỗ có cấu trúc xốp chứa nhiều túi khí, giống con đường đất hẹp. Năng lượng truyền qua chậm hơn, nên ngón tay bạn ít bị lạnh đi.
+
+### Khung 05 — Đổi vai với viên đá
+**Voice:** Bây giờ đổi vai sang viên đá ở không độ C. Lần này, cả hai tấm đều ấm hơn đá, nên chiều truyền nhiệt đã đảo lại. Trong băng, các phân tử nước dao động quanh những vị trí có trật tự. Khi nhận đủ năng lượng, chúng có thể thay đổi vị trí dễ dàng hơn. Băng chuyển từ rắn sang lỏng.
+
+### Khung 06 — Nhôm bù nhiệt nhanh
+**Voice:** Nhìn lát cắt tấm nhôm. Vùng sát đá vừa nguội đi đã được các vùng ấm ở xa truyền năng lượng tới bù rất nhanh. Đá tan, đáy viên dần hạ xuống. Trên gỗ, lớp mặt dưới viên đá nguội đi mà phần bên dưới không kịp bù nhiệt. Vì thế đá tan chậm hơn.
+
+### Khung 07 — Nhiệt truyền theo chiều nào?
+**Voice:** Chốt lại hai điều rất dễ nhầm. Chênh lệch nhiệt độ cho biết chiều truyền nhiệt tự phát, từ nơi nóng hơn sang nơi lạnh hơn. Khả năng dẫn nhiệt của vật liệu ảnh hưởng tới tốc độ truyền. Nhôm dẫn nhiệt tốt nên vừa lấy nhiệt của tay nhanh, vừa truyền nhiệt cho đá nhanh.
+
+### Khung 08 — Nhận nhiệt mà vẫn ở 0 °C
+**Voice:** Còn một cái bẫy. Trong lúc băng tinh khiết đang tan ở áp suất thường, nhiệt độ cân bằng của hỗn hợp đá và nước vẫn ở khoảng không độ C. Năng lượng nhận vào làm thay đổi cách các phân tử liên kết với nhau trong mạng tinh thể. Bản thân từng phân tử nước vẫn nguyên vẹn.
+
+### Khung 09 — Cùng kích thước, cùng lúc
+**Voice:** Thử kiểm chứng bằng một chiếc chảo nhôm nguội và thớt gỗ đã ở cùng nhiệt độ phòng. Hai viên đá cùng khuôn cần được đặt xuống một lúc. Sau ba phút, hãy so lượng nước tan. Hóa ra ngay từ lần chạm đầu tiên, ngón tay của bạn đã cho một manh mối rất hay về tấm nào có thể làm tan đá nhanh hơn.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Đá tan nhanh trên tấm nào, gỗ hay nhôm? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Đá tan nhanh trên tấm nào, gỗ hay nhôm? | https://ucscphysicsdemo.sites.ucsc.edu/physics-5b6b-demos/ice-melting-blocks/ | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Không cố định da ở 37 °C hay khẳng định tỉ số tan. Phân biệt cấu trúc băng với liên kết bên trong phân tử.

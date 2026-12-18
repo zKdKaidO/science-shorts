@@ -1,0 +1,10 @@
+Cân được bao nhiêu năng lượng trong một gam hơi nước?
+
+Khi nước tinh khiết đã sôi ở một trăm độ C dưới áp suất khí quyển tiêu chuẩn, bạn tăng công suất bếp. Bọt khí nổi lên dồn dập, tiếng nước nghe to hơn hẳn. Nhưng nhìn nhiệt kế, vạch đỏ vẫn nằm gần một trăm độ. Nước chẳng nóng thêm bao nhiêu. Vậy từng joule năng lượng mà bếp cấp thêm đã đi đâu?
+
+Vật lí 12 • Bài 6 +
+Thí nghiệm minh họa bằng đồ họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/1-summary
+https://extension.okstate.edu/fact-sheets/steam-basics-for-food-processors

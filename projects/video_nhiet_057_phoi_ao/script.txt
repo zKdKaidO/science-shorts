@@ -1,0 +1,38 @@
+# Vì sao quần áo vẫn khô khi nước chưa sôi? — Bài 1, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Áo ướt giữa sân
+**Voice:** Trời ngoài sân mới ba mươi độ C, còn cách điểm sôi thông thường của nước tới bảy mươi độ. Thế nhưng chiếc áo ướt phơi lên dây, vài tiếng sau đã khô cong. Chẳng có bọt khí nào nổi lên, chẳng có đám hơi nghi ngút. Nước đã rời khỏi áo bằng cách nào?
+
+### Khung 02 — Bên trong sợi vải
+**Voice:** Hãy phóng to đến tận khe giữa những sợi vải. Nước bám ở đây thành từng vùng mỏng, có chỗ tiếp xúc trực tiếp với không khí. Con số ba mươi độ trên nhiệt kế không có nghĩa là các phân tử nước đều chuyển động giống hệt nhau. Có phân tử chậm, có phân tử rất nhanh.
+
+### Khung 03 — Thoát khỏi mặt nước
+**Voice:** Gần mặt thoáng, một số phân tử có đủ năng lượng và hướng chuyển động phù hợp có thể thắng lực hút từ những phân tử xung quanh để thoát ra. Đó là sự bay hơi. Cũng có các phân tử hơi quay trở lại. Áo khô dần khi số phân tử thoát đi nhiều hơn số quay về.
+
+### Khung 04 — Bay hơi
+**Voice:** Đây là điểm rất dễ nhầm khi làm bài. Sự bay hơi diễn ra trên mặt thoáng, ở mọi nhiệt độ mà chất đang ở thể lỏng. Còn khi sôi, sự hóa hơi diễn ra cả bên trong lòng chất lỏng. Những bọt hơi có thể hình thành, lớn lên rồi nổi lên mặt. Nhiệt độ sôi phụ thuộc áp suất.
+
+### Khung 05 — Yếu tố thứ nhất
+**Voice:** Vậy muốn áo khô nhanh, có bốn yếu tố ta vẫn dùng hằng ngày. Thứ nhất là nhiệt độ. Cùng một chiếc áo, phần được nắng chiếu thường ấm hơn. Khi nhiệt độ tăng, tỉ lệ phân tử có đủ năng lượng để rời mặt thoáng tăng lên. Nếu các điều kiện khác như nhau, nước bay hơi nhanh hơn.
+
+### Khung 06 — Yếu tố thứ hai
+**Voice:** Thứ hai là diện tích. Mình cho hai chiếc áo giống nhau thấm cùng một lượng nước, rồi vo một chiếc lại thành bó. Chiếc kia được trải rộng trên dây. Nhiều vùng vải ướt tiếp xúc trực tiếp với không khí hơn. Vì thế ở cùng một thời điểm có thêm nhiều nơi để nước thoát ra.
+
+### Khung 07 — Yếu tố thứ ba
+**Voice:** Thứ ba là gió. Ngay sát mặt áo, hơi nước có thể tích lại. Luồng gió đưa lớp khí ẩm ấy đi và thay bằng không khí khô hơn. Thứ tư là độ ẩm. Ngày nồm, không khí đã gần bão hòa hơi nước. Phân tử quay về nhiều hơn, áo lâu khô dù vẫn còn gió.
+
+### Khung 08 — Phơi trong hộp kín
+**Voice:** Giả sử ta nhốt chiếc áo ướt trong hộp kín. Hơi nước tích lại, tới lúc hai chiều trao đổi gần cân bằng, chiếc áo có thể vẫn còn ẩm. Mở hộp, cho luồng không khí khô đi qua, cân dưới chiếc áo lại bắt đầu giảm. Hơi nước vốn vô hình để lại dấu vết trên chiếc cân.
+
+### Khung 09 — Nước mang năng lượng đi
+**Voice:** Để bay hơi, nước cần năng lượng. Nếu môi trường không kịp bù, phần nước còn lại có thể nguội đi và nhận thêm nhiệt từ bề mặt nó bám vào. Thế nên khi vừa bước ra khỏi phòng tắm, một làn gió thổi qua khiến bạn rùng mình. Nhiệt độ phòng vẫn vậy. Chính quá trình làm chiếc áo khô cũng đang lấy nhiệt từ da bạn.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Vì sao quần áo vẫn khô khi nước chưa sôi? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Vì sao quần áo vẫn khô khi nước chưa sôi? | https://openstax.org/books/college-physics/pages/14-3-phase-change-and-latent-heat | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Phân biệt sự sôi, bay hơi và lượng bay hơi ròng. Không đồng nhất nhiệt độ với trung bình nhiệt độ của từng phân tử.

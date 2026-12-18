@@ -1,0 +1,38 @@
+# Điện vẫn chạy, sao nhiệt kế đứng yên khi băng tan? — Bài 5, Vật lí nhiệt. Bản sản xuất từ bản sửa của người dùng.
+
+### Khung 01 — Nước đá ở 0 °C
+**Voice:** Đây là một phễu chứa đầy đá vụn ở không độ C. Giữa đám đá có một dây đun điện công suất nhỏ. Bên dưới là một chiếc cốc đặt trên cân điện tử. Mình bật công tắc. Kim công suất chỉ đều, nước nhỏ từng giọt vào cốc, nhưng nhiệt kế vẫn đứng im ở không độ. Điện năng đã đi đâu?
+
+### Khung 02 — Cân vẫn tăng
+**Voice:** Nếu bạn nghĩ nhiệt kế bị hỏng, hãy nhìn xuống cân. Mỗi giọt nước rơi xuống lại khiến số chỉ tăng thêm. Khối lượng băng trong phễu đang giảm đi. Ta ghi nhiệt độ theo thời gian. Suốt giai đoạn băng và nước cùng tồn tại cân bằng ở áp suất thường, đồ thị gần như nằm ngang.
+
+### Khung 03 — Trật tự trong băng
+**Voice:** Trong tinh thể băng, các phân tử nước có những vị trí tương đối ổn định. Chúng vẫn dao động nhưng rất khó đổi chỗ cho nhau. Khi băng tan, năng lượng nhận vào làm tăng thế năng tương tác. Cấu trúc có trật tự thay đổi, các phân tử có thể trượt qua nhau dễ dàng hơn trong nước lỏng.
+
+### Khung 04 — Nhiệt nóng chảy riêng
+**Voice:** Năng lượng cần để làm tan hoàn toàn một kilôgam chất rắn ở nhiệt độ nóng chảy được gọi là nhiệt nóng chảy riêng. Kí hiệu trên hình là chữ lambda. Đơn vị là joule trên kilôgam. Muốn tính nhiệt lượng, ta nhân nhiệt nóng chảy riêng của chất đó với khối lượng đã nóng chảy, nhớ đổi sang kilôgam.
+
+### Khung 05 — Tắt điện, đá vẫn tan
+**Voice:** Muốn đo đại lượng này, ta lại gặp một rắc rối. Phòng đang ấm hơn không độ C. Tắt điện rồi, những giọt nước vẫn cứ rơi xuống. Ta cần biết bao nhiêu băng tan do nhiệt từ môi trường. Hãy đặt cạnh nhau hai phễu giống nhau, cùng lượng đá ở điểm nóng chảy, chờ nước thừa chảy hết.
+
+### Khung 06 — Đối chứng
+**Voice:** Phễu bên trái để tắt điện. Giả sử sau năm phút, cốc hứng được sáu gam nước. Đây là phần nền do môi trường. Phễu bên phải bật dây đốt công suất hai mươi watt. Cũng sau năm phút ấy, cân ghi được hai mươi bốn gam. Nếu chỉ nhìn con số này, mình sẽ tính thừa phần đá tan do điện.
+
+### Khung 07 — Trừ phần tan tự nhiên
+**Voice:** Hãy lấy hai mươi bốn trừ sáu. Nếu hai bên nhận nhiệt từ phòng như nhau, mười tám gam tăng thêm là phần ta cần. Viết theo kilôgam là không phẩy không một tám. Năm phút là ba trăm giây. Dây đốt nhận sáu nghìn joule. Bỏ qua tổn thất, lấy năng lượng ấy chia cho khối lượng vừa tìm.
+
+### Khung 08 — Giá trị gần đúng
+**Voice:** Kết quả đo minh họa gần với giá trị thường dùng cho nước đá, khoảng ba trăm ba mươi bốn nghìn joule trên kilôgam. Từng ấy năng lượng mà truyền cho một kilôgam nước lỏng ban đầu ở không độ, nhiệt độ của nó có thể tăng lên gần tám mươi độ C. Cũng lượng nhiệt ấy lại chỉ vừa đủ làm tan một kilôgam băng.
+
+### Khung 09 — Đoạn nằm ngang
+**Voice:** Vậy khi gặp đồ thị nằm ngang trong lúc một chất rắn kết tinh tinh khiết đang nóng chảy ở áp suất cố định, đừng vội kết luận vật ngừng nhận nhiệt. Nhiệt kế cho ta biết nhiệt độ. Còn muốn thấy năng lượng vẫn đang làm việc thế nào, hãy đếm những giọt nước và nhìn sang chiếc cân.
+
+## Bảng nguồn
+| Nội dung | Nguồn | Kiểm tra |
+| --- | --- | --- |
+| Điện vẫn chạy, sao nhiệt kế đứng yên khi băng tan? | https://openstax.org/books/university-physics-volume-2/pages/1-summary | Đối chiếu cơ chế và đơn vị |
+| Điện vẫn chạy, sao nhiệt kế đứng yên khi băng tan? | https://gchem.cm.utexas.edu/data/section2.php?target=heat-transition.php | Đối chiếu cơ chế và đơn vị |
+
+Các số đo minh họa được tính theo mô hình, không phải số đo hiện trường.
+## Biên tập theo bản gửi
+Nhiệt nóng chảy riêng tính cho 1 kg, tách lượng nhiệt và đại lượng riêng. Hai phễu có nhiệt nền gần bằng nhau là giả thiết.

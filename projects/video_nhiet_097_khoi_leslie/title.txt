@@ -1,0 +1,12 @@
+Mặt hộp nóng rực, sao camera nhiệt lại thấy lạnh?
+
+Đây là khối Leslie, một chiếc hộp kim loại có các mặt được xử lí khác nhau. Trong mô phỏng, bên trong chứa nước nóng và bốn đầu dò tiếp xúc đều chỉ khoảng chín mươi độ C. Mình lần lượt xoay hộp. Một mặt sơn đen nhám, một mặt sơn trắng, một mặt mờ và một mặt đánh bóng như gương.
+
+Vật lí 12 • Bài 1 +
+Thí nghiệm minh họa bằng đồ họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/1-summary
+https://openstax.org/books/college-physics/pages/14-7-radiation
+https://instructional-resources.physics.uiowa.edu/4b4030-leslies-cube
+https://www.flir.com/en-ca/discover/rd-science/use-low-cost-materials-to-increase-target-emissivity/

@@ -1,0 +1,10 @@
+Đo nhiệt dung riêng của nước bằng hai đoạn dốc
+
+Muốn biết cần bao nhiêu năng lượng để làm một kilôgam nước nóng thêm một độ C, nghe qua có vẻ chỉ cần cắm que đun vào cốc, đo công suất, bấm giờ rồi chia ra là xong. Nhưng khi làm thật, có nhóm đo ra con số cao hơn hẳn mức tham khảo bốn nghìn hai trăm joule trên kilôgam trên kelvin.
+
+Vật lí 12 • Bài 4
+Thí nghiệm minh họa bằng đồ họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/1-summary
+https://openstax.org/books/college-physics/pages/13-2-thermal-expansion-of-solids-and-liquids

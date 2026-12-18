@@ -1,0 +1,10 @@
+Làm sao so nhiệt độ hai vật không được chạm nhau?
+
+Đặt hai cốc nước ở hai đầu bàn. Quy ước tuyệt đối không được đổ chúng vào nhau hoặc để hai cốc chạm nhau. Có cách nào so sánh nhiệt độ của chúng không? Bạn chỉ cần một chiếc nhiệt kế. Đầu tiên nhúng vào cốc thứ nhất, đợi số đo ổn định rồi ghi lại.
+
+Vật lí 12 • Bài 3 +
+Thí nghiệm minh họa bằng đồ họa.
+
+Nguồn kiến thức
+https://openstax.org/books/university-physics-volume-2/pages/1-summary
+https://openstax.org/books/physics/pages/12-1-zeroth-law-of-thermodynamics-thermal-equilibrium
