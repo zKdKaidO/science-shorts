@@ -1,0 +1,91 @@
+# Vòng sáng đỏ trên đầu cơn giông đang chạy đi đâu? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #50 · Mặt xung lần lượt kích thích các vùng khí xa dần trên cao
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:22 theo nhịp 20 phim gần nhất · 495 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:25.
+
+**Ý chính** — Mặt xung lần lượt kích thích các vùng khí xa dần trên cao.
+
+### Khung 01 — Ảnh   `[37 tiếng · 0:00–0:11]`
+
+**Voice:** Nếu hôm ấy đứng cạnh người quay phim ở Ý, có lẽ mình sẽ chĩa máy xuống thấp hơn một chút. Cơn giông ở xa ngoài biển, ai cũng chờ tia sét lóe lên bên dưới mây.
+
+**Kiến thức:** Câu hỏi mở · Vòng sáng đỏ trên đầu cơn giông đang chạy đi đâu?
+
+**Hình ảnh & chuyển động:** Ảnh · khung hình của Valter Binotto chỉ dùng nếu có phép, dự phòng sơ đồ có nhãn.
+
+### Khung 02 — Mở rộng   `[34 tiếng · 0:11–0:20]`
+
+**Voice:** May mà người quay đã chừa cả một khoảng trời lớn phía trên. Trong đúng một khung hình, ở đó hiện ra những tua đỏ và một cái vòng sáng rộng đến khó tin.
+
+**Kiến thức:** Điều cần giải thích · Mặt xung lần lượt kích thích các vùng khí xa dần trên cao
+
+**Hình ảnh & chuyển động:** Mở rộng · giữ đỉnh mây làm mốc, khoanh tua và vành bằng hai nét mảnh riêng biệt.
+
+### Khung 03 — Đối chiếu   `[74 tiếng · 0:20–0:42]`
+
+**Voice:** Bạn cứ tìm phần trông giống mấy con sứa treo ngược trước. Đó là một kiểu lóe sáng ngắn ở tầng khí quyển cao, có thể xuất hiện sau phóng điện trong cơn giông phía dưới. Trong không khí Trái Đất có nhiều phân tử nitơ. Khi nhận năng lượng rồi phát sáng, chúng góp vào màu đỏ mà máy quay ghi được. Còn cái vòng mảnh phía ngoài lại là câu chuyện khác.
+
+**Kiến thức:** Đó là một kiểu lóe sáng ngắn ở tầng khí quyển cao, có thể xuất hiện sau phóng điện trong cơn giông phía dưới.
+
+**Hình ảnh & chuyển động:** Đối chiếu · khoanh riêng sprite và ELVES, không gộp thành một vật.
+
+### Khung 04 — 3D   `[70 tiếng · 0:42–1:02]`
+
+**Voice:** Mình lấy một quả bóng trong suốt, giữ tâm của nó bên dưới một tấm kính nằm ngang. Bây giờ cho quả bóng lớn dần, còn tâm đứng yên. Lúc đầu nó chưa chạm kính. Rồi tới đúng một điểm tiếp xúc. Bạn nhìn từ trên xuống xem. Nếu cho mặt bóng đi xuyên qua tấm kính trong mô hình, vết giao của hai mặt bây giờ có hình gì?
+
+**Kiến thức:** Mình lấy một quả bóng trong suốt, giữ tâm của nó bên dưới một tấm kính nằm ngang.
+
+**Hình ảnh & chuyển động:** 3D · mặt cầu trong suốt vừa chạm mặt phẳng, dừng để đoán.
+
+### Khung 05 — 2D   `[65 tiếng · 1:02–1:21]`
+
+**Voice:** Một đường tròn. Quả bóng càng lớn, đường tròn càng loang ra xa điểm chạm đầu tiên. Mình chấm một dấu lên kính rồi âm thầm chờ. Đường tròn đi qua dấu ấy rất nhanh. Thế mà từ đầu đến giờ tấm kính chưa hề xê dịch, cũng chẳng có một giọt mực nào chạy từ tâm vòng tròn tới chỗ mình vừa đánh dấu.
+
+**Kiến thức:** Thế mà từ đầu đến giờ tấm kính chưa hề xê dịch, cũng chẳng có một giọt mực nào chạy từ tâm vòng tròn tới chỗ mình vừa đánh dấu.
+
+**Hình ảnh & chuyển động:** 2D · đổi sang nhìn từ trên, giữ chấm xanh cố định qua một lượt quét.
+
+### Khung 06 — Mô hình   `[70 tiếng · 1:21–1:41]`
+
+**Voice:** Giờ thay tâm bóng bằng nơi vừa có một cú phóng điện mạnh trong cơn giông. Từ đó có thể phát đi một xung điện từ lan rất nhanh. Thay tấm kính bằng vùng khí quyển ở cao phía trên. Khi xung tới, nó có thể truyền năng lượng cho các hạt mang điện ở đó. Qua những va chạm, các phân tử khí nhận năng lượng rồi lóe sáng.
+
+**Kiến thức:** Giờ thay tâm bóng bằng nơi vừa có một cú phóng điện mạnh trong cơn giông.
+
+**Hình ảnh & chuyển động:** Mô hình · mặt xung đi lên, các phân tử chỉ sáng tại chỗ, gắn nhãn phóng đại.
+
+### Khung 07 — 3D   `[73 tiếng · 1:41–2:02]`
+
+**Voice:** Vùng gần ngay phía trên cơn giông nhận xung trước. Những chỗ ở xa hơn nhận nó muộn hơn một chút. Mỗi chỗ chỉ sáng rất ngắn rồi tắt, nên thay vì cả một cái đĩa đỏ cứ sáng mãi, ta có thể nhìn thấy một vành đang mở rộng. Lớp không khí thật có bề dày và Trái Đất cũng cong, nên chiếc kính phẳng chỉ giúp mình hình dung bước đầu.
+
+**Kiến thức:** Không đồng nhất hai hiện tượng. Vòng sáng do xung điện từ là cơ chế giải thích, mặt cầu chỉ là mô hình.
+
+**Hình ảnh & chuyển động:** 3D · mở lớp có chiều dày, tia sáng mờ dần sau vành.
+
+### Khung 08 — Ảnh hoặc sơ đồ   `[72 tiếng · 2:02–2:22]`
+
+**Voice:** Trở lại bức ảnh, mình vẫn thấy mấy cái tua đỏ ở giữa và đường vòng mỏng ở xa. Lần này nếu bạn hỏi cái gì đã chạy từ giữa ra tận mép nhanh đến thế, mình sẽ chỉ vào dấu chấm còn nguyên trên tấm kính. Điều đã di chuyển là nơi vừa kịp sáng lên. Những phân tử phát sáng ở mép vòng vốn đã ở ngoài đó từ trước.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Mặt xung lần lượt kích thích các vùng khí xa dần trên cao
+
+**Hình ảnh & chuyển động:** Ảnh hoặc sơ đồ · giữ ghi công tác giả nếu dùng ảnh, kết bằng chấm trên kính.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Ảnh Valter Binotto từ Possagno, Ý · sprite và ELVES cùng xuất hiện phía trên giông ở biển Adriatic | [1] [2] |
+
+**Giới hạn cần giữ** — Không đồng nhất hai hiện tượng. Vòng sáng do xung điện từ là cơ chế giải thích, mặt cầu chỉ là mô hình.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA APOD · 23.12.2025 · APOD: 2025 December 23 - Red Sprites and Circular Elves Lightning over Italy - NASA Science | https://science.nasa.gov/image-article/apod-2025-december-23-red-sprites-and-circular-elves-lightning-over-italy/ |
+| 2 | Juno Data Indicates 'Sprites' or 'Elves' Frolic in Jupiter's Atmosphere - NASA | https://www.nasa.gov/centers-and-facilities/jpl/juno-data-indicates-sprites-or-elves-frolic-in-jupiters-atmosphere/ |
