@@ -1,0 +1,90 @@
+# Năm mươi tư mái chèo tí hon đổi chiều nước bằng cách đổi nhịp ra sao? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #39 · Hai khớp đi khác đường khi đẩy và thu tạo dòng có hướng
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:22 theo nhịp 20 phim gần nhất · 493 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:25.
+
+**Ý chính** — Hai khớp đi khác đường khi đẩy và thu tạo dòng có hướng.
+
+### Khung 01 — Mô phỏng   `[35 tiếng · 0:00–0:10]`
+
+**Voice:** Mình thả một chấm màu cạnh hàng mái chèo rất nhỏ này. Chúng quạt nước rồi lại về đúng chỗ cũ, còn chấm màu cứ nhích dần sang phải. Bây giờ mình đổi nhiệt độ.
+
+**Kiến thức:** Câu hỏi mở · Năm mươi tư mái chèo tí hon đổi chiều nước bằng cách đổi nhịp ra sao?
+
+**Hình ảnh & chuyển động:** Mô phỏng · chấm chỉ dòng chảy, chuyển sang ảnh chip Cornell.
+
+### Khung 02 — Vi cảnh   `[36 tiếng · 0:10–0:20]`
+
+**Voice:** Chẳng có ai xoay cả con thuyền lại, thế mà chấm màu đã bắt đầu đi sang trái. Thật ra ở đây đến cái thuyền cũng chẳng có. Cả hàng chèo nằm trên một con chip.
+
+**Kiến thức:** Điều cần giải thích · Hai khớp đi khác đường khi đẩy và thu tạo dòng có hướng
+
+**Hình ảnh & chuyển động:** Vi cảnh · chạy ngược chiều chấm theo chuyển động thật của dòng, lùi máy lộ đường viền chip.
+
+### Khung 03 — 2D   `[74 tiếng · 0:20–0:42]`
+
+**Voice:** Bạn thử đưa một tấm thẻ tới rồi kéo lùi lại theo đúng con đường vừa đi. Ở kích thước quen thuộc, nước có thể còn cuộn đi khá lâu sau khi tay dừng. Nhưng thu nhỏ xuống tới thang của những mái chèo này, tác dụng của độ nhớt lấn át quán tính. Đẩy nước đi rồi làm ngược y hệt rất dễ kéo nước trở lại, phí mất cả một nhịp chèo.
+
+**Kiến thức:** Nhưng thu nhỏ xuống tới thang của những mái chèo này, tác dụng của độ nhớt lấn át quán tính.
+
+**Hình ảnh & chuyển động:** 2D · đường đi và về trùng nhau trong ví dụ dòng chậm.
+
+### Khung 04 — Tư liệu   `[72 tiếng · 0:42–1:02]`
+
+**Voice:** Một sinh vật nhỏ sống trong nước đã có cách tránh chuyện đó. Trên người trùng giày có rất nhiều lông chuyển. Bạn nhìn một chiếc thôi. Lúc quạt, nó vươn ra đẩy nước. Khi thu về, nó có thể cong xuống, đi sát thân hơn. Cùng trở lại đúng điểm xuất phát mà đường đi và đường về khác nhau. Dòng nước vì thế có thể dịch được theo một chiều.
+
+**Kiến thức:** Cùng trở lại đúng điểm xuất phát mà đường đi và đường về khác nhau.
+
+**Hình ảnh & chuyển động:** Tư liệu · trùng giày dưới kính hiển vi, phóng riêng một lông bằng mô hình.
+
+### Khung 05 — Mô hình   `[68 tiếng · 1:02–1:22]`
+
+**Voice:** Nhóm kỹ sư ở Cornell mượn ý tưởng này, thay một chiếc lông mềm bằng một mái chèo có hai khớp. Mình tô khớp gốc màu vàng, khớp trên màu xanh. Gập khớp vàng trước rồi tới khớp xanh, sau đó mở lần lượt, đầu mái chèo vẽ ra một vòng nhỏ. Đổi thứ tự, đầu chèo có thể đi quanh cái vòng ấy theo chiều ngược lại.
+
+**Kiến thức:** Nhóm kỹ sư ở Cornell mượn ý tưởng này, thay một chiếc lông mềm bằng một mái chèo có hai khớp.
+
+**Hình ảnh & chuyển động:** Mô hình · vệt khép kín, chạy ngược thứ tự để đảo hướng.
+
+### Khung 06 — 2D   `[69 tiếng · 1:22–1:42]`
+
+**Voice:** Nhưng một mái chèo quá bé. Họ đặt tới năm mươi tư chiếc trên cùng một dãy. Giờ mình cần một người giữ nhịp cho khớp vàng và một người giữ nhịp cho khớp xanh. Trên con chip, hai mạch điện gửi những xung nhỏ cho nhau, nhờ vậy chúng giữ được cùng tốc độ lặp lại, trong khi một bên đi sau bên kia một phần tư vòng.
+
+**Kiến thức:** Trên con chip, hai mạch điện gửi những xung nhỏ cho nhau, nhờ vậy chúng giữ được cùng tốc độ lặp lại, trong khi một bên đi sau bên kia một phần tư vòng.
+
+**Hình ảnh & chuyển động:** 2D · vòng bốn phách, hai dấu luôn cách nhau một phách.
+
+### Khung 07 — Ghép   `[67 tiếng · 1:42–2:01]`
+
+**Voice:** Bạn thử đếm một, hai, ba, bốn. Cứ đến một thì bên vàng làm việc, tới hai bên xanh mới theo. Điều đặc biệt là mạch còn nhạy với nhiệt độ. Khi điều kiện đổi qua ngưỡng, thứ tự điều khiển hai khớp thay đổi. Cả dãy chuyển sang quạt nước theo chiều ngược lại. Thứ bạn thấy ngoài màn hình là chấm màu bỗng quay đầu.
+
+**Kiến thức:** Đây là dãy cố định trong thí nghiệm, không phải đàn rô bốt bơi tự do.
+
+**Hình ảnh & chuyển động:** Ghép · đảo thứ tự dẫn nhịp, giữ nguyên vị trí cả dãy.
+
+### Khung 08 — Thật   `[72 tiếng · 2:01–2:22]`
+
+**Voice:** Đến đây mình mới thấy con chip làm được một việc khá giống lúc bạn đứng bên vòi nước, vừa đưa tay thử nóng lạnh vừa chỉnh dòng chảy. Nó nhận ra nhiệt độ xung quanh, rồi chuyển chất lỏng từ vùng này qua vùng khác, làm thay đổi chính nơi nó đang đo. Và để đổi hướng, cả năm mươi tư mái chèo chỉ cần đổi xem khớp nào đi trước.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Hai khớp đi khác đường khi đẩy và thu tạo dòng có hướng
+
+**Hình ảnh & chuyển động:** Thật · ảnh nguyên mẫu và vòng phản hồi nhiệt độ, kết bằng chấm màu.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| 54 lông chuyển nhân tạo · mỗi phần có 2 khớp · hai mạch đồng bộ lệch 1/4 chu kỳ | [1] |
+
+**Giới hạn cần giữ** — Đây là dãy cố định trong thí nghiệm, không phải đàn rô bốt bơi tự do.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Đại học Cornell · 23.09.2026 · Microscopic robots inspired by fireflies, cilia sync to reshape surroundings · Cornell Chronicle | https://news.cornell.edu/stories/2026/09/microscopic-robots-inspired-fireflies-cilia-sync-reshape-surroundings |

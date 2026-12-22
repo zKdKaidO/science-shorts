@@ -1,0 +1,32 @@
+Lò xi măng dùng nhiệt sạch, vì sao vẫn thải CO₂?
+
+Theo dấu carbon trong 100 kg calcium carbonate tinh khiết. Các con số đã làm tròn và giả định phân hủy hoàn toàn.
+
+Nguồn khoa học
+DOE · Phản ứng phân hủy đá vôi khi sản xuất clinker
+https://www.energy.gov/cmei/ito/cement-and-concrete-manufacturing
+CIAAW · Ca ≈ 40, C ≈ 12, O ≈ 16. Tính tỉ lệ 56 và 44 theo khối lượng
+https://www.ciaaw.org/abridged-atomic-weights.htm
+
+Tư liệu và ghi công
+kiln.jpg · Cement-plant.jpg · HandaKiln · Khung 1, nhà máy minh họa, không khẳng định nguồn nhiệt
+https://commons.wikimedia.org/wiki/File:Cement-plant.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+Hình phóng cận dưới cùng giấy phép.
+
+clinker.jpg · Amit Kenny · Clinker.jpg
+https://commons.wikimedia.org/wiki/File:Clinker.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+Thu phóng và cắt khung theo cùng giấy phép.
+
+stone.jpg · neekoh.fi · Limestone.jpg
+https://commons.wikimedia.org/wiki/File:Limestone.jpg
+https://creativecommons.org/licenses/by/2.0/
+Thu phóng và cắt khung theo cùng giấy phép.
+
+bridge.jpg · Asamudra · Bixby creek bridge.jpg
+https://commons.wikimedia.org/wiki/File:Bixby_creek_bridge.jpg
+https://creativecommons.org/licenses/by/3.0/
+Thu phóng và cắt khung theo cùng giấy phép.
+
+Cảnh 2, 8, 11 dùng ảnh đá vôi, cảnh 4 dùng clinker và cảnh 11 dùng cầu Bixby làm ví dụ.

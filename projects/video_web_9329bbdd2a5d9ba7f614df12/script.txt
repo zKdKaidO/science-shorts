@@ -1,0 +1,84 @@
+# Con sông hẹp thế này, một phút có đổ đầy ba bể bơi? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #14 · Đo lưu lượng sông bằng vận tốc từng phần mặt cắt
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 01   •   90/100   •   479 tiếng   •   8 khung   •   ~2:18 theo mẫu   •   140.9 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bạn đang đứng trên một chiếc cầu nhỏ. Mình bảo, trong một phút tới, lượng nước chảy qua dưới chân bạn đủ để đổ đầy ba bể bơi ở trường, mà vẫn còn dư. Bạn nhìn xuống. Con sông này còn hẹp hơn cả chiều dài bể. Có mỗi một phút, làm sao kiểm tra được mình có nói quá không?
+
+**Kiến thức:** Thời gian và thể tích mục tiêu
+
+**Hình ảnh & chuyển động:** Đặt đồng hồ mô phỏng trên lan can, ghi rõ thời gian mô hình, tạm dừng khi giải thích, đặt ba bể bơi trống bên dưới.
+
+### Khung 02 — 0:18   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Chốt kích thước trước nhé. Bể của trường dài hai mươi lăm mét, rộng mười mét và sâu đều hai mét. Nó cần năm trăm mét khối nước. Con sông trong câu đố cũng rộng mười mét. Ngay sáng hôm qua, khúc dưới cầu còn sâu đều một mét. Nước tiến trung bình mỗi giây một mét.
+
+**Kiến thức:** Quy đổi sức chứa bể
+
+**Hình ảnh & chuyển động:** Bóc bể bơi thành từng lát, điền hai vạch ngang chỉ cùng độ rộng với sông.
+
+### Khung 03 — 0:34   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Hãy tưởng tượng mình có hai cánh cửa vô hình cắt ngang sông, cách nhau đúng một mét. Đóng hai cửa cùng lúc. Kẹp ở giữa là một khối nước rộng mười mét, cao một mét, dài một mét. Mười mét khối. Đó là lượng nước chảy qua trong một giây hôm qua. Sau một phút, vừa đầy một bể và dư chút ít.
+
+**Kiến thức:** Thể tích đi qua trong một giây
+
+**Hình ảnh & chuyển động:** Đóng hai cửa trong suốt cách nhau một mét. Đưa khối nước vào bể thứ nhất.
+
+### Khung 04 — 0:52   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Sáng nay nước sâu gấp đôi. Nếu chỉ lấy kết quả hôm qua nhân đôi, vẫn chưa tới ba bể. Nhưng bạn nhìn chiếc lá cạnh trụ cầu kìa. Vừa đếm xong một giây, nó đã trôi được hai mét. Lấy tốc độ ấy nhân lên thì lại ra gần năm bể. Tại sao hai cách tính lệch nhau dữ vậy?
+
+**Kiến thức:** Mực nước và vận tốc
+
+**Hình ảnh & chuyển động:** Dâng mực nước. Cùng lúc, một chiếc lá vượt xa mốc một mét.
+
+### Khung 05 — 1:10   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Chiếc lá ở giữa sông đâu biết chuyện xảy ra sát bờ. Ta chia dòng thành ba phần. Đo được dải giữa rộng sáu mét, sâu hai mét, tốc độ trung bình đúng là hai mét mỗi giây. Riêng phần ấy mỗi giây đã đưa qua hai mươi bốn mét khối. Hai dải bên bờ thì chậm hơn nhiều.
+
+**Kiến thức:** Dải giữa dòng
+
+**Hình ảnh & chuyển động:** Thu chiều rộng vùng nhanh xuống sáu mét, để hai mép nước có màu nhạt.
+
+### Khung 06 — 1:27   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Gộp hai dải chậm lại, chúng rộng bốn mét, vẫn sâu hai mét, nhưng nước chỉ tiến trung bình bảy mươi lăm phân mỗi giây. Tức là cả hai bên chỉ góp thêm sáu mét khối. Cộng với phần giữa thành ba mươi. Bạn còn nhớ bể bơi đầu phim chứa được bao nhiêu không?
+
+**Kiến thức:** Cộng lưu lượng các dải ven bờ
+
+**Hình ảnh & chuyển động:** Ghép hai dải ven bờ thành khối rộng bốn mét rồi cộng sáu mét khối.
+
+### Khung 07 — 1:43   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Năm trăm mét khối. Cho đồng hồ chạy hết một phút nhé. Một nghìn tám trăm mét khối đã đi qua, đầy ba bể và còn đủ đổ thêm ba phần năm bể nữa. Vậy là mình thắng cược. Nhưng ở một trạm đo sông thật, chẳng lẽ cứ vài phút lại phải đo khắp mặt sông một lượt?
+
+**Kiến thức:** Thể tích trong một phút
+
+**Hình ảnh & chuyển động:** Dừng ở giây sáu mươi, tô ba bể trọn và ba phần năm bể cuối.
+
+### Khung 08 — 2:00   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Người ta đo nhiều lần lúc nước thấp, nước cao, ghép mỗi vạch nước với lưu lượng khi ấy. Nhờ thế về sau chỉ cần đọc mực nước là có thể ước tính lưu lượng, cho tới khi lòng sông thay đổi đáng kể. Đằng sau một vạch sơn đơn giản trên trụ cầu là rất nhiều lần đi ngang cả dòng sông.
+
+**Kiến thức:** Quan hệ mực nước và lưu lượng tại trạm
+
+**Hình ảnh & chuyển động:** Đặt từng cặp số đo lên đồ thị rồi quay về vạch sơn trên trụ.
+
+## Ghi chú biên tập
+Cầu và hồ bơi là ví dụ giả định. Mực nước đọc ở một trạm không nhất thiết là độ sâu. Mô hình dùng vận tốc trung bình vuông góc mặt cắt.
+
+## Số liệu và điều kiện
+Bể 25 × 10 × 2 m = 500 m³. Lúc đầu 10 m³/s, sau 30 m³/s. 60 s cho 1.800 m³ = 3,6 bể. Giữa sông 12 m² × 2 m/s cộng hai bờ tổng 8 m² × 0,75 m/s.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | USGS · Lập quan hệ mực nước và lưu lượng | https://www.usgs.gov/centers/wyoming-montana-water-science-center/creating-rating-curve |
+| 2 | How Streamflow is Measured · usgs.gov | https://www.usgs.gov/water-science-school/science/how-streamflow-measured |

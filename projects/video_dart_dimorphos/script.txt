@@ -1,0 +1,54 @@
+# Vì sao đá văng ra lại giúp DART đổi quỹ đạo tiểu hành tinh?
+
+### Khung 01 — đâm vào   `0:00–0:12 · 34 tiếng`
+
+**Voice:** Tấm ảnh này bị thiếu một mảng rất lớn. Lý do là chiếc máy ảnh đã đâm vào chính thứ nó đang chụp, trước khi kịp gửi nốt phần còn lại về Trái Đất.
+
+### Khung 02 — thử   `0:12–0:26 · 46 tiếng`
+
+**Voice:** Đây là khoảnh khắc người ta chờ đợi trong sứ mệnh DART. NASA muốn thử xem liệu con người có thể chủ động làm một thiên thể đổi đường đi hay không. Cặp thiên thể được chọn hôm ấy hoàn toàn không đe dọa Trái Đất.
+
+### Khung 03 — một chiếc đồng hồ   `0:26–0:41 · 47 tiếng`
+
+**Voice:** Mục tiêu là Dimorphos, một thiên thể nhỏ đang quay quanh một tiểu hành tinh lớn hơn tên Didymos. Hãy tưởng tượng hai vật ấy như một chiếc đồng hồ. Mỗi lần vật nhỏ quay hết một vòng, nó lại về chỗ cũ so với vật lớn.
+
+### Khung 04 — tụt xuống   `0:41–0:54 · 42 tiếng`
+
+**Voice:** Nhưng từ xa, ngay cả việc nhìn tách riêng hai vật cũng khó. May là có lúc vật này che bớt ánh sáng của vật kia. Trên biểu đồ, độ sáng của cả cặp bỗng tụt xuống một chút rồi lại tăng.
+
+### Khung 05 — hai dấu   `0:54–1:06 · 37 tiếng`
+
+**Voice:** Nếu ta đánh dấu những lần che nhau cùng kiểu, khoảng thời gian giữa hai dấu cho biết một vòng mất bao lâu. Bây giờ chỉ cần so chiếc đồng hồ này trước và sau cú đâm.
+
+### Khung 06 — ngược hướng   `1:06–1:19 · 42 tiếng`
+
+**Voice:** Tàu DART lao vào gần như ngược hướng Dimorphos đang bay quanh bạn đồng hành. Cú đâm ấy truyền động lượng, làm Dimorphos chậm lại. Nhưng hãy nhìn tấm ảnh thứ hai. Có một thứ đang bay ra từ chỗ va chạm.
+
+### Khung 07 — xòe ra   `1:19–1:34 · 44 tiếng`
+
+**Voice:** Từ rất xa, kính Hubble ghi được cả đám vật chất đang xòe ra. Đó là bụi và những mảnh đá văng khỏi bề mặt. Nếu con tàu chỉ cắm vào đá rồi nằm im ở đó, ta đã bỏ sót cả đám này.
+
+### Khung 08 — túi cát   `1:34–1:50 · 52 tiếng`
+
+**Voice:** Vì sao đá văng ra lại quan trọng? Hãy tưởng tượng bạn đang ngồi trên một chiếc xe trượt và ném một túi cát về phía trước. Xe nhận cú giật về phía sau dù chân bạn chẳng hề chạm đất. Thử ném mạnh hơn, chiếc xe cũng giật lùi mạnh hơn.
+
+### Khung 09 — cú giật   `1:50–2:03 · 40 tiếng`
+
+**Voice:** Bây giờ thay xe trượt bằng tiểu hành tinh, thay túi cát bằng đá vụn. Khi những mảnh đá văng ngược trở ra phía tàu bay tới, phần còn lại nhận thêm một cú giật theo hướng tàu đâm vào.
+
+### Khung 10 — ba mươi ba phút   `2:03–2:19 · 50 tiếng`
+
+**Voice:** Thoạt nghe có vẻ lạ. Một cú hãm mà lại về sớm hơn ư? Sau va chạm, vật nhỏ đi vào quỹ đạo hẹp hơn, mất ít thời gian hơn để đi hết một vòng. Kết quả là mỗi vòng quanh Didymos đã ngắn đi khoảng ba mươi ba phút.
+
+### Khung 11 — Đám bụi   `2:19–2:36 · 52 tiếng`
+
+**Voice:** Nếu sau này phải cân nhắc đổi đường đi của một thiên thể khác, biết nó nặng bao nhiêu vẫn chưa đủ. Còn phải biết đá ở đó dễ bật ra đến đâu. Đám bụi tưởng như che khuất kết quả thực ra đã góp sức tạo nên chính kết quả ấy.
+
+## Nguồn đối chiếu
+
+1. NASA · Kết quả đo ban đầu đã phân tích, giảm 33 ± 1 phút và động lượng đá văng · Khung 2–11
+https://www.nasa.gov/centers-and-facilities/marshall/dart-data-validates-kinetic-impact-as-planetary-defense-method/
+2. NASA/Johns Hopkins APL · Ảnh cuối thật, camera DRACO · Khung 1–3
+https://www.nasa.gov/missions/dart/darts-final-images-prior-to-impact/
+3. Hubble · Chuỗi ảnh đám vật chất sau va chạm, xem credit riêng · Khung 7–11
+https://science.nasa.gov/asset/hubble/hubble-time-lapse-of-dimorphos-ejecta/

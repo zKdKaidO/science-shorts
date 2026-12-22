@@ -1,0 +1,1876 @@
+KHOA HỌC QUANH TA    /    20 KỊCH BẢN    /    ĐỢT 2
+Bản dựng theo góp ý  ·  20.12.2026  ·  Science Shorts
+
+Chỉ thu các dòng **Voice:**. Mã bài và số khung để tra cứu nội bộ.
+Mỗi cụm trong ngoặc kép là mốc nghe để đổi hình. Bắt đầu với vật đang nói tới, chỉ lộ thông tin mới khi đến đúng cụm. Dòng chữ phụ là gợi ý, bỏ nếu trùng lời. Giữ nguyên cả cụm nghĩa, tên gốc và đơn vị.
+Đếm tiếng bằng tools/dem_tieng.py. Dự trù 3,34 tiếng/giây, cộng 0,5 giây chuyển nhịp mỗi khung và các khoảng giữ ghi riêng. Mốc làm tròn đến giây. Nghe WAV để chốt, không tăng tốc để ép đủ thời gian.
+Ưu tiên tư liệu thật đúng đối tượng, ghi riêng cảnh minh họa, ảnh tua nhanh và sơ đồ. Nguồn khoa học và đầu mối hình ảnh bên dưới chưa thay thế việc kiểm quyền từng tài sản. Khi dựng, xác minh tác giả, giấy phép, quyền chỉnh sửa, đăng và kiếm tiền. Hiện nguồn gọn, lưu ghi công trong CREDIT.txt và mô tả. Không đủ quyền thì đổi tư liệu hoặc dùng mô hình có nhãn.
+
+MỤC LỤC   /   THỜI LƯỢNG DỰ KIẾN
+088    2:33    Dải nước trông êm giữa hai hàng sóng có gì nguy hiểm?
+098    2:43    Thấy xe Sao Hỏa sắp đâm vào đá, bấm phanh còn kịp không?
+052    2:41    Vì sao sóng thần có thể đi qua dưới tàu mà chẳng ai hay biết?
+060    2:40    Vì sao bụi nhỏ hơn khe lọc vẫn bị giữ lại?
+042    2:36    Vì sao đá văng ra lại giúp DART đổi quỹ đạo tiểu hành tinh?
+064    2:24    Tắt nắng rồi, vì sao nhà máy điện Mặt Trời vẫn chạy?
+066    2:42    Vì sao trên trời có một chiếc nhẫn ánh sáng?
+058    2:46    Mực nước vẫn thế, sao con đường lại ngập sâu hơn?
+050    2:51    Nước xà phòng trong veo, ai tô màu bong bóng?
+044    2:44    Hơi thở của phi hành gia trở thành nước uống thế nào?
+068    2:38    Gõ bằng móng tay, sao điện thoại có lúc chẳng phản ứng?
+078    2:39    Ở xa Mặt Trời đến thế, vì sao Io vẫn phun trào?
+012    2:33    Một phần điện, ba phần nhiệt. Hai phần kia từ đâu ra?
+074    2:40    Sông băng chảy xuống núi, sao mép băng lại lùi lên?
+028    2:39    Từ con trai bám đá đến keo dán tủ bằng đậu nành
+072    2:46    Vì sao cùng một dải cực quang lại có nhiều màu?
+032    2:40    Một màng nhĩ, sao ta nghe được cả trống lẫn sáo?
+082    2:34    Muốn lấy nước ngọt từ biển, vì sao phải đẩy ngược dòng?
+062    2:41    Vì sao dự báo El Niño khó hơn khi đi qua mùa xuân?
+100    2:38    Lò xi măng dùng nhiệt sạch, vì sao vẫn thải CO₂?
+
+────────────────────────────────────────────────────────────────────
+
+#088   Dải nước trông êm giữa hai hàng sóng có gì nguy hiểm?
+Biển & an toàn   ·   481 tiếng   ·   11 khung   ·   khoảng 2:33
+
+HÌNH VÀ ÂM   Mở bằng tiếng sóng, chưa vào nhạc. Bọt trắng là điểm bám mắt, mũi tên vàng chỉ dòng nước. Không khoanh sẵn chỗ cần nhìn.
+GIỚI HẠN   Một kiểu dòng chảy qua rãnh cát. Màu nước và vùng ít sóng không đủ để tự đánh giá an toàn. Không bố trí người xuống nước để diễn.
+
+### Khung 01 — đám bọt   `0:00–0:13 · 36 tiếng`
+
+**Voice:** Sóng vào bờ. Sao đám bọt này lại trôi ra biển? Nhìn kỹ nhé. Giữa hai hàng sóng trắng xóa, có một dải nước trông êm đến lạ. Đám bọt vừa trôi qua đúng chỗ ấy.
+
+Hình khi nghe “đám bọt”   Mở bằng bãi biển thật nhìn từ cao. Nếu không thấy bọt trôi rõ, chuyển sang mô hình có ghi minh họa trước câu thứ hai. Không biến chất màu của NOAA thành bọt.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 02 — ngược chiều nhau   `0:13–0:29 · 54 tiếng`
+
+**Voice:** Nếu đứng trên cát, bạn dễ nhìn thấy những ngọn sóng đang vỡ. Còn để biết nước ngay dưới chân mình đi về đâu, ta cần nhìn lâu hơn một chút. Hai chuyển động ấy có thể ngược chiều nhau. Thử lần lượt bám theo đỉnh sóng, rồi theo đám bọt phía sau nó.
+
+Hình khi nghe “ngược chiều nhau”   Phát hai lượt cùng đoạn. Lượt sau thêm vạch mốc đứng yên trên bờ để theo dõi đám bọt.
+
+### Khung 03 — dải cát nông   `0:29–0:45 · 49 tiếng`
+
+**Voice:** Hãy nhìn bãi biển từ bên cạnh. Dưới mặt nước có một dải cát nông chạy gần song song với bờ. Khi sóng từ ngoài khơi tiến vào vùng nông, chúng có thể dựng cao lên rồi vỡ, tạo thành những hàng bọt trắng mà bạn vừa nhìn thấy.
+
+Hình khi nghe “dải cát nông”   Từ ảnh trên cao xoay sang lát cắt minh họa. Nâng rõ đỉnh cồn, chỉ cho sóng vỡ khi vào vùng nông.
+
+### Khung 04 — vạch trung bình   `0:45–0:56 · 36 tiếng`
+
+**Voice:** Mỗi đợt sóng vỡ lại đẩy nước về bờ. Nhìn cây thước này nhé. Bỏ qua những lúc nước dâng lên rồi hạ xuống, vạch trung bình phía sau hàng sóng vỡ nhích lên một chút.
+
+Hình khi nghe “vạch trung bình”   Mô phỏng thước đứng cố định. Vẽ mặt nước dao động rồi mới hiện vạch trung bình. Ghi phóng đại độ cao.
+
+### Khung 05 — bị ngắt   `0:56–1:08 · 38 tiếng`
+
+**Voice:** Đi dọc cồn cát đến dải nước tối, bạn sẽ thấy cồn bị ngắt một đoạn. Rãnh ở đây sâu hơn. Nhiều ngọn sóng đi qua mà chưa vỡ. Đó là lý do chỗ này ít bọt trắng.
+
+Hình khi nghe “bị ngắt”   Quét dọc địa hình, cắt ngang rãnh. Đặt hình thật cạnh mô hình ở cùng hướng bờ.
+
+### Khung 06 — thấp hơn   `1:08–1:21 · 39 tiếng`
+
+**Voice:** Đặt cây thước thứ hai ở phía trong rãnh. Sóng đẩy ít nước vào hơn. So hai vạch trung bình, bạn thấy không? Vạch thứ hai thấp hơn. Chênh lệch nhỏ xíu ấy lại đủ làm nước chuyển động.
+
+Hình khi nghe “thấp hơn”   Hai thước cùng gốc, hai đường ngang lệch nhẹ. Không gán trị số đo.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 07 — chạy ngang   `1:21–1:34 · 43 tiếng`
+
+**Voice:** Thử hình dung bạn rót thêm nước vào một đầu khay. Nước lập tức dàn sang đầu kia. Ở bãi biển này, nước cũng chạy ngang sát bờ, từ hai phía về khoảng giữa. Hai dòng gặp nhau ngay trước cửa rãnh sâu.
+
+Hình khi nghe “chạy ngang”   Máy nhìn thẳng xuống. Hai dòng vàng hiện lần lượt, dừng tại điểm gặp. Chưa vẽ hướng thoát.
+
+### Khung 08 — luồng hẹp   `1:34–1:48 · 42 tiếng`
+
+**Voice:** Nước dồn lại rồi chảy qua rãnh thành một luồng hẹp hướng ra xa bờ. Ta gọi đó là dòng chảy xa bờ. Bây giờ đặt đám bọt ban đầu vào luồng ấy. Bạn đã thấy đường đi của nó rồi đấy.
+
+Hình khi nghe “luồng hẹp”   Đúng lúc nói mới mở mũi tên ra biển. Trả lại vệt bọt, giữ nguyên cỡ và hướng ảnh.
+Nhãn hoặc phép tính   Dòng chảy xa bờ
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 09 — giữ nổi   `1:48–2:04 · 50 tiếng`
+
+**Voice:** Nếu bị cuốn ra xa, đừng bơi ngược dòng. Càng cố bơi thẳng về bờ, bạn càng dễ kiệt sức. Hãy bình tĩnh, giữ nổi, vẫy tay và gọi cứu hộ. Nếu còn đủ sức, hãy bơi song song với bờ để ra khỏi luồng, rồi bơi chéo vào bờ.
+
+Hình khi nghe “giữ nổi”   Theo dấu người nổi. Dừng mũi tên ngược dòng, ra hiệu rồi mới chỉ lối ngang ra khỏi luồng và chéo về bờ khi đủ sức.
+
+### Khung 10 — chưa đủ   `2:04–2:18 · 47 tiếng`
+
+**Voice:** Có phải cứ thấy một dải nước sẫm màu là ở đó có dòng chảy xa bờ? Chỉ một bức ảnh thì chưa đủ. Đáy biển đổi màu cũng có thể tạo thành một mảng tối. Lại có những dòng chảy rất khó nhận ra bằng mắt.
+
+Hình khi nghe “chưa đủ”   Ảnh minh họa nhiều bãi khác nhau. Không dán nhãn an toàn cho bất cứ vùng nào.
+
+### Khung 11 — đám bọt lúc đầu   `2:18–2:33 · 47 tiếng`
+
+**Voice:** Khi đi biển, hãy chọn nơi có cứu hộ, xem cờ cảnh báo và hỏi người trực ở bãi về điều kiện hôm ấy. Nhớ lại đám bọt lúc đầu nhé. Chỗ mình thấy ít sóng nhất vẫn có thể là nơi nước đang chảy rất mạnh.
+
+Hình khi nghe “đám bọt lúc đầu”   Cảnh thật chòi cứu hộ và cờ địa phương. Trả về đúng cú máy đầu, hạ nhạc cho tiếng biển.
+
+ĐỐI CHIẾU   Cặp thước và địa hình đều là mô hình. Dấu hiệu nhận biết chỉ mang tính gợi ý.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NWS · Sự chênh lệch do sóng vỡ, dòng qua rãnh · Khung 1–9
+https://www.weather.gov/safety/ripcurrent-science
+2. NWS · Dấu hiệu và an toàn tại bãi biển · Khung 9–11
+https://www.weather.gov/safety/ripcurrent-faqs
+3. NWS · Ảnh dải tối giữa vùng sóng vỡ, trang 3 · Khung 1–2
+https://www.weather.gov/media/safety/2021RipCurrentBasicsSlideNotes.pdf#page=3
+4. NOAA · Hình thật dùng chất chỉ thị để thấy dòng ra xa bờ · Khung 8–10
+https://oceanservice.noaa.gov/news/apr21/rip-current-forecast.html
+5. NWS · Hướng dẫn đi biển, cờ cảnh báo và cứu hộ · Khung 9–11
+https://www.weather.gov/media/safety/rip/rip_brochure_51419b.pdf#page=2
+
+────────────────────────────────────────────────────────────────────
+
+#098   Thấy xe Sao Hỏa sắp đâm vào đá, bấm phanh còn kịp không?
+Khám phá Sao Hỏa   ·   511 tiếng   ·   12 khung   ·   khoảng 2:43
+
+HÌNH VÀ ÂM   Hai đồng hồ cùng giờ. Bên trái màu đất là Sao Hỏa, bên phải xanh là Trái Đất. Một tiếng tách cho mỗi lần tín hiệu tới nơi.
+GIỚI HẠN   Tình huống giả định, không gán tai nạn cho Perseverance. Hai đồng hồ dùng chung một mốc tham chiếu, không phải giờ địa phương.
+
+### Khung 01 — tự tìm đường   `0:00–0:13 · 43 tiếng`
+
+**Voice:** Đây là cảnh chiếc xe Perseverance tự tìm đường trên Sao Hỏa. Các kỹ sư trên Trái Đất đã chọn nơi nó cần đến. Nhưng ai quyết định phải đánh lái sang bên nào khi tảng đá đã nằm ngay trước bánh xe?
+
+Hình khi nghe “tự tìm đường”   Mở bằng chuỗi ảnh AutoNav thật, ghi tua nhanh. Dừng cạnh một tảng đá, không thêm va chạm.
+
+### Khung 02 — mười giây   `0:13–0:26 · 42 tiếng`
+
+**Voice:** Thử cho bạn một nút phanh. Trong tình huống giả định này, chiếc xe chỉ còn mười giây nữa là chạm đá. Ngay khi nhìn thấy hình, bạn lập tức bấm nút. Ta sẽ tính xem lệnh phanh đến nơi lúc nào.
+
+Hình khi nghe “mười giây”   Chuyển hẳn sang mô hình. Đặt mốc cách đá 10 giây cạnh bánh. Không vẽ nút bấm thật của NASA.
+
+### Khung 03 — mười phút   `0:26–0:39 · 39 tiếng`
+
+**Voice:** Việc đầu tiên là tìm xem bức ảnh bạn vừa nhìn thấy đã cũ bao lâu. Hãy chọn một thời điểm giả định khi tín hiệu vô tuyến cần mười phút để đi từ Sao Hỏa về Trái Đất.
+
+Hình khi nghe “mười phút”   Hai hành tinh lùi ra hai phía, vạch đường đi một chiều. Cố định thông số ví dụ.
+Nhãn hoặc phép tính   Ví dụ · 10 phút mỗi chiều
+
+### Khung 04 — mười giờ mười   `0:39–0:54 · 43 tiếng`
+
+**Voice:** Lúc camera trên xe ghi được tảng đá, đồng hồ trên màn hình bên trái chỉ mười giờ. Trong ví dụ này, ảnh được gửi ngay. Đến khi bạn nhận được nó, đồng hồ đồng bộ bên phải đã chỉ mười giờ mười.
+
+Hình khi nghe “mười giờ mười”   Tem giờ chụp đi kèm ảnh, hai đồng hồ cùng chạy. Khi ảnh tới, đóng băng tem để người xem tự so.
+Nhãn hoặc phép tính   10:10 − 10:00 = 10 phút
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 05 — đi ngược lại   `0:54–1:10 · 52 tiếng`
+
+**Voice:** Bạn bấm phanh ngay lúc đó. Lệnh phanh vừa phát đi còn phải đi ngược lại quãng đường ấy. Sớm nhất cũng khoảng mười giờ hai mươi xe mới nhận được. Vậy là từ lúc chụp ảnh đến lúc có thể phanh theo lệnh của bạn, đã trôi qua hai mươi phút.
+
+Hình khi nghe “đi ngược lại”   Đổi chiều mũi tên, hiện 10:20 tại xe. Chỉ cộng khi tín hiệu đã về tới nơi.
+Nhãn hoặc phép tính   10 phút + 10 phút = 20 phút
+
+### Khung 06 — một vạch ngắn   `1:10–1:25 · 45 tiếng`
+
+**Voice:** Còn mười giây ban đầu nằm ở đâu? Kéo cả hai mươi phút lên cùng một thước thời gian. Mười giây chỉ là một vạch ngắn ở tận đầu bên trái. Xe cần quyết định từ khi bức ảnh vẫn còn đang trên đường về.
+
+Hình khi nghe “một vạch ngắn”   Thu trục thật đúng tỉ lệ, mở kính phóng đại đoạn 10 giây đầu. Dừng cho đối chiếu.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 07 — vị trí hai hành tinh   `1:25–1:36 · 37 tiếng`
+
+**Voice:** Đổi camera nét hơn cũng không rút ngắn được đường truyền. Thời gian truyền thật thay đổi theo vị trí hai hành tinh. Việc chờ vệ tinh chuyển tiếp còn có thể làm ảnh về chậm hơn.
+
+Hình khi nghe “vị trí hai hành tinh”   Thay đổi khoảng cách giữa hai hành tinh trên sơ đồ. Bỏ số 10 cố định. Vẽ thêm trạm chuyển tiếp khi nhắc tới.
+
+### Khung 08 — ảnh địa hình   `1:36–1:47 · 33 tiếng`
+
+**Voice:** Thế nên đội lái trên Trái Đất không cầm vô lăng. Họ nghiên cứu ảnh địa hình, vạch sẵn đích đến và vùng cần tránh, rồi gửi cả một kế hoạch lên xe.
+
+Hình khi nghe “ảnh địa hình”   Ảnh địa hình thật, chồng tuyến minh họa nét đứt. Phân biệt đích đến với đường đi dự kiến.
+
+### Khung 09 — mắt trái   `1:47–2:01 · 41 tiếng`
+
+**Voice:** Còn chuyện nhìn đường, bạn thử làm thế này. Giơ một ngón tay trước mặt, lần lượt nhắm mắt trái rồi mắt phải. Giữ yên bàn tay nhé. Ngón tay như nhảy qua nhảy lại trên nền bức tường ở xa.
+
+Hình khi nghe “mắt trái”   Quay thật hai góc lệch, cùng vật mốc trên tường. Ngắt một nhịp cho người xem thử.
+Sau lời   Giữ thêm 2 giây cho hình hoặc âm thanh.
+
+### Khung 10 — ít hơn   `2:01–2:17 · 51 tiếng`
+
+**Voice:** Đưa tay ra xa thêm một chút. Lần này ngón tay nhảy ít hơn. Hai camera trên xe cũng nhìn cùng một nơi từ hai vị trí hơi khác nhau. Tảng đá gần dịch vị trí rõ rệt giữa hai ảnh, trong khi đường chân trời xa hầu như giữ nguyên.
+
+Hình khi nghe “ít hơn”   Lặp lại với tay xa hơn. Nối hai góc mắt sang cặp camera, giữ lại hai vạch so.
+
+### Khung 11 — mặt đường   `2:17–2:30 · 42 tiếng`
+
+**Voice:** Từ độ lệch ấy, máy tính ước tính được chỗ nào gần, chỗ nào xa. Dần dần hiện ra cả mặt đường gồ ghề. Xe có thể cân nhắc đường vòng, hoặc dừng lại nếu chưa tìm được lối đi an toàn.
+
+Hình khi nghe “mặt đường”   Chuyển cặp ảnh sang bản đồ độ sâu minh họa. Cho lộ chỗ gồ trước khi hiện đường vòng.
+
+### Khung 12 — ngay trên Sao Hỏa   `2:30–2:43 · 43 tiếng`
+
+**Voice:** Trở lại chiếc xe lúc đầu. Để quyết định đến đâu tìm dấu vết địa chất, ta cần cả đội ngũ trên Trái Đất. Còn quyết định tránh một tảng đá ngay trước mặt lại cần được đưa ra ngay trên Sao Hỏa.
+
+Hình khi nghe “ngay trên Sao Hỏa”   Phát tiếp đoạn AutoNav thật. Cất bản đồ và hai đồng hồ, để trọn hình chuyển động.
+
+ĐỐI CHIẾU   Giả định 10 phút mỗi chiều, xử lý tức thì. Xe cần quyết định trong 10 giây. Hình lúc 10:00, nhận lúc 10:10, lệnh về lúc 10:20.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NASA · Độ trễ một chiều khoảng 4–22 phút và cách lập lộ trình · Khung 1–8
+https://www.nasa.gov/podcasts/on-a-mission/how-to-drive-a-mars-rover-s4e8/
+2. NASA/JPL · Chuỗi ảnh thật từ hành trình ngày Sao Hỏa thứ 200 · Khung 1, 12
+https://science.nasa.gov/resource/perseverances-sol-200-auto-nav-drive/
+3. NASA/JPL · Camera và tự chọn đường đi · Khung 9–12
+https://science.nasa.gov/resource/autonav-drives-perseverance-forward/
+
+────────────────────────────────────────────────────────────────────
+
+#052   Vì sao sóng thần có thể đi qua dưới tàu mà chẳng ai hay biết?
+Hải dương học   ·   509 tiếng   ·   12 khung   ·   khoảng 2:41
+
+HÌNH VÀ ÂM   Một con tàu cố định làm thước. Đánh dấu hai đỉnh sóng vàng và trắng. Mặt cắt luôn ghi phóng đại chiều cao.
+GIỚI HẠN   Ví dụ sóng dài trong vùng nước có độ sâu thay đổi từ từ, bỏ qua tổn hao khi so tốc độ. Không dùng để ước lượng nguy hiểm tại một bờ cụ thể.
+
+### Khung 01 — gần bờ   `0:00–0:14 · 44 tiếng`
+
+**Voice:** Sóng thần vừa đi qua. Sao con tàu này hầu như không chao đảo? Giữa đại dương, người trên boong nhiều khi chẳng nhận ra nó. Thế mà khi tới gần bờ, chính đợt sóng ấy lại có thể tràn sâu vào đất liền.
+
+Hình khi nghe “gần bờ”   Toàn cảnh tàu thật ở biển khơi, ghi minh họa. Sang đồ họa đường đi từ vực sâu đến thềm biển.
+
+### Khung 02 — mũi tàu   `0:14–0:26 · 41 tiếng`
+
+**Voice:** Ta hay hình dung tàu gặp sóng là mũi tàu chồm lên, rồi cắm xuống. Muốn tàu nghiêng mạnh như thế, nước ở mũi và ở đuôi phải chênh nhau đủ lớn. Hãy thử kéo hai đỉnh sóng ra xa nhau.
+
+Hình khi nghe “mũi tàu”   Mô hình tàu trên sóng gió ngắn. Hai vạch đo ở mũi và đuôi. Giữ chiều dài tàu.
+
+### Khung 03 — hàng trăm   `0:26–0:39 · 36 tiếng`
+
+**Voice:** Hai đỉnh sóng thần ngoài khơi có thể cách nhau hàng trăm kilômét. Con tàu dài cả trăm mét cũng chỉ chiếm một đoạn rất nhỏ. Mũi và đuôi tàu gần như cùng được nâng lên.
+
+Hình khi nghe “hàng trăm”   Máy lùi đến khi thấy đủ hai đỉnh sóng. Giữ một ô phóng đại riêng cho tàu.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 04 — mực nước   `0:39–0:51 · 38 tiếng`
+
+**Voice:** Nước dưới tàu lên xuống chậm và ít đến mức người trên tàu dễ bỏ qua giữa sóng gió. Để thấy tín hiệu ấy, ta thử nhìn vào đường ghi mực nước trong một khoảng thời gian dài.
+
+Hình khi nghe “mực nước”   Từ mạn tàu sang đường mực nước mô phỏng. Mở rộng trục thời gian và tách nhiễu ngắn. Không gán đường giả cho thiết bị thật.
+
+### Khung 05 — cột nước   `0:51–1:03 · 41 tiếng`
+
+**Voice:** Đừng chỉ nhìn mặt biển. Chuyển động của sóng dài lan xuống cả cột nước sâu bên dưới. Mặt biển chỉ nhô lên một chút, nhưng thử hình dung lượng nước đang chuyển động trên một vùng rộng đến thế nào.
+
+Hình khi nghe “cột nước”   Cắt từ mặt biển đến đáy. Chấm chuyển động ở nhiều độ sâu, không tô một khối nước lao nguyên vẹn vào bờ.
+
+### Khung 06 — độ sâu   `1:03–1:17 · 45 tiếng`
+
+**Voice:** Bây giờ đi cùng sóng đến chỗ đáy biển nông dần. Với loại sóng dài này, tốc độ truyền phụ thuộc mạnh vào độ sâu. Ở ngoài sâu, sóng đi rất nhanh. Càng gần bờ, đáy biển càng gần mặt nước, sóng đi chậm lại.
+
+Hình khi nghe “độ sâu”   Đáy nâng dần trong cùng khung. Đưa thước độ sâu vào trước, rồi mới đổi tốc độ hai đỉnh.
+Nhãn hoặc phép tính   c ≈ √(gh) · h là độ sâu, g ≈ 9,8 m/s²
+
+### Khung 07 — bốn nghìn mét   `1:17–1:35 · 52 tiếng`
+
+**Voice:** Ở vùng sâu bốn nghìn mét, sóng truyền đi gần hai trăm mét mỗi giây. Sang vùng chỉ sâu bốn mươi mét, tốc độ còn khoảng hai mươi mét mỗi giây. Nhìn hai hàng số nhé. Độ sâu giảm còn một phần trăm. Tốc độ chỉ giảm còn khoảng một phần mười.
+
+Hình khi nghe “bốn nghìn mét”   Cùng một công thức, lần lượt thay hai độ sâu. Giữ kết quả lần đầu ở góc để so. Tất cả số đều là ví dụ.
+Nhãn hoặc phép tính   √(9,8 × 4 000) ≈ 198 m/s  →  √(9,8 × 40) ≈ 20 m/s
+Sau lời   Giữ thêm 2 giây cho hình hoặc âm thanh.
+
+### Khung 08 — mười phút   `1:35–1:49 · 45 tiếng`
+
+**Voice:** Hình dung hai chiếc xe buýt cùng đi một tuyến, xuất phát cách nhau mười phút. Khi cả hai chạy nhanh, chúng cách nhau rất xa. Nếu cả tuyến cùng chạy chậm, vẫn cách nhau mười phút, khoảng cách tính bằng mét lại ngắn đi.
+
+Hình khi nghe “mười phút”   Hai xe mô phỏng qua cùng cột mốc, đổi vận tốc ở lượt hai. Giữ khoảng thời gian chờ xe trên đồng hồ.
+
+### Khung 09 — co lại   `1:49–2:05 · 49 tiếng`
+
+**Voice:** Hai đỉnh sóng cũng vậy. Nếu thời gian giữa hai đỉnh gần như giữ nguyên, tốc độ giảm mười lần thì khoảng cách giữa hai đỉnh cũng co lại tương ứng. Nhìn từ bên cạnh, cả nhịp sóng bây giờ nằm gọn trong một đoạn biển ngắn hơn nhiều.
+
+Hình khi nghe “co lại”   Chuyển hai xe thành hai đỉnh cùng màu. Co thước ngang, chưa tăng chiều cao.
+Nhãn hoặc phép tính   Cùng chu kỳ · bước sóng còn khoảng 1/10
+
+### Khung 10 — Độ cao sóng   `2:05–2:16 · 38 tiếng`
+
+**Voice:** Năng lượng sẵn có giờ truyền chậm hơn qua vùng nước nông. Độ cao sóng có thể tăng mạnh. Tăng bao nhiêu còn tùy địa hình đáy, hình dạng bờ và lượng năng lượng bị mất dọc đường.
+
+Hình khi nghe “Độ cao sóng”   Chuyển sang đồ họa vùng nông. Thử hai dạng bờ khác nhau, không gắn hệ số tăng chiều cao.
+
+### Khung 11 — dòng lũ   `2:16–2:28 · 37 tiếng`
+
+**Voice:** Đến bờ, nước đôi khi dâng nhanh như một dòng lũ. Có lúc nước rút trước, có lúc lại dâng trước. Đừng chờ thấy bức tường nước như trong phim mới tin vào cảnh báo sóng thần.
+
+Hình khi nghe “dòng lũ”   Ưu tiên chuỗi ba ảnh Laie Point trong tư liệu NOAA. Giữ đúng thứ tự tiến tới, dâng, tràn bờ. Không ghép sóng lướt ván.
+
+### Khung 12 — mẩu nhỏ   `2:28–2:41 · 43 tiếng`
+
+**Voice:** Quay lại con tàu. Ở ngoài khơi, nó chỉ chiếm một mẩu nhỏ trên một con sóng rất dài. Khi vào gần bờ, con sóng ấy chậm lại, ngắn lại và có thể cao lên. Sức mạnh đã có từ ngoài biển xa.
+
+Hình khi nghe “mẩu nhỏ”   Đặt cạnh nhau hai lát cắt khơi và bờ. Giữ vị trí tàu, khép bằng toàn cảnh biển.
+
+ĐỐI CHIẾU   Tự tính với g ≈ 9,8 m/s². Ở 4 000 m và 40 m lần lượt được 198 và 19,8 m/s. Hai xe cách 10 phút là ví dụ. Không lấy tỉ số tốc độ để suy chiều cao.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NOAA · Bước sóng, tốc độ, bảng độ sâu và hình chuyển vùng · Khung 2–10
+https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation
+2. NOAA · Khi đến bờ, dấu hiệu và giới hạn · Khung 10–12
+https://www.noaa.gov/jetstream/tsunamis/tsunami-inundation
+3. NOAA · Ảnh liên tiếp một đợt sóng tràn bờ tại Laie Point, kiểm ghi công ảnh gốc · Khung 11
+https://repository.library.noaa.gov/view/noaa/47432/noaa_47432_DS1.pdf#page=22
+4. Commons · Tàu container giữa đại dương, chỉ minh họa tỉ lệ · Khung 1–3
+https://commons.wikimedia.org/wiki/File%3A%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D0%BE%D0%B2%D0%BE%D0%B7_%D1%83_%D0%B2%D1%96%D0%B4%D0%BA%D1%80%D0%B8%D1%82%D0%BE%D0%BC%D1%83_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D1%96.jpg
+
+────────────────────────────────────────────────────────────────────
+
+#060   Vì sao bụi nhỏ hơn khe lọc vẫn bị giữ lại?
+Không khí trong nhà   ·   505 tiếng   ·   12 khung   ·   khoảng 2:40
+
+HÌNH VÀ ÂM   Tiếng hạt rơi mở màn. Hạt cam lớn, hạt lam vừa và hạt vàng nhỏ. Không gán màu của mô hình cho ảnh kính hiển vi.
+GIỚI HẠN   Bộ lọc hạt bằng sợi. Không suy diễn hiệu quả của một máy cụ thể hay khả năng khử mùi từ chuẩn HEPA.
+
+### Khung 01 — vụn gạo   `0:00–0:12 · 40 tiếng`
+
+**Voice:** Đổ một nắm gạo vào rổ, hạt gạo ở lại, vụn gạo nhỏ thì lọt qua. Nếu máy lọc không khí cũng hoạt động như thế, cứ hạt bụi nào nhỏ hơn khe lọc là sẽ thoát. Thử xem nhé.
+
+Hình khi nghe “vụn gạo”   Quay thật rổ và khay tối phía dưới. Cắt thẳng từ khe rổ sang nếp màng lọc sạch, chưa hiện đáp án.
+
+### Khung 02 — lớp sợi   `0:12–0:26 · 42 tiếng`
+
+**Voice:** Nhìn từ bên ngoài, bộ lọc trông như một tờ giấy xếp nếp. Cắt ngang một nếp rồi phóng to, bạn sẽ thấy cả một lớp sợi đan chéo. Có những khoảng trống rộng hơn nhiều so với hạt bụi cần bắt.
+
+Hình khi nghe “lớp sợi”   Cận bộ lọc mới. Từ cạnh nếp gấp vào mô hình cấu trúc xơ. Ghi rõ mô phỏng, không dùng lưới ô vuông.
+
+### Khung 03 — khe đầu tiên   `0:26–0:39 · 41 tiếng`
+
+**Voice:** Qua một cái rổ, hạt gạo chỉ cần vượt qua một hàng nan. Còn ở đây, lọt qua được khe đầu tiên mới là bắt đầu. Phía sau nó vẫn còn sợi thứ hai, thứ ba, rồi cả một rừng sợi.
+
+Hình khi nghe “khe đầu tiên”   Đẩy máy theo một hạt qua khe đầu, dừng để lấy nét lớp sâu. Cắt nhạc ở lúc lộ lớp thứ hai.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 04 — uốn cong   `0:39–0:52 · 40 tiếng`
+
+**Voice:** Bây giờ cho không khí chạy qua. Từng đường mảnh trên hình là đường đi của dòng khí. Tới gần một sợi, chúng uốn cong để vòng qua hai bên. Ta sẽ lần lượt thả vào đó ba hạt bụi.
+
+Hình khi nghe “uốn cong”   Giữ một sợi làm mốc. Vẽ đường dòng trước khi thêm hạt. Nhá ba màu ở mép trái.
+
+### Khung 05 — quán tính   `0:52–1:07 · 48 tiếng`
+
+**Voice:** Hạt đầu tiên tương đối lớn. Khi luồng không khí ngoặt gấp để vòng qua một sợi, quán tính khiến hạt khó đổi hướng kịp. Nó tiếp tục lao về trước, va vào sợi rồi bám lại. Xe hàng chất đầy đồ cũng khó rẽ gấp như thế.
+
+Hình khi nghe “quán tính”   Theo hạt cam, đường dòng rẽ mà hạt đi gần thẳng. Dừng đúng điểm chạm.
+Nhãn hoặc phép tính   Va đập
+
+### Khung 06 — chấm giữa   `1:07–1:20 · 37 tiếng`
+
+**Voice:** Đến hạt thứ hai. Nó nhẹ hơn và rẽ theo dòng khí rất tốt. Bạn nhìn vào chấm giữa hạt xem. Chấm đó đã lách qua sợi. Thế còn cái mép bên ngoài của hạt thì sao?
+
+Hình khi nghe “chấm giữa”   Chạy hạt lam đến sát sợi. Chỉ hiện đường tâm dự kiến, giữ hình ngay trước tiếp xúc.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 07 — gương chiếu hậu   `1:20–1:30 · 34 tiếng`
+
+**Voice:** Hãy tưởng tượng một chiếc ô tô đi sát tường. Bánh xe vẫn nằm trong làn mà gương chiếu hậu đã quệt vào tường. Mép hạt vẫn chạm sợi rồi dính lại như vậy.
+
+Hình khi nghe “gương chiếu hậu”   So hình xe từ trên với tiết diện hạt. Đổi màu điểm tiếp xúc, không để hạt xuyên sợi.
+Nhãn hoặc phép tính   Chặn trực tiếp
+
+### Khung 08 — mọi phía   `1:30–1:44 · 45 tiếng`
+
+**Voice:** Đến hạt nhỏ nhất. Dường như nó có thừa chỗ để lách qua. Nhưng các phân tử không khí liên tục va vào nó từ mọi phía. Lúc lệch sang trái một chút, lúc bật sang phải, đường đi của hạt cứ thế ngoằn ngoèo.
+
+Hình khi nghe “mọi phía”   Chấm vàng đổi hướng bất quy tắc quanh đường dòng, phóng đại dao động. Thêm một số lần trượt qua.
+
+### Khung 09 — sát bề mặt   `1:44–1:56 · 38 tiếng`
+
+**Voice:** Những lần đổi hướng ấy cho hạt thêm cơ hội tới sát bề mặt sợi. Trong cùng một luồng khí, hạt càng nhỏ thì những cú va chạm ngẫu nhiên ấy càng dễ làm nó đi chệch đường.
+
+Hình khi nghe “sát bề mặt”   Chạy nhiều quỹ đạo trên cùng nền tới khi có hạt chạm sợi. Không biểu diễn tất cả đều mắc lại.
+Nhãn hoặc phép tính   Khuếch tán
+
+### Khung 10 — khoảng giữa   `1:56–2:11 · 49 tiếng`
+
+**Voice:** Hạt lớn lao vào sợi. Hạt vừa đi sát thì quệt vào. Hạt siêu nhỏ bị va đập đến lệch đường. Vậy nhóm khó bắt nhất thường nằm ở khoảng giữa. Chỗ lõm trên đường cong này sẽ dịch chuyển khi ta đổi loại lọc hay tốc độ gió.
+
+Hình khi nghe “khoảng giữa”   Cho đồ thị hiện từ trái sang phải. Trục ngang cỡ hạt, dọc hiệu suất. Ghi định tính, không dựng số đo.
+Nhãn hoặc phép tính   Cỡ hạt khó giữ nhất
+
+### Khung 11 — đem ra thử   `2:11–2:23 · 38 tiếng`
+
+**Voice:** Vì thế, khi đọc thông số bộ lọc HEPA, bạn đừng hình dung có một cái lỗ rộng đúng bằng cỡ hạt được đem ra thử. Hạt nhỏ hơn cỡ ấy vẫn có thể bị bắt rất tốt.
+
+Hình khi nghe “đem ra thử”   Quay nhãn có thật nếu đúng chuẩn. Đặt mốc thử cạnh đồ thị, không vẽ kích thước lỗ.
+Nhãn hoặc phép tính   0,3 µm · cỡ hạt thử theo EPA
+
+### Khung 12 — khe hở   `2:23–2:40 · 53 tiếng`
+
+**Voice:** Nếu không khí đi tắt qua khe hở ở khung lắp, mọi sợi lọc đều bị bỏ qua. Quay lại cái rổ. Với rổ, bạn nhìn xem khe rộng bao nhiêu. Với lớp lọc bằng sợi, hãy nhìn xem trên cả đoạn đường, hạt bụi có bao nhiêu cơ hội chạm vào sợi.
+
+Hình khi nghe “khe hở”   Mô hình luồng đi tắt ngoài gioăng rồi quay lại rổ cạnh lát cắt. Chốt trên ba điểm chạm.
+
+ĐỐI CHIẾU   0,3 µm là mốc thử nêu bởi EPA. Hành trình ba hạt mang tính minh họa, không phải kết quả đo cho từng máy.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. EPA · Mốc thử 0,3 µm, hiệu suất theo kích thước · Khung 10–12
+https://www.epa.gov/indoor-air-quality-iaq/what-hepa-filter
+2. NIOSH · Va đập, chặn và khuếch tán trong lớp lọc sợi · Khung 2–10
+https://www.cdc.gov/niosh/blogs/2009/respirators-and-masks.html
+3. Commons · Tệp ảnh HEPA lắp trong hệ thống cấp khí, đối chiếu hình dạng · Khung 2
+https://commons.wikimedia.org/wiki/File%3A1619_Hepa_filter_-_fresh_makeup_air_for_Building_1_%287735110216%29.jpg
+
+────────────────────────────────────────────────────────────────────
+
+#042   Vì sao đá văng ra lại giúp DART đổi quỹ đạo tiểu hành tinh?
+Phòng vệ hành tinh   ·   486 tiếng   ·   11 khung   ·   khoảng 2:36
+
+HÌNH VÀ ÂM   Hình cuối từ tàu chuyển sang ảnh Hubble. Đặt nền đen, đường cũ trắng, đường mới hổ phách. Im đúng lúc ảnh bị ngắt, không chèn tiếng nổ ngoài không gian.
+GIỚI HẠN   Đây là thử nghiệm phòng vệ hành tinh. Không có vụ cứu Trái Đất khỏi một va chạm cận kề. Mức giảm chu kỳ theo phân tích NASA công bố năm 2023.
+
+### Khung 01 — đâm vào   `0:00–0:12 · 34 tiếng`
+
+**Voice:** Tấm ảnh này bị thiếu một mảng rất lớn. Lý do là chiếc máy ảnh đã đâm vào chính thứ nó đang chụp, trước khi kịp gửi nốt phần còn lại về Trái Đất.
+
+Hình khi nghe “đâm vào”   Mở bằng khung cuối DRACO, giữ phần ảnh thiếu như bản công bố. Tua ngược tới lúc thấy đủ thiên thể.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 02 — thử   `0:12–0:26 · 46 tiếng`
+
+**Voice:** Đây là khoảnh khắc người ta chờ đợi trong sứ mệnh DART. NASA muốn thử xem liệu con người có thể chủ động làm một thiên thể đổi đường đi hay không. Cặp thiên thể được chọn hôm ấy hoàn toàn không đe dọa Trái Đất.
+
+Hình khi nghe “thử”   Phát chuỗi tiếp cận có ghi tốc độ. Chuyển sang mô hình hệ đôi, không dựng cảnh lao tới Trái Đất.
+
+### Khung 03 — một chiếc đồng hồ   `0:26–0:41 · 47 tiếng`
+
+**Voice:** Mục tiêu là Dimorphos, một thiên thể nhỏ đang quay quanh một tiểu hành tinh lớn hơn tên Didymos. Hãy tưởng tượng hai vật ấy như một chiếc đồng hồ. Mỗi lần vật nhỏ quay hết một vòng, nó lại về chỗ cũ so với vật lớn.
+
+Hình khi nghe “một chiếc đồng hồ”   Giữ tâm hệ trong khung. Đặt vạch mốc trên quỹ đạo tương đối, đếm một vòng.
+Nhãn hoặc phép tính   Didymos · lớn / Dimorphos · nhỏ
+
+### Khung 04 — tụt xuống   `0:41–0:54 · 42 tiếng`
+
+**Voice:** Nhưng từ xa, ngay cả việc nhìn tách riêng hai vật cũng khó. May là có lúc vật này che bớt ánh sáng của vật kia. Trên biểu đồ, độ sáng của cả cặp bỗng tụt xuống một chút rồi lại tăng.
+
+Hình khi nghe “tụt xuống”   Thu hai chấm vào một ô đo sáng. Khi che nhau, mới hạ nét đồ thị. Ghi đường sáng minh họa.
+
+### Khung 05 — hai dấu   `0:54–1:06 · 37 tiếng`
+
+**Voice:** Nếu ta đánh dấu những lần che nhau cùng kiểu, khoảng thời gian giữa hai dấu cho biết một vòng mất bao lâu. Bây giờ chỉ cần so chiếc đồng hồ này trước và sau cú đâm.
+
+Hình khi nghe “hai dấu”   Tách hai lần che cùng kiểu, nối bằng ngoặc chỉ thời gian. Không nhầm hai lần che khác kiểu trong một vòng.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 06 — ngược hướng   `1:06–1:19 · 42 tiếng`
+
+**Voice:** Tàu DART lao vào gần như ngược hướng Dimorphos đang bay quanh bạn đồng hành. Cú đâm ấy truyền động lượng, làm Dimorphos chậm lại. Nhưng hãy nhìn tấm ảnh thứ hai. Có một thứ đang bay ra từ chỗ va chạm.
+
+Hình khi nghe “ngược hướng”   Mô phỏng nhìn từ trên, tô vận tốc của vật nhỏ rồi mới đưa DART vào. Không vẽ tàu xuyên đá.
+
+### Khung 07 — xòe ra   `1:19–1:34 · 44 tiếng`
+
+**Voice:** Từ rất xa, kính Hubble ghi được cả đám vật chất đang xòe ra. Đó là bụi và những mảnh đá văng khỏi bề mặt. Nếu con tàu chỉ cắm vào đá rồi nằm im ở đó, ta đã bỏ sót cả đám này.
+
+Hình khi nghe “xòe ra”   Ảnh Hubble trước và sau, đặt cùng tỉ lệ và đúng thứ tự thời gian.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 08 — túi cát   `1:34–1:50 · 52 tiếng`
+
+**Voice:** Vì sao đá văng ra lại quan trọng? Hãy tưởng tượng bạn đang ngồi trên một chiếc xe trượt và ném một túi cát về phía trước. Xe nhận cú giật về phía sau dù chân bạn chẳng hề chạm đất. Thử ném mạnh hơn, chiếc xe cũng giật lùi mạnh hơn.
+
+Hình khi nghe “túi cát”   Cắt sang mô hình xe trượt. Giữ trục ngang. Túi đi sang phải, xe sang trái. Làm hai lượt.
+
+### Khung 09 — cú giật   `1:50–2:03 · 40 tiếng`
+
+**Voice:** Bây giờ thay xe trượt bằng tiểu hành tinh, thay túi cát bằng đá vụn. Khi những mảnh đá văng ngược trở ra phía tàu bay tới, phần còn lại nhận thêm một cú giật theo hướng tàu đâm vào.
+
+Hình khi nghe “cú giật”   Giữ quy ước trái phải của xe trượt. Tách xung lực của tàu và phần phản lực cùng chiều.
+
+### Khung 10 — ba mươi ba phút   `2:03–2:19 · 50 tiếng`
+
+**Voice:** Thoạt nghe có vẻ lạ. Một cú hãm mà lại về sớm hơn ư? Sau va chạm, vật nhỏ đi vào quỹ đạo hẹp hơn, mất ít thời gian hơn để đi hết một vòng. Kết quả là mỗi vòng quanh Didymos đã ngắn đi khoảng ba mươi ba phút.
+
+Hình khi nghe “ba mươi ba phút”   So hai đồng hồ lấy cùng mốc đầu. Vòng mới khép trước, sau đó mới ghi chênh lệch.
+Nhãn hoặc phép tính   Chu kỳ giảm khoảng 33 phút
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 11 — Đám bụi   `2:19–2:36 · 52 tiếng`
+
+**Voice:** Nếu sau này phải cân nhắc đổi đường đi của một thiên thể khác, biết nó nặng bao nhiêu vẫn chưa đủ. Còn phải biết đá ở đó dễ bật ra đến đâu. Đám bụi tưởng như che khuất kết quả thực ra đã góp sức tạo nên chính kết quả ấy.
+
+Hình khi nghe “Đám bụi”   Trở về chuỗi ảnh Hubble. Giữ hình quạt vật chất ở cuối, bỏ các mũi tên.
+
+ĐỐI CHIẾU   NASA công bố năm 2023 mức giảm chu kỳ khoảng 33 ± 1 phút. Chỉ xét quỹ đạo tương đối của Dimorphos quanh Didymos.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NASA · Kết quả đo ban đầu đã phân tích, giảm 33 ± 1 phút và động lượng đá văng · Khung 2–11
+https://www.nasa.gov/centers-and-facilities/marshall/dart-data-validates-kinetic-impact-as-planetary-defense-method/
+2. NASA/Johns Hopkins APL · Ảnh cuối thật, camera DRACO · Khung 1–3
+https://www.nasa.gov/missions/dart/darts-final-images-prior-to-impact/
+3. Hubble · Chuỗi ảnh đám vật chất sau va chạm, xem credit riêng · Khung 7–11
+https://science.nasa.gov/asset/hubble/hubble-time-lapse-of-dimorphos-ejecta/
+
+────────────────────────────────────────────────────────────────────
+
+#064   Tắt nắng rồi, vì sao nhà máy điện Mặt Trời vẫn chạy?
+Năng lượng   ·   454 tiếng   ·   11 khung   ·   khoảng 2:24
+
+HÌNH VÀ ÂM   Toàn cảnh tháp → ống dẫn → bồn. Muối nóng cam, muối nguội hơn đỏ sẫm, nước xanh. Tiếng máy duy trì qua cảnh hoàng hôn.
+GIỚI HẠN   Mô hình tháp nhiệt điện Mặt Trời dùng hai bồn muối nóng chảy trực tiếp. Không gán sản lượng ban đêm cho nhà máy trong ảnh.
+
+### Khung 01 — Mặt Trời đã lặn   `0:00–0:15 · 50 tiếng`
+
+**Voice:** Mặt Trời đã lặn, hàng nghìn tấm gương giữa sa mạc không còn nhận nắng. Vậy mà bên trong nhà máy, hơi nước vẫn chạy qua turbine và máy phát vẫn đưa điện lên lưới. Nhà máy điện Mặt Trời này đã cất năng lượng ở đâu từ ban ngày?
+
+Hình khi nghe “Mặt Trời đã lặn”   Ảnh thật tháp và cánh đồng gương, cắt sang mô hình hoàng hôn cùng góc nhìn. Chỉ máy phát trong mô hình tiếp tục quay.
+
+### Khung 02 — hai bồn   `0:15–0:29 · 43 tiếng`
+
+**Voice:** Hãy nhìn xuống chân tháp. Có hai bồn lớn, trông hơi giống bồn chứa dầu. Bên trong là một hỗn hợp muối, nóng đến mức đã chảy thành chất lỏng. Muốn biết nó dùng để làm gì, mình phải quay lại buổi trưa.
+
+Hình khi nghe “hai bồn”   Khoanh hai bồn trong sơ đồ đúng thiết kế, cắt vách cho thấy mặt chất lỏng. Đồng hồ lùi về trưa.
+
+### Khung 03 — đỉnh tháp   `0:29–0:45 · 51 tiếng`
+
+**Voice:** Nếu đứng đủ xa, bạn sẽ thấy các tấm gương đều nghiêng theo những góc hơi khác nhau. Mỗi tấm được điều chỉnh để hắt ánh nắng lên cùng một khu vực ở đỉnh tháp. Nếu nhìn từ trên cao, cả cánh đồng gương giống như đang chĩa vào một điểm.
+
+Hình khi nghe “đỉnh tháp”   Ảnh tháp ban ngày → mô hình ba gương khác góc. Các tia tới song song, tia phản xạ cùng về bộ thu.
+
+### Khung 04 — thành ống   `0:45–0:57 · 41 tiếng`
+
+**Voice:** Nhìn lên đỉnh tháp. Chỗ sáng rực này là cả một dàn ống. Ánh sáng từ hàng loạt tấm gương dồn vào đây, nung nóng thành ống. Bây giờ ta phải mang nhiệt từ trên cao xuống đất. Bằng cách nào?
+
+Hình khi nghe “thành ống”   Theo tia tới thành ống rồi cắt ngang. Đổi màu thành ống trước khi đổi màu muối.
+
+### Khung 05 — bồn nhiệt độ cao   `0:57–1:10 · 41 tiếng`
+
+**Voice:** Bằng muối. Muối ở đây đã nóng đến mức chảy thành chất lỏng. Bạn nhìn theo chấm cam nhé. Bơm đưa muối từ bồn thứ nhất lên tháp. Qua dàn ống, muối nóng thêm rồi chảy xuống bồn nhiệt độ cao.
+
+Hình khi nghe “bồn nhiệt độ cao”   Theo chấm trong đường ống kín, hạ mức bồn đầu và nâng mức bồn sau cùng lượng tương ứng.
+
+### Khung 06 — đủ nóng   `1:10–1:24 · 46 tiếng`
+
+**Voice:** Trên sơ đồ, một bồn ghi nóng, một bồn ghi lạnh. Chữ lạnh ở đây chỉ có nghĩa là nguội hơn bồn kia. Ngay cả bồn lạnh cũng phải đủ nóng để muối còn lỏng. Nếu muối đông cứng, máy bơm sẽ gặp rắc rối ngay.
+
+Hình khi nghe “đủ nóng”   Đặt hai nhiệt kế định tính. Giữ cả hai mặt muối chuyển động, tránh dùng màu xanh băng.
+Nhãn hoặc phép tính   Bồn nóng / Bồn lạnh
+
+### Khung 07 — bồn cách nhiệt   `1:24–1:38 · 41 tiếng`
+
+**Voice:** Buổi trưa, nếu chưa cần dùng ngay, ta để muối trong bồn cách nhiệt. Bạn từng rót trà vào bình giữ nhiệt để đến chiều mới uống chưa? Bồn muối này cũng vậy. Nhiệt vẫn thoát ra, chỉ là chậm hơn.
+
+Hình khi nghe “bồn cách nhiệt”   Cận bình giữ nhiệt thật, nối sang lớp vỏ bồn. Mũi tên thất thoát mảnh, nhỏ dần.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 08 — vách kim loại   `1:38–1:50 · 39 tiếng`
+
+**Voice:** Đến tối, gương hết nắng. Lúc này ta mở đường từ bồn nóng tới một thiết bị có hai đường ống kề nhau. Một bên là muối nóng chảy. Bên kia là nước. Ở giữa là vách kim loại.
+
+Hình khi nghe “vách kim loại”   Hạ nắng, tắt tia. Phóng to đường muối và nước hai bên vách, không cho vật chất đi xuyên.
+
+### Khung 09 — chấm muối   `1:50–2:05 · 41 tiếng`
+
+**Voice:** Nhiệt đi qua vách, làm nước sôi. Hơi nước được dẫn tới làm quay turbine, rồi turbine kéo máy phát điện. Còn chấm muối màu cam lúc nãy thì sao? Nó vừa nguội bớt và đang quay về bồn đầu tiên.
+
+Hình khi nghe “chấm muối”   Theo hơi tới bánh turbine. Tạm dừng, quay lại tìm chấm cam rồi lần đường về.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 10 — gấp đôi   `2:05–2:12 · 22 tiếng`
+
+**Voice:** Chẳng hạn, bồn đủ chạy bốn giờ. Phát điện với công suất gấp đôi, hiệu suất giữ nguyên, ta còn hai giờ.
+
+Hình khi nghe “gấp đôi”   Hai bồn ban đầu bằng nhau, đồng hồ tua chung. Đánh dấu bồn thứ hai hết trước. Ghi giả định bỏ qua tổn thất.
+Nhãn hoặc phép tính   Ví dụ · 4 giờ ÷ 2 = 2 giờ
+
+### Khung 11 — bật đèn   `2:12–2:24 · 39 tiếng`
+
+**Voice:** Nhìn lại hai chiếc bồn nhé. Nhờ chúng, nhà máy thu nhiệt vào lúc nắng gắt nhất giữa trưa, rồi dành nhiệt ấy để phát điện khi cả thành phố bật đèn. Lúc ấy, Mặt Trời đã lặn rồi.
+
+Hình khi nghe “bật đèn”   Bổ đôi trưa và tối ở cùng hướng tháp. Kết bằng cảnh thành phố lên đèn minh họa.
+
+ĐỐI CHIẾU   Ví dụ 4 giờ còn 2 giờ giả sử cùng lượng nhiệt hữu ích, hiệu suất như nhau, không tổn thất thêm. Đây không phải dữ liệu của nhà máy trong ảnh.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. DOE · Hai bồn tích nhiệt trực tiếp, ví dụ Solar Two · Khung 4–11
+https://www.energy.gov/cmei/systems/thermal-storage-system-concentrating-solar-thermal-power-basics
+2. DOE · Gương và bộ thu nhiệt · Khung 1–5
+https://www.energy.gov/cmei/systems/concentrating-solar-thermal-technology-basics
+3. DOE · Ảnh trên cao của Crescent Dunes để nhận diện loại công trình · Khung 1–3
+https://www.energy.gov/sites/prod/files/2016/08/f33/CSP%20Fact%20Sheet-508.pdf#page=2
+
+────────────────────────────────────────────────────────────────────
+
+#066   Vì sao trên trời có một chiếc nhẫn ánh sáng?
+Thiên văn   ·   507 tiếng   ·   12 khung   ·   khoảng 2:42
+
+HÌNH VÀ ÂM   Ảnh quan sát mở và khép vòng. Trong sơ đồ, thiên hà xa xanh ngọc, vật gần vàng, tia sáng liền nét và hướng nhìn nét đứt.
+GIỚI HẠN   Mô hình thấu kính hấp dẫn gần đối xứng. Một vòng có thể gồm nhiều ảnh của một nguồn. Không suy khối lượng từ bán kính vòng nếu thiếu khoảng cách.
+
+### Khung 01 — chiếc nhẫn   `0:00–0:13 · 37 tiếng`
+
+**Voice:** Xóa thiên hà ở giữa đi, chiếc nhẫn ánh sáng cũng biến mất. Lạ ở chỗ, ánh sáng tạo nên chiếc nhẫn trong bức ảnh này lại đến từ một thiên hà khác, ở xa hơn nhiều.
+
+Hình khi nghe “chiếc nhẫn”   Mở bằng ảnh Webb nguyên gốc công bố, kéo nhẹ từ tâm ra cung. Chưa xóa vật trên ảnh thật.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 02 — bên cạnh   `0:13–0:24 · 35 tiếng`
+
+**Voice:** Ánh sáng làm nên chiếc nhẫn vẫn còn. Chỉ có hình dạng ta nhìn thấy là thay đổi. Muốn hiểu chuyện gì vừa xảy ra, hãy xoay cả bức ảnh để nhìn từ bên cạnh.
+
+Hình khi nghe “bên cạnh”   Chuyển từ ảnh sang sơ đồ ba lớp có nhãn, rồi mới xoay. Giữ hướng nhìn của kính trên trục.
+
+### Khung 03 — gần như chắn   `0:24–0:40 · 52 tiếng`
+
+**Voice:** Ở xa nhất là một thiên hà đang phát sáng. Gần chúng ta hơn có một thiên hà khác rất nặng. Ở lớp cuối là kính thiên văn. Nếu vẽ đường thẳng nối thiên hà xa với ống kính, bạn sẽ thấy vật thể ở giữa gần như chắn đúng tầm nhìn.
+
+Hình khi nghe “gần như chắn”   Theo một đường ngắm thẳng. Tô lần lượt nguồn, vật gần, kính. Kết ở góc nhìn cạnh.
+
+### Khung 04 — chếch lên   `0:40–0:53 · 42 tiếng`
+
+**Voice:** Tạm bỏ thiên hà ở giữa đi. Một tia sáng từ nguồn xa đi thẳng vào kính. Ta nhìn thấy nguồn ở hướng ấy. Giờ theo dõi tia chếch lên một chút. Nó bay qua phía trên ống kính, hụt mất rồi.
+
+Hình khi nghe “chếch lên”   Ẩn vật gần trong mô hình. Vẽ hai tia, chỉ tia giữa tới khẩu độ.
+
+### Khung 05 — cong vừa đủ   `0:53–1:06 · 42 tiếng`
+
+**Voice:** Đặt thiên hà nặng trở lại. Lực hấp dẫn của nó làm cong đường đi của ánh sáng. Tia sáng lúc nãy bay hụt, giờ lại cong vừa đủ để lọt vào ống kính. Ta sẽ thấy nó đến từ hướng nào?
+
+Hình khi nghe “cong vừa đủ”   Giữ tia cũ mờ làm chuẩn, uốn dần đường mới qua vùng quanh vật. Không vẽ tia dội lên bề mặt.
+
+### Khung 06 — hai hướng   `1:06–1:19 · 38 tiếng`
+
+**Voice:** Thử thêm một tia đi xuống phía dưới. Nó cũng bị bẻ cong để đi tới đúng chiếc kính đó. Ta mới chỉ có một nguồn sáng, nhưng ở đầu thu, ánh sáng đã tới từ hai hướng.
+
+Hình khi nghe “hai hướng”   Vẽ tia dưới đối xứng. Cận hai hướng đến kính, cùng màu nguồn.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 07 — kéo dài ngược   `1:19–1:34 · 48 tiếng`
+
+**Voice:** Bây giờ đặt mình vào chiếc máy ảnh. Nó ghi nhận hướng mà ánh sáng đi vào. Khi ta kéo dài ngược các hướng đó trên bầu trời như thể ánh sáng luôn đi thẳng, nguồn sáng xuất hiện ở những vị trí lệch khỏi vị trí thật.
+
+Hình khi nghe “kéo dài ngược”   Kéo nét đứt từ kính ngược về bầu trời theo tiếp tuyến. Hai ảnh biểu kiến hiện đúng từng hướng.
+
+### Khung 08 — một lát mỏng   `1:34–1:46 · 38 tiếng`
+
+**Voice:** Đến đây ta có hai đốm, một ở trên, một ở dưới. Vậy phần còn lại của chiếc nhẫn từ đâu ra? Hãy nhớ rằng ta vừa cắt cả khoảng không gian rộng lớn thành một lát mỏng.
+
+Hình khi nghe “một lát mỏng”   Lùi khỏi lát cắt, xoay quanh trục ngắm. Giữ hai điểm trên ảnh phụ phía phải.
+
+### Khung 09 — mọi phía   `1:46–2:01 · 44 tiếng`
+
+**Voice:** Ngoài hai đường trên và dưới, ánh sáng còn đi vòng qua bên trái, bên phải và mọi phía ở giữa. Nếu ba lớp gần như thẳng hàng và khối lượng phân bố đủ đối xứng, ảnh có thể khép thành một vòng Einstein.
+
+Hình khi nghe “mọi phía”   Quét dần từng cặp tia thành vành, vòng sáng chỉ khép ở cuối câu.
+Nhãn hoặc phép tính   Vòng Einstein
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 10 — sang bên   `2:01–2:13 · 38 tiếng`
+
+**Voice:** Chỉ cần đẩy thiên hà xa sang bên một chút, vòng tròn đã tách thành những cung dài ngắn khác nhau. Đó là lý do trong nhiều bức ảnh, bạn chỉ thấy những nét cong giống dấu ngoặc.
+
+Hình khi nghe “sang bên”   Kéo riêng nguồn xa. So vòng và cung bằng hai ô chung tỉ lệ. Dùng ảnh quan sát cung nếu có quyền.
+
+### Khung 11 — khối lượng   `2:13–2:27 · 46 tiếng`
+
+**Voice:** Điều tuyệt vời là độ cong và vị trí các cung còn phụ thuộc vào lượng vật chất gây ra tác dụng hấp dẫn, kể cả phần chẳng tự phát sáng. Các nhà thiên văn dùng ảnh méo để nghiên cứu khối lượng ở phía trước.
+
+Hình khi nghe “khối lượng”   Giữ khoảng cách, thay khối lượng trong mô hình và đo sự đổi bán kính vòng. Ghi mô phỏng.
+
+### Khung 12 — hai nơi   `2:27–2:42 · 47 tiếng`
+
+**Voice:** Quay lại bức ảnh đầu tiên. Cái mà mắt mình dễ ghép thành một vật, thật ra lại nằm ở hai nơi rất xa nhau. Thiên hà ở xa phát ra ánh sáng. Thiên hà ở gần đã uốn đường ánh sáng thành chiếc nhẫn ta thấy.
+
+Hình khi nghe “hai nơi”   Khôi phục toàn ảnh, bật hai nhãn gần và xa theo lời. Bỏ nhãn trước khi cắt.
+
+ĐỐI CHIẾU   Mô hình ba lớp, một nguồn xa. Không gán hai nguồn của trường hợp vòng kép cho ảnh mở đầu.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NASA · Hiện tượng vòng Einstein và minh họa đường sáng · Khung 2–11
+https://science.nasa.gov/svs/hubble-science-einstein-rings-optical-illusions/
+2. NASA/Hubble · Trường hợp hai nguồn xa tạo hai vòng · Khung 8–11
+https://science.nasa.gov/missions/hubble/nasa-hubble-finds-rare-double-ring-in-space/
+3. NASA/APOD · Ảnh thiên hà qua thấu kính từ Webb, kiểm từng lớp ghi công · Khung 1, 12
+https://science.nasa.gov/image-article/apod-2025-april-21-galaxy-lenses-galaxy-from-webb/
+
+────────────────────────────────────────────────────────────────────
+
+#058   Mực nước vẫn thế, sao con đường lại ngập sâu hơn?
+Địa chất đô thị   ·   527 tiếng   ·   12 khung   ·   khoảng 2:46
+
+HÌNH VÀ ÂM   Nước xanh, mốc độ cao vàng cố định. Dựng đường và sông trong cùng mặt cắt, so bằng một thước duy nhất.
+GIỚI HẠN   Con phố và số đo là ví dụ. Ảnh cột mốc là ở California. Không quy kết nguyên nhân cho nơi đang minh họa.
+
+### Khung 01 — đứng yên   `0:00–0:15 · 49 tiếng`
+
+**Voice:** Một con đường cứ mỗi năm lại ngập sâu hơn. Nhưng giả sử khi đem số đo các mùa lũ ra so, bạn phát hiện mặt sông vẫn lên tới đúng vạch cũ. Vậy nước đã dâng ở đâu? Thử nhìn sang thứ ta vẫn tưởng là đứng yên.
+
+Hình khi nghe “đứng yên”   Cảnh đường ngập minh họa, không nêu địa danh. Nối cảnh sang mặt cắt giả định với thước ở ngoài vùng lún.
+
+### Khung 02 — hạ xuống   `0:15–0:29 · 40 tiếng`
+
+**Voice:** Năm đầu tiên, mặt đường thấp hơn đỉnh lũ mười xăng ti mét. Năm sau, con đường hạ xuống thêm mười xăng ti mét. Đỉnh lũ vẫn ở đúng chỗ cũ. Thế mà nước trên đường đã sâu gấp đôi.
+
+Hình khi nghe “hạ xuống”   Cho hai mặt đường lần lượt hạ dưới cùng một mặt nước thông với sông, số đo ở cạnh thước chung.
+Nhãn hoặc phép tính   Ví dụ · 10 cm + 10 cm = 20 cm
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 03 — trên cột   `0:29–0:40 · 35 tiếng`
+
+**Voice:** Trong ảnh chụp ở California, những tấm biển trên cột cho biết mặt đất từng cao đến đâu. Muốn biết chuyện gì đã xảy ra, ta phải nhìn xuống dưới chân người đứng cạnh cột.
+
+Hình khi nghe “trên cột”   Ảnh USGS nguyên khung. Đi từ người lên hai biển 1925 và 1977, ghi cao độ cũ, không gọi là vạch nước lũ.
+Nhãn hoặc phép tính   Thung lũng San Joaquin · Hoa Kỳ
+
+### Khung 04 — bong bóng khí   `0:40–0:53 · 40 tiếng`
+
+**Voice:** Thử rót nước vào một lọ đã đầy sỏi. Nước vẫn chảy xuống tận đáy lọ. Bạn thấy những bong bóng khí đang nổi lên chứ? Chúng vừa nhường chỗ cho nước trong những khoảng trống giữa các viên sỏi.
+
+Hình khi nghe “bong bóng khí”   Quay ngang lọ sỏi, rót chậm. Lấy nét bọt từ dưới đi lên, giữ lại phần nước giữa hạt.
+
+### Khung 05 — đất sét   `0:53–1:05 · 40 tiếng`
+
+**Voice:** Ở nhiều nơi, nước dưới đất cũng nằm trong những khoảng trống li ti giữa các hạt cát, hạt sỏi. Xen giữa các lớp cát còn có những lớp đất sét, hạt mịn đến mức mắt thường khó phân biệt.
+
+Hình khi nghe “đất sét”   Từ lọ chuyển sang lát cắt tầng cát xen sét. Chú thích lọ chỉ minh họa khoảng rỗng.
+
+### Khung 06 — hai mũi tên   `1:05–1:19 · 46 tiếng`
+
+**Voice:** Bây giờ đặt lên trên cả một lớp đất dày và nặng. Ai đỡ sức nặng ấy? Hãy nhìn hai mũi tên. Một phần được đỡ bởi áp lực nước trong các khe nhỏ. Phần còn lại truyền qua chỗ các hạt đất tì lên nhau.
+
+Hình khi nghe “hai mũi tên”   Một thanh tải cố định, dưới là hai phần màu xanh và nâu. Tô các chỗ tiếp xúc, chưa bật bơm.
+
+### Khung 07 — áp lực nước   `1:19–1:36 · 52 tiếng`
+
+**Voice:** Bật máy bơm ở một tầng chứa nước. Nếu lượng nước lấy đi lớn hơn khả năng bổ sung, áp lực nước có thể giảm xuống trên một vùng rộng. Trong khi ấy, sức nặng của lớp đất phía trên vẫn gần như cũ. Bộ khung hạt phải gánh phần lớn hơn.
+
+Hình khi nghe “áp lực nước”   Từ đầu giếng kéo ra vùng ảnh hưởng. Thu mũi tên xanh, tăng phần nâu đúng bằng phần giảm.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 08 — cả lớp mỏng đi   `1:36–1:53 · 54 tiếng`
+
+**Voice:** Ở những lớp hạt mịn dễ nén, nước thoát ra chậm, các hạt sắp xếp lại sát nhau hơn và cả lớp mỏng đi. Một lớp mỏng đi một chút, lớp khác cũng mỏng đi một chút. Cộng những thay đổi nhỏ từ nhiều độ sâu, ta đo được chuyển động trên mặt đất.
+
+Hình khi nghe “cả lớp mỏng đi”   Theo các hạt sét tiến sát, rồi lùi ra nhiều lớp cùng co. Cho mặt đường hạ theo tổng độ co.
+
+### Khung 09 — phục hồi   `1:53–2:07 · 46 tiếng`
+
+**Voice:** Bơm nước trở lại, đường có nhô lên như cũ không? Một phần độ lún sẽ phục hồi nếu lớp đất còn đàn hồi. Nếu bị ép quá mức từng chịu, các hạt sắp xếp lại. Nhiều khoảng trống chứa nước bị thu hẹp vĩnh viễn.
+
+Hình khi nghe “phục hồi”   Ngừng bơm trong mô hình, cho áp lực phục hồi. Viền cũ nét đứt để thấy khoảng không lấy lại được.
+
+### Khung 10 — hai vạch   `2:07–2:19 · 37 tiếng`
+
+**Voice:** Thử chồng hai hình lên nhau. Lúc đầu, lớp đất dày tới vạch này. Bây giờ, nước đã trở lại mà lớp đất vẫn thấp hơn. Khoảng cách giữa hai vạch chính là phần lún còn lại.
+
+Hình khi nghe “hai vạch”   Chồng nét đứt ban đầu lên cột trầm tích sau khi nước trở lại. Đánh dấu phần lún dư.
+
+### Khung 11 — cần so   `2:19–2:33 · 44 tiếng`
+
+**Voice:** Muốn biết một khu phố có đang gặp quá trình này hay không, cần so chuyển động mặt đất với mực nước dưới đất, địa chất và những tải trọng do xây dựng. Chỉ một tấm ảnh ngập chưa thể chỉ ra thủ phạm.
+
+Hình khi nghe “cần so”   Ảnh khảo sát cao độ và ghi mực nước giếng. Ghép hai trục thời gian chung, không bịa số liệu địa phương.
+
+### Khung 12 — vạch dưới chân   `2:33–2:46 · 44 tiếng`
+
+**Voice:** Quay lại cây thước đầu tiên. Một vạch chỉ mặt nước, một vạch chỉ mặt đường. Muốn biết vì sao nước ngập sâu hơn, hãy nhìn cả hai. Đôi khi không phải nước dâng lên, mà chính vạch dưới chân mình đã lún xuống.
+
+Hình khi nghe “vạch dưới chân”   Trở đúng mặt cắt đầu. Chỉ chạy lại vạch mặt đường, kết bằng chênh lệch độ sâu.
+
+ĐỐI CHIẾU   Ví dụ mực lũ giữ nguyên, mặt đường liên thông thủy lực với sông. Độ ngập 10 cm tăng lên 20 cm. Không lấy ví dụ này làm số đo tại California.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. USGS · Cơ chế nén tầng chứa nước, đất hạt mịn · Khung 5–11
+https://pubs.usgs.gov/circ/1999/circ1186/html/gw_storage.html
+2. USGS · Hạ nước ngầm và lún đất · Khung 1–2, 7–12
+https://www.usgs.gov/water-science-school/science/land-subsidence
+3. USGS · Ảnh cột mốc ở thung lũng San Joaquin, các cao độ lịch sử · Khung 3
+https://www.usgs.gov/media/images/location-maximum-land-subsidence-us-levels-1925-and-1977
+
+────────────────────────────────────────────────────────────────────
+
+#050   Nước xà phòng trong veo, ai tô màu bong bóng?
+Quang học   ·   537 tiếng   ·   12 khung   ·   khoảng 2:51
+
+HÌNH VÀ ÂM   Nền đen, hắt sáng trắng bản rộng. Hai tia cùng màu cho từng lượt. Một nốt thủy tinh rất khẽ khi đổi góc.
+GIỚI HẠN   Quan sát ánh sáng phản xạ. Minh họa sóng có xét đảo pha ở lần phản xạ từ không khí lên màng. Không suy độ dày duy nhất từ một màu.
+
+### Khung 01 — tự thay đổi   `0:00–0:17 · 53 tiếng`
+
+**Voice:** Một chai nước xà phòng trong vắt. Thổi qua vòng nhựa, bạn lập tức nhìn thấy xanh, tím, vàng, hồng chạy thành dải trên quả bóng. Để yên vài giây, màu còn tự thay đổi. Nếu trong chai chẳng có thuốc nhuộm, ai đã tô những vệt màu lên lớp màng mỏng ấy?
+
+Hình khi nghe “tự thay đổi”   Quay cận thật từ nước trong chai sang bóng trên vòng. Khóa cân bằng trắng. Giữ trọn dải đổi màu.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 02 — một điểm   `0:17–0:32 · 46 tiếng`
+
+**Voice:** Mình sẽ căng một màng xà phòng phẳng trên khung để camera dễ quan sát hơn. Nhìn đúng một điểm ngay phía trên khung. Ta sẽ giữ máy quay đứng yên suốt cả lần thử. Chỉ một lát nữa thôi, chỗ này sẽ có màu khác.
+
+Hình khi nghe “một điểm”   Màng trên khung thẳng đứng. Đặt hai vạch nhỏ ngoài mép, chụp màu ở giữa làm mẫu đối chiếu.
+
+### Khung 03 — mặt sau   `0:32–0:47 · 47 tiếng`
+
+**Voice:** Nhìn từ cạnh và phóng đại lên, ta có một lớp chất lỏng nằm giữa hai vùng không khí. Khi ánh sáng trắng chiếu tới, một phần bật lại ngay ở mặt trước. Phần khác chui vào trong, phản xạ ở mặt sau rồi mới đi ra.
+
+Hình khi nghe “mặt sau”   Chuyển sang mặt cắt phóng đại. Bật riêng tia trước rồi tia sau, khúc xạ khi qua biên.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 04 — đi thêm   `0:47–0:57 · 30 tiếng`
+
+**Voice:** Hai phần ánh sáng cùng tới mắt. Một phần phải đi thêm một đoạn trong màng. Chênh lệch ấy nhỏ xíu, sao lại đủ để đổi màu cả quả bóng?
+
+Hình khi nghe “đi thêm”   Tô riêng đoạn vòng trong màng. Đặt hai vệt sóng cùng màu cạnh nhau trước khi cộng.
+
+### Khung 05 — đỉnh gặp đỉnh   `0:57–1:10 · 42 tiếng`
+
+**Voice:** Bạn thử tưởng tượng hai dãy sóng nước gặp nhau. Nếu đỉnh gặp đỉnh, dao động mạnh lên. Nếu đỉnh của dãy này gặp đáy của dãy kia với độ lớn tương đương, chúng có thể làm nhau yếu đi rất nhiều.
+
+Hình khi nghe “đỉnh gặp đỉnh”   Hai hàng sóng trên mặt nước mô phỏng. Ghép cùng pha rồi ngược pha ở cùng tỉ lệ. Đặt đường tổng phía dưới.
+
+### Khung 06 — đảo chiều   `1:10–1:23 · 44 tiếng`
+
+**Voice:** Ánh sáng cũng giao thoa. Riêng ở mặt trước của màng xà phòng, khi ánh sáng từ không khí gặp lớp nước rồi bật lại, dao động bị đảo chiều. Tưởng tượng một đỉnh sóng vừa chạm mặt màng đã lật ngược thành đáy.
+
+Hình khi nghe “đảo chiều”   Tia không khí vào màng, đánh dấu đỉnh thành đáy lúc phản xạ. So với tia phản xạ bên trong ở mặt sau.
+
+### Khung 07 — vừa khớp   `1:23–1:37 · 41 tiếng`
+
+**Voice:** Giờ thử thay đổi độ dày của màng. Tia đi bên trong phải đi thêm một quãng dài hơn hoặc ngắn hơn. Có lúc hai phần ánh sáng trở ra vừa khớp nhau. Có lúc chúng lại làm nhau yếu đi.
+
+Hình khi nghe “vừa khớp”   Kéo mặt sau trong mô hình. Giữ tia đầu cố định và thay tổng độ sáng ở ô quan sát.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 08 — bước sóng dài hơn   `1:37–1:53 · 52 tiếng`
+
+**Voice:** Nhưng ánh sáng trắng vốn có nhiều màu. Ánh sáng đỏ có bước sóng dài hơn ánh sáng xanh, nên cùng một độ dày có thể khiến màu này phản xạ mạnh trong khi màu khác bị giảm. Những màu còn mạnh trộn lại, tạo ra màu mà mắt mình nhìn thấy.
+
+Hình khi nghe “bước sóng dài hơn”   Chạy hai lượt đỏ và lam với đúng một độ dày. Cuối cùng mở dải sáng trắng, không tô màu vào nước.
+
+### Khung 09 — mỏng dần   `1:53–2:09 · 52 tiếng`
+
+**Voice:** Bây giờ xem đoạn phim tua nhanh. Dưới tác dụng của trọng lực, chất lỏng có xu hướng chảy xuống dưới. Phần trên mỏng dần. Ở đúng một vị trí trên khung, quãng đường chênh lệch của hai tia thay đổi theo thời gian, thế là màu bạn thấy cũng thay đổi.
+
+Hình khi nghe “mỏng dần”   Trở lại phim thật có vạch từ đầu. Chiếu cạnh nhau mẫu màu cũ và màu hiện tại. Ghi tua nhanh nếu có tăng tốc.
+
+### Khung 10 — nghiêng khung   `2:09–2:21 · 38 tiếng`
+
+**Voice:** Còn nếu ta giữ màng gần như đứng yên rồi đổi góc nhìn? Đường đi của ánh sáng trong màng cũng thay đổi. Vì thế, chỉ cần hơi nghiêng khung, bạn sẽ thấy những vệt màu dịch đi.
+
+Hình khi nghe “nghiêng khung”   Quay lượt thứ hai, nghiêng khung trước nguồn sáng rộng. Chuyển qua mặt cắt nghiêng có cùng trục.
+
+### Khung 11 — gần như đen   `2:21–2:38 · 50 tiếng`
+
+**Voice:** Đặc biệt, ngay trước khi một số màng vỡ, gần mép trên có thể xuất hiện một vùng gần như đen khi nhìn bằng ánh sáng phản xạ. Màng ở đó mỏng đến mức hai phần ánh sáng phản xạ triệt tiêu nhau rất mạnh trên nhiều màu cùng lúc.
+
+Hình khi nghe “gần như đen”   Cận vùng tối thật trên màng mỏng trước khi vỡ, giữ phản chiếu sáng ở phía dưới để đối chiếu.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 12 — một chai nước   `2:38–2:51 · 42 tiếng`
+
+**Voice:** Vẫn đúng một chai nước xà phòng. Vậy mà khi màng mỏng dần, màu này tắt, màu khác lại sáng lên. Nhờ giao thoa, ta nhìn thấy cả những thay đổi độ dày nhỏ đến mức mắt thường chẳng thể đo được.
+
+Hình khi nghe “một chai nước”   Cắt về chai trong, kết bằng vòng xà phòng vừa rút khỏi chai.
+
+ĐỐI CHIẾU   Thí nghiệm định tính. Hai đường tia đầu chỉ là mô hình đơn giản của phản xạ nhiều lần.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. Exploratorium · Hai mặt phản xạ và sự đổi màu · Khung 1–5
+https://annex.exploratorium.edu/xref/exhibits/soap_bubbles.html
+2. Exploratorium · Thí nghiệm trên màng phẳng và pha phản xạ · Khung 5–12
+https://www.exploratorium.edu/snacks/soap-film-painting
+3. Commons · Ảnh màng dọc Soap Film 1, tham khảo bố cục · Khung 1–2, 9
+https://commons.wikimedia.org/wiki/File%3ASoap_Film_1.jpg
+4. UCLA · Màng thẳng đứng, độ dày và vân giao thoa · Khung 6–11
+https://demoweb.physics.ucla.edu/node/337
+
+────────────────────────────────────────────────────────────────────
+
+#044   Hơi thở của phi hành gia trở thành nước uống thế nào?
+Đời sống trên quỹ đạo   ·   518 tiếng   ·   11 khung   ·   khoảng 2:44
+
+HÌNH VÀ ÂM   Giọt nước xanh ngọc đi qua các cảnh. Đường hơi bằng chấm thưa, đường nước bằng nét liền. Tiếng quạt thay cho nền nhạc khi tách giọt.
+GIỚI HẠN   98% là mốc NASA báo cáo cho cả hệ thống thu hồi nước trên ISS. Không mô tả uống trực tiếp nước ngưng hoặc thu được 98% riêng hơi thở.
+
+### Khung 01 — Quệt ngang   `0:00–0:16 · 53 tiếng`
+
+**Voice:** Khi bạn thở lên một tấm kính lạnh, một lớp sương mỏng hiện ra rồi biến mất. Quệt ngang lớp sương ấy, bạn gom được một giọt nước. Trên Trạm Vũ trụ Quốc tế, những giọt nước như thế đáng giá đến mức người ta có cả hệ thống để tìm lại chúng.
+
+Hình khi nghe “Quệt ngang”   Quay thật hơi thở trên kính và ngón tay gom nước. Nối hình dạng giọt với ảnh nước trên ISS, ghi rõ minh họa.
+
+### Khung 02 — tập thể dục   `0:16–0:30 · 43 tiếng`
+
+**Voice:** Mỗi lần thở ra, ta đưa hơi nước vào không khí. Khi một phi hành gia tập thể dục, mồ hôi bay hơi khiến không khí trong khoang càng ẩm. Mỗi giọt nước để mất đều có thể phải bù từ mặt đất.
+
+Hình khi nghe “tập thể dục”   Hình thật sinh hoạt trong khoang. Đặt ký hiệu hơi thưa ở miệng và da trên phần sơ đồ, không vẽ khói trong trạm.
+
+### Khung 03 — ngưng tụ   `0:30–0:44 · 45 tiếng`
+
+**Voice:** Quạt đưa luồng khí ẩm qua bộ phận làm lạnh. Không khí càng lạnh thì lượng hơi nước có thể tồn tại trước khi ngưng tụ càng ít. Đến một lúc, một phần hơi nước chuyển thành những giọt nhỏ bám trên bề mặt lạnh.
+
+Hình khi nghe “ngưng tụ”   Máy hút ẩm cắt lớp. Bề mặt lạnh dần, sau đó các chấm hơi mới tụ thành giọt.
+
+### Khung 04 — lơ lửng   `0:44–0:59 · 44 tiếng`
+
+**Voice:** Bạn nhận ra nguyên tắc giống như nước nhỏ ra từ máy điều hòa. Có điều trên quỹ đạo, những giọt nước chẳng tự ngoan ngoãn rơi xuống khay như ở nhà. Thử nhìn giọt nước lơ lửng cạnh nhà du hành này xem.
+
+Hình khi nghe “lơ lửng”   Ống xả điều hòa thật dưới đất, cắt sang ảnh Kevin Ford. Giữ mép giọt và bàn tay trong khung.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 05 — tách chất lỏng   `0:59–1:14 · 48 tiếng`
+
+**Voice:** Thiết bị phải chủ động tách chất lỏng khỏi dòng khí và chuyển nó vào hệ thống thu gom. Ta vừa lấy lại được một phần nước từ hơi thở và mồ hôi. Nhưng trong một ngày, cơ thể còn thải nước ra ngoài theo một đường khác.
+
+Hình khi nghe “tách chất lỏng”   Tách luồng khí khô quay lại khoang, nước đi vào bồn riêng. Để chờ một đường vào thứ hai.
+
+### Khung 06 — áp suất giảm   `1:14–1:28 · 46 tiếng`
+
+**Voice:** Một nhánh khác xử lý nước tiểu, tách lấy phần nước bằng quá trình chưng cất trong điều kiện áp suất thấp. Khi áp suất giảm, nước sôi ở nhiệt độ thấp hơn. Phần hơi được gom lại rồi làm lạnh cho trở về dạng lỏng.
+
+Hình khi nghe “áp suất giảm”   Mô phỏng thiết bị kín. Chỉ cho hơi rời dung dịch, sau đó ngưng tụ trong một bộ phận riêng.
+Nhãn hoặc phép tính   Chưng cất áp suất thấp
+
+### Khung 07 — còn kẹt   `1:28–1:43 · 49 tiếng`
+
+**Voice:** Sau bước ấy vẫn còn một dung dịch đậm đặc chứa muối cùng những chất khó bay hơi. Nếu bỏ luôn túi dung dịch, trạm sẽ đánh mất cả phần nước còn kẹt trong đó. Ngay cả ở bước tưởng như đã xong, vẫn có nước để lấy tiếp.
+
+Hình khi nghe “còn kẹt”   Phóng to túi cặn có nhãn. Tách màu muối khỏi nhóm chấm nước còn lại, chưa chuyển sang vòi uống.
+
+### Khung 08 — quay về   `1:43–1:59 · 49 tiếng`
+
+**Voice:** Ở bước này, nước còn sót lại đi qua một lớp màng dưới dạng hơi. Luồng khí ấm và khô cuốn hơi nước quay về đúng bộ thu ẩm ban đầu. Hơi thở của phi hành gia và nước lấy thêm từ túi cặn gặp lại nhau ở đây.
+
+Hình khi nghe “quay về”   Ảnh thiết bị NASA nếu được phép. Lần theo mũi tên hơi ở lớp màng tới đúng bộ thu ẩm cũ.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 09 — xử lý lại   `1:59–2:17 · 56 tiếng`
+
+**Voice:** Tất cả các dòng nước thu hồi còn phải qua nhiều bước lọc, xử lý chất bẩn và kiểm tra chất lượng. Nếu cảm biến phát hiện nước chưa đạt yêu cầu, nước được đưa đi xử lý lại. Chỉ sau khi đạt yêu cầu, nước mới được chuyển sang nơi lưu trữ để sử dụng.
+
+Hình khi nghe “xử lý lại”   Vẽ hai ngả sau khâu kiểm. Nước chưa đạt đi vòng lại, chỉ mở đường tới bồn sạch sau kiểm tra.
+
+### Khung 10 — chín mươi tám   `2:17–2:31 · 43 tiếng`
+
+**Voice:** Trong một thử nghiệm trên trạm, NASA ghi nhận mức thu hồi tới chín mươi tám phần trăm cho cả hệ thống. Nghĩa là cứ một trăm phần nước được tính trong thử nghiệm, trạm lấy lại được khoảng chín mươi tám phần.
+
+Hình khi nghe “chín mươi tám”   Bảng 100 giọt xuất hiện một lần. Lần lượt sáng 98 giọt. Ghi rõ toàn hệ thống ở mốc NASA báo cáo.
+Nhãn hoặc phép tính   100 − 98 = 2 phần cần bù
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 11 — giọt sương   `2:31–2:44 · 42 tiếng`
+
+**Voice:** Hai phần thiếu nghe rất nhỏ. Nhưng cứ nhân với số người, rồi nhân tiếp với số ngày của chuyến đi, bạn sẽ hiểu vì sao ngay cả giọt sương bé xíu trên tấm kính lúc đầu cũng đáng được thu lại.
+
+Hình khi nghe “giọt sương”   Từ hai ô trống chuyển về giọt sương đầu video. Giữ hình thật ở đoạn kết.
+
+ĐỐI CHIẾU   Mốc 98% từ báo cáo NASA năm 2023. Lấy 100 phần làm ví dụ, còn khoảng 2 phần không thu hồi trong phạm vi phép tính.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NASA · Chuỗi xử lý và mốc thu hồi 98% trong điều kiện thử nghiệm · Khung 2–11
+https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/
+2. NASA · Đời sống và vòng nước trên trạm · Khung 1–9
+https://www.nasa.gov/podcasts/houston-we-have-a-podcast/livable-space/
+3. NASA · Ảnh Kevin Ford quan sát giọt nước lơ lửng · Khung 4
+https://www.nasa.gov/image-article/water-bubble-space/
+4. NASA · Ảnh thiết bị xử lý dung dịch cô đặc trên trạm, trang 18 · Khung 7–8
+https://www.nasa.gov/wp-content/uploads/2023/10/nac-may2023-iss-final3-tagged.pdf#page=18
+
+────────────────────────────────────────────────────────────────────
+
+#068   Gõ bằng móng tay, sao điện thoại có lúc chẳng phản ứng?
+Công nghệ đời sống   ·   504 tiếng   ·   11 khung   ·   khoảng 2:38
+
+HÌNH VÀ ÂM   Thu tiếng gõ móng và cú chạm mềm cùng mức nền. Đường phát tím, đường thu lam, nơi thay đổi màu vàng. Giữ tọa độ khi đổi từ kính sang sơ đồ.
+GIỚI HẠN   Ví dụ cảm ứng điện dung tương hỗ. Móng, găng, độ ẩm và chế độ cảm ứng ảnh hưởng tùy máy. Không khẳng định gõ bằng móng luôn thất bại.
+
+### Khung 01 — chạm rất nhẹ   `0:00–0:15 · 45 tiếng`
+
+**Voice:** Bạn dùng móng tay gõ khá mạnh lên màn hình, điện thoại có khi chẳng phản ứng. Chuyển sang chạm rất nhẹ bằng phần thịt đầu ngón tay, biểu tượng mở ra ngay. Vậy lớp kính vừa nhận ra đặc điểm nào của ngón tay?
+
+Hình khi nghe “chạm rất nhẹ”   Quay thật hai lượt ở cùng nút trên máy thử không có dữ liệu cá nhân. Chọn ví dụ tái hiện được, không dựng phản ứng giả.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 02 — hai ngón   `0:15–0:27 · 39 tiếng`
+
+**Voice:** Thử thêm một việc nữa. Đặt hai ngón lên tấm ảnh rồi kéo chúng ra xa nhau. Điện thoại cần biết có hai ngón, mỗi ngón đang ở đâu, và khoảng cách giữa chúng vừa thay đổi thế nào.
+
+Hình khi nghe “hai ngón”   Quay màn hình thật với ảnh tự chụp. Đóng băng đúng lúc ảnh vừa phóng lớn, giữ vị trí đầu ngón.
+
+### Khung 03 — hàng và cột   `0:27–0:41 · 45 tiếng`
+
+**Voice:** Mình bóc từng lớp của một màn hình cảm ứng điện dung trên mô hình. Ngay dưới mặt kính có những đường dẫn điện rất mỏng và gần như trong suốt. Trong một thiết kế phổ biến, chúng được sắp thành các hàng và cột.
+
+Hình khi nghe “hàng và cột”   Tách lớp minh họa, không tháo máy. Kính còn nguyên, hiện từng nhóm đường. Phân biệt lưới cảm ứng và điểm ảnh.
+
+### Khung 04 — đo được   `0:41–0:54 · 41 tiếng`
+
+**Voice:** Nhìn gần chỗ một hàng gặp một cột. Hai đường dẫn vẫn cách điện với nhau. Nhưng khi mạch điện thay đổi điện áp ở một bên, điện trường giữa chúng thay đổi. Đầu bên kia đo được một tín hiệu.
+
+Hình khi nghe “đo được”   Cận một nút giao, vẽ lớp cách điện giữa hai đường. Một xung phát, cột thu đổi mức, không vẽ electron đi xuyên kính.
+
+### Khung 05 — mỗi ô   `0:54–1:05 · 37 tiếng`
+
+**Voice:** Mức ghép nối điện giữa hàng và cột ở mỗi ô gọi là điện dung tương hỗ. Điện thoại liên tục quét qua các ô, giống như mắt bạn đang đọc từng dòng trên một trang sách.
+
+Hình khi nghe “mỗi ô”   Từ một giao điểm lùi ra lưới. Bật từng hàng rồi điền nền xám nhạt.
+Nhãn hoặc phép tính   Điện dung tương hỗ
+
+### Khung 06 — vừa thay đổi   `1:05–1:19 · 45 tiếng`
+
+**Voice:** Khi chưa có ngón tay, bộ điều khiển có một bản đồ nền cho toàn bộ bề mặt. Các ô hơi khác nhau, nên điều máy đặc biệt quan tâm là chỗ nào vừa thay đổi so với trạng thái quen thuộc của chính nó.
+
+Hình khi nghe “vừa thay đổi”   Giữ bản đồ chưa chạm bên trái. Đặt bản sao bên phải, chỉ làm sáng phần thay đổi, không biến nền thành số không thật.
+
+### Khung 07 — đầu ngón tay   `1:19–1:32 · 40 tiếng`
+
+**Voice:** Cơ thể bạn có khả năng dẫn điện. Khi đầu ngón tay đến gần, nó làm thay đổi cách điện trường phân bố quanh các điện cực. Điện dung mà mạch đo cảm nhận được ở vùng ấy thay đổi.
+
+Hình khi nghe “đầu ngón tay”   Đưa tay từ xa tới mặt kính rồi bẻ hướng một phần đường trường. Nổi chênh lệch đúng dưới chỗ chạm.
+
+### Khung 08 — rê ngón tay   `1:32–1:50 · 57 tiếng`
+
+**Voice:** Trên bản đồ màu minh họa, bạn thấy một cụm nhiều ô cùng sáng lên. Phần mềm dùng hình dạng và mức thay đổi của cả cụm để ước tính vị trí chạm. Nếu bạn rê ngón tay từ từ, ô bên trái mờ dần còn ô bên phải sáng lên. Điểm chạm ước tính trượt theo.
+
+Hình khi nghe “rê ngón tay”   Mô phỏng bản đồ chênh lệch. Tâm chạm đi qua ranh giới hai ô liên tục, không nhảy nấc.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 09 — ngón thứ hai   `1:50–2:07 · 53 tiếng`
+
+**Voice:** Đặt thêm ngón thứ hai, xuất hiện một cụm khác. Hai cụm đi xa nhau dần, ứng dụng có thể hiểu bạn đang muốn phóng lớn bức ảnh. Giờ thì bạn biết vì sao thao tác đầu phim cần cả một dãy số đo, chứ chỉ báo có người chạm là chưa đủ.
+
+Hình khi nghe “ngón thứ hai”   Đồng bộ hai cụm với cảnh thật ban đầu. Chỉ zoom bức ảnh khi khoảng cách tăng.
+
+### Khung 10 — găng tay dày   `2:07–2:21 · 47 tiếng`
+
+**Voice:** Một chiếc găng tay dày khiến phần dẫn điện của tay nằm xa lưới hơn, nên tín hiệu có thể xuống dưới ngưỡng nhận biết. Một số găng dành cho màn hình cảm ứng đưa sợi dẫn điện ra gần đầu ngón để khắc phục điều này.
+
+Hình khi nghe “găng tay dày”   Quay găng thường và loại đầu dẫn điện, cùng thiết bị. Nếu thiếu găng chuyên dụng dùng mặt cắt có nhãn minh họa.
+
+### Khung 11 — bằng móng tay   `2:21–2:38 · 55 tiếng`
+
+**Voice:** Chỉ chạm bằng đầu móng cũng có thể khiến phần thịt dẫn điện ở xa, hoặc vùng tiếp xúc quá nhỏ. Bây giờ nhìn lại cú gõ bằng móng tay. Tiếng gõ nghe rất to, nhưng thay đổi mà chiếc điện thoại thật sự lắng nghe lại nằm trong một bản đồ điện vô hình.
+
+Hình khi nghe “bằng móng tay”   Lặp tiếng gõ đầu, mở hình cắt bên móng. Hạ ngón cho đệm thịt tới gần kính, bản đồ mới sáng.
+
+ĐỐI CHIẾU   Bản đồ chênh lệch là mô hình. Hai điểm chạm chỉ để giảng thao tác phóng ảnh.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. MIT · Cảm ứng điện dung và tác động của ngón tay · Khung 1–5, 7, 10–11
+https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work
+2. Infineon · Ma trận điện cực và cảm ứng điện dung tương hỗ, mục 3 · Khung 3–9
+https://www.infineon.com/assets/row/public/documents/30/59/infineon-a-differentiated-hmi-solution-using-capacitive-touch-sensing-technology-whitepaper-en.pdf#page=4
+3. Commons · Tham khảo động tác tách hai ngón. Ưu tiên quay trực tiếp thao tác trên thiết bị · Khung 2, 9
+https://commons.wikimedia.org/wiki/File%3AGesture_Unpinch.ogv
+
+────────────────────────────────────────────────────────────────────
+
+#078   Ở xa Mặt Trời đến thế, vì sao Io vẫn phun trào?
+Hệ Mặt Trời   ·   504 tiếng   ·   11 khung   ·   khoảng 2:39
+
+HÌNH VÀ ÂM   Vành Io làm mốc cố định. Dùng vàng lưu huỳnh cho ảnh toàn cảnh, cam chỉ nhiệt trong mô hình. Nhịp trầm đi theo từng vòng quỹ đạo.
+GIỚI HẠN   Biến dạng và độ lệch quỹ đạo được phóng đại. Không biến ảnh khả kiến thành bản đồ nhiệt hoặc mặc định toàn bộ lòng Io là dung nham.
+
+### Khung 01 — xòe rộng   `0:00–0:15 · 42 tiếng`
+
+**Voice:** Nhìn sát đường cong ở rìa mặt trăng này nhé. Có một vệt sáng nhô hẳn lên khỏi bề mặt, rồi xòe rộng như một chiếc ô. Tàu New Horizons đã chụp được cảnh một ngọn núi lửa đang phun trên Io.
+
+Hình khi nghe “xòe rộng”   Chuỗi năm ảnh Tvashtar, giữ cả vành Io để thấy độ cao tương đối. Phóng cục bộ sau khi đã cho xem toàn ảnh.
+Nhãn hoặc phép tính   Io · vệ tinh của Sao Mộc
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 02 — bên dưới   `0:15–0:28 · 42 tiếng`
+
+**Voice:** Io quay quanh Sao Mộc, ở xa Mặt Trời hơn chúng ta rất nhiều. Ánh nắng tới đây yếu hơn hẳn. Thế mà bên dưới lớp vỏ lạnh lại có đủ nhiệt để làm đá nóng chảy. Nhiệt ấy từ đâu ra?
+
+Hình khi nghe “bên dưới”   Ảnh Io thật thu thành đĩa nhỏ bên Sao Mộc. Sang lát cắt minh họa, khoanh một vùng đá nóng.
+
+### Khung 03 — ấm lên   `0:28–0:44 · 54 tiếng`
+
+**Voice:** Thử hình dung bạn liên tục bẻ cong rồi thả một miếng cao su dày. Sau nhiều lần, miếng cao su có thể ấm lên. Năng lượng đó đến từ chính đôi tay bạn. Miếng cao su không trả lại hết công bạn vừa dùng để bẻ cong nó. Một phần chuyển thành nhiệt.
+
+Hình khi nghe “ấm lên”   Cận tay uốn vật mềm, không giả ảnh nhiệt. Sơ đồ năng lượng đi vào, một phần trở ra, phần còn lại tô cam.
+
+### Khung 04 — phía gần   `0:44–0:57 · 42 tiếng`
+
+**Voice:** Vậy ai đang bẻ cong cả một mặt trăng? Phía Io quay về Sao Mộc gần hành tinh khổng lồ hơn phía bên kia. Vì thế, phía gần bị hút mạnh hơn tâm, còn phía xa lại bị hút yếu hơn tâm.
+
+Hình khi nghe “phía gần”   Cùng trục, vẽ ba mũi tên đều hướng Sao Mộc. Đầu gần dài nhất, đầu xa ngắn nhất.
+
+### Khung 05 — ở tâm Io   `0:57–1:12 · 48 tiếng`
+
+**Voice:** Nếu cùng ngồi ở tâm Io và nhìn ra hai bên, ta thấy phía gần như bị kéo vượt lên, còn phía xa thì tụt lại. Chênh lệch lực hút giữa các vùng tạo ra tác dụng thủy triều, khiến hình dạng của Io hơi bị kéo dài.
+
+Hình khi nghe “ở tâm Io”   Trừ mũi tên tại tâm khỏi từng mũi tên, chuyển sang hai mũi tên tương đối tách ra. Ghi phóng đại.
+Nhãn hoặc phép tính   So với tâm Io
+
+### Khung 06 — giữ yên   `1:12–1:26 · 41 tiếng`
+
+**Voice:** Nhưng chỉ kéo dài một lần rồi giữ yên thì chẳng khác gì giữ nguyên miếng cao su đang cong. Cái ta đang tìm là một cách để bẻ đi bẻ lại. Hãy xem khoảng cách từ Io tới Sao Mộc.
+
+Hình khi nghe “giữ yên”   Đặt vật mềm đang giữ cạnh Io đứng hình. Sau một nhịp mới mở đường quỹ đạo.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 07 — ra xa   `1:26–1:39 · 42 tiếng`
+
+**Voice:** Quỹ đạo ấy hơi lệch khỏi hình tròn. Lúc đến gần Sao Mộc hơn, chênh lệch lực hút giữa hai phía tăng. Khi ra xa, chênh lệch ấy giảm. Cứ thế, phần thân của Io phải liên tục điều chỉnh hình dạng.
+
+Hình khi nghe “ra xa”   Phóng đại độ lệch có nhãn. Viền cũ mờ, biến dạng tăng và giảm khớp vị trí. Không đảo gần xa.
+
+### Khung 08 — thành nhiệt   `1:39–1:55 · 50 tiếng`
+
+**Voice:** Cứ mỗi lần biến dạng, vật liệu bên trong Io lại chuyển một phần năng lượng của chuyển động thành nhiệt, giống như miếng cao su trong tay bạn. Nhiệt ấy góp phần làm đá nóng chảy và nuôi hoạt động núi lửa mà tàu vũ trụ quan sát được.
+
+Hình khi nghe “thành nhiệt”   Cận hai lớp vật liệu biến dạng trễ, mở vùng nóng từng phần. Chuyển từ sơ đồ sang miệng núi lửa quan sát thật.
+
+### Khung 09 — tròn dần   `1:55–2:08 · 43 tiếng`
+
+**Voice:** Còn một điều lạ nữa. Tiêu hao năng lượng lâu ngày thường làm quỹ đạo tròn dần. Khi ấy, khoảng cách đến Sao Mộc ít thay đổi hơn. Nhịp co giãn cũng phải yếu đi. Vậy điều gì đang giữ nhịp cho Io?
+
+Hình khi nghe “tròn dần”   Thử quỹ đạo tròn giả định, mức biến dạng ổn định. Ghi rõ phép thử đã bỏ các vệ tinh khác.
+
+### Khung 10 — Europa   `2:08–2:23 · 48 tiếng`
+
+**Voice:** Io còn có hai hàng xóm là Europa và Ganymede. Ba mặt trăng quay quanh Sao Mộc theo một nhịp rất đặc biệt. Những cú kéo của chúng lên nhau, dù nhỏ, cứ lặp đi lặp lại đúng nhịp, giúp quỹ đạo của Io giữ được độ lệch.
+
+Hình khi nghe “Europa”   Từng vệ tinh vào đúng thứ tự quỹ đạo. Làm sáng lúc trở lại cấu hình tương tự, không dựng cảnh ba vật liên tục thẳng hàng.
+
+### Khung 11 — chiếc ô   `2:23–2:39 · 52 tiếng`
+
+**Voice:** Muốn đoán một thế giới lạnh hay nóng, khoảng cách tới Mặt Trời mới cho ta một phần dữ kiện. Với Io, còn phải xem các hàng xóm đang kéo nó theo nhịp nào. Vệt sáng hình chiếc ô trong tấm ảnh đầu tiên là một dấu vết của nguồn nhiệt ấy.
+
+Hình khi nghe “chiếc ô”   Trả góc nhìn về đúng vành Io, chiếu lại chuỗi thật sau khi đã hiểu nguồn nhiệt.
+
+ĐỐI CHIẾU   New Horizons chụp 5 khung ảnh của Tvashtar. Không gán thời gian phát lại cho tốc độ phun thật.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NASA · Lực thủy triều, các vệ tinh lân cận và nhiệt trong Io · Khung 1–11
+https://science.nasa.gov/jupiter/jupiter-moons/io/facts/
+2. NASA/JPL · Năm ảnh thật từ New Horizons về cột phun Tvashtar · Khung 1, 8, 11
+https://science.nasa.gov/photojournal/tvashtar-in-motion/
+3. NASA · Nhịp quỹ đạo của Io, Europa và Ganymede · Khung 9–10
+https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/
+
+────────────────────────────────────────────────────────────────────
+
+#012   Một phần điện, ba phần nhiệt. Hai phần kia từ đâu ra?
+Nhiệt & năng lượng   ·   481 tiếng   ·   11 khung   ·   khoảng 2:33
+
+HÌNH VÀ ÂM   Tách căn phòng và ban công bằng một vách. Hai thẻ nhiệt cam, một thẻ điện vàng. Tiếng máy nén chỉ xuất hiện khi đến máy nén.
+GIỚI HẠN   Ví dụ sưởi ở hệ số hiệu quả bằng ba trong một khoảng vận hành. Hai nhiệt độ ở cốc là giả định. Không áp hiệu suất này cho mọi máy và thời tiết.
+
+### Khung 01 — ba phần nhiệt   `0:00–0:15 · 47 tiếng`
+
+**Voice:** Ở chế độ sưởi, có chiếc điều hòa dùng một phần điện mà đưa được tới ba phần nhiệt vào phòng. Đồng hồ điện chỉ ghi một phần. Hai phần năng lượng còn lại đến từ đâu? Manh mối nằm ở luồng gió lạnh ngoài ban công.
+
+Hình khi nghe “ba phần nhiệt”   Quay dàn điều hòa thật chạy sưởi. Một thẻ vàng bên ổ cắm, ba ô trống bên trong. Chưa điền đáp án.
+
+### Khung 02 — âm năm   `0:15–0:29 · 40 tiếng`
+
+**Voice:** Trước hết, thử đặt một viên kim loại rất lạnh vào cốc nước cũng lạnh. Ở đây nước đang ở mười độ C, còn viên kim loại ở âm năm độ C. Thứ nào sẽ truyền nhiệt cho thứ nào?
+
+Hình khi nghe “âm năm”   Cận cốc và vật kim loại minh họa, gắn hai nhiệt kế giả định trước khi cho tiếp xúc.
+Nhãn hoặc phép tính   Nước 10 °C / Kim loại −5 °C
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 03 — lạnh hơn   `0:29–0:44 · 51 tiếng`
+
+**Voice:** Dù chạm tay vào cốc thấy lạnh, nước vẫn truyền năng lượng cho viên kim loại lạnh hơn. Chỉ cần có một vật lạnh hơn để nhận nhiệt, không khí ngoài trời dù đang lạnh vẫn là một nguồn năng lượng. Đó là chỗ chiếc máy của chúng ta bắt đầu.
+
+Hình khi nghe “lạnh hơn”   Bật mũi tên từ nước sang vật. Thay cốc bằng không khí ngoài trời và vật bằng ống của dàn ngoài.
+
+### Khung 04 — sôi   `0:44–0:56 · 39 tiếng`
+
+**Voice:** Nhìn ra dàn máy ngoài trời. Bên trong ống là một chất gọi là môi chất lạnh. Máy giữ áp suất ở đây thấp đến mức môi chất sôi ngay ở nhiệt độ thấp hơn không khí ngoài trời.
+
+Hình khi nghe “sôi”   Dùng vòng ống kín. Cận đoạn ngoài trời có chất lỏng và hơi ở áp suất thấp.
+
+### Khung 05 — lạnh hơn   `0:56–1:08 · 38 tiếng`
+
+**Voice:** Khi quạt kéo không khí qua dàn ống, môi chất hút nhiệt và hóa hơi. Luồng gió ra khỏi dàn lạnh hơn lúc đi vào. Đó là bước thứ nhất. Ta vừa lấy được nhiệt từ ngoài trời.
+
+Hình khi nghe “lạnh hơn”   Hai thẻ cam vào ống. Giữ nhiệt kế phòng cao hơn nhiệt kế hơi, dừng trước khi vào phòng.
+
+### Khung 06 — ngược   `1:08–1:21 · 40 tiếng`
+
+**Voice:** Thử đưa ngay dòng hơi ấy vào phòng. Ống vẫn lạnh hơn căn phòng, nên nhiệt sẽ đi ngược từ phòng vào ống. Muốn hơi nhả nhiệt cho căn phòng, phải làm nó nóng hơn không khí trong nhà đã.
+
+Hình khi nghe “ngược”   Một nhánh thử có nhãn giả sử. Cho hiện chiều truyền bất lợi, thu nhánh thử và chuyển về máy nén.
+
+### Khung 07 — nén hơi   `1:21–1:34 · 43 tiếng`
+
+**Voice:** Bước thứ hai, máy nén dùng điện để nén hơi. Áp suất tăng, hơi nóng lên. Sờ vào thân chiếc bơm xe sau khi bơm một lúc, bạn cũng cảm thấy ấm. Giờ thì dòng hơi đã đủ nóng để đi vào nhà.
+
+Hình khi nghe “nén hơi”   Nén một thể tích hơi trong sơ đồ. Thẻ vàng vào máy, thang nhiệt vượt nhiệt độ phòng.
+
+### Khung 08 — ngưng tụ   `1:34–1:48 · 45 tiếng`
+
+**Voice:** Bước thứ ba, hơi nóng nhả nhiệt qua thành ống, rồi ngưng tụ thành chất lỏng. Quạt thổi luồng khí ấm ra phòng. Nhớ ba việc nhé. Hóa hơi ngoài trời để hút nhiệt. Nén cho nóng lên. Ngưng tụ trong nhà để nhả nhiệt.
+
+Hình khi nghe “ngưng tụ”   Hơi chuyển dần thành giọt trong ống. Bên ngoài chỉ có không khí ấm, không phun môi chất vào phòng.
+
+### Khung 09 — van tiết lưu   `1:48–2:01 · 40 tiếng`
+
+**Voice:** Còn một việc để khép vòng. Chất lỏng đi qua van tiết lưu. Áp suất hạ xuống, một phần chất lỏng hóa hơi, kéo nhiệt độ xuống theo. Hỗn hợp lạnh trở về dàn ngoài trời để lấy thêm nhiệt.
+
+Hình khi nghe “van tiết lưu”   Mở chi tiết trước và sau van. Hạ áp, hiện hỗn hợp lỏng và hơi sau van rồi nối vòng về đầu.
+
+### Khung 10 — một kilowatt giờ điện   `2:01–2:16 · 46 tiếng`
+
+**Voice:** Hãy đếm ba thẻ năng lượng. Ví dụ, máy lấy từ không khí ngoài trời hai kilowatt giờ nhiệt và dùng thêm một kilowatt giờ điện. Căn phòng nhận được ba kilowatt giờ nhiệt. Đồng hồ điện chỉ ghi nhận phần điện bạn vừa trả tiền.
+
+Hình khi nghe “một kilowatt giờ điện”   Cho từng thẻ về đủ ba ô. Hiện số hạng trước, kết quả sau, giữ nguyên đơn vị.
+Nhãn hoặc phép tính   Ví dụ · 2 kWh nhiệt + 1 kWh điện → 3 kWh nhiệt
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 11 — ngoài ban công   `2:16–2:33 · 52 tiếng`
+
+**Voice:** Con số ba ấy thay đổi theo thời tiết. Trời càng lạnh, máy thường càng vất vả. Có lúc máy còn phải dùng năng lượng để làm tan băng bám ở dàn ngoài. Còn luồng gió lạnh ngoài ban công lúc đầu? Nó vừa nhường bớt nhiệt cho căn phòng của bạn.
+
+Hình khi nghe “ngoài ban công”   Cảnh thật dàn ngoài, nếu không có ảnh băng thì minh họa. Trả về mặt cắt và hai thẻ cam.
+
+ĐỐI CHIẾU   Ví dụ nước 10 °C, kim loại −5 °C. Cân bằng minh họa ở chế độ sưởi ổn định với 2 kWh thu ngoài trời và 1 kWh điện.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. IEA · Môi chất, máy nén và hệ số hiệu quả · Khung 1–11
+https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works
+2. DOE · Ví dụ và cách sử dụng bơm nhiệt không khí · Khung 3–11
+https://bsesc.energy.gov/sites/default/files/2024-09/CEE_You_Installed_an_ASHP_Now_What_TRC_01.16.24_1.pdf#page=1
+3. Commons · Ảnh dàn ngoài máy bơm nhiệt, minh họa thiết bị · Khung 1, 11
+https://commons.wikimedia.org/wiki/File%3AAir_Source_Heat_Pump_-_Vailliant_aroTherm_Plus_on_a_terraced_house.jpg
+
+────────────────────────────────────────────────────────────────────
+
+#074   Sông băng chảy xuống núi, sao mép băng lại lùi lên?
+Khí hậu & băng   ·   501 tiếng   ·   11 khung   ·   khoảng 2:40
+
+HÌNH VÀ ÂM   Đường bờ đá khóa cứng. Chấm xanh theo vật liệu, vạch đỏ chỉ ranh giới. Dùng đúng hai màu này từ đồ vật trên bàn tới ảnh vệ tinh.
+GIỚI HẠN   Ảnh Columbia cho thấy vị trí đầu băng qua thời gian. Cọc, khối gỗ và phép đếm là minh họa riêng, không phải số đo trên dòng băng này.
+
+### Khung 01 — lùi dần   `0:00–0:15 · 44 tiếng`
+
+**Voice:** Trong những bức ảnh vệ tinh này, hãy để ý chỗ dòng băng gặp mặt nước. Qua nhiều năm, mép băng lùi dần về phía núi. Nếu lúc ấy ta đặt một chiếc cọc trên băng, bạn nghĩ nó sẽ đi về phía nào?
+
+Hình khi nghe “lùi dần”   Hai ảnh Landsat Columbia cùng hướng và cùng mốc đá. Tô mép tiếp xúc sau khi xem ảnh gốc, ghi đúng năm.
+Nhãn hoặc phép tính   Columbia · Alaska
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 02 — đi xuống   `0:15–0:27 · 41 tiếng`
+
+**Voice:** Chiếc cọc vẫn có thể đi xuống, về phía biển. Nghe như người đo cái cọc và người chụp ảnh từ trên cao có một người nhìn nhầm. Ta thử làm lại cả hai phép đo ấy ngay trên bàn nhé.
+
+Hình khi nghe “đi xuống”   Sang mô hình có nhãn. Chấm xanh gắn trên băng, mũi tên đỏ cho thấy mép đang lùi. Chuyển sang mặt bàn.
+
+### Khung 03 — cây bút đỏ   `0:27–0:39 · 38 tiếng`
+
+**Voice:** Trên dải giấy này có một hàng đồng xu. Mình tô xanh một đồng ở giữa, rồi đặt cây bút đỏ cạnh đồng nằm ngoài cùng bên phải. Đầu bút cho ta biết hàng xu dài tới đâu.
+
+Hình khi nghe “cây bút đỏ”   Quay thật từ trên xuống, dùng dải giấy có vạch cách đều. Chừa ít nhất năm đồng trước đồng xanh.
+
+### Khung 04 — nhấc hai đồng   `0:39–0:53 · 38 tiếng`
+
+**Voice:** Bây giờ kéo cả dải giấy sang phải đúng một ô. Mọi đồng xu đều đi sang phải, kể cả đồng màu xanh. Nhưng ngay sau đó, mình nhấc hai đồng ngoài cùng bên phải ra khỏi hàng.
+
+Hình khi nghe “nhấc hai đồng”   Giữ bút đỏ tại mốc cũ. Kéo một bước, lấy hai đồng riêng từng lần. Không di chuyển máy.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 05 — lùi sang trái   `0:53–1:09 · 48 tiếng`
+
+**Voice:** Dời bút tới đồng cuối mới. Bút vừa lùi sang trái một ô. Còn đồng màu xanh vẫn tiến sang phải một ô. Hai phép đo đều đúng. Riêng với mép hàng, ta tiến một ô rồi lấy bớt hai ô. Một trừ hai, bằng âm một ô.
+
+Hình khi nghe “lùi sang trái”   Kẻ lại mốc cũ, sau đó mới di chuyển bút. Dừng cho người xem tự đếm.
+Nhãn hoặc phép tính   Mép hàng · 1 − 2 = −1 ô
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 06 — biến dạng rất chậm   `1:09–1:23 · 45 tiếng`
+
+**Voice:** Quay về ngọn núi. Ở vùng cao, tuyết tích lại qua nhiều mùa, bị nén và biến đổi dần thành băng. Dưới sức nặng của chính mình, lớp băng dày biến dạng rất chậm. Từng lớp băng bị kéo dài ra theo hướng xuống dốc.
+
+Hình khi nghe “biến dạng rất chậm”   Mặt cắt sông băng. Nhiều lớp tuyết thành băng rồi cong theo thung lũng. Thước đá đứng yên.
+
+### Khung 07 — chiếc cọc   `1:23–1:39 · 52 tiếng`
+
+**Voice:** Ở một số nơi, cả khối băng còn trượt trên nền đá bên dưới. Nhờ đó vật liệu từ vùng cao được vận chuyển xuống thấp. Đó là chuyển động mà chiếc cọc trên mặt băng ghi lại. Giờ ta cần tìm thứ đóng vai bàn tay nhấc hai đồng xu đi.
+
+Hình khi nghe “chiếc cọc”   Đưa chấm xanh từ đồng xu sang cọc. Đi cùng cọc rồi dừng đúng góc nhìn từ bờ.
+
+### Khung 08 — tách ra   `1:39–1:55 · 52 tiếng`
+
+**Voice:** Càng xuống thung lũng, điều kiện thường càng thuận lợi cho băng tan. Ở nơi dòng băng kết thúc trong nước, từng khối lớn còn có thể tách ra và trôi đi. Nếu băng ở đầu lưỡi mất nhanh hơn lượng được chuyển tới, ranh giới của nó sẽ lùi lên cao.
+
+Hình khi nghe “tách ra”   Clip thật băng vỡ có ghi địa điểm nếu dùng. Trở lại mô hình, cắt bỏ phần cuối, vạch đỏ lùi.
+
+### Khung 09 — một đồng xu   `1:55–2:09 · 43 tiếng`
+
+**Voice:** Thử đổi luật chơi. Mỗi lần kéo dải giấy sang phải một ô, bạn chỉ nhấc đúng một đồng xu. Đầu bút đỏ có cần dịch đi nữa không? Nó vẫn ở nguyên chỗ cũ, trong khi đồng xu xanh vẫn tiến tới.
+
+Hình khi nghe “một đồng xu”   Quay lượt hai, lấy đúng một đồng. Giữ im ở câu hỏi trước khi xác nhận.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 10 — đứng yên   `2:09–2:26 · 55 tiếng`
+
+**Voice:** Trên sông băng cũng vậy. Nếu hai tốc độ bổ sung và mất đi cân bằng, một bức ảnh chụp hằng năm đôi khi cho thấy cái mép gần như đứng yên. Bên trong, băng vẫn chảy. Muốn biết băng đang đi nhanh đến đâu, ta phải theo một điểm trên băng qua nhiều ảnh.
+
+Hình khi nghe “đứng yên”   Chồng hai lần chụp mô phỏng. Mép trùng nhau, chi tiết mặt băng đổi chỗ.
+
+### Khung 11 — vách núi   `2:26–2:40 · 45 tiếng`
+
+**Voice:** Còn muốn biết dòng sông băng đã ngắn đi bao nhiêu, hãy theo dõi nơi nó kết thúc so với vách núi. Bây giờ nhìn lại chiếc cọc và cây bút đỏ. Bạn vừa đo được hai điều khác nhau trên cùng một dòng băng.
+
+Hình khi nghe “vách núi”   Hai ô riêng. Ảnh vệ tinh thật giữ mốc núi và mép. Ô mô hình ghép chiếc cọc với đồng xu xanh và bút đỏ.
+
+ĐỐI CHIẾU   Bài thử 1 ô tiến, 2 đồng bị lấy đi. Các số này chỉ dành cho mô hình trên bàn.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. USGS · Định nghĩa lùi đầu băng · Khung 1, 7–11
+https://pubs.usgs.gov/of/2004/1216/qr/qr.html
+2. NSIDC · Hình thành, chuyển động và mất băng · Khung 6–10
+https://nsidc.org/learn/parts-cryosphere/glaciers/science-glaciers
+3. NASA Earth Observatory · Chuỗi ảnh thật sông băng Columbia, Alaska · Khung 1, 11
+https://science.nasa.gov/earth/earth-observatory/retreat-of-alaskas-columbia-glacier-77938/
+
+────────────────────────────────────────────────────────────────────
+
+#028   Từ con trai bám đá đến keo dán tủ bằng đậu nành
+Hóa học xanh   ·   509 tiếng   ·   11 khung   ·   khoảng 2:39
+
+HÌNH VÀ ÂM   Nối đường tơ bám trên đá sang đường keo mảnh ở mép ván. Nâu gỗ cho nền, vàng nhạt cho protein, xanh cho nước.
+GIỚI HẠN   Câu chuyện công nghệ keo gỗ được EPA vinh danh năm 2007. Không cho rằng mọi ván ép đều dùng công nghệ này hay bột đậu nguyên chất đã đủ bền nước.
+
+### Khung 01 — một lớp keo   `0:00–0:15 · 47 tiếng`
+
+**Voice:** Thứ nối con trai biển này với chiếc tủ gỗ trong nhà bạn là một đường mỏng đến mức phải nhìn nghiêng mới thấy. Đây, giữa hai lớp gỗ là một lớp keo. Và có loại keo làm công việc ấy bằng nguyên liệu từ đậu nành.
+
+Hình khi nghe “một lớp keo”   Ảnh cận trai biển. Nối sợi sang cạnh mẫu ván ép thật. Ghi mẫu minh họa, không nhận diện công thức keo bằng mắt.
+
+### Khung 02 — hướng thớ   `0:15–0:29 · 47 tiếng`
+
+**Voice:** Hãy bóc một góc tấm ván ép trên màn hình. Bên trong là nhiều lớp gỗ mỏng, thường được xếp với hướng thớ thay đổi qua từng lớp. Chỉ cần một đường keo yếu đi khi hút ẩm, cả mảng gỗ có thể bắt đầu tách lớp.
+
+Hình khi nghe “hướng thớ”   Cảnh thật mép ván rồi tách lớp bằng đồ họa. Xoay thớ kề nhau vuông góc, hé một mép yếu.
+
+### Khung 03 — chịu được ẩm   `0:29–0:41 · 38 tiếng`
+
+**Voice:** Nhiều loại keo dán gỗ truyền thống dùng formaldehyde khi sản xuất. Ta muốn giảm lượng chất này thoát ra trong nhà. Muốn thay keo, còn một thử thách lớn. Tấm ván dán xong phải chịu được ẩm.
+
+Hình khi nghe “chịu được ẩm”   Đường keo phóng đại, chuyển sang hai mẫu thử cùng kích cỡ. Chỉ ghi tên hóa chất một lần.
+Nhãn hoặc phép tính   formaldehyde
+
+### Khung 04 — khi gặp nước   `0:41–0:55 · 46 tiếng`
+
+**Voice:** Đậu nành từng được dùng để làm keo từ lâu. Khó ở chỗ một mối dán giữ rất tốt khi khô lại có thể yếu đi khi gặp nước. Vậy ngoài tự nhiên, có loài nào giải được bài toán bám dính ngay giữa nước không?
+
+Hình khi nghe “khi gặp nước”   Đậu khô, bột và hai miếng gỗ minh họa. Đưa giọt nước lên đường keo rồi chuyển sang bờ đá.
+
+### Khung 05 — chùm sợi   `0:55–1:12 · 50 tiếng`
+
+**Voice:** Một con trai biển bám trên tảng đá ướt. Ngày này qua ngày khác, sóng cứ đập vào mà nó vẫn giữ được chỗ của mình. Nhìn kỹ bên dưới vỏ, bạn sẽ thấy một chùm sợi. Đầu những sợi này có những đĩa bám nhỏ áp lên mặt đá.
+
+Hình khi nghe “chùm sợi”   Ảnh thật các sợi, phóng đến đầu sợi. Nếu đĩa không rõ, tách riêng một chi tiết vẽ có nhãn.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 06 — trên cạn   `1:12–1:27 · 49 tiếng`
+
+**Voice:** Con trai sử dụng những protein đặc biệt để tạo hệ bám dính trong môi trường ướt. Điều đó gợi cho nhà hóa học Kaichang Li một câu hỏi. Nếu protein có thể tham gia công việc ấy, liệu một nguồn protein dồi dào trên cạn có ích không?
+
+Hình khi nghe “trên cạn”   Cận đĩa bám rồi nối qua hạt đậu tách đôi. Giữ chữ protein cùng vị trí qua lần cắt.
+
+### Khung 07 — sợi chỉ   `1:27–1:43 · 51 tiếng`
+
+**Voice:** Sau khi tách dầu từ đậu nành, phần bột còn lại vẫn rất giàu protein. Bây giờ hãy tưởng tượng những phân tử protein dài giống như những sợi chỉ. Trải một lớp chỉ lên gỗ là một chuyện. Giữ cho cả lớp ấy khỏi rời nhau lại là chuyện khác.
+
+Hình khi nghe “sợi chỉ”   Từ bột đậu chuyển sang hình dung bằng chỉ đặt giữa hai mặt gỗ. Ghi mô hình gợi ý liên kết.
+
+### Khung 08 — cầu nối   `1:43–1:58 · 50 tiếng`
+
+**Voice:** Trong công nghệ được phát triển cho gỗ, protein đậu nành được kết hợp với một thành phần giúp tạo liên kết chéo. Hình dung nhiều sợi nằm cạnh nhau giờ có thêm những chiếc cầu nối. Khi một sợi bị kéo, những sợi bên cạnh cũng cùng chịu lực.
+
+Hình khi nghe “cầu nối”   Tô các cầu nối theo từng vùng rồi kéo một đầu. Không vẽ sợi sinh học thật đi vào nồi keo.
+Nhãn hoặc phép tính   Liên kết chéo
+
+### Khung 09 — vết gãy   `1:58–2:10 · 39 tiếng`
+
+**Voice:** Có hai chỗ cần kiểm tra. Lớp keo có bám được vào mặt gỗ không? Và bản thân lớp keo có còn liền thành một khối sau khi gặp ẩm không? Hãy tìm manh mối trên chính vết gãy.
+
+Hình khi nghe “vết gãy”   Mô phỏng mẫu tách tại mặt phân cách và mẫu đứt trong keo, đặt cạnh nhau, cùng điều kiện.
+
+### Khung 10 — thớ gỗ   `2:10–2:24 · 44 tiếng`
+
+**Voice:** Chẳng hạn, sau khi thử ẩm rồi kéo tách hai miếng gỗ, ta thấy thớ gỗ bị xé ra mà đường keo vẫn giữ. Đó là một dấu hiệu tốt. Người ta còn phải đo lực và thử nhiều mẫu trong cùng điều kiện.
+
+Hình khi nghe “thớ gỗ”   Mô hình thử phá hủy. Tô sợi gỗ ở mặt đối diện, ghi tình huống minh họa, không chấm kết quả giả.
+
+### Khung 11 — đồng ruộng   `2:24–2:39 · 48 tiếng`
+
+**Voice:** Quay lại chiếc tủ. Người ta đâu cần gom từng chùm tơ của trai biển để làm keo. Thứ đi từ bờ biển về phòng thí nghiệm là ý tưởng giữ các phân tử protein lại với nhau. Còn nguyên liệu chính thì mọc ngay trên đồng ruộng.
+
+Hình khi nghe “đồng ruộng”   Ba lần nối hình tơ, đường keo và hạt đậu. Khép trên cánh tủ thật.
+
+ĐỐI CHIẾU   Trường hợp keo gỗ được EPA ghi nhận năm 2007. Hai tình huống vết gãy là cách đọc phép thử, không phải số liệu của sản phẩm.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. EPA · Nhóm Kaichang Li, bột đậu nành, chất đóng rắn và ứng dụng thực tế · Khung 2–8, 11
+https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2007-greener-synthetic-pathways-award
+2. Oregon State University · Quá trình phát triển chất kết dính · Khung 3–8
+https://news.oregonstate.edu/news/oregon-state-university-researcher-receives-national-award-soy-based-adhesive
+3. Commons · Ảnh thật trai và sợi bám · Khung 1, 5
+https://commons.wikimedia.org/wiki/File%3AMussel_%26_Byssal_Threads.jpg
+4. USDA Forest Service · Kiểm tra mối dán và chất kết dính từ đậu nành · Khung 9–10
+https://research.fs.usda.gov/download/treesearch/66341.pdf#page=39
+
+────────────────────────────────────────────────────────────────────
+
+#072   Vì sao cùng một dải cực quang lại có nhiều màu?
+Khí quyển   ·   530 tiếng   ·   11 khung   ·   khoảng 2:46
+
+HÌNH VÀ ÂM   Dùng màu lấy từ tư liệu gốc, chữ trắng cạnh dải tối. Giữ âm nền thoáng. Hiệu ứng lúc nguyên tử phát sáng chỉ là minh họa.
+GIỚI HẠN   Màu phụ thuộc khí, trạng thái, độ cao, năng lượng và thiết bị ghi. Không dùng ảnh phơi sáng để khẳng định mắt người thấy y như ảnh.
+
+### Khung 01 — ửng đỏ   `0:00–0:16 · 50 tiếng`
+
+**Voice:** Một dải cực quang xanh lá đang chuyển động. Phía trên nó, bầu trời lại ửng đỏ. Nếu bạn đoán hai màu ấy do hai loại khí khác nhau phát ra, có một chi tiết rất bất ngờ. Cả hai đều có thể đến từ cùng một loại nguyên tử.
+
+Hình khi nghe “ửng đỏ”   Chọn phim thật có cả xanh và đỏ, ghi tua nhanh nếu có. Dừng ở giao tuyến hai vùng. Chưa hiện tên nguyên tử.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 02 — Gió Mặt Trời   `0:16–0:32 · 51 tiếng`
+
+**Voice:** Muốn tìm ra nguyên tử ấy, trước hết phải biết ai đã cung cấp năng lượng cho bầu trời. Gió Mặt Trời mang theo hạt tích điện và từ trường. Khi nó tương tác với vùng từ trường bao quanh Trái Đất, năng lượng có thể được truyền vào hệ này.
+
+Hình khi nghe “Gió Mặt Trời”   Từ cung Trái Đất thật sang mô hình từ quyển. Phân biệt hạt chuyển động và đường sức bằng hai nét.
+
+### Khung 03 — electron   `0:32–0:47 · 46 tiếng`
+
+**Voice:** Một số hạt, đặc biệt là electron, được gia tốc và đi dọc theo đường sức xuống vùng khí quyển ở vĩ độ cao. Khi gặp một nguyên tử trong khí quyển, một hạt nhỏ như thế làm nó phát sáng bằng cách nào?
+
+Hình khi nghe “electron”   Theo một hạt dọc đường sức đến vùng cực. Giữ đúng vị trí lúc chuyển sang cấp nguyên tử.
+
+### Khung 04 — nâng một quả bóng   `0:47–1:00 · 44 tiếng`
+
+**Voice:** Hãy theo dõi một nguyên tử oxygen. Trong một cú va chạm, nguyên tử có thể nhận thêm năng lượng và chuyển sang trạng thái kích thích. Cứ hình dung ta vừa nâng một quả bóng từ bậc thấp lên một bậc cao hơn.
+
+Hình khi nghe “nâng một quả bóng”   Thay sơ đồ va chạm bằng bậc năng lượng. Không vẽ hạt nhân bị nâng lên trong không gian thật.
+Nhãn hoặc phép tính   Mô hình mức năng lượng
+
+### Khung 05 — nhiều màu   `1:00–1:17 · 56 tiếng`
+
+**Voice:** Khi trở về một mức năng lượng thấp hơn, nó có thể phát ra một hạt ánh sáng, gọi là photon. Chênh lệch giữa hai mức quyết định ánh sáng ấy mang màu gì. Một nguyên tử có nhiều mức để chuyển qua. Vì thế, cùng một nguyên tử lại cho nhiều màu khác nhau.
+
+Hình khi nghe “nhiều màu”   Cho hai đường chuyển mức riêng rẽ, độ chênh khác nhau. Ánh xanh ứng với khoảng năng lượng lớn hơn ánh đỏ.
+
+### Khung 06 — một trăm   `1:17–1:30 · 41 tiếng`
+
+**Voice:** Oxygen nguyên tử tạo nên sắc xanh lá quen thuộc ở độ cao cỡ một trăm kilômét. Chính nó cũng phát ra ánh sáng đỏ qua một chuyển mức khác. Vậy tại sao màu đỏ lại hay nằm ở trên cao?
+
+Hình khi nghe “một trăm”   Ảnh thật nối sang lát cắt có thước cao từ mặt đất. Mốc xanh là gần đúng. Không gán một đường ranh cứng.
+Nhãn hoặc phép tính   Xanh lá · khoảng 100 km
+
+### Khung 07 — cuộc đua   `1:30–1:48 · 55 tiếng`
+
+**Voice:** Có một cuộc đua rất lạ ở đây. Một bên là thời gian chờ để nguyên tử phát sáng. Bên kia là thời gian chờ đến lần va chạm kế tiếp. Điểm đặc biệt là trạng thái tạo ra vệt đỏ thường phải chờ lâu hơn nhiều so với trạng thái tạo ra vệt xanh.
+
+Hình khi nghe “cuộc đua”   Tách màn hình thành hai buồng có cùng một nguyên tử ở trạng thái chờ phát đỏ. Một đồng hồ riêng cho mỗi buồng.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 08 — va vào   `1:48–2:05 · 53 tiếng`
+
+**Voice:** Ở thấp, nhiều hàng xóm chen chúc, nguyên tử dễ va chạm và truyền mất năng lượng trước khi kịp phát photon đỏ. Trong lượt thử này, nguyên tử vừa va vào một hạt khác. Năng lượng đã chuyển đi. Chấm sáng màu đỏ mà ta đang đợi đã không xuất hiện.
+
+Hình khi nghe “va vào”   Mô phỏng khí dày. Chuyển năng lượng sang hạt bên cạnh, dừng đồng hồ, tuyệt đối không lóe đỏ.
+
+### Khung 09 — kịp phát   `2:05–2:17 · 41 tiếng`
+
+**Voice:** Lên cao hơn, khí thưa dần, cơ hội chờ đủ lâu tăng lên. Lần này nguyên tử kịp phát ánh sáng trước khi va vào hạt khác. Đó là một lý do màu đỏ hay nổi bật ở phần trên cao.
+
+Hình khi nghe “kịp phát”   Cùng thang thời gian. Ở buồng thưa, bật chấm đỏ trước va chạm. Trả hai buồng về đúng độ cao tương đối.
+
+### Khung 10 — nitrogen   `2:17–2:34 · 53 tiếng`
+
+**Voice:** Các phân tử nitrogen và ion của chúng cũng góp những sắc xanh lam, hồng và tím. Hạt đi vào mang bao nhiêu năng lượng sẽ ảnh hưởng tới độ sâu mà chúng tới được. Vì thế, bạn thấy các dải màu xen vào nhau, thay đổi từ lúc này sang lúc khác.
+
+Hình khi nghe “nitrogen”   Dùng ảnh thực có viền phù hợp, không tô tím thêm. Cho hạt minh họa đi sâu hơn khi tăng năng lượng.
+
+### Khung 11 — đủ thời gian   `2:34–2:46 · 40 tiếng`
+
+**Voice:** Nhìn lại dải cực quang lúc đầu. Hai màu có thể do cùng một loại nguyên tử phát ra. Trên cao, nơi không khí thưa hơn, nguyên tử dễ có đủ thời gian chờ để phát ra ánh sáng đỏ.
+
+Hình khi nghe “đủ thời gian”   Mở lại toàn bộ cảnh thật. Bỏ thước, giữ dải sáng chuyển động cùng một nhịp thở.
+
+ĐỐI CHIẾU   Khoảng 100 km là độ cao điển hình có ánh xanh lá theo NASA. Hai buồng khí là sơ đồ định tính, không gán thời gian thực.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NASA · Màu phát xạ và độ cao điển hình của ánh xanh lá · Khung 1–6, 10
+https://science.nasa.gov/sun/auroras/
+2. Đại học Illinois · Thời gian sống của các trạng thái và va chạm, trang 43 · Khung 6–9
+https://acshist.scs.illinois.edu/projects/Files/Chemistry%20and%20Inuit%20Life%20%26%20Culture.pdf#page=43
+3. NASA · Phim tua nhanh từ ảnh ISS, kiểm đúng dải màu trong đoạn chọn · Khung 1, 11
+https://science.nasa.gov/svs/iss-views-aurora-from-the-november-11-13-2025-geomagnetic-storm/
+4. Đại học Michigan · Các màu của cực quang · Khung 7–11
+https://clasp.engin.umich.edu/aurora/art-and-science/
+
+────────────────────────────────────────────────────────────────────
+
+#032   Một màng nhĩ, sao ta nghe được cả trống lẫn sáo?
+Thính giác   ·   471 tiếng   ·   12 khung   ·   khoảng 2:40
+
+HÌNH VÀ ÂM   Âm thanh là thí nghiệm. Trống màu cam, sáo xanh ngọc, tổng trắng. Tắt nhạc nền. Cho cả hai nguồn vào cùng một kênh giữa, cân âm lượng dễ chịu.
+GIỚI HẠN   Hai âm đơn chỉ minh họa sự tách tần số. Nhận diện nhạc cụ còn cần đặc trưng theo thời gian và xử lý ở não. Không biến thành thử thính lực.
+
+### Khung 01 — tiếng trống   `0:00–0:04 · 6 tiếng`
+
+**Voice:** Nghe thử tiếng trống này nhé.
+
+Hình khi nghe “tiếng trống”   Cận dùi trên mặt trống thật. Sau lời mới cho một tiếng trống trầm, để âm tắt tự nhiên.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 02 — tiếng sáo   `0:04–0:08 · 5 tiếng`
+
+**Voice:** Bây giờ là tiếng sáo.
+
+Hình khi nghe “tiếng sáo”   Hình thật ngón tay trên sáo. Sau câu đọc phát trọn một nốt sáo cao đã thu riêng.
+Sau lời   Giữ thêm 2 giây cho hình hoặc âm thanh.
+
+### Khung 03 — cùng chơi   `0:08–0:13 · 7 tiếng`
+
+**Voice:** Còn bây giờ, cả hai cùng chơi.
+
+Hình khi nghe “cùng chơi”   Chia đôi hình. Trộn lại đúng hai bản thu, giữ cùng điểm bắt đầu, không tách ra hai tai.
+Sau lời   Giữ thêm 2,5 giây cho hình hoặc âm thanh.
+
+### Khung 04 — một màng nhĩ   `0:13–0:30 · 55 tiếng`
+
+**Voice:** Bạn vẫn nhận ra từng tiếng, ngay cả khi chúng chồng lên nhau. Điều lạ là mỗi bên tai chỉ có một màng nhĩ. Nó đâu thể chia đôi, nửa bên này nghe trống, nửa còn lại nghe sáo. Làm cách nào một màng rung duy nhất đưa được cả ban nhạc vào đầu bạn?
+
+Hình khi nghe “một màng nhĩ”   Gộp hai cảnh vào một hình tai duy nhất, cận màng nhĩ. Phần này không lót nhạc.
+
+### Khung 05 — áp suất không khí   `0:30–0:47 · 54 tiếng`
+
+**Voice:** Đặt hai bản thu trống và sáo vừa nghe cạnh nhau nhé. Đây là hai đường biểu diễn sự thay đổi áp suất không khí. Tiếng trống bật lên rồi nhỏ dần. Tiếng sáo giữ được một nhịp rung đều hơn. Nếu chỉ có một màng nhĩ, nó sẽ rung theo đường nào?
+
+Hình khi nghe “áp suất không khí”   Hai đồ thị cùng trục thời gian, lấy từ chính mẫu âm. Chỉ mô tả khi mẫu đã khớp, không dùng hai sóng sin thay tiếng thật.
+
+### Khung 06 — dừng ngay   `0:47–1:01 · 43 tiếng`
+
+**Voice:** Khi cả hai vang lên, những thay đổi áp suất cộng lại. Thử dừng ngay ở đây. Một âm đang có xu hướng đẩy màng vào, âm kia kéo màng ra. Màng nhĩ chỉ rung theo tác dụng tổng hợp của cả hai.
+
+Hình khi nghe “dừng ngay”   Chọn một thời điểm hai tín hiệu trái dấu. Hai mũi tên đối chiều rút về một mũi tên tổng.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 07 — ba chiếc xương nhỏ   `1:01–1:15 · 44 tiếng`
+
+**Voice:** Từ màng nhĩ, dao động truyền qua ba chiếc xương nhỏ của tai giữa. Chiếc cuối cùng đẩy vào một cửa sổ nhỏ. Bên kia cửa sổ là một khoang chứa đầy chất dịch. Cả khoang ấy cuộn tròn như một chiếc vỏ ốc.
+
+Hình khi nghe “ba chiếc xương nhỏ”   Mô hình tai từ NIDCD hoặc dựng lại giải phẫu. Làm sáng xương búa, đe, bàn đạp lần lượt. Đến cửa sổ bầu dục mới gợn dịch.
+
+### Khung 08 — trải nó ra   `1:15–1:29 · 47 tiếng`
+
+**Voice:** Đây là ốc tai. Mình sẽ tạm trải nó ra thành một đường dài. Dọc đường này có một màng mỏng. Gần lối vào, màng khá cứng. Càng về phía đỉnh ốc tai, màng càng mềm hơn. Ta sẽ thử hai âm trên cùng một dải màng.
+
+Hình khi nghe “trải nó ra”   Duỗi sơ đồ ốc tai, giữ gốc và đỉnh bằng ký hiệu. Trục gốc trái, đỉnh phải. Ghi sơ đồ giản lược.
+Nhãn hoặc phép tính   Màng đáy
+
+### Khung 09 — âm cao   `1:29–1:46 · 50 tiếng`
+
+**Voice:** Để dễ nhìn, tạm thay hai nhạc cụ bằng hai âm đơn. Đầu tiên là một âm cao. Sóng chạy trên màng, nhưng vùng rung mạnh nhất lại nằm khá gần lối vào. Màu trên hình chỉ giúp ta tìm chỗ rung mạnh nhất. Bạn nhớ vị trí này nhé.
+
+Hình khi nghe “âm cao”   Sau câu, phát âm đơn cao nhẹ. Vùng cực đại ở gốc, các vùng lân cận vẫn rung yếu hơn.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 10 — âm trầm   `1:46–2:02 · 45 tiếng`
+
+**Voice:** Giờ phát một âm trầm hơn. Bạn thấy vùng rung mạnh nhất đã chuyển về phía đỉnh ốc tai. Đặt cả hai âm cùng lúc, hai vùng trên dải này cùng rung mạnh. Màng nhĩ bên ngoài vẫn chỉ nhận một chuyển động tổng hợp.
+
+Hình khi nghe “âm trầm”   Phát âm trầm rồi cặp âm, giữ cùng góc máy. Gộp hai vùng hoạt động vào cùng thời điểm.
+Sau lời   Giữ thêm 2 giây cho hình hoặc âm thanh.
+
+### Khung 11 — bó lông   `2:02–2:20 · 60 tiếng`
+
+**Voice:** Nằm dọc màng là những tế bào cảm giác có các bó lông cực nhỏ. Khi các bó lông bị uốn cong, hoạt động điện trong tế bào thay đổi. Tín hiệu từ nhiều vùng theo dây thần kinh thính giác truyền về não. Đến đây ta đã tách được một phần thông tin về âm cao và âm trầm.
+
+Hình khi nghe “bó lông”   Cận tế bào lông ở hai vùng, rồi hai bó tín hiệu về não. Không ghi mỗi nhạc cụ ứng với một tế bào.
+
+### Khung 12 — nghe lại   `2:20–2:40 · 55 tiếng`
+
+**Voice:** Quay lại ban nhạc. Mỗi nhạc cụ tạo ra cả một tổ hợp tần số. Ngay cả khi chơi cùng một nốt, cách âm thanh bắt đầu và tắt dần cũng khác nhau. Não dùng thêm những dấu hiệu ấy để nhận ra nhạc cụ. Bây giờ nghe lại tiếng sáo giữa tiếng trống nhé.
+
+Hình khi nghe “nghe lại”   Trả hình trống và sáo thật, chiếu phổ âm từ bản thu. Kết bằng đúng cặp âm đầu. Không dùng cặp trống và sáo để chứng minh trường hợp cùng cao độ.
+Sau lời   Giữ thêm 2,5 giây cho hình hoặc âm thanh.
+
+ĐỐI CHIẾU   Ba xương con ở tai giữa theo NIDCD. Đường sóng, phổ và âm thanh phải lấy từ cùng hai bản thu. Không dùng âm thử quá lớn.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NIDCD · Đường truyền âm, ba xương con và tế bào cảm giác · Khung 4–8, 11
+https://www.nidcd.nih.gov/health/how-do-we-hear
+2. UTHealth · Màng đáy và vị trí nhạy tần số · Khung 7–11
+https://nba.uth.tmc.edu/neuroscience/s2/chapter12.html
+3. Georgia State University · Âm sắc, họa âm và phần đầu âm · Khung 5–6, 12
+https://hyperphysics.gsu.edu/hbase/Sound/timbre.html
+4. NIDCD · Phim hoạt họa cơ quan thính giác, không phải phim nội soi · Khung 7–8
+https://www.nidcd.nih.gov/news/multimedia/journey-of-sound-video
+5. Commons · Ảnh thật người chơi sáo trúc, chỉ dùng nếu khớp nhạc cụ và đủ quyền · Khung 2
+https://commons.wikimedia.org/wiki/File%3ATh%E1%BB%95i_s%C3%A1o.jpg
+6. Commons · Trống Ginăng, ảnh minh họa nhạc cụ. Không lồng âm thanh của loại trống khác · Khung 1
+https://commons.wikimedia.org/wiki/File%3AGinang%2C_double_sided_drum_from_Cham_people%2C_Vietnam.jpg
+
+────────────────────────────────────────────────────────────────────
+
+#082   Muốn lấy nước ngọt từ biển, vì sao phải đẩy ngược dòng?
+Nước sạch   ·   481 tiếng   ·   11 khung   ·   khoảng 2:34
+
+HÌNH VÀ ÂM   Nước ít muối xanh nhạt bên trái. Nước mặn xanh đậm bên phải. Phân biệt đường đi của từng phân tử và mũi tên chỉ lượng đi qua nhiều hơn.
+GIỚI HẠN   Màng lý tưởng để giảng cơ chế, màng thật vẫn cho một phần muối qua. Ví dụ 100 lít bỏ qua thay đổi thể tích khi pha trộn. Không mặc định nước sau màng uống được ngay.
+
+### Khung 01 — ngược lại   `0:00–0:13 · 41 tiếng`
+
+**Voice:** Muốn lấy nước ngọt, ta lại đang mất nước ngọt. Nhìn mực nước bên trái kìa. Nó đang hạ xuống. Để tách nước ngọt từ nước biển mà không đun sôi, ta phải tìm cách làm cho nước đi ngược lại.
+
+Hình khi nghe “ngược lại”   Ảnh nhà máy USGS, đẩy vào một ống. Chuyển hẳn sang thí nghiệm hai ngăn, không mô phỏng van thực tế của nhà máy.
+
+### Khung 02 — ngang nhau   `0:13–0:29 · 50 tiếng`
+
+**Voice:** Đây là chiếc bình chia đôi bằng một màng đặc biệt. Phân tử nước đi qua, còn phần lớn ion muối bị giữ lại. Mình cho nước ngọt vào bên trái, nước muối vào bên phải. Ban đầu hai mặt nước ngang nhau và cùng chịu áp suất khí quyển.
+
+Hình khi nghe “ngang nhau”   Cận hai ngăn cùng cao. Đánh dấu nước và ion riêng, giữ hai bên mở ra không khí.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 03 — chạy qua chạy lại   `0:29–0:44 · 46 tiếng`
+
+**Voice:** Trước khi có muối, thử để cả hai bên đều là nước tinh khiết. Phân tử nước vẫn liên tục chạy qua chạy lại. Trong cùng một khoảng thời gian, trung bình có bao nhiêu phân tử đi sang thì cũng có bấy nhiêu đi về.
+
+Hình khi nghe “chạy qua chạy lại”   Ghi lượt đối chứng, nước tinh khiết hai phía. Bộ đếm hai chiều tăng, vạch nước trung bình đứng yên.
+
+### Khung 04 — phía mặn nhiều hơn   `0:44–0:52 · 25 tiếng`
+
+**Voice:** Khi bên phải có muối, nước vẫn đi qua lại cả hai chiều. Chỉ là số phân tử nước đi sang phía mặn nhiều hơn.
+
+Hình khi nghe “phía mặn nhiều hơn”   Khôi phục dung dịch mặn cùng mức. Đếm các lượt đi qua, chỉ tô mũi tên tổng sau khi đã thấy cả hai chiều.
+
+### Khung 05 — dâng lên   `0:52–1:04 · 38 tiếng`
+
+**Voice:** Vậy là bên đang có nước ngọt lại mất bớt nước. Mặt nước bên mặn dâng lên. Hiện tượng này gọi là thẩm thấu. Nếu để yên thì bên mặn có lấy hết nước của bên kia không?
+
+Hình khi nghe “dâng lên”   Bỏ hình hạt, kéo máy ra để thấy hai cao độ. Chừa câu hỏi một nhịp.
+Nhãn hoặc phép tính   Thẩm thấu
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 06 — cân bằng   `1:04–1:19 · 48 tiếng`
+
+**Voice:** Cột nước dâng cao hơn cũng tạo ra sức ép lớn hơn ở phía dưới, đẩy nước trở lại. Đến lúc hai tác dụng vừa cân bằng, mực nước đứng yên. Các phân tử vẫn đi qua màng, nhưng hai bên không còn bên nào được thêm nước.
+
+Hình khi nghe “cân bằng”   Bình đủ cao với dung dịch muối loãng minh họa. Hai chiều vẫn chạy khi mức nước ngừng đổi.
+
+### Khung 07 — vượt ngưỡng   `1:19–1:35 · 47 tiếng`
+
+**Voice:** Muốn lấy nước ngọt, ta cần làm bên mặn bị ép mạnh hơn nữa. Thử đặt một pít tông lên bên đó rồi ấn xuống. Khi chênh lệch áp suất vượt ngưỡng cần thiết, lượng nước đi từ bên mặn sang bên nhạt bắt đầu nhiều hơn.
+
+Hình khi nghe “vượt ngưỡng”   Mô phỏng pít tông. Mũi tên tổng về không trước rồi đảo chiều, ion phần lớn ở lại.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 08 — máy bơm   `1:35–1:48 · 43 tiếng`
+
+**Voice:** Đó là nguyên lý thẩm thấu ngược. Trong nhà máy, máy bơm làm công việc của pít tông. Nước đầu vào càng mặn, sức ép cần thiết để đảo chiều thường càng lớn. Và muốn giữ được sức ép ấy thì cần điện.
+
+Hình khi nghe “máy bơm”   Từ pít tông nối sang bơm và ống thật. Mở phần cuộn màng minh họa, tách hai đầu ra.
+
+### Khung 09 — sáu mươi   `1:48–2:03 · 46 tiếng`
+
+**Voice:** Bây giờ hãy tìm số muối mất tích. Ví dụ, từ một trăm lít nước biển đầu vào ta lấy được bốn mươi lít nước rất ít muối. Phía còn lại còn bao nhiêu? Một trăm lít trừ bốn mươi lít, còn khoảng sáu mươi lít.
+
+Hình khi nghe “sáu mươi”   Bồn vào 100 L chảy sang hai bồn, chờ đến câu trả lời mới hiện số còn lại.
+Nhãn hoặc phép tính   Ví dụ · 100 L − 40 L = 60 L
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 10 — mặn hơn   `2:03–2:19 · 50 tiếng`
+
+**Voice:** Phần lớn lượng muối ban đầu vẫn còn trong khoảng sáu mươi lít nước kia. Nghĩa là ta vừa tạo ra một dòng nước còn mặn hơn nước biển ban đầu. Dòng cô đặc cần được quản lí cẩn thận, đặc biệt ở vùng ven biển ít trao đổi nước.
+
+Hình khi nghe “mặn hơn”   Cùng số chấm muối trừ phần nhỏ xuyên màng, thu vào thể tích nhỏ hơn. Không vẽ muối biến mất.
+
+### Khung 11 — ba việc   `2:19–2:34 · 47 tiếng`
+
+**Voice:** Vậy một nhà máy khử muối cần giải cùng lúc ba việc. Lấy đủ năng lượng để ép nước đi ngược chiều tự nhiên, xử lý tiếp phần nước vừa lấy được, và tìm cách trả phần muối còn lại về môi trường một cách phù hợp.
+
+Hình khi nghe “ba việc”   Trở lại dãy ống. Cận bơm, nước sau xử lý và tuyến cô đặc theo thứ tự lời. Không minh họa uống trực tiếp.
+
+ĐỐI CHIẾU   100 L đầu vào, 40 L nước ít muối và khoảng 60 L cô đặc chỉ là ví dụ cân bằng thể tích gần đúng.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. DOE · Áp suất và công nghệ khử muối bằng màng · Khung 6–11
+https://www.energy.gov/cmei/ito/desalination-basics
+2. USGS · Hai dung dịch, màng bán thấm và áp suất thẩm thấu · Khung 2–8
+https://pubs.usgs.gov/wsp/1473/report.pdf#page=54
+3. USGS · Ảnh thật cụm ống thẩm thấu ngược · Khung 1, 8
+https://www.usgs.gov/media/images/reverse-osmosis-desalination
+
+────────────────────────────────────────────────────────────────────
+
+#062   Vì sao dự báo El Niño khó hơn khi đi qua mùa xuân?
+Khí hậu   ·   510 tiếng   ·   11 khung   ·   khoảng 2:41
+
+HÌNH VÀ ÂM   Bản đồ giữ châu Á bên trái, châu Mỹ bên phải. Đỏ chỉ ấm hơn mức thường lệ, đường mảnh thể hiện các lần chạy thử. Không chèn phần trăm dự báo hiện tại.
+GIỚI HẠN   Mùa xuân ở Bắc bán cầu. So khả năng dự báo thống kê, không khẳng định năm nào cũng khó và không đưa dự báo cho một địa phương.
+
+### Khung 01 — sáu tháng   `0:00–0:13 · 42 tiếng`
+
+**Voice:** Cùng dự báo trước sáu tháng, vì sao tháng hai thường khó hơn tháng bảy? Với El Niño, có một nút thắt nằm ngay giữa hai mốc này. Đó là mùa xuân ở Bắc bán cầu. Mùa xuân có gì đặc biệt?
+
+Hình khi nghe “sáu tháng”   Hai dải lịch ví dụ tháng 2 đến 8 và tháng 7 đến tháng 1 năm sau. Tô mùa xuân Bắc bán cầu. Không dùng bản tin thật.
+Nhãn hoặc phép tính   Cùng nhìn trước 6 tháng
+
+### Khung 02 — ấm thêm   `0:13–0:27 · 44 tiếng`
+
+**Voice:** Hãy tìm đường xích đạo trên bản đồ Thái Bình Dương. Màu đỏ ở đây có nghĩa là nhiệt độ mặt biển cao hơn mức thường gặp ở chính nơi đó, vào cùng thời điểm trong năm. Ta đang tìm phần ấm thêm ấy.
+
+Hình khi nghe “ấm thêm”   Bản đồ sai lệch nhiệt độ từ NOAA có ngày, chú giải màu và kỳ chuẩn. Không lấy bản đồ nhiệt độ tuyệt đối.
+
+### Khung 03 — bên trên   `0:27–0:38 · 37 tiếng`
+
+**Voice:** Một mảng nước đỏ trên bản đồ chưa đủ để kết luận El Niño đã hình thành. Ta còn phải ngẩng lên xem bầu không khí bên trên có thay đổi cùng vùng biển này hay không.
+
+Hình khi nghe “bên trên”   Giữ vùng biển giữa và đông xích đạo. Nghiêng sang mặt cắt, thêm lớp gió và mây phía trên.
+
+### Khung 04 — yếu đi   `0:38–0:52 · 44 tiếng`
+
+**Voice:** Bình thường, gió gần mặt biển dọc xích đạo có xu hướng đẩy nước ấm về phía tây, về phía châu Á. Khi những luồng gió ấy yếu đi, nước ấm có thể lan trở lại về phía giữa và phía đông đại dương.
+
+Hình khi nghe “yếu đi”   Mũi tên từ đông sang tây thu ngắn, sau đó vùng nước ấm mở sang phải. Không đảo hướng bản đồ.
+
+### Khung 05 — tác động lên gió   `0:52–1:07 · 45 tiếng`
+
+**Voice:** Nơi mặt biển ấm lên, vùng mưa và không khí bốc lên cũng có thể dịch theo. Sự dịch chuyển ấy lại tác động lên gió. Khi hai bên cùng củng cố thay đổi ban đầu, một đợt nóng lên có cơ hội kéo dài.
+
+Hình khi nghe “tác động lên gió”   Bật lần lượt biển, mây, gió. Chỉ khép vòng khi lời quay về gió.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 06 — dấu hiệu   `1:07–1:23 · 52 tiếng`
+
+**Voice:** Vòng tác động qua lại ấy thay đổi theo mùa. Nhiều đợt El Niño đạt mức mạnh vào khoảng cuối năm rồi suy yếu trong những tháng sau. Quanh mùa xuân Bắc bán cầu, dấu hiệu của trạng thái cũ có thể mờ đi trong khi trạng thái mới chưa hiện rõ.
+
+Hình khi nghe “dấu hiệu”   Lịch trên bản đồ. Dùng đường minh họa nhiều năm, làm mờ từng đường khác nhau, tránh chỉ một quy luật tuyệt đối.
+
+### Khung 07 — nhạc nhỏ đi   `1:23–1:39 · 50 tiếng`
+
+**Voice:** Giống như nghe một giai điệu đang nhỏ dần trong căn phòng có người nói chuyện. Tiếng trò chuyện chẳng cần to thêm. Chỉ vì nhạc nhỏ đi, bạn đã khó đoán nốt kế tiếp. Trên biển, một phần tiếng ồn đó là những thay đổi ngắn ngày của gió.
+
+Hình khi nghe “nhạc nhỏ đi”   Minh họa hai đường âm lượng. Giữ tiếng trò chuyện ở mức thấp, chỉ hạ giai điệu. Cắt về mũi tên gió khi nhắc đến biển.
+
+### Khung 08 — mười lần   `1:39–1:52 · 43 tiếng`
+
+**Voice:** Ta thử chạy một mô hình tưởng tượng mười lần. Mỗi lần thay đổi một chút nhiệt độ của nước bên dưới hoặc sức gió, trong phạm vi ta còn đo chưa chắc. Lúc đầu các đường dự báo gần như trùng nhau.
+
+Hình khi nghe “mười lần”   Bảng thử 10 đường giả định. Mở một lát cắt nhiệt dưới mặt biển rồi quay lại trục thời gian.
+Nhãn hoặc phép tính   Mô phỏng · 10 lần chạy
+
+### Khung 09 — rẽ xuống   `1:52–2:10 · 54 tiếng`
+
+**Voice:** Sau vài tháng, một nhóm đường hướng lên, một nhóm ở gần trung tính, có đường còn rẽ xuống. Độ rộng của chùm đường cho ta một gợi ý về mức bất định trong mô hình. Đó là lý do người dự báo quan tâm đến cả chùm, thay vì chọn đường đẹp nhất.
+
+Hình khi nghe “rẽ xuống”   Mở dần chùm đường, kẻ biên độ phân tán. Không biến số đường thành xác suất chính thức.
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 10 — dưới mặt biển   `2:10–2:27 · 54 tiếng`
+
+**Voice:** Các mô hình và từng năm vẫn có sự khác biệt. Có năm lượng nhiệt tích dưới mặt biển cho những manh mối đặc biệt hữu ích từ khá sớm. Khi có thêm quan trắc về nhiệt độ ở sâu bên dưới, người ta xem lại những hướng phát triển nào còn hợp lý.
+
+Hình khi nghe “dưới mặt biển”   Hình phao quan trắc TAO nếu có quyền, sang mặt cắt đo nhiều độ sâu. Cập nhật đồ thị giả định riêng.
+
+### Khung 11 — ngày phát hành   `2:27–2:41 · 45 tiếng`
+
+**Voice:** Nếu bản tin tháng này thay đổi so với tháng trước, hãy nhìn xem người ta vừa có thêm dữ liệu gì. Và nhớ xem cả ngày phát hành. Cùng dự báo trước sáu tháng, nhưng đâu phải sáu tháng nào cũng khó như nhau.
+
+Hình khi nghe “ngày phát hành”   Trở về hai dải lịch. Lần lượt làm rõ ngày phát hành và thời kỳ dự báo. Kết khi hai khoảng bằng nhau.
+
+ĐỐI CHIẾU   Hai khoảng 6 tháng và 10 lần chạy là ví dụ giảng bài, không phải kết quả dự báo mới.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. NOAA Climate · Hai nguồn bất định vào mùa xuân · Khung 1, 3–7
+https://www.climate.gov/news-features/blogs/enso/why-making-el-nino-forecasts-spring-especially-anxiety-inducing
+2. NOAA · Nghiên cứu sai số trong dự báo ENSO cuối xuân · Khung 1, 6–11
+https://repository.library.noaa.gov/view/noaa/54881/noaa_54881_DS1.pdf#page=1
+3. NOAA/PMEL · Bản đồ quan trắc, hoạt họa và đồ thị lịch sử · Khung 2–5, 10
+https://pmel.noaa.gov/elnino/animations-graphics/
+4. NOAA Climate · Tín hiệu khí hậu và biến động ngắn hạn · Khung 7–9
+https://www.climate.gov/news-features/blogs/enso/enso-signal-and-noise
+
+────────────────────────────────────────────────────────────────────
+
+#100   Lò xi măng dùng nhiệt sạch, vì sao vẫn thải CO₂?
+Công nghiệp xanh   ·   495 tiếng   ·   11 khung   ·   khoảng 2:38
+
+HÌNH VÀ ÂM   Một chấm đen viền vàng luôn là carbon từ đá. Năng lượng màu cam. Tắt tiếng lò ở lần thay nhiên liệu, để cân và sơ đồ làm rõ phần khí.
+GIỚI HẠN   Ví dụ phân hủy hoàn toàn calcium carbonate tinh khiết. Số làm tròn theo khối lượng nguyên tử, không phải hệ số phát thải của một bao xi măng.
+
+### Khung 01 — vẫn phát hiện   `0:00–0:16 · 51 tiếng`
+
+**Voice:** Hãy thử tắt hết những ngọn lửa đốt nhiên liệu trong một nhà máy xi măng. Thay vào đó, ta dùng điện từ nắng và gió để nung nguyên liệu tới đúng nhiệt độ cũ. Chiếc máy đo khí ở đầu ra vẫn phát hiện carbon dioxide. Từ đâu ra vậy?
+
+Hình khi nghe “vẫn phát hiện”   Ảnh thật toàn nhà máy rồi sang mô hình giả định. Đổi nguồn nhiệt, giữ đồng hồ nhiệt và chỉ báo khí. Không dùng khói để nhận diện khí.
+Nhãn hoặc phép tính   Thí nghiệm tưởng tượng
+
+### Khung 02 — có sẵn   `0:16–0:29 · 44 tiếng`
+
+**Voice:** Quay lại chiếc xe chở đá vôi. Trong đá có rất nhiều calcium carbonate. Cái tên ấy nghe dài, nhưng lúc này ta chỉ cần nhớ một điều. Trong đá có sẵn carbon, từ rất lâu trước khi chiếc xe chạy vào nhà máy.
+
+Hình khi nghe “có sẵn”   Cận đá vôi thật, chuyển sang một đơn vị công thức. Tô riêng chữ C rồi giữ đúng màu.
+Nhãn hoặc phép tính   CaCO₃
+
+### Khung 03 — ba nguyên tử   `0:29–0:43 · 40 tiếng`
+
+**Voice:** Trên hình có một nguyên tử calcium, một nguyên tử carbon và ba nguyên tử oxygen. Mình sẽ đánh dấu nguyên tử carbon ở giữa. Trong suốt câu chuyện này, bạn chỉ cần theo dõi xem chấm ấy đi đâu.
+
+Hình khi nghe “ba nguyên tử”   Hiện từng loại nguyên tử khi nhắc tên, đếm đủ ba O. Chú thích sơ đồ đếm hạt, không mô tả một phân tử rời trong tinh thể.
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 04 — hai phần   `0:43–0:56 · 42 tiếng`
+
+**Voice:** Những hạt cứng này gọi là clinker, thành phần chính của nhiều loại xi măng. Để tạo ra chúng, người ta phải nung đá vôi. Khi ấy, hợp chất chính trong đá tách thành hai phần. Bạn để ý chấm carbon nhé.
+
+Hình khi nghe “hai phần”   Ảnh cận hạt clinker rồi lùi về sơ đồ nguyên liệu đi qua vùng nung. Tách làm hai nhánh còn trống.
+
+### Khung 05 — Chấm carbon   `0:56–1:11 · 42 tiếng`
+
+**Voice:** Một nguyên tử calcium đi cùng một nguyên tử oxygen, tạo thành chất rắn. Chấm carbon của chúng ta đi cùng hai nguyên tử oxygen còn lại, tạo thành khí carbon dioxide. Đây, chấm ấy vừa theo dòng khí ra khỏi đá.
+
+Hình khi nghe “Chấm carbon”   Xếp lại đúng năm ký hiệu gốc, tô nhóm rắn rồi mới đưa nhóm khí đi. Giữ phương trình sau khi cân đủ.
+Nhãn hoặc phép tính   CaCO₃ → CaO + CO₂
+Sau lời   Giữ thêm 1,5 giây cho hình hoặc âm thanh.
+
+### Khung 06 — năm mươi sáu   `1:11–1:25 · 45 tiếng`
+
+**Voice:** Bây giờ thử cân. Lấy đúng một trăm kilôgam calcium carbonate tinh khiết và nó vừa phân hủy hoàn toàn. Khi chỉ cân phần rắn còn lại, kim cân dừng ở khoảng năm mươi sáu kilôgam. Phần khối lượng còn thiếu có biến mất không?
+
+Hình khi nghe “năm mươi sáu”   Giữ ký hiệu Ca gần số 40 và O gần số 16. Ghi một đơn vị CaCO₃ nặng xấp xỉ 100 u. Bật phép cộng phần rắn, nối tỉ lệ 56/100 sang kim cân 56 kg.
+Nhãn hoặc phép tính   CaO · 40 + 16 = 56 (u)
+
+### Khung 07 — mười hai   `1:25–1:42 · 52 tiếng`
+
+**Voice:** Hãy nhìn riêng nhóm nguyên tử vừa bay đi. Carbon góp khoảng mười hai phần khối lượng. Hai nguyên tử oxygen, mỗi nguyên tử góp khoảng mười sáu phần. Cộng lại là bốn mươi bốn phần trong một trăm phần ban đầu. Vậy ta thu được khoảng bốn mươi bốn kilôgam khí.
+
+Hình khi nghe “mười hai”   Đặt số dưới từng nguyên tử, nối hai O thành một cặp rồi mới cộng với C. Trả kết quả về ô khí.
+Nhãn hoặc phép tính   CO₂ · 12 + 2 × 16 = 44 (u)
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 08 — cả hai phần   `1:42–1:55 · 41 tiếng`
+
+**Voice:** Nếu thu đủ phần khí ấy rồi đặt cả hai phần lên cân, ta lại có xấp xỉ một trăm kilôgam như lúc đầu. Đá ngoài mỏ có tạp chất, và một bao xi măng còn có những thành phần khác.
+
+Hình khi nghe “cả hai phần”   Cân ảo gồm bình khí đã trừ bì và phần rắn. Chuyển từ ví dụ tinh khiết sang ảnh đá ngoài mỏ.
+Nhãn hoặc phép tính   56 kg + 44 kg = 100 kg
+Sau lời   Giữ thêm 1 giây cho hình hoặc âm thanh.
+
+### Khung 09 — từ nhiên liệu   `1:55–2:10 · 48 tiếng`
+
+**Voice:** Bây giờ vẽ hai đường dẫn carbon vào nhà máy. Một đường từ nhiên liệu cung cấp nhiệt. Đường kia mang theo carbon nằm sẵn trong đá. Nguồn nhiệt sạch có thể xử lý phần đầu, trong khi phản ứng phân hủy vẫn diễn ra ở phần sau.
+
+Hình khi nghe “từ nhiên liệu”   Một đường nhiên liệu và một đường đá vôi. Tắt đường nhiên liệu và giữ mũi tên nhiệt từ điện. C vẫn rời đá.
+
+### Khung 10 — thu giữ   `2:10–2:25 · 47 tiếng`
+
+**Voice:** Vì thế, có hướng nghiên cứu thay bớt clinker bằng vật liệu thích hợp mà vẫn bảo đảm độ bền. Một hướng khác là tách và thu giữ khí trước khi nó ra ngoài. Mỗi cách lại có yêu cầu riêng về thiết bị và năng lượng.
+
+Hình khi nghe “thu giữ”   Đối chiếu thay đổi phối liệu với tách khí sau lò, không cho biến mất toàn bộ phát thải.
+
+### Khung 11 — tảng đá   `2:25–2:38 · 43 tiếng`
+
+**Voice:** Nếu muốn tìm dấu vết carbon của một cây cầu tương lai, ngoài hóa đơn năng lượng, hãy mở cả hồ sơ của những tảng đá đã đi vào lò. Chính chấm carbon trong đá đã trả lời cho câu hỏi lúc đầu.
+
+Hình khi nghe “tảng đá”   Toàn cảnh cầu thật minh họa. Nối về đúng viên đá và chấm carbon ở đầu câu chuyện.
+
+ĐỐI CHIẾU   CaCO₃ ≈ 100 u, CaO ≈ 56 u, CO₂ ≈ 44 u. Phân hủy hoàn toàn 100 kg chất tinh khiết cho khoảng 56 kg chất rắn và 44 kg khí.
+
+NGUỒN VÀ TƯ LIỆU DỰ KIẾN
+1. DOE · Phản ứng phân hủy đá vôi khi sản xuất clinker · Khung 1–5, 9
+https://www.energy.gov/cmei/ito/cement-and-concrete-manufacturing
+2. CIAAW · Ca ≈ 40, C ≈ 12, O ≈ 16. Tính tỉ lệ 56 và 44 theo khối lượng · Khung 5–8
+https://www.ciaaw.org/abridged-atomic-weights.htm
+3. IEA · Phát thải trong công nghiệp và các phương án giảm · Khung 9–11
+https://www.iea.org/files/0d0b4984-f391-44f9-854f-fda1ebf8d8df/Transforming_Industry_through_CCUS.pdf#page=42
+4. Commons · Ảnh nhà máy xi măng làm bối cảnh, không gán công nghệ sạch · Khung 1, 4
+https://commons.wikimedia.org/wiki/File%3ACement-plant.jpg

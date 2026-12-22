@@ -1,0 +1,256 @@
+﻿KHOA HỌC QUANH TA    /    10 KỊCH BẢN NGẮN
+Bản chờ duyệt    •    18.12.2026
+
+Mỗi bài khoảng hai phút. Mốc thời gian ước tính theo nhịp 3,453 tiếng mỗi giây.
+Mã tra cứu nối về bộ 100 kịch bản, chỉ dùng trong tài liệu. Chỉ thu phần LỜI ĐỌC.
+Phần minh họa phân biệt ảnh và phim tư liệu với mô phỏng. Số liệu giả định được ghi rõ trên hình.
+
+MỤC LỤC
+#002   Vì sao có lúc vành đai Sao Thổ gần như biến mất?
+#004   Nước mát có giặt sạch vết trứng trên áo?
+#008   Vì sao điện thoại có thể báo động đất trước khi bạn thấy rung?
+#016   Nước đọng trong chiếc túi trùm cành cây từ đâu tới?
+#010   Trực thăng bay thế nào trong khí quyển loãng của Sao Hỏa?
+#030   Vì sao dao cắt vào củ hành mà mắt bạn lại cay?
+#006   Vì sao phía quay lưng với Mặt Trăng cũng có triều cao?
+#022   Hydrogen có còn xanh khi dùng điện than?
+#026   Hố sụt mở ra sau một đêm đã hình thành bao lâu?
+#024   Hai người đứng cạnh nhau có nhìn cùng một cầu vồng?
+
+#002   Vì sao có lúc vành đai Sao Thổ gần như biến mất?
+KHOA HỌC QUANH TA   /   Thiên văn   ·   423 tiếng   ·   khoảng 2:03
+
+HÌNH DỰ KIẾN   Dùng ảnh Hubble ở hai góc nhìn, sau đó quay mô hình một đĩa hạt nhìn từ cạnh. Cố định hướng trục khi cho hành tinh đi quanh Mặt Trời.
+
+LỜI ĐỌC
+  0:00   Hai tấm ảnh này đều do kính thiên văn Hubble chụp, chỉ cách nhau chưa đầy sáu tháng. Trong tấm đầu, bạn nhận ra ngay Sao Thổ. Còn ở tấm sau, phần vành rộng hai bên gần như biến mất. Kính vẫn hoạt động tốt. Vậy cả một vành đai khổng lồ vừa đi đâu?
+
+  0:16   Mình đặt một chiếc đĩa tròn trước ống kính. Nhìn thẳng từ trên xuống, nó che gần hết màn hình. Nghiêng dần, hình tròn biến thành một hình bầu dục. Đến lúc mép đĩa nằm ngang tầm mắt, thứ duy nhất còn hiện ra là một vạch cực mảnh. Chiếc đĩa vẫn ở đó và kích thước chẳng thay đổi chút nào.
+
+  0:34   Vành Sao Thổ cũng gặp trò đánh lừa thị giác tương tự. Nó gồm vô số mảnh vật chất, chủ yếu là băng nước, bay quanh hành tinh theo những quỹ đạo riêng. Cả đám trải ra rất rộng theo chiều ngang nhưng phần vành chính lại mỏng đến khó tin nếu so với bề rộng ấy.
+
+  0:50   Vấn đề là trong phòng, mình vừa xoay chiếc đĩa. Ngoài vũ trụ, ai xoay vành đai? Hãy nhìn từ xa. Mặt phẳng vành nghiêng so với mặt phẳng quỹ đạo Sao Thổ. Khi hành tinh đi quanh Mặt Trời, có lúc từ Trái Đất ta thấy một mặt vành, về sau lại nhìn thấy mặt bên kia. Sao Thổ mất gần ba mươi năm Trái Đất để đi hết một vòng quanh Mặt Trời. Cứ khoảng mười lăm năm, ta lại có dịp nhìn vành từ cạnh. Bởi thế, để thu được cả bộ ảnh cho thấy vành mở rộng rồi khép lại, người quan sát có khi phải đợi từ lúc đi học tới khi đã đi làm.
+
+  1:25   Ở giữa hai lần ấy, đường ngắm của ta đi ngang qua mặt phẳng vành. Diện tích hứng vào khung hình co lại đến mức ánh sáng từ vành dễ chìm trong ánh sáng của hành tinh. Trái Đất cũng đang di chuyển, nên trong một đợt như thế có thể có nhiều lần đường ngắm cắt qua mặt phẳng này.
+
+  1:43   Thử nhìn kỹ tấm ảnh cuối. Khi dải băng sáng lóa mờ đi, vài chấm nhỏ sát hành tinh bỗng dễ nhận ra hơn. Hai chấm sáng ấy chính là hai mặt trăng băng giá của Sao Thổ. Với người săn ảnh, cảnh Sao Thổ thiếu vành có vẻ hơi hụt hẫng. Với người đang tìm một mặt trăng tí hon, chính lúc ấy lại là cơ hội.
+
+NGUỒN ĐỐI CHIẾU
+  https://science.nasa.gov/asset/hubble/saturns-rings-edge-on/
+  https://science.nasa.gov/saturn/facts/
+
+─────────────────────────────────────────────────────────────────
+
+#004   Nước mát có giặt sạch vết trứng trên áo?
+KHOA HỌC QUANH TA   /   Hóa học xanh   ·   414 tiếng   ·   khoảng 2:00
+
+HÌNH DỰ KIẾN   Mô phỏng bốn ô thử trên cùng loại vải, không gán kết quả đo. Phóng đại sợi vải và vị trí enzyme cắt chuỗi protein. Hiện phép tính nhiệt lượng của nước, ghi J trên hình và đọc “jun”.
+
+LỜI ĐỌC
+  0:00   Tưởng tượng bạn làm đổ lòng trắng trứng lên hai chiếc áo. Một chiếc được giặt bằng nước ấm, chiếc kia dùng nước mát. Nếu cả hai đều sạch gần như nhau, bạn có thể kết luận rằng đun nước chỉ tổ tốn điện không? Khoan đã. Trong mẻ nước mát, mình đã bí mật thay một thành phần của bột giặt.
+
+  0:18   Muốn biết thành phần ấy giúp được bao nhiêu, hãy lấy bốn miếng vải trắng cùng loại, nhỏ lên mỗi miếng một lượng lòng trắng trứng như nhau rồi để khô. Hai miếng được giặt ở cùng nhiệt độ thấp, hai miếng ở nhiệt độ cao hơn. Trong mỗi cặp, có một miếng dùng công thức được bổ sung một loại enzyme chuyên cắt protein. Sau khi giặt trong cùng khoảng thời gian, ta để khô rồi chụp lại dưới cùng ánh đèn. Như vậy màu tối do vải còn ướt sẽ ít đánh lừa mắt mình hơn.
+
+  0:46   Bây giờ hãy chui vào khe giữa hai sợi vải. Một phần vết trứng là những phân tử dài cuộn lại và bám vào sợi. Các mắt xích trong chuỗi nối với nhau rất chắc. Nếu chỉ nhúng vào nước mát rồi chờ nước tự cắt các liên kết này, có lẽ bạn sẽ phải đợi rất lâu.
+
+  1:03   Enzyme có một vùng nhỏ giữ được đoạn phân tử phù hợp và giúp phản ứng cắt diễn ra nhanh hơn. Khi chuỗi dài vỡ thành những mảnh nhỏ, nước và các chất giặt rửa khác có thể cuốn chúng đi dễ hơn. Sau mỗi lượt, một phân tử enzyme còn hoạt động có thể tiếp tục xử lí một đoạn khác.
+
+  1:21   Cái khó của người làm bột giặt là tìm được enzyme vẫn hoạt động tốt trong nước mát, chịu được môi trường của sản phẩm và còn hiệu quả sau nhiều tháng nằm trên kệ. Chuyển sang một vết dầu ăn, loại chuyên cắt protein này có thể chẳng giúp được bao nhiêu. Dầu có cấu trúc hóa học khác hẳn.
+
+  1:39   Giờ quay lại chiếc máy giặt. Muốn tăng nhiệt độ mười lít nước thêm hai mươi độ, riêng nước đã cần nhận hơn tám trăm nghìn joule. Nếu công thức mới làm sạch tốt ở nhiệt độ thấp hơn, máy có thể bỏ qua một phần công đoạn đun ấy. Một phân tử nhỏ xíu trong bột giặt hóa ra có thể thay đổi cả con số trên đồng hồ điện nhà mình.
+
+NGUỒN ĐỐI CHIẾU
+  https://www.epa.gov/sites/default/files/2016-07/documents/award_entries_and_recipients2016.pdf#page=37
+  https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100O2G7.TXT
+
+─────────────────────────────────────────────────────────────────
+
+#008   Vì sao điện thoại có thể báo động đất trước khi bạn thấy rung?
+KHOA HỌC QUANH TA   /   Địa chấn   ·   416 tiếng   ·   khoảng 2:00
+
+HÌNH DỰ KIẾN   Cắt lớp đứt gãy, trạm đo và thành phố. Chạy ba đồng hồ sóng P, sóng S và thông điệp điện tử. Hiện rõ số liệu giả định.
+
+LỜI ĐỌC
+  0:00   Điện thoại của bạn rung lên báo có động đất. Chiếc đèn trần vẫn đứng yên. Vài giây sau, nó mới bắt đầu đung đưa. Nếu điện thoại đã biết sớm như vậy, tại sao người ta chẳng báo từ tối hôm trước để mọi người có cả đêm chuẩn bị?
+
+  0:15   Cùng tua ngược về khoảnh khắc đầu tiên. Ở một đoạn đứt gãy cách thành phố khá xa, hai khối đá đã bắt đầu trượt. Năng lượng lan ra theo nhiều kiểu sóng khác nhau. Lúc chiếc đèn nhà bạn còn bất động, ở gần nơi phát sinh trận động đất, mặt đất đã rung rồi.
+
+  0:31   Đây là một lò xo dài. Đẩy một đầu dọc theo thân lò xo, bạn tạo ra những vùng nén và giãn chạy đi. Sóng đầu tiên mà máy địa chấn thường ghi được có kiểu chuyển động như vậy, gọi là sóng P. Lắc đầu lò xo sang bên, bạn sẽ thấy một kiểu dao động ngang, gợi hình dung về sóng S đi chậm hơn. Địa chấn kế ghi lại các rung động ấy thành những đường ngoằn ngoèo. Ghép thời điểm sóng đến ở nhiều trạm khác nhau, hệ thống có thêm manh mối để khoanh vùng nơi phát sinh sự kiện và ước tính quy mô của nó.
+
+  1:03   Những trạm gần nguồn có thể ghi nhận đợt sóng đầu, chuyển dữ liệu cho hệ thống xử lí và gửi cảnh báo tới vùng có khả năng rung mạnh. Thông tin điện tử truyền đi nhanh hơn sóng địa chấn rất nhiều. Khoảng thời gian bạn nhận được là phần còn dư trong cuộc đua ấy.
+
+  1:20   Thử một ví dụ giả định. Nếu đợt rung mạnh cần hai mươi giây để tới một địa điểm, còn việc phát hiện, tính toán và chuyển tin mất tám giây, người ở đó có thể được báo trước khoảng mười hai giây. Chuyển căn nhà lại gần nguồn đến mức sóng chỉ mất năm giây, chính hệ thống ấy có thể báo muộn.
+
+  1:38   Và đây là lí do các kĩ sư cân nhắc từng giây. Chờ thêm dữ liệu có thể giúp ước tính tốt hơn, nhưng cũng làm mất thời gian phản ứng. Có thể tận dụng một thông điệp sớm để tự động giảm tốc tàu hay tạm dừng máy móc. Chiếc điện thoại đã thắng cuộc đua với một đợt sóng đang trên đường tới. Còn trận động đất thì đã bắt đầu từ trước đó.
+
+NGUỒN ĐỐI CHIẾU
+  https://www.shakealert.org/eew-research/caltech/infrastructure/
+  https://www.usgs.gov/media/images/earthquake-early-warning-basics-0
+
+─────────────────────────────────────────────────────────────────
+
+#016   Nước đọng trong chiếc túi trùm cành cây từ đâu tới?
+KHOA HỌC QUANH TA   /   Sinh học   ·   418 tiếng   ·   khoảng 2:01
+
+HÌNH DỰ KIẾN   Đối chiếu ảnh thí nghiệm của USGS với mô phỏng hai túi, một túi trùm lá và một túi rỗng. Vẽ bó mạch cùng khí khổng. Tách riêng hai bước bay hơi và ngưng tụ.
+
+LỜI ĐỌC
+  0:00   Một chiếc túi nhựa trong hoàn toàn khô được trùm quanh cành cây vẫn còn gắn với thân. Chỉ một lúc sau, trên thành túi xuất hiện những hạt nước li ti. Chúng lớn dần, nhập vào nhau rồi chảy xuống đáy. Trời chẳng mưa, cũng không có ai cầm bình tưới. Nước đã đi vào túi từ ngả nào?
+
+  0:17   Có người đoán hơi ẩm trong không khí vốn đã bị nhốt sẵn từ lúc buộc túi. Để kiểm tra, mình treo bên cạnh một túi giống hệt, chứa không khí mà không có cành lá. Hai túi ở cùng chỗ sáng dịu, lá khô từ đầu, miệng túi cách xa đất ướt. Chờ đủ lâu trong điều kiện thích hợp, túi có lá thường đọng nhiều nước hơn hẳn.
+
+  0:38   Chuyển sang góc nhìn từ dưới một chiếc lá. Xen giữa các tế bào bề mặt là những khe nhỏ có thể mở và khép, gọi là khí khổng. Khi các khe mở, khí carbon dioxide từ ngoài có đường đi vào bên trong lá, nơi cây cần nó để tạo chất hữu cơ nhờ ánh sáng. Hãy để ý hai tế bào có hình hơi giống hạt đậu bao quanh khe. Chúng thay đổi hình dạng, điều chỉnh độ rộng của lối đi chung giữa bên trong lá và khí trời.
+
+  1:04   Cũng qua những khe ấy, hơi nước có đường thoát ra ngoài. Nước ở các bề mặt ẩm bên trong lá bay hơi vào những khoảng chứa khí. Khi bên ngoài khô hơn, hơi nước khuếch tán ra. Bình thường gió đưa lượng hơi này đi mất nên bạn có đứng sát tán cây cũng khó nhìn thấy.
+
+  1:21   Trong túi thì khác. Hơi tích lại, độ ẩm tăng lên. Ở chỗ thành túi đủ mát, một phần hơi ngưng tụ thành những giọt mà bạn nhìn thấy lúc đầu. Nước lỏng bạn thấy trên nhựa đã trải qua một đoạn đường dưới dạng hơi vô hình. Trước đó, phần lớn nước được rễ lấy từ đất và đưa lên qua mạch gỗ.
+
+  1:40   Đừng lấy lượng nước hứng được trong vài phút rồi nhân thẳng lên để đoán cả ngày cây mất bao nhiêu. Chính chiếc túi đã làm thay đổi độ ẩm, nhiệt độ và luồng gió quanh lá. Mình tháo túi ra khi quan sát xong. Chỉ cần nhìn vài giọt nhỏ cũng đủ thấy giữa luống đất dưới chân và đám mây trên đầu có một con đường chạy xuyên qua cả thân cây.
+
+NGUỒN ĐỐI CHIẾU
+  https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+  https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle
+  https://www.usgs.gov/media/images/experiment-shows-result-plant-transpiration
+
+─────────────────────────────────────────────────────────────────
+
+#010   Trực thăng bay thế nào trong khí quyển loãng của Sao Hỏa?
+KHOA HỌC QUANH TA   /   Chinh phục không gian   ·   417 tiếng   ·   khoảng 2:01
+
+HÌNH DỰ KIẾN   Dùng mốc chuyến bay đầu của Ingenuity, so hai cột khí cùng thể tích và ảnh nhìn xuống bóng trực thăng. Nhấn mạnh mô hình lực nâng giản lược.
+
+LỜI ĐỌC
+  0:00   Có một đoạn phim quay chiếc trực thăng bé xíu nhấc mình lên khỏi mặt đất, đứng lơ lửng vài giây rồi hạ xuống gần đúng chỗ cũ. Chuyến bay ấy trông đơn giản đến mức một chiếc máy bay đồ chơi ngoài công viên cũng làm được. Chỉ có điều, dưới chân nó là đất Sao Hỏa.
+
+  0:17   Chiếc trực thăng mang tên Ingenuity có khối lượng khoảng một phẩy tám kilôgam. Trên Sao Hỏa, trọng lực tác dụng lên nó chỉ bằng hơn một phần ba so với khi ở Trái Đất. Nghe vậy, có vẻ các kĩ sư đã được tặng một lợi thế rất lớn. Thế rồi họ phải tính đến thứ ngay bên trên cánh quạt.
+
+  0:35   Hãy lấy hai chiếc hộp trong suốt có cùng thể tích. Một hộp chứa không khí sát mặt đất ở đây, hộp còn lại chứa khí quyển gần bề mặt Sao Hỏa. Nếu mỗi chấm đại diện cho cùng một khối lượng khí, hộp thứ hai trông gần như trống rỗng. Mật độ khí ở đó chỉ cỡ một phần trăm ở Trái Đất.
+
+  0:53   Muốn lơ lửng, cánh quạt phải liên tục làm một lượng khí chuyển động xuống dưới. Đổi lại, khí đẩy trực thăng lên. Khi mỗi vòng quay gặp quá ít khí, chỉ việc giảm nhẹ trọng lượng vẫn chưa đủ. Bạn có thể quét qua một vùng rộng hơn, hoặc khiến dòng khí đi xuống nhanh hơn. Ingenuity tận dụng cả hai cách. Hãy nhìn vệt màu theo đầu cánh. Nó quét qua cả một đĩa tròn rộng, trong khi thân máy bên dưới chỉ chiếm một góc nhỏ của chiếc đĩa đó.
+
+  1:20   Nhìn từ trên cao, hai bộ cánh có đường kính hơn một mét quay ngược chiều nhau. Cách bố trí này còn giúp hạn chế xu hướng thân máy xoay ngược lại khi động cơ kéo cánh. Nhưng quay nhanh đến đâu cũng có giới hạn. Đầu cánh đi nhanh hơn phần sát trục và có thể gặp rắc rối khi tiến gần tốc độ âm thanh địa phương.
+
+  1:40   Ngày mười chín tháng tư năm hai nghìn không trăm hai mươi mốt, chiếc máy nhỏ ấy đã bay lên khoảng ba mét. Ở một hành tinh xa đến mức người dưới đất chẳng thể điều khiển từng nhịp nghiêng theo thời gian thực, nó còn phải tự giữ thăng bằng. Vài giây cái bóng tách khỏi những chân đáp chính là khoảnh khắc cả bài toán đã có lời giải.
+
+NGUỒN ĐỐI CHIẾU
+  https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/
+  https://www.nasa.gov/solar-system/6-things-to-know-about-nasas-ingenuity-mars-helicopter/
+  https://science.nasa.gov/resource/first-video-of-nasas-ingenuity-mars-helicopter-in-flight/
+
+─────────────────────────────────────────────────────────────────
+
+#030   Vì sao dao cắt vào củ hành mà mắt bạn lại cay?
+KHOA HỌC QUANH TA   /   Bếp và hóa học   ·   412 tiếng   ·   khoảng 1:59
+
+HÌNH DỰ KIẾN   Một nửa khung giữ củ nguyên, nửa kia cắt qua tế bào. Hoạt họa các ngăn trong mô bị phá, phân tử dễ bay hơi trôi theo luồng khí đến màng nước mắt.
+
+LỜI ĐỌC
+  0:00   Bạn đứng cách thớt cả một cánh tay, con dao rõ ràng chỉ chạm vào củ hành. Vậy mà nơi phản ứng dữ dội nhất lại là đôi mắt. Nếu cầm nguyên củ hành chưa bóc và đưa đi ngang qua bếp, thường chẳng có chuyện gì. Nhát cắt đầu tiên đã thay đổi thứ gì nhanh đến vậy?
+
+  0:17   Hãy phóng lớn một lát hành cho tới khi những ô trong suốt xếp cạnh nhau hiện ra. Mỗi ô là một tế bào. Bên trong mô hành có những hợp chất chứa lưu huỳnh và các enzyme có thể biến đổi chúng. Khi cấu trúc tế bào còn nguyên, một phần các thành phần ấy được giữ ở những khu vực tách biệt.
+
+  0:36   Mỗi nhát dao xé rách vách và màng của hàng loạt tế bào cùng lúc. Dịch bên trong tràn ra, những chất trước đó ít gặp nhau giờ được trộn lại. Một enzyme bắt đầu biến đổi các hợp chất chứa lưu huỳnh, tạo ra những chất trung gian tồn tại rất ngắn.
+
+  0:51   Từ đây có nhiều con đường phản ứng. Trên nhánh mà ta đang theo dõi, một enzyme khác giúp tạo ra một chất dễ bay hơi có khả năng kích thích mắt. Các phân tử rời khỏi mặt cắt ướt, đi cùng luồng không khí trong bếp. Vì vậy bạn đâu cần chạm tay dính hành vào mắt mới thấy cay. Vị trí mắt còn cách củ hành khá xa, nhưng khoảng trống giữa hai nơi lại liên tục có không khí chuyển động.
+
+  1:15   Ở mặt trước của mắt có những đầu dây thần kinh cảm giác nhạy với chất kích thích. Khi tín hiệu được truyền đi, một phản xạ khiến tuyến lệ tiết thêm nước mắt. Lớp nước ấy giúp pha loãng và cuốn bớt chất gây kích thích trên bề mặt. Cảm giác đang buồn đến phát khóc và chuyện vừa xảy ra trên thớt đi tới cùng một kết quả bằng những con đường khác nhau.
+
+  1:37   Thử theo dõi những mũi tên không khí trong hai căn bếp. Ở một bên, luồng khí mang hơi hành đi khỏi chỗ người đứng. Ở bên kia, nó lại đưa hơi ấy thẳng lên mặt. Cùng một củ hành, hai người đứng hai bên bàn có thể trải nghiệm rất khác nhau. Thứ nối nhát dao trên thớt với giọt nước mắt của bạn chính là luồng khí mang những phân tử vô hình ấy.
+
+NGUỒN ĐỐI CHIẾU
+  https://news.wisc.edu/curiosities-why-do-onions-make-us-cry-when-we-cut-them/
+  https://doi.org/10.1038/419685a
+
+─────────────────────────────────────────────────────────────────
+
+#006   Vì sao phía quay lưng với Mặt Trăng cũng có triều cao?
+KHOA HỌC QUANH TA   /   Đại dương   ·   420 tiếng   ·   khoảng 2:02
+
+HÌNH DỰ KIẾN   Ba chấm gần, tâm và xa. Vẽ ba vectơ gia tốc cùng chiều, trừ vectơ ở tâm trước khi phóng đại hai vùng triều. Chuyển sang đường bờ thật.
+
+LỜI ĐỌC
+  0:00   Nếu Mặt Trăng kéo nước biển về phía nó, vùng biển ngay bên dưới có triều cao nghe rất hợp lí. Nhưng trong hình vẽ quen thuộc ở trường, phía bên kia Trái Đất cũng có một chỗ phình ra. Chẳng lẽ ở bên ấy, lực hút của Mặt Trăng bỗng biến thành lực đẩy?
+
+  0:16   Muốn gỡ nút thắt này, hãy tạm bỏ hết các lục địa và phủ lên Trái Đất một lớp đại dương đều. Đánh dấu ba điểm nằm trên một đường thẳng hướng về Mặt Trăng. Chấm xanh ở mặt biển gần nhất, chấm trắng tại tâm Trái Đất và chấm cam ở mặt biển xa nhất.
+
+  0:32   Bây giờ bật ba mũi tên thể hiện gia tốc do Mặt Trăng gây ra. Cả ba đều chỉ về một phía. Nhưng vì khoảng cách khác nhau, mũi tên xanh dài nhất, mũi tên trắng ngắn hơn một chút, còn mũi tên cam ngắn nhất. Hãy nhớ thật kĩ chi tiết này trước khi đổi góc máy.
+
+  0:49   Camera của chúng ta sẽ đi cùng tâm Trái Đất. Để biết mỗi điểm chuyển động ra sao so với camera, mình lấy gia tốc ở từng điểm trừ đi gia tốc ở tâm Trái Đất. Chấm xanh còn dư một đoạn hướng về Mặt Trăng. Ở tâm, kết quả bằng không. Chấm cam lại thiếu một đoạn. Trên màn hình, mũi tên còn lại của nó giờ hướng ra xa. Nếu thấy khó hình dung, hãy nhớ cảm giác ngồi trên xe đang tăng tốc, nhìn chiếc xe bên cạnh lùi dần trong cửa kính. Cả hai vẫn đang chạy về phía trước, chỉ có chiếc xe của bạn tăng tốc nhanh hơn.
+
+  1:22   Đó là tác dụng tạo triều của sự chênh lệch lực hấp dẫn trên một vật thể kích thước lớn. Ở hai bên sườn, tác dụng tương đối còn hướng nước về các vùng phình. Cả lớp đại dương lí tưởng có xu hướng bị kéo dài theo đường nối Trái Đất với Mặt Trăng.
+
+  1:38   Ra đến cảng cá thật, bạn sẽ gặp một câu chuyện phức tạp hơn. Mặt Trời cũng tạo triều. Độ sâu, hình dạng vịnh và chuyển động quay của Trái Đất đều ảnh hưởng tới cách nước dao động. Có nơi hai lần nước lớn rất khác nhau, có nơi nổi bật một lần trong ngày. Bức hình hai chỗ phình giải thích được nguồn gốc của lực. Muốn biết mấy giờ tàu vào cảng, ta vẫn cần bảng triều địa phương.
+
+NGUỒN ĐỐI CHIẾU
+  https://www.noaa.gov/education/resource-collections/ocean-coasts/tides
+  https://science.nasa.gov/moon/tides/
+
+─────────────────────────────────────────────────────────────────
+
+#022   Hydrogen có còn xanh khi dùng điện than?
+KHOA HỌC QUANH TA   /   Năng lượng tương lai   ·   414 tiếng   ·   khoảng 2:00
+
+HÌNH DỰ KIẾN   Vẽ máy điện phân màng trao đổi proton. Sau đó giữ nguyên máy, đổi giữa điện gió và điện than. Hiện đồ thị phát thải theo từng khâu, không gán số liệu địa phương.
+
+LỜI ĐỌC
+  0:00   Có hai bình hydrogen đặt cạnh nhau. Một bình được giới thiệu là xanh, bình kia thì không. Bạn mang hai mẫu khí tinh khiết vào phòng thí nghiệm, đo khối lượng phân tử và quan sát phổ. Mọi dấu hiệu cơ bản đều giống nhau. Vậy cái màu xanh mà người ta sẵn lòng trả thêm tiền để mua nằm ở đâu?
+
+  0:18   Hãy theo đường ống về chỗ sản xuất. Ở một nhà máy điện phân, nước đi vào, dòng điện chạy qua hệ thống, hai dòng khí ra riêng rẽ. Nếu đếm phân tử theo phản ứng tổng cộng, cứ hai phân tử nước được tách ra, ta thu được hai phân tử hydrogen và một phân tử oxygen. Carbon chẳng xuất hiện trong phép tính này.
+
+  0:37   Nhìn vào loại máy có màng trao đổi proton. Ở một phía của màng, nước nhường electron và tạo ra oxygen cùng các hạt mang điện dương. Những hạt này đi qua màng. Electron đi theo đường mạch điện bên ngoài. Khi chúng gặp nhau ở phía bên kia, các phân tử hydrogen hình thành. Màng còn giúp giữ hai dòng sản phẩm tách biệt. Nhờ vậy ta có thể thu riêng hydrogen để đưa tới nơi cần dùng làm nguyên liệu hay nhiên liệu.
+
+  1:02   Bây giờ ta chỉ đổi nguồn điện. Ở cảnh thứ nhất, máy nhận điện từ một trang trại gió. Ở cảnh thứ hai, lượng điện đó được cung cấp chủ yếu bằng cách đốt than. Đứng ngay sau máy, bạn vẫn chỉ thấy những bọt khí giống hệt nhau. Lùi máy quay về phía nhà máy điện, bức tranh phát thải mới bắt đầu khác.
+
+  1:21   Thử một phép tính giả định. Hai cơ sở dùng lượng điện bằng nhau cho mỗi kilôgam hydrogen. Nếu mỗi kilowatt giờ bên này gắn với lượng khí nhà kính cao gấp năm lần bên kia, phần phát thải do điện cũng cao gấp năm. Sau đó còn phải tính khâu xử lí nước, nén khí, lưu trữ và vận chuyển.
+
+  1:38   Nếu trong tương lai một khu công nghiệp muốn thay nguồn hydrogen đang dùng, câu hỏi đáng tiền sẽ là điện bổ sung đến từ đâu vào đúng những giờ máy chạy. Một hợp đồng ghi tổng điện tái tạo cả năm chưa kể hết chuyện xảy ra từng giờ. Hai bình khí nhìn giống nhau đến tận cấp độ phân tử vẫn có thể mang theo hai lịch sử sản xuất rất khác.
+
+NGUỒN ĐỐI CHIẾU
+  https://www.energy.gov/cmei/fuels/hydrogen-production-electrolysis
+
+─────────────────────────────────────────────────────────────────
+
+#026   Hố sụt mở ra sau một đêm đã hình thành bao lâu?
+KHOA HỌC QUANH TA   /   Địa chất   ·   420 tiếng   ·   khoảng 2:02
+
+HÌNH DỰ KIẾN   Cắt dọc đất sét phủ đá vôi. Tua nhanh dòng nước theo khe nứt, vật liệu rơi xuống, vòm rỗng tiến lên và mái sập. Đối chiếu mặt đất trước và sau.
+
+LỜI ĐỌC
+  0:00   Hãy hình dung chiều hôm qua, bãi cỏ này phẳng đến mức bạn có thể đặt một chiếc bàn ở bất cứ đâu. Sáng nay, giữa bãi cỏ xuất hiện một hố sâu gần tròn, thành dựng đứng. Nếu chỉ xem hai bức ảnh, bạn sẽ tưởng cả khối đất vừa bị ai mang đi trong đêm. Thật ra phần đầu của câu chuyện có thể dài hơn đời người.
+
+  0:20   Hãy cắt dọc bãi cỏ và lùi thời gian. Bên dưới lớp đất là đá vôi, trong đá có sẵn những khe nứt nhỏ. Nước mưa đi qua không khí rồi thấm vào đất, nơi rễ cây và sinh vật trong đất giải phóng carbon dioxide. Một phần khí hòa tan trong nước, tạo thành dung dịch có tính acid yếu. Đặt thêm một ống kính tí hon ngay ở đáy lớp đất, bạn sẽ thấy mỗi lần mưa lại có những giọt nước mới đi qua đúng lối cũ.
+
+  0:46   Dòng nước ấy len vào khe đá. Mỗi lần đi qua, nó có thể mang theo một lượng rất nhỏ vật chất hòa tan từ đá vôi. Điều đáng chú ý là nước lại thích đi theo những đường đã dễ đi. Khe rộng thêm cho phép nước chảy qua nhiều hơn, và qua thời gian một mạng lỗ rỗng có thể phát triển dưới chân ta.
+
+  1:06   Nhưng nếu bên dưới đã có khoảng trống, vì sao bãi cỏ cứ nằm yên? Hãy nhìn lớp đất phủ. Ở nơi đất có độ kết dính, nó có thể tạm bắc thành một cái vòm. Các hạt đất ở mặt dưới dần rơi xuống lỗ trong đá và bị nước mang đi, khiến khoảng rỗng bò ngược lên phía mặt đất.
+
+  1:24   Có lúc mái vòm còn lại quá mỏng để chịu tải phía trên. Một đợt mưa làm thay đổi lượng nước trong đất hoặc sự thay đổi của mực nước ngầm có thể góp phần đẩy hệ qua giới hạn. Phần đất còn treo phía trên đổ xuống. Đến đây người đứng ngoài vườn mới thấy mặt đất đột ngột sụp xuống.
+
+  1:42   Đổi lớp đất phủ thành cát tơi, vật liệu có thể lọt xuống từ từ khiến mặt đất võng dần thay vì đột ngột thủng một lỗ lớn. Và một hố trên phố còn có thể do đường ống hỏng cuốn trôi đất. Hai bức ảnh đầu chỉ cho biết lúc bề mặt thay đổi. Muốn truy nguyên nhân, phải nhìn vào cả những lớp nằm sâu bên dưới.
+
+NGUỒN ĐỐI CHIẾU
+  https://www.uky.edu/KGS/karst/karst_sinkhole.php
+  https://www.usgs.gov/water-science-school/science/sinkholes
+
+─────────────────────────────────────────────────────────────────
+
+#024   Hai người đứng cạnh nhau có nhìn cùng một cầu vồng?
+KHOA HỌC QUANH TA   /   Quang học   ·   427 tiếng   ·   khoảng 2:04
+
+HÌNH DỰ KIẾN   Dùng tia sáng đơn qua giọt cầu, sau đó chuyển sang nón góc khoảng 42° quanh tia đối Mặt Trời. Dịch hai vị trí mắt nhìn. Vẽ thứ tự màu cầu phụ.
+
+LỜI ĐỌC
+  0:00   Bạn và một người bạn đứng sát vai nhau, cùng nhìn lên một chiếc cầu vồng sau cơn mưa. Cả hai cùng chỉ vào một dải đỏ trên mái nhà phía xa. Nếu có thể đánh dấu từng giọt mưa đang gửi ánh sáng đỏ đến mắt mình, liệu hai người có đánh dấu trúng cùng một nhóm giọt nước không?
+
+  0:18   Trước hết, hãy quay lưng về phía Mặt Trời. Ánh nắng từ sau vai bạn chiếu vào một giọt nước phía trước. Lúc đi từ không khí vào nước, tia sáng đổi hướng. Một phần ánh sáng phản xạ ở mặt sau giọt, rồi đổi hướng thêm lần nữa khi đi ra ngoài. Giọt nước nhỏ vừa làm công việc của cả gương lẫn lăng kính. Nếu bạn lần theo đường tia trên hình, bạn sẽ thấy vì sao ta phải nhìn về phía có mưa, trong khi Mặt Trời lại ở sau lưng mình.
+
+  0:45   Ánh sáng trắng gồm nhiều màu, và nước làm các màu đổi hướng hơi khác nhau. Sau cả hành trình ấy, có những góc mà rất nhiều tia sáng đi ra gần nhau. Với màu đỏ của cầu vồng chính, hướng nhìn đến giọt nước tạo một góc khoảng bốn mươi hai độ so với đường kéo dài từ Mặt Trời qua đầu bạn về phía trước.
+
+  1:05   Mình buộc một sợi dây tưởng tượng theo hướng ấy rồi xoay quanh trục đi qua bóng đầu bạn. Đầu dây vẽ thành vòng tròn. Mỗi giọt nước nằm đúng hướng đều có thể gửi màu đỏ về mắt. Những giọt gửi màu tím lại nằm ở góc nhỏ hơn một chút. Vì vậy tím nằm phía trong, đỏ nằm phía ngoài.
+
+  1:23   Bây giờ bạn bước sang bên. Trục của chiếc nón tưởng tượng cũng đi cùng bạn. Những giọt vừa đúng góc lúc nãy có thể lệch khỏi vị trí cần thiết, trong khi nhóm giọt khác lại vừa khớp. Hai người nhìn thấy hai cung gần như chồng lên nhau trên nền trời, nhưng mỗi người nhận ánh sáng từ một tập hợp giọt có thể khác nhau.
+
+  1:42   Và nếu trên cao còn một cung mờ thứ hai, hãy nhìn thử thứ tự màu. Ở đó, ánh sáng đã phản xạ hai lần bên trong giọt trước khi thoát ra, khiến thứ tự bị đảo. Bây giờ thử giơ điện thoại lên giữa hai bạn và bấm máy. Cầu vồng trong ảnh thuộc về ai? Nó được tạo ra bởi những giọt nước gửi ánh sáng tới đúng vị trí ống kính.
+
+NGUỒN ĐỐI CHIẾU
+  https://www.weather.gov/fgz/Rainbow

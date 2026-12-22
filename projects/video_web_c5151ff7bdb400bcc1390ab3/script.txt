@@ -1,0 +1,87 @@
+# Cơn mưa nào cứ đến sáng lại tìm đường về nhà? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #16 · Radar phân cực kép nhận biết đàn dơi hang Bracken
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 14   •   90/100   •   486 tiếng   •   8 khung   •   ~2:20 theo mẫu   •   142.9 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Bảy giờ tối, một đốm màu nở ra trên màn hình radar thời tiết ở Texas. Tín hiệu mạnh đến mức nếu chỉ nhìn bảng màu, bạn có thể đoán bên dưới đang có mưa rào. Sáng hôm sau, khoảng bảy giờ, thứ đã bay đi tối qua lại kéo về. Nó còn nhớ chính xác đường về nhà.
+
+**Kiến thức:** So vệt radar sáng và tối
+
+**Hình ảnh & chuyển động:** Giữ hai ảnh radar cách nhau một đêm, che tên điểm xuất phát.
+
+### Khung 02 — 0:17   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Đây là hai lượt quan sát được cơ quan khí tượng Mỹ giới thiệu, cách nhau một đêm tháng bảy năm hai nghìn không trăm hai mươi. Tạm thời mình giấu tên nơi này. Bạn thử làm người trực dự báo. Có hai cách tìm thủ phạm. Xem đốm ấy di chuyển thế nào, hoặc hỏi kỹ hơn chiếc máy vừa phát hiện ra nó.
+
+**Kiến thức:** Thời điểm phản hồi tại Bracken
+
+**Hình ảnh & chuyển động:** Tách chuỗi tối 9 tháng 7 khỏi sáng hôm sau, đặt dấu ghim ở tâm.
+
+### Khung 03 — 0:36   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Trước hết là chiếc máy. Radar phát ra một xung sóng vô tuyến. Gặp thứ gì trên đường, một phần năng lượng có thể tán trở lại phía máy thu. Máy biết tín hiệu trở về mạnh đến đâu. Nhưng trong gói tín hiệu ấy chẳng có dòng nào ghi sẵn rằng tôi vừa va phải một giọt mưa.
+
+**Kiến thức:** Phản hồi radar và mưa
+
+**Hình ảnh & chuyển động:** Thay nhãn mưa trên bản đồ bằng độ mạnh của sóng trở về.
+
+### Khung 04 — 0:53   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Hãy nghĩ đến tiếng vỗ tay phía sau một bức màn. Một người vỗ tay rất to và cả đám đông vỗ tay nhỏ có thể cho bạn cảm giác ồn như nhau. Ở đây cũng vậy. Rất nhiều vật thể nhỏ cùng hiện diện trong vùng radar đang nhìn tới có thể tạo ra một mảng màu đậm đến bất ngờ.
+
+**Kiến thức:** Tán xạ từ nhiều loại mục tiêu
+
+**Hình ảnh & chuyển động:** Đổi một vùng giọt nước sang nhiều vật thể bé cùng phản hồi, giữ hai tổng có màu gần nhau.
+
+### Khung 05 — 1:11   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Có những radar còn gửi sóng với hai hướng dao động khác nhau rồi so tín hiệu trở về. Một vùng gồm nhiều giọt mưa khá giống nhau thường cho hai chuỗi tín hiệu biến đổi rất ăn khớp. Nếu thứ đang bay có đủ kiểu dáng, đổi tư thế liên tục, độ ăn khớp có thể giảm. Máy bắt đầu cho ta lý do nghi ngờ chữ mưa.
+
+**Kiến thức:** So phản hồi theo hai phân cực
+
+**Hình ảnh & chuyển động:** Xếp tín hiệu ngang dọc của các giọt tương tự rồi đổi thành nhiều tư thế.
+
+### Khung 06 — 1:30   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Nhưng muốn gọi đích danh thủ phạm, hãy xem lại bản đồ. Lúc đầu là một đốm nhỏ. Rồi nó nở thành vòng rộng dần, như có cả đám đông bay vòng quanh một điểm để lấy độ cao. Đặt vị trí tâm vòng lên bản đồ mặt đất. Bên dưới là cửa hang Bracken.
+
+**Kiến thức:** Hướng giãn và co của vùng phản hồi
+
+**Hình ảnh & chuyển động:** Tua vòng phản hồi mở rộng, đưa bản đồ hang Bracken từ dưới lên.
+
+### Khung 07 — 1:46   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đến chiều tối mùa hè, từ hang này, đàn dơi khổng lồ bay ra kiếm côn trùng. Chúng lượn vòng lấy độ cao rồi tỏa đi. Vì hang ở gần trạm radar và số dơi quá lớn, chính chuyến đi ăn tối ấy có thể tạo ra tín hiệu mạnh ngang một trận mưa rào. Đến gần sáng, chúng trở về hang.
+
+**Kiến thức:** Đối chiếu cửa hang và nhịp hoạt động
+
+**Hình ảnh & chuyển động:** Từ cửa hang ra đàn dơi, ghép cùng nhịp với vành radar mở rộng.
+
+### Khung 08 — 2:04   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Nếu chỉ đưa bạn một tấm ảnh, câu trả lời hợp lý là chưa biết. Nhưng ghép cả một đêm, thêm tấm bản đồ và giờ giấc sinh hoạt của đàn dơi, bạn đọc ra được hai chuyện trên cùng một chiếc máy. Lúc cả đàn đi ăn. Và lúc chúng về nhà đi ngủ.
+
+**Kiến thức:** Kết hợp bằng chứng để nhận diện đàn dơi
+
+**Hình ảnh & chuyển động:** Tắt lớp màu radar. Chừa lại tâm vòng trên bản đồ và đồng hồ bình minh.
+
+## Ghi chú biên tập
+Hai lượt quan sát Texas là thật. Phần radar phân cực kép là nguyên lý minh họa, không giả lập dữ liệu chẩn đoán riêng cho hôm ấy.
+
+## Số liệu và điều kiện
+Radar KEWX, tối 9/7 và sáng 10/7/2020 khoảng 19 giờ và 7 giờ địa phương. NWS mô tả phản hồi có thể đạt 40–50 dBZ, không phải lượng mưa.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NWS Austin/San Antonio · Hai lượt radar ở hang Bracken | https://preview.weather.gov/ewx/radar |
+| 2 | NWS Wilmington · Phân loại tín hiệu sinh vật | https://www.weather.gov/iln/birds |
+| 3 | JetStream Max: Dual Polarization · noaa.gov | https://www.noaa.gov/jetstream/dual-polarization |
+| 4 | Dual Polarized Radar · nssl.noaa.gov | https://www.nssl.noaa.gov/tools/radar/dualpol/ |
+| 5 | Next Generation Weather Radar (NEXRAD) · ncei.noaa.gov | https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar |

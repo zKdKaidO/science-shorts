@@ -1,0 +1,54 @@
+# Dải nước trông êm giữa hai hàng sóng có gì nguy hiểm?
+
+### Khung 01 — đám bọt   `0:00–0:11 · 36 tiếng`
+
+**Voice:** Sóng vào bờ. Sao đám bọt này lại trôi ra biển? Nhìn kỹ nhé. Giữa hai hàng sóng trắng xóa, có một dải nước trông êm đến lạ. Đám bọt vừa trôi qua đúng chỗ ấy.
+
+### Khung 02 — ngược chiều nhau   `0:11–0:28 · 54 tiếng`
+
+**Voice:** Nếu đứng trên cát, bạn dễ nhìn thấy những ngọn sóng đang vỡ. Còn để biết nước ngay dưới chân mình đi về đâu, ta cần nhìn lâu hơn một chút. Hai chuyển động ấy có thể ngược chiều nhau. Thử lần lượt bám theo đỉnh sóng, rồi theo đám bọt phía sau nó.
+
+### Khung 03 — dải cát nông   `0:28–0:42 · 49 tiếng`
+
+**Voice:** Hãy nhìn bãi biển từ bên cạnh. Dưới mặt nước có một dải cát nông chạy gần song song với bờ. Khi sóng từ ngoài khơi tiến vào vùng nông, chúng có thể dựng cao lên rồi vỡ, tạo thành những hàng bọt trắng mà bạn vừa nhìn thấy.
+
+### Khung 04 — vạch trung bình   `0:42–0:54 · 36 tiếng`
+
+**Voice:** Mỗi đợt sóng vỡ lại đẩy nước về bờ. Nhìn cây thước này nhé. Bỏ qua những lúc nước dâng lên rồi hạ xuống, vạch trung bình phía sau hàng sóng vỡ nhích lên một chút.
+
+### Khung 05 — bị ngắt   `0:54–1:04 · 38 tiếng`
+
+**Voice:** Đi dọc cồn cát đến dải nước tối, bạn sẽ thấy cồn bị ngắt một đoạn. Rãnh ở đây sâu hơn. Nhiều ngọn sóng đi qua mà chưa vỡ. Đó là lý do chỗ này ít bọt trắng.
+
+### Khung 06 — thấp hơn   `1:04–1:17 · 39 tiếng`
+
+**Voice:** Đặt cây thước thứ hai ở phía trong rãnh. Sóng đẩy ít nước vào hơn. So hai vạch trung bình, bạn thấy không? Vạch thứ hai thấp hơn. Chênh lệch nhỏ xíu ấy lại đủ làm nước chuyển động.
+
+### Khung 07 — chạy ngang   `1:17–1:30 · 43 tiếng`
+
+**Voice:** Thử hình dung bạn rót thêm nước vào một đầu khay. Nước lập tức dàn sang đầu kia. Ở bãi biển này, nước cũng chạy ngang sát bờ, từ hai phía về khoảng giữa. Hai dòng gặp nhau ngay trước cửa rãnh sâu.
+
+### Khung 08 — luồng hẹp   `1:30–1:42 · 42 tiếng`
+
+**Voice:** Nước dồn lại rồi chảy qua rãnh thành một luồng hẹp hướng ra xa bờ. Ta gọi đó là dòng chảy xa bờ. Bây giờ đặt đám bọt ban đầu vào luồng ấy. Bạn đã thấy đường đi của nó rồi đấy.
+
+### Khung 09 — giữ nổi   `1:42–1:56 · 50 tiếng`
+
+**Voice:** Nếu bị cuốn ra xa, đừng bơi ngược dòng. Càng cố bơi thẳng về bờ, bạn càng dễ kiệt sức. Hãy bình tĩnh, giữ nổi, vẫy tay và gọi cứu hộ. Nếu còn đủ sức, hãy bơi song song với bờ để ra khỏi luồng, rồi bơi chéo vào bờ.
+
+### Khung 10 — chưa đủ   `1:56–2:09 · 47 tiếng`
+
+**Voice:** Có phải cứ thấy một dải nước sẫm màu là ở đó có dòng chảy xa bờ? Chỉ một bức ảnh thì chưa đủ. Đáy biển đổi màu cũng có thể tạo thành một mảng tối. Lại có những dòng chảy rất khó nhận ra bằng mắt.
+
+### Khung 11 — đám bọt lúc đầu   `2:09–2:21 · 47 tiếng`
+
+**Voice:** Khi đi biển, hãy chọn nơi có cứu hộ, xem cờ cảnh báo và hỏi người trực ở bãi về điều kiện hôm ấy. Nhớ lại đám bọt lúc đầu nhé. Chỗ mình thấy ít sóng nhất vẫn có thể là nơi nước đang chảy rất mạnh.
+
+## Nguồn đối chiếu
+
+- 1–8 · Sóng vỡ không đều trên cồn, chênh lệch mực nước trung bình và dòng qua rãnh. https://www.weather.gov/safety/ripcurrent-science
+- 9 · Không chống dòng, giữ nổi, kêu cứu, bơi ra ngoài dòng nếu đủ sức rồi về chéo. https://www.nhc.noaa.gov/rip-currents/survive.html
+- 10–11 · Không phán đoán chỉ từ một dấu hiệu, hỏi người cứu hộ. https://www.noaa.gov/break-grip-of-rip
+- 8, 11 · Thử nghiệm màu xanh và khung nhìn từ bờ. https://oceanservice.noaa.gov/news/apr21/rip-current-forecast.html
+
+Đã đối chiếu cơ chế, dấu hiệu và hướng dẫn an toàn ngày 20/12/2026. Các độ cao trong mô hình được phóng đại.

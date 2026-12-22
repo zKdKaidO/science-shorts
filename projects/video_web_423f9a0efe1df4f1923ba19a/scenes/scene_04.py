@@ -1,0 +1,33 @@
+from math import sin, cos, pi, tau, sqrt, atan2, floor, ceil
+from core.visual import vector_layer, ease, cycle, look_at, Mesh3D, lighting
+from geometry.hinh_hoc import box_mesh, cylinder_mesh, sphere_mesh
+from core.engine import blit, text
+from core.the_chu import BV_XBOLD
+from core.cong_thuc import draw_formula
+
+def khung4(img, add, u, D):
+    t = u / D
+    with vector_layer(img) as d:
+        d.rect('071f27/295343/071a26', 0, 0, 1080, 1920)
+        z = 7.26
+        e = ease(u, z, z + 1.7)
+        f = ease(t, 0.63, 0.9)
+        for j in range(88):
+            d.oval('b5de80', j * 783 % 1170, 574 + j * 281 % 751, 12 + j % 16, 12, k=3, a=0.16 * (1 + 0.3 * sin(u + j)))
+        with d.group(0, 44, s=1, sy=0.91):
+            v = ease(t, 0.22, 0.87)
+            for j in range(4):
+                x = 622 + 198 * v - 55 * j
+                d.line(['8d8151', 'd5ae69', 'e6cd86', '5ab3b6'][j], 231 - j * 12, (134, 1266), (160, 917, x, 1218, x, 906), (x, 715, 222, 854, 134, 594))
+            for j in range(5):
+                x = 344 + 28 * j
+                d.line('f8e7ad', 17, (x - 80, 814), (x + 87, 874, x + 51, 1005, x - 56, 1041), a=ease(v, j * 0.2, j * 0.2 + 0.19) * 0)
+            d.oval('334432', 599, 931, 67, 26, a=1 - v)
+            d.rect('744328', 578, 828, 32, 101, a=1 - v)
+            for j in range(5):
+                d.oval('cadd67/408137', 589 + 47 * cos(j * 1.3), 813 + 45 * sin(j * 1.3), 61, 55, a=1 - v)
+            d.oval('fff8c1', 597, 914, 22)
+            d.oval('e85f2b', 597, 914, 12)
+            d.rect('102827', 640, 978, 280, 88, a=v * 0.88)
+    blit(img, text('Gốc cây cũ', BV_XBOLD, 44, (255, 245, 196)), 780, 974.02, v)
+    blit(img, text('Mô hình · không theo tỷ lệ', BV_XBOLD, 29, (209, 222, 211)), 540, 235, 0.85)

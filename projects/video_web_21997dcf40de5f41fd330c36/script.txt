@@ -1,0 +1,90 @@
+# Chỉ đo phần băng nhô lên, làm sao biết bên dưới dày bao nhiêu? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #17 · Cân bằng khối lượng nước bị chiếm chỗ với băng và tuyết
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:17 theo nhịp 20 phim gần nhất · 477 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:20.
+
+**Ý chính** — Cân bằng khối lượng nước bị chiếm chỗ với băng và tuyết.
+
+### Khung 01 — Tự quay   `[30 tiếng · 0:00–0:09]`
+
+**Voice:** Mình thả một khối trắng vào bể. Bạn đứng ngang mặt nước thì nhìn thấy cả phần chìm bên dưới. Bây giờ mình lấy tấm bìa che phần ấy đi.
+
+**Kiến thức:** Câu hỏi mở · Chỉ đo phần băng nhô lên, làm sao biết bên dưới dày bao nhiêu?
+
+**Hình ảnh & chuyển động:** Tự quay · khối nổi và bìa che, chuyển sang kích thước ví dụ.
+
+### Khung 02 — Đo nổi   `[35 tiếng · 0:09–0:19]`
+
+**Voice:** Mặt trên của khối nhô cao mười xentimét. Nếu đưa cho bạn một chiếc thước chỉ được đặt từ mặt nước trở lên, bạn có cách nào biết cả khối này dày bao nhiêu không?
+
+**Kiến thức:** Điều cần giải thích · Cân bằng khối lượng nước bị chiếm chỗ với băng và tuyết
+
+**Hình ảnh & chuyển động:** Đo nổi · đặt số 0 đúng đường nước, cho khán giả thấy chỉ 10 cm trước khi gỡ tấm che.
+
+### Khung 03 — 2D   `[67 tiếng · 0:19–0:38]`
+
+**Voice:** Bạn đừng đo ngay. Mình còn nợ bạn một thông tin. Cùng một thể tích, vật liệu làm khối này nặng bằng chín phần mười nước trong bể. Ta cũng cho nó có thành thẳng đứng như một viên gạch, nằm ngang thật cân bằng. Giờ mình chia chiều cao của viên gạch thành mười tầng bằng nhau. Bạn đoán mấy tầng sẽ nằm dưới đường nước?
+
+**Kiến thức:** Cùng một thể tích, vật liệu làm khối này nặng bằng chín phần mười nước trong bể.
+
+**Hình ảnh & chuyển động:** 2D · chia mười dải bằng nhau, gắn nhãn ví dụ lý tưởng.
+
+### Khung 04 — Mô hình   `[65 tiếng · 0:38–0:57]`
+
+**Voice:** Muốn nổi yên, khối ấy phải đẩy ra một lượng nước nặng bằng chính nó. Nguyên cả khối chỉ nặng bằng nước chứa trong chín tầng. Vậy khi chín tầng chìm, lượng nước bị đẩy ra đã vừa đủ. Tầng cuối cùng được phép nhô lên. Cái thước mười xentimét của bạn vừa đo trọn một tầng, nên cả mười tầng dày đúng một mét.
+
+**Kiến thức:** Cái thước mười xentimét của bạn vừa đo trọn một tầng, nên cả mười tầng dày đúng một mét.
+
+**Hình ảnh & chuyển động:** Mô hình · đổi chín dải nước sang cân thăng bằng rồi mở tấm bìa.
+
+### Khung 05 — Tư liệu   `[72 tiếng · 0:57–1:17]`
+
+**Voice:** Trên Bắc Băng Dương, có một chiếc thước làm việc từ tận ngoài không gian. Vệ tinh của NASA gửi những xung sáng màu xanh lục xuống rồi tính thời gian chúng quay về. Dọc đường bay có lúc nó gặp mặt băng, có lúc lại gặp khe nước hở giữa những tảng băng. Chính khe nước nhìn qua tưởng là chỗ thiếu dữ liệu lại cho ta một mốc rất quý.
+
+**Kiến thức:** Vệ tinh của NASA gửi những xung sáng màu xanh lục xuống rồi tính thời gian chúng quay về.
+
+**Hình ảnh & chuyển động:** Tư liệu · ảnh khe nước hở và quỹ đạo ICESat-2, xung là mô phỏng.
+
+### Khung 06 — Cắt lớp   `[69 tiếng · 1:17–1:37]`
+
+**Voice:** Lấy độ cao ở trên băng so với mực nước ngay gần đó, ta biết phần nổi cao bao nhiêu. Nhưng nếu bây giờ mình lén đặt thêm một lớp tuyết lên viên gạch của bạn thì sao? Khối phải chìm thêm một chút để đỡ sức nặng của tuyết. Trong khi đó, chiếc thước nhìn từ trên xuống lại gặp mặt tuyết trước cả khi gặp mặt băng.
+
+**Kiến thức:** Trong khi đó, chiếc thước nhìn từ trên xuống lại gặp mặt tuyết trước cả khi gặp mặt băng.
+
+**Hình ảnh & chuyển động:** Cắt lớp · khối hạ xuống, đỉnh tuyết lên cao, đánh dấu riêng hai mặt.
+
+### Khung 07 — 2D   `[67 tiếng · 1:37–1:57]`
+
+**Voice:** Đó là lý do người ta cần thêm thông tin về độ dày và độ đặc của lớp tuyết, cùng đặc tính của băng và nước biển. Hai nơi có mặt trên cao ngang nhau vẫn có thể chứa lượng băng khác nhau. Dùng chung mẹo nhân mười ở bể nước cho cả Bắc Băng Dương sẽ làm sai ngay chính tấm bản đồ mình muốn vẽ.
+
+**Kiến thức:** Phép tính giả định là khối nổi đều không có tuyết. Không dùng để đánh giá an toàn đi trên băng.
+
+**Hình ảnh & chuyển động:** 2D · hai cột cùng cao độ mặt tuyết, khác chiều dày băng.
+
+### Khung 08 — Dữ liệu thật   `[72 tiếng · 1:57–2:17]`
+
+**Voice:** Mình mở dãy bản đồ qua nhiều mùa đông. Hai mảng trông đều trắng xóa trên ảnh chụp thường, giờ hiện lên với hai bề dày khác nhau. Lúc đầu mình che phần dưới bể, bạn tưởng mình đã giấu mất thứ cần đo. Hóa ra thứ mình nhất định phải chừa lại cho bạn nhìn thấy, ngoài mặt trên khối băng, chính là một dải nước nhỏ ở ngay bên cạnh.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Cân bằng khối lượng nước bị chiếm chỗ với băng và tuyết
+
+**Hình ảnh & chuyển động:** Dữ liệu thật · chuỗi ICESat-2, giữ thang mét và nhãn thời gian.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Chuỗi dữ liệu 2018–2025 · ví dụ lý tưởng khối có khối lượng riêng bằng 9/10 nước, nhô 10 cm thì dày 1 m | [1] |
+
+**Giới hạn cần giữ** — Phép tính giả định là khối nổi đều không có tuyết. Không dùng để đánh giá an toàn đi trên băng.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA SVS · 29.12.2025 · NASA SVS · ICESat-2 Winter Sea Ice Thickness (2020-2025) | https://svs.gsfc.nasa.gov/5592/ |

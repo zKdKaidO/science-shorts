@@ -1,0 +1,18 @@
+Từ 10 vé thành 100 vé, cây bút nào đã thêm số 0?
+
+Sắc ký giấy có thể loại bớt mẫu mực khác, còn hai vệt giống nhau chưa chỉ được người cầm bút.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | ACS · Tách mực đen thành các dải màu | https://www.acs.org/education/activities/investigating-ink.html |
+| 2 | Vanderbilt · Tổ chức phép so mẫu mực | https://cdn.vanderbilt.edu/vu-studentorg/wp-content/uploads/sites/25/2019/02/14203228/VSVS-Manual-5th-grade-2019-2.pdf#page=19 |
+| 3 | Mystery Markers · acs.org | https://www.acs.org/education/activities/mystery-markers.html |
+
+
+Tư liệu
+Dùng diễn họa. Vẽ thí nghiệm giả định trên giấy mô phỏng để kiểm soát thứ tự mẫu và màu, tránh gán kết quả cho người thật.

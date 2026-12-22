@@ -1,0 +1,19 @@
+Chỉ đổi giấy dán tường, sao ong tưởng mình đã bay xa hơn?
+
+Ong báo hai khoảng cách khác nhau sau khi bay cùng một đường hầm, vì cảnh vật trôi qua mắt khác nhau.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Physiological Reviews · Đường hầm và hoa văn, hình 20 | https://journals.physiology.org/doi/10.1152/physrev.00005.2010 |
+| 2 | Science · Thước đo đường bay của ong | https://pubmed.ncbi.nlm.nih.gov/10657298/ |
+| 3 | PMC · Ảnh hưởng của cảnh quan tới ước lượng đường bay | https://pmc.ncbi.nlm.nih.gov/articles/PMC449896/ |
+| 4 | The Honey Bee Dance Language · content.ces.ncsu.edu | https://content.ces.ncsu.edu/honey-bee-dance-language |
+
+
+Tư liệu
+Dùng diễn họa. Vẽ mô phỏng để giữ đúng hai đầu thước và kiểm soát biến duy nhất là hướng vạch, minh họa hình học của đường bay.

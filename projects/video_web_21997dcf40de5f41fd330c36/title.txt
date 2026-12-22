@@ -1,0 +1,22 @@
+Chỉ đo phần băng nhô lên, làm sao biết bên dưới dày bao nhiêu?
+
+Từ một khối nổi trong bể kính đến dữ liệu laser ICESat-2: đường nước là mốc để suy ra bề dày băng, và lớp tuyết làm phép nhân mười đơn giản không còn đúng; nguồn NASA SVS, ICESat-2 Winter Sea Ice Thickness (2020-2025).
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA SVS · 29.12.2025 · NASA SVS · ICESat-2 Winter Sea Ice Thickness (2020-2025) | https://svs.gsfc.nasa.gov/5592/ |
+
+
+Tư liệu
+Khung 5, 0.00–3.83 s. Operation IceBridge, ảnh từ máy bay P-3B phía bắc Greenland. Cắt dọc, lia nhẹ và hạ sáng để đọc chữ. NASA / Jim Yungel — 20.03.2013 — https://commons.wikimedia.org/wiki/File:Large_open_lead_(8580960348).jpg — https://creativecommons.org/licenses/by/2.0/ — https://upload.wikimedia.org/wikipedia/commons/e/ed/Large_open_lead_%288580960348%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+
+Khung 8, 0.00–8.37 s. ICESat-2 Winter Sea Ice Thickness. Ba bản đồ tháng 3 năm 2020, 2023, 2025. Trích vùng trung tâm, giữ nguyên thứ tự và đơn vị của thang màu, dịch chú thích vùng ngoài tầm đo. NASA SVS / Kel Elkins — 29.12.2025 — https://science.nasa.gov/svs/icesat-2-winter-sea-ice-thickness-2020-2025/ — https://www.nasa.gov/nasa-brand-center/images-and-media/ — https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005592/is2_sea_ice_march-2020.jpg https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005592/is2_sea_ice_march-2023.jpg https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005592/is2_sea_ice_march-2025.jpg
+
+Khung 5 — bỏ ứng viên không xác minh được nguồn, chất lượng hoặc quyền.
+
+Khung 5 — bỏ ứng viên không xác minh được nguồn, chất lượng hoặc quyền.

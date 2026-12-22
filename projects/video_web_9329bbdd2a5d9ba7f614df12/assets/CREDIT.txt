@@ -1,0 +1,1 @@
+Dùng diễn họa. Vẽ đúng các kích thước và vận tốc của bài toán giả định bằng hình khối và mặt cắt nhìn thẳng, đồng hồ chỉ thời gian mô hình.

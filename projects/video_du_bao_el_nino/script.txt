@@ -1,0 +1,56 @@
+# Vì sao dự báo El Niño khó hơn khi đi qua mùa xuân?
+
+### Khung 01 — sáu tháng   `0:00–0:13 · 42 tiếng`
+
+**Voice:** Cùng dự báo trước sáu tháng, vì sao tháng hai thường khó hơn tháng bảy? Với El Niño, có một nút thắt nằm ngay giữa hai mốc này. Đó là mùa xuân ở Bắc bán cầu. Mùa xuân có gì đặc biệt?
+
+### Khung 02 — ấm thêm   `0:13–0:27 · 44 tiếng`
+
+**Voice:** Hãy tìm đường xích đạo trên bản đồ Thái Bình Dương. Màu đỏ ở đây có nghĩa là nhiệt độ mặt biển cao hơn mức thường gặp ở chính nơi đó, vào cùng thời điểm trong năm. Ta đang tìm phần ấm thêm ấy.
+
+### Khung 03 — bên trên   `0:27–0:38 · 37 tiếng`
+
+**Voice:** Một mảng nước đỏ trên bản đồ chưa đủ để kết luận El Niño đã hình thành. Ta còn phải ngẩng lên xem bầu không khí bên trên có thay đổi cùng vùng biển này hay không.
+
+### Khung 04 — yếu đi   `0:38–0:52 · 44 tiếng`
+
+**Voice:** Bình thường, gió gần mặt biển dọc xích đạo có xu hướng đẩy nước ấm về phía tây, về phía châu Á. Khi những luồng gió ấy yếu đi, nước ấm có thể lan trở lại về phía giữa và phía đông đại dương.
+
+### Khung 05 — tác động lên gió   `0:52–1:07 · 45 tiếng`
+
+**Voice:** Nơi mặt biển ấm lên, vùng mưa và không khí bốc lên cũng có thể dịch theo. Sự dịch chuyển ấy lại tác động lên gió. Khi hai bên cùng củng cố thay đổi ban đầu, một đợt nóng lên có cơ hội kéo dài.
+
+### Khung 06 — dấu hiệu   `1:07–1:23 · 52 tiếng`
+
+**Voice:** Vòng tác động qua lại ấy thay đổi theo mùa. Nhiều đợt El Niño đạt mức mạnh vào khoảng cuối năm rồi suy yếu trong những tháng sau. Quanh mùa xuân Bắc bán cầu, dấu hiệu của trạng thái cũ có thể mờ đi trong khi trạng thái mới chưa hiện rõ.
+
+### Khung 07 — nhạc nhỏ đi   `1:23–1:39 · 50 tiếng`
+
+**Voice:** Giống như nghe một giai điệu đang nhỏ dần trong căn phòng có người nói chuyện. Tiếng trò chuyện chẳng cần to thêm. Chỉ vì nhạc nhỏ đi, bạn đã khó đoán nốt kế tiếp. Trên biển, một phần tiếng ồn đó là những thay đổi ngắn ngày của gió.
+
+### Khung 08 — mười lần   `1:39–1:52 · 43 tiếng`
+
+**Voice:** Ta thử chạy một mô hình tưởng tượng mười lần. Mỗi lần thay đổi một chút nhiệt độ của nước bên dưới hoặc sức gió, trong phạm vi ta còn đo chưa chắc. Lúc đầu các đường dự báo gần như trùng nhau.
+
+### Khung 09 — rẽ xuống   `1:52–2:10 · 54 tiếng`
+
+**Voice:** Sau vài tháng, một nhóm đường hướng lên, một nhóm ở gần trung tính, có đường còn rẽ xuống. Độ rộng của chùm đường cho ta một gợi ý về mức bất định trong mô hình. Đó là lý do người dự báo quan tâm đến cả chùm, thay vì chọn đường đẹp nhất.
+
+### Khung 10 — dưới mặt biển   `2:10–2:27 · 54 tiếng`
+
+**Voice:** Các mô hình và từng năm vẫn có sự khác biệt. Có năm lượng nhiệt tích dưới mặt biển cho những manh mối đặc biệt hữu ích từ khá sớm. Khi có thêm quan trắc về nhiệt độ ở sâu bên dưới, người ta xem lại những hướng phát triển nào còn hợp lý.
+
+### Khung 11 — ngày phát hành   `2:27–2:41 · 45 tiếng`
+
+**Voice:** Nếu bản tin tháng này thay đổi so với tháng trước, hãy nhìn xem người ta vừa có thêm dữ liệu gì. Và nhớ xem cả ngày phát hành. Cùng dự báo trước sáu tháng, nhưng đâu phải sáu tháng nào cũng khó như nhau.
+
+## Nguồn đối chiếu
+
+1. NOAA Climate · Hai nguồn bất định vào mùa xuân · Khung 1, 3–7
+https://www.climate.gov/news-features/blogs/enso/why-making-el-nino-forecasts-spring-especially-anxiety-inducing
+2. NOAA · Nghiên cứu sai số trong dự báo ENSO cuối xuân · Khung 1, 6–11
+https://repository.library.noaa.gov/view/noaa/54881/noaa_54881_DS1.pdf#page=1
+3. NOAA/PMEL · Bản đồ quan trắc, hoạt họa và đồ thị lịch sử · Khung 2–5, 10
+https://pmel.noaa.gov/elnino/animations-graphics/
+4. NOAA Climate · Tín hiệu khí hậu và biến động ngắn hạn · Khung 7–9
+https://www.climate.gov/news-features/blogs/enso/enso-signal-and-noise

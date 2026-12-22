@@ -1,0 +1,11 @@
+Gõ bằng móng tay, sao điện thoại có lúc chẳng phản ứng?
+
+Bản đồ chênh lệch là mô hình. Hai điểm chạm chỉ để giảng thao tác phóng ảnh.
+
+Nguồn khoa học
+MIT · Cảm ứng điện dung và tác động của ngón tay
+https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work
+Infineon · Ma trận điện cực và cảm ứng điện dung tương hỗ, mục 3
+https://www.infineon.com/assets/row/public/documents/30/59/infineon-a-differentiated-hmi-solution-using-capacitive-touch-sensing-technology-whitepaper-en.pdf#page=4
+
+Minh họa và mô phỏng dựng bằng mã của Science Shorts. Không dùng tư liệu bên ngoài.

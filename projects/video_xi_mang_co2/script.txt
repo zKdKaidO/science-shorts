@@ -1,0 +1,56 @@
+# Lò xi măng dùng nhiệt sạch, vì sao vẫn thải CO₂?
+
+### Khung 01 — vẫn phát hiện   `0:00–0:16 · 51 tiếng`
+
+**Voice:** Hãy thử tắt hết những ngọn lửa đốt nhiên liệu trong một nhà máy xi măng. Thay vào đó, ta dùng điện từ nắng và gió để nung nguyên liệu tới đúng nhiệt độ cũ. Chiếc máy đo khí ở đầu ra vẫn phát hiện carbon dioxide. Từ đâu ra vậy?
+
+### Khung 02 — có sẵn   `0:16–0:29 · 44 tiếng`
+
+**Voice:** Quay lại chiếc xe chở đá vôi. Trong đá có rất nhiều calcium carbonate. Cái tên ấy nghe dài, nhưng lúc này ta chỉ cần nhớ một điều. Trong đá có sẵn carbon, từ rất lâu trước khi chiếc xe chạy vào nhà máy.
+
+### Khung 03 — ba nguyên tử   `0:29–0:43 · 40 tiếng`
+
+**Voice:** Trên hình có một nguyên tử calcium, một nguyên tử carbon và ba nguyên tử oxygen. Mình sẽ đánh dấu nguyên tử carbon ở giữa. Trong suốt câu chuyện này, bạn chỉ cần theo dõi xem chấm ấy đi đâu.
+
+### Khung 04 — hai phần   `0:43–0:56 · 42 tiếng`
+
+**Voice:** Những hạt cứng này gọi là clinker, thành phần chính của nhiều loại xi măng. Để tạo ra chúng, người ta phải nung đá vôi. Khi ấy, hợp chất chính trong đá tách thành hai phần. Bạn để ý chấm carbon nhé.
+
+### Khung 05 — Chấm carbon   `0:56–1:11 · 42 tiếng`
+
+**Voice:** Một nguyên tử calcium đi cùng một nguyên tử oxygen, tạo thành chất rắn. Chấm carbon của chúng ta đi cùng hai nguyên tử oxygen còn lại, tạo thành khí carbon dioxide. Đây, chấm ấy vừa theo dòng khí ra khỏi đá.
+
+### Khung 06 — năm mươi sáu   `1:11–1:25 · 45 tiếng`
+
+**Voice:** Bây giờ thử cân. Lấy đúng một trăm kilôgam calcium carbonate tinh khiết và nó vừa phân hủy hoàn toàn. Khi chỉ cân phần rắn còn lại, kim cân dừng ở khoảng năm mươi sáu kilôgam. Phần khối lượng còn thiếu có biến mất không?
+
+### Khung 07 — mười hai   `1:25–1:42 · 52 tiếng`
+
+**Voice:** Hãy nhìn riêng nhóm nguyên tử vừa bay đi. Carbon góp khoảng mười hai phần khối lượng. Hai nguyên tử oxygen, mỗi nguyên tử góp khoảng mười sáu phần. Cộng lại là bốn mươi bốn phần trong một trăm phần ban đầu. Vậy ta thu được khoảng bốn mươi bốn kilôgam khí.
+
+### Khung 08 — cả hai phần   `1:42–1:55 · 41 tiếng`
+
+**Voice:** Nếu thu đủ phần khí ấy rồi đặt cả hai phần lên cân, ta lại có xấp xỉ một trăm kilôgam như lúc đầu. Đá ngoài mỏ có tạp chất, và một bao xi măng còn có những thành phần khác.
+
+### Khung 09 — từ nhiên liệu   `1:55–2:10 · 48 tiếng`
+
+**Voice:** Bây giờ vẽ hai đường dẫn carbon vào nhà máy. Một đường từ nhiên liệu cung cấp nhiệt. Đường kia mang theo carbon nằm sẵn trong đá. Nguồn nhiệt sạch có thể xử lý phần đầu, trong khi phản ứng phân hủy vẫn diễn ra ở phần sau.
+
+### Khung 10 — thu giữ   `2:10–2:25 · 47 tiếng`
+
+**Voice:** Vì thế, có hướng nghiên cứu thay bớt clinker bằng vật liệu thích hợp mà vẫn bảo đảm độ bền. Một hướng khác là tách và thu giữ khí trước khi nó ra ngoài. Mỗi cách lại có yêu cầu riêng về thiết bị và năng lượng.
+
+### Khung 11 — tảng đá   `2:25–2:38 · 43 tiếng`
+
+**Voice:** Nếu muốn tìm dấu vết carbon của một cây cầu tương lai, ngoài hóa đơn năng lượng, hãy mở cả hồ sơ của những tảng đá đã đi vào lò. Chính chấm carbon trong đá đã trả lời cho câu hỏi lúc đầu.
+
+## Nguồn đối chiếu
+
+1. DOE · Phản ứng phân hủy đá vôi khi sản xuất clinker · Khung 1–5, 9
+https://www.energy.gov/cmei/ito/cement-and-concrete-manufacturing
+2. CIAAW · Ca ≈ 40, C ≈ 12, O ≈ 16. Tính tỉ lệ 56 và 44 theo khối lượng · Khung 5–8
+https://www.ciaaw.org/abridged-atomic-weights.htm
+3. IEA · Phát thải trong công nghiệp và các phương án giảm · Khung 9–11
+https://www.iea.org/files/0d0b4984-f391-44f9-854f-fda1ebf8d8df/Transforming_Industry_through_CCUS.pdf#page=42
+4. Commons · Ảnh nhà máy xi măng làm bối cảnh, không gán công nghệ sạch · Khung 1, 4
+https://commons.wikimedia.org/wiki/File%3ACement-plant.jpg

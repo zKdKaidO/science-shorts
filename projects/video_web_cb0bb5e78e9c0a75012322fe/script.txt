@@ -1,0 +1,86 @@
+# Một giây có gì mà đồng hồ phải đếm đến 32.768? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #15 · Bộ chia tần số và sai số đồng hồ thạch anh
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 50   •   90/100   •   488 tiếng   •   8 khung   •   ~2:20 theo mẫu   •   143.5 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Bảy giờ sáng, mình chỉnh hai chiếc đồng hồ trùng khít nhau. Một chiếc chuẩn. Chiếc kia có đúng một lỗi. Cứ mỗi giây, mảnh thạch anh bên trong rung thừa một nhịp. Bạn đoán bao lâu nữa thì hai chiếc đồng hồ lệch nhau trọn một giây? Một phút? Một giờ? Hay tới tận ngày mai?
+
+**Kiến thức:** Hai đồng hồ có nhịp khác nhau
+
+**Hình ảnh & chuyển động:** Hai mặt đồng hồ đặt cạnh nhau lúc bảy giờ, chừa ô dự đoán khi lệch một giây.
+
+### Khung 02 — 0:16   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đếm thử nhé. Một giây trôi qua. Chiếc đồng hồ lỗi đã thừa một nhịp mà kim hai bên nhìn vẫn y như nhau. Vì tiếng tích ta nghe mỗi giây thực ra nằm ở tận cuối một dây chuyền đếm rất dài. Muốn biết một nhịp bị thừa đáng giá bao nhiêu, phải mở nắp đồng hồ đi ngược vào trong.
+
+**Kiến thức:** Số chu kỳ mỗi giây
+
+**Hình ảnh & chuyển động:** Giữ khung hình ở giây đầu tiên, mở cửa sổ phóng đại bộ dao động.
+
+### Khung 03 — 0:34   `[72 tiếng · ~21.1 s]`
+
+**Voice:** Bạn đã từng nghe một chiếc âm thoa rung sau khi được gõ chưa? Trong rất nhiều đồng hồ đeo tay cũng có một cái chạc bé xíu như vậy, làm bằng thạch anh. Có một điều tiện vô cùng. Dùng điện, ta làm nó biến dạng rất nhẹ. Và khi nó rung, ta lại lấy được tín hiệu điện. Nhờ thế mạch vừa giữ cho nó rung, vừa đếm được nhịp.
+
+**Kiến thức:** Dao động của cộng hưởng thạch anh
+
+**Hình ảnh & chuyển động:** Đặt một âm thoa lớn cạnh tinh thể có hai nhánh cực nhỏ.
+
+### Khung 04 — 0:55   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Người ta chọn một nhịp rung hết sức kỳ quặc. Ba mươi hai nghìn bảy trăm sáu mươi tám lần trong một giây. Nếu đang thiết kế đồng hồ, mình sẽ thích một con số tròn hơn, chẳng hạn ba mươi nghìn. Nhưng hãy thử ngồi vào chỗ của mạch đếm. Trước mắt nó chỉ có một công việc cực kỳ dễ.
+
+**Kiến thức:** Tần số danh định
+
+**Hình ảnh & chuyển động:** Đặt số 32.768 trên màn hình, rút bớt chữ số đến khi chỉ còn tám.
+
+### Khung 05 — 1:13   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Đây là tám nhịp. Cứ nhận đủ hai nhịp, bạn gõ xuống bàn một cái. Bạn gõ được bốn cái. Người ngồi cạnh cũng chơi đúng luật ấy, nghe hai cái mới gõ một cái. Người thứ ba chỉ còn phải gõ đúng một lần. Từ tám xuống một, chỉ cần ba người biết đếm đến hai.
+
+**Kiến thức:** Chia đôi tần số
+
+**Hình ảnh & chuyển động:** Tám bóng sáng chạy thành bốn cặp rồi hai cặp, cuối cùng còn một đèn.
+
+### Khung 06 — 1:29   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Với ba mươi nghìn, cứ chia đôi mãi, một lúc bạn sẽ vướng số lẻ. Còn con số dài ngoằng lúc nãy, chia đôi đúng mười lăm lần thì vừa vặn còn một. Đến đây mạch mới báo cho bộ máy đẩy kim giây đi một nấc. Hóa ra con số khó đọc với mình lại quá tiện cho chiếc đồng hồ.
+
+**Kiến thức:** Mười lăm tầng chia
+
+**Hình ảnh & chuyển động:** Đánh số từng tầng chia, giữ con số lẻ cuối cùng của phép thử ba mươi nghìn.
+
+### Khung 07 — 1:47   `[52 tiếng · ~15.4 s]`
+
+**Voice:** Quay lại chiếc đồng hồ lỗi. Mỗi giây thật, nó lãi đúng một nhịp. Muốn lãi nguyên một giây, nó phải gom đủ ba mươi hai nghìn bảy trăm sáu mươi tám nhịp thừa. Vậy ta cũng phải đợi đúng chừng ấy giây. Đổi ra là chín giờ, sáu phút, tám giây.
+
+**Kiến thức:** Tích lũy chu kỳ thừa
+
+**Hình ảnh & chuyển động:** Bỏ một nhịp thừa vào khay mỗi giây, tua riêng khay cho đến khi đầy.
+
+### Khung 08 — 2:02   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Thế là bốn giờ sáu phút tám giây chiều, chiếc chuẩn vừa chỉ sang giây thứ tám, chiếc kia đã tới giây thứ chín. Từ bữa sáng đến gần hết ngày làm việc, chiếc đồng hồ ấy sai liên tục, mỗi giây sai một lần. Đến tận lúc này, tất cả những lần sai mới gom đủ cho bạn nhìn thấy một nấc kim.
+
+**Kiến thức:** Đổi sai lệch tần số thành sai số thời gian
+
+**Hình ảnh & chuyển động:** Từ bảy giờ sáng chạy tới 16 giờ 06 phút 08 giây, hai kim hiện lệch một nấc.
+
+## Ghi chú biên tập
+Đồng hồ thạch anh phổ biến có kim giây bước từng giây. Dùng sai lệch tần số không đổi để tính ví dụ, bỏ qua nhiệt độ và lão hóa.
+
+## Số liệu và điều kiện
+32.768 Hz = 2¹⁵ Hz. Ví dụ tự tính nếu nhanh 1 Hz thì chạy nhanh 1 s sau 32.768 s = 9 giờ 6 phút 8 giây, khoảng 2,64 s/ngày. NIST dùng ví dụ 0,1 Hz.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NIST · Sai số tần số và sai số thời gian | https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs |
+| 2 | Oregon State · Dao động và chia tần số | https://sites.science.oregonstate.edu/~giebultt/COURSES/ph412/Reading/412Ch10.pdf#page=26 |
+| 3 | Overview ‹ 32,768 Times Per Second — MIT Media Lab · media.mit.edu | https://www.media.mit.edu/projects/32768-times-per-second/overview/ |
+| 4 | Quartz Crystal Resonators and Oscillators · umbc.edu | https://umbc.edu/photonics/Menyuk/Phase-Noise/Vig-tutorial_8.5.2.2.pdf#page=86 |

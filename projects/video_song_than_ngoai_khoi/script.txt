@@ -1,0 +1,60 @@
+# Vì sao sóng thần có thể đi qua dưới tàu mà chẳng ai hay biết?
+
+### Khung 01 — gần bờ   `0:00–0:14 · 44 tiếng`
+
+**Voice:** Sóng thần vừa đi qua. Sao con tàu này hầu như không chao đảo? Giữa đại dương, người trên boong nhiều khi chẳng nhận ra nó. Thế mà khi tới gần bờ, chính đợt sóng ấy lại có thể tràn sâu vào đất liền.
+
+### Khung 02 — mũi tàu   `0:14–0:26 · 41 tiếng`
+
+**Voice:** Ta hay hình dung tàu gặp sóng là mũi tàu chồm lên, rồi cắm xuống. Muốn tàu nghiêng mạnh như thế, nước ở mũi và ở đuôi phải chênh nhau đủ lớn. Hãy thử kéo hai đỉnh sóng ra xa nhau.
+
+### Khung 03 — hàng trăm   `0:26–0:39 · 36 tiếng`
+
+**Voice:** Hai đỉnh sóng thần ngoài khơi có thể cách nhau hàng trăm kilômét. Con tàu dài cả trăm mét cũng chỉ chiếm một đoạn rất nhỏ. Mũi và đuôi tàu gần như cùng được nâng lên.
+
+### Khung 04 — mực nước   `0:39–0:51 · 38 tiếng`
+
+**Voice:** Nước dưới tàu lên xuống chậm và ít đến mức người trên tàu dễ bỏ qua giữa sóng gió. Để thấy tín hiệu ấy, ta thử nhìn vào đường ghi mực nước trong một khoảng thời gian dài.
+
+### Khung 05 — cột nước   `0:51–1:03 · 41 tiếng`
+
+**Voice:** Đừng chỉ nhìn mặt biển. Chuyển động của sóng dài lan xuống cả cột nước sâu bên dưới. Mặt biển chỉ nhô lên một chút, nhưng thử hình dung lượng nước đang chuyển động trên một vùng rộng đến thế nào.
+
+### Khung 06 — độ sâu   `1:03–1:17 · 45 tiếng`
+
+**Voice:** Bây giờ đi cùng sóng đến chỗ đáy biển nông dần. Với loại sóng dài này, tốc độ truyền phụ thuộc mạnh vào độ sâu. Ở ngoài sâu, sóng đi rất nhanh. Càng gần bờ, đáy biển càng gần mặt nước, sóng đi chậm lại.
+
+### Khung 07 — bốn nghìn mét   `1:17–1:35 · 52 tiếng`
+
+**Voice:** Ở vùng sâu bốn nghìn mét, sóng truyền đi gần hai trăm mét mỗi giây. Sang vùng chỉ sâu bốn mươi mét, tốc độ còn khoảng hai mươi mét mỗi giây. Nhìn hai hàng số nhé. Độ sâu giảm còn một phần trăm. Tốc độ chỉ giảm còn khoảng một phần mười.
+
+### Khung 08 — mười phút   `1:35–1:49 · 45 tiếng`
+
+**Voice:** Hình dung hai chiếc xe buýt cùng đi một tuyến, xuất phát cách nhau mười phút. Khi cả hai chạy nhanh, chúng cách nhau rất xa. Nếu cả tuyến cùng chạy chậm, vẫn cách nhau mười phút, khoảng cách tính bằng mét lại ngắn đi.
+
+### Khung 09 — co lại   `1:49–2:05 · 49 tiếng`
+
+**Voice:** Hai đỉnh sóng cũng vậy. Nếu thời gian giữa hai đỉnh gần như giữ nguyên, tốc độ giảm mười lần thì khoảng cách giữa hai đỉnh cũng co lại tương ứng. Nhìn từ bên cạnh, cả nhịp sóng bây giờ nằm gọn trong một đoạn biển ngắn hơn nhiều.
+
+### Khung 10 — Độ cao sóng   `2:05–2:16 · 38 tiếng`
+
+**Voice:** Năng lượng sẵn có giờ truyền chậm hơn qua vùng nước nông. Độ cao sóng có thể tăng mạnh. Tăng bao nhiêu còn tùy địa hình đáy, hình dạng bờ và lượng năng lượng bị mất dọc đường.
+
+### Khung 11 — dòng lũ   `2:16–2:28 · 37 tiếng`
+
+**Voice:** Đến bờ, nước đôi khi dâng nhanh như một dòng lũ. Có lúc nước rút trước, có lúc lại dâng trước. Đừng chờ thấy bức tường nước như trong phim mới tin vào cảnh báo sóng thần.
+
+### Khung 12 — mẩu nhỏ   `2:28–2:41 · 43 tiếng`
+
+**Voice:** Quay lại con tàu. Ở ngoài khơi, nó chỉ chiếm một mẩu nhỏ trên một con sóng rất dài. Khi vào gần bờ, con sóng ấy chậm lại, ngắn lại và có thể cao lên. Sức mạnh đã có từ ngoài biển xa.
+
+## Nguồn đối chiếu
+
+1. NOAA · Bước sóng, tốc độ, bảng độ sâu và hình chuyển vùng · Khung 2–10
+https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation
+2. NOAA · Khi đến bờ, dấu hiệu và giới hạn · Khung 10–12
+https://www.noaa.gov/jetstream/tsunamis/tsunami-inundation
+3. NOAA · Ảnh liên tiếp một đợt sóng tràn bờ tại Laie Point, kiểm ghi công ảnh gốc · Khung 11
+https://repository.library.noaa.gov/view/noaa/47432/noaa_47432_DS1.pdf#page=22
+4. Commons · Tàu container giữa đại dương, chỉ minh họa tỉ lệ · Khung 1–3
+https://commons.wikimedia.org/wiki/File%3A%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D0%BE%D0%B2%D0%BE%D0%B7_%D1%83_%D0%B2%D1%96%D0%B4%D0%BA%D1%80%D0%B8%D1%82%D0%BE%D0%BC%D1%83_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D1%96.jpg

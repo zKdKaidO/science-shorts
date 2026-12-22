@@ -1,0 +1,18 @@
+Mực khó rửa lại dễ tách khi tái chế giấy bằng bọt khí?
+
+Chữ có thể biến mất mà mực vẫn lẫn trong bột giấy. Bọt khí giúp tách loại hạt phù hợp ra khỏi bể.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | BioResources · Hạt mực gốc nước bám lại vào xơ | https://bioresources.cnr.ncsu.edu/resources/the-adsorption-mechanism-of-water-based-ink-particles-onto-cellulosic-fibers/ |
+| 2 | Paper Recycling · Flotation deinking · paper.gatech.edu | https://paper.gatech.edu/sites/default/files/2021-04/Recycled%20Paper%20Appendix.pdf#page=1 |
+| 3 | Recycling Equipment · wmich.edu | https://wmich.edu/pilotplants/recycling/equipment |
+
+
+Tư liệu
+Dùng diễn họa. Cắt lớp mô phỏng tuyển nổi theo thí nghiệm trong nguồn, giữ rõ sự khác nhau giữa mảnh mực và hạt cực mịn.

@@ -1,0 +1,88 @@
+# Một chiếc bật lửa đã làm lộ trí nhớ của kim loại thế nào? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #17 · Chuyển pha và hiệu ứng nhớ hình trong nitinol
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 42   •   90/100   •   485 tiếng   •   8 khung   •   ~2:20 theo mẫu   •   142.6 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Trên bàn họp có một dải kim loại gấp nếp như chiếc đàn xếp. Người thứ nhất kéo ra, bóp lại, chuyền cho người thứ hai. Cứ thế qua bao nhiêu bàn tay, nó vẫn chưa gãy. Mọi chuyện đang diễn ra đúng như người mang nó đến mong đợi. Cho đến khi một người trong phòng lấy ra chiếc bật lửa.
+
+**Kiến thức:** Dải hợp kim gấp nếp
+
+**Hình ảnh & chuyển động:** Dải xếp nếp đi qua nhiều bàn tay, dừng trước người cuối. Ghi minh họa lịch sử.
+
+### Khung 02 — 0:18   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Câu chuyện được kể lại từ một phòng thí nghiệm của Hải quân Mỹ vào đầu thập niên sáu mươi. Nhà nghiên cứu William Buehler đang làm việc với một hợp kim của niken và titan. Muốn cho mọi người thấy nó chịu được bao nhiêu lần uốn tới uốn lui, ông chuẩn bị dải kim loại có rất nhiều nếp gấp sát nhau.
+
+**Kiến thức:** Bối cảnh phát hiện
+
+**Hình ảnh & chuyển động:** Tua về bàn làm việc của William Buehler, so dải thẳng và dải đã gấp.
+
+### Khung 03 — 0:36   `[49 tiếng · ~14.5 s]`
+
+**Voice:** Hôm họp, người trợ lý mang mẫu đến thay ông. Một người dự họp dùng bật lửa hơ dải kim loại đang ép sát nếp. Dải kim loại tự duỗi ra. Chỉ cần nóng lên thôi, sao những chỗ đã bị gập lại biết đường mở ra cho đúng?
+
+**Kiến thức:** Phản ứng khi nhận nhiệt
+
+**Hình ảnh & chuyển động:** Quay lại bàn họp, xếp dải sát lại rồi cho nếp mở ra khi được hơ ấm.
+
+### Khung 04 — 0:50   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Nếu là dây chun, bạn buông tay thì nó bật trở lại ngay. Nếu là một đoạn dây kim loại thường đã bị bẻ gập hẳn, bạn buông tay, nếp gập cứ ở đó. Hợp kim có tên Nitinol này lại có thể giữ dáng bạn vừa nắn cho tới khi đủ nóng. Chìa khóa nằm ở một lần đổi chỗ của các nguyên tử.
+
+**Kiến thức:** Đối chiếu với đàn hồi thông thường
+
+**Hình ảnh & chuyển động:** Đối chiếu dây chun bật ngay, dây kim loại thường giữ nếp và mẫu nhớ hình chờ nóng.
+
+### Khung 05 — 1:09   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Lấy một sợi hợp kim đã được xử lý để có hình bông hoa khi ấm. Lúc nguội xuống qua vùng chuyển đổi, các nguyên tử dịch đi rất ít, nhưng cả mạng tinh thể đổi cách sắp xếp. Nhiều vùng nhỏ bên trong có thể nghiêng theo các hướng khác nhau. Bạn hãy để ý một vùng ngay chỗ cánh hoa cong nhất.
+
+**Kiến thức:** Hình dạng đã định trước
+
+**Hình ảnh & chuyển động:** Chuyển sang bông hoa mô hình. Từ một cánh hoa phóng vào các miền nghiêng đối nhau.
+
+### Khung 06 — 1:27   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Khi mình nắn cánh hoa ra thẳng, những vùng có hướng thuận với lực tác dụng lớn dần, chiếm chỗ của các vùng kia. Cả sợi dây đổi dáng theo. Bỏ tay ra, sự sắp xếp này có thể giữ nguyên. Nếu chỉ nhìn từ ngoài, lúc này chẳng có dấu vết gì cho thấy dây từng là một bông hoa.
+
+**Kiến thức:** Sắp xếp lại cấu trúc tinh thể
+
+**Hình ảnh & chuyển động:** Đặt lưới nét mảnh theo chiều dây, cho các miền thuận hướng mở rộng khi nắn.
+
+### Khung 07 — 1:45   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Nhưng khi đủ ấm, tinh thể đổi trở về kiểu ban đầu. Phần biến dạng do các vùng vừa đổi hướng được thu hồi, cánh hoa cong trở lại. Giờ thử một câu khó hơn. Nếu để nguội, bông hoa có tự duỗi thành sợi dây thẳng không? Với kiểu nhớ hình một chiều này, câu trả lời thường là không.
+
+**Kiến thức:** Trở về pha nhiệt độ cao
+
+**Hình ảnh & chuyển động:** Phục hồi cùng một kiểu mạng khi tăng nhiệt, làm nguội lần nữa và dừng.
+
+### Khung 08 — 2:03   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Muốn xem lại màn biểu diễn, ta phải dùng tay nắn nó lần nữa. Nghĩ đến cuộc họp đầu phim, có một chi tiết thật hay. Mọi người thử gập dải kim loại thật nhiều lần. Người cầm chiếc bật lửa tình cờ hỏi được điều ngược lại. Liệu nó có thể tự gỡ những nếp gập ấy không?
+
+**Kiến thức:** Phạm vi phục hồi hình dạng
+
+**Hình ảnh & chuyển động:** Đặt mẫu hoa cạnh dải gấp, tô mờ các bàn tay và giữ phần hình ban đầu.
+
+## Ghi chú biên tập
+Chuyện cuộc họp theo hồi thuật lịch sử. Dải kim loại trong phòng họp khác mô hình bông hoa. Minh họa hiệu ứng một chiều trong giới hạn hồi phục.
+
+## Số liệu và điều kiện
+Đầu thập niên 1960 theo tài liệu lịch sử. Không gán một nhiệt độ chuyển pha chung cho mọi hợp kim.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NNCI · The Story of Nitinol, dải gấp và cuộc họp | https://nnci.net/sites/default/files/2020-02/Story%20of%20Nitinol.pdf#page=2 |
+| 2 | NASA · Lịch sử và cơ chế hợp kim nhớ hình | https://ntrs.nasa.gov/api/citations/20205009686/downloads/Shape-Memory-Alloys_Book_Final.pdf#page=5 |
+| 3 | How Shape Memory Alloys work · depts.washington.edu | https://depts.washington.edu/matseed/mse_resources/Webpage/Memory%20metals/how_shape_memory_alloys_work.htm |
+| 4 | SMA Shape Training Tutorial · openlab.citytech.cuny.edu | https://openlab.citytech.cuny.edu/smaengine/files/2012/07/SMA-Shape-Training-Tutorial.pdf#page=23 |
+
+Nguồn chính https://nnci.net/sites/default/files/2020-02/Story%20of%20Nitinol.pdf

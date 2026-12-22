@@ -1,0 +1,19 @@
+Một giây có gì mà đồng hồ phải đếm đến 32.768?
+
+Nếu thạch anh dư một nhịp mỗi giây, từ bảy giờ sáng tới 16 giờ 06 phút 08 giây mới dư đủ một giây.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NIST · Sai số tần số và sai số thời gian | https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs |
+| 2 | Oregon State · Dao động và chia tần số | https://sites.science.oregonstate.edu/~giebultt/COURSES/ph412/Reading/412Ch10.pdf#page=26 |
+| 3 | Overview ‹ 32,768 Times Per Second — MIT Media Lab · media.mit.edu | https://www.media.mit.edu/projects/32768-times-per-second/overview/ |
+| 4 | Quartz Crystal Resonators and Oscillators · umbc.edu | https://umbc.edu/photonics/Menyuk/Phase-Noise/Vig-tutorial_8.5.2.2.pdf#page=86 |
+
+
+Tư liệu
+Dùng diễn họa. Mô phỏng cơ cấu thạch anh và bộ chia nhịp theo số liệu giả định, làm chậm dao động cho dễ thấy.

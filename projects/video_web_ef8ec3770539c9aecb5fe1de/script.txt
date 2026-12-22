@@ -1,0 +1,90 @@
+# Hố chỉ rộng hơn hai trăm mét, sao cả vùng sáu cây số lại lạnh đi? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #11 · Đất bị xới tơi giữ nhiệt ban đêm kém hơn
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:17 theo nhịp 20 phim gần nhất · 475 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:20.
+
+**Ý chính** — Đất bị xới tơi giữ nhiệt ban đêm kém hơn.
+
+### Khung 01 — Ảnh gốc   `[36 tiếng · 0:00–0:10]`
+
+**Voice:** Mình có hai tấm ảnh chụp cùng một góc Mặt Trăng. Bạn cứ nhìn vào chấm đen nhỏ làm mốc ở đây. Bây giờ mình đổi ảnh. Một vệt trắng vừa xuất hiện ngay bên cạnh.
+
+**Kiến thức:** Câu hỏi mở · Hố chỉ rộng hơn hai trăm mét, sao cả vùng sáu cây số lại lạnh đi?
+
+**Hình ảnh & chuyển động:** Ảnh gốc · cặp trước sau LRO, chọn địa vật tối có thật để căn.
+
+### Khung 02 — So ảnh   `[33 tiếng · 0:10–0:20]`
+
+**Voice:** Có một vật từ ngoài không gian đã đâm vào Mặt Trăng giữa hai lần chụp. Nếu muốn đo cái hố nó vừa đào được, bạn sẽ đặt hai đầu thước ở đâu?
+
+**Kiến thức:** Điều cần giải thích · Đất bị xới tơi giữ nhiệt ban đêm kém hơn
+
+**Hình ảnh & chuyển động:** So ảnh · căn hai hình theo mốc cũ, để người xem thử kéo thước qua vành hố mới.
+
+### Khung 03 — Ghép   `[71 tiếng · 0:20–0:40]`
+
+**Voice:** Nếu bạn đặt thước từ đầu này sang đầu kia của vệt trắng thì mình sợ bạn vừa đo nhầm. Phần sáng nổi bật từ xa chủ yếu là vật liệu bị cú đâm hất văng ra ngoài. Muốn tìm cái hố, mình phải phóng gần vào giữa vùng vừa bị xáo trộn, đến khi nhận được cả hai bên mép. Khoảng cách ấy vào khoảng hai trăm hai mươi mét.
+
+**Kiến thức:** Muốn tìm cái hố, mình phải phóng gần vào giữa vùng vừa bị xáo trộn, đến khi nhận được cả hai bên mép.
+
+**Hình ảnh & chuyển động:** Ghép · thu thước từ rìa tia sáng về mép hố, ghi xấp xỉ 222 m.
+
+### Khung 04 — Ảnh   `[67 tiếng · 0:40–1:00]`
+
+**Voice:** Chiếc tàu bay quanh Mặt Trăng đã chụp nơi này nhiều lần. Lần cuối còn thấy mặt đất cũ và lần đầu thấy vết mới giúp người ta khoanh được lúc xảy ra cú đâm, từ tháng tư đến tháng năm năm hai nghìn không trăm hai mươi bốn. Mình biết cái hố nằm đâu, rộng chừng nào. Giờ thử tắt ánh sáng Mặt Trời đi xem.
+
+**Kiến thức:** Lần cuối còn thấy mặt đất cũ và lần đầu thấy vết mới giúp người ta khoanh được lúc xảy ra cú đâm, từ tháng tư đến tháng năm năm hai nghìn không trăm hai mươi bốn.
+
+**Hình ảnh & chuyển động:** Ảnh · hai mốc tháng tư và tháng năm, chuyển sang đêm mô phỏng.
+
+### Khung 05 — Bản đồ   `[65 tiếng · 1:00–1:18]`
+
+**Voice:** Sang phần ban đêm, ta đổi sang thiết bị đo bức xạ nhiệt cũng ở trên con tàu ấy. Một vùng lạnh hiện lên quanh chiếc hố. Chỗ này lạnh hơn vùng bên cạnh khoảng chín độ C. Điều khiến mình phải lùi máy ra xa là để đo bề ngang vùng lạnh ấy, ta cần một cây thước dài tới hơn sáu cây số.
+
+**Kiến thức:** Điều khiến mình phải lùi máy ra xa là để đo bề ngang vùng lạnh ấy, ta cần một cây thước dài tới hơn sáu cây số.
+
+**Hình ảnh & chuyển động:** Bản đồ · Diviner, giữ thang màu và đơn vị đo chênh lệch.
+
+### Khung 06 — Tự quay   `[67 tiếng · 1:18–1:38]`
+
+**Voice:** Cú đâm mang theo rất nhiều năng lượng. Sao thứ lưu lại trên bản đồ nhiệt lại là một vùng lạnh? Bạn tưởng tượng hai hộp có cùng thể tích. Mình dằn cho bột đá ở hộp thứ nhất nằm thật chặt, còn hộp kia chỉ đổ nhẹ cho bột nằm xốp. Cùng một khoảng không gian sát mặt hộp, bên xốp chứa ít đá hơn hẳn.
+
+**Kiến thức:** Mình dằn cho bột đá ở hộp thứ nhất nằm thật chặt, còn hộp kia chỉ đổ nhẹ cho bột nằm xốp.
+
+**Hình ảnh & chuyển động:** Tự quay · hai hộp cát kín cùng dung tích, chú thích ví dụ về độ chặt.
+
+### Khung 07 — Cắt lớp   `[67 tiếng · 1:38–1:57]`
+
+**Voice:** Khi đêm xuống, bề mặt mất dần nhiệt ra không gian. Lớp đất tơi có ít vật chất để tích nhiệt trong cùng một thể tích, các hạt cũng tiếp xúc với nhau kém hơn, khiến nhiệt bên dưới khó truyền lên bù. Mà cú đâm đã làm xáo tung lớp đất bụi quanh hố, trên một vùng rộng hơn hẳn chỗ bị khoét sâu ở giữa.
+
+**Kiến thức:** So nhiệt ban đêm với xung quanh. Khoảng ngày do hai ảnh giới hạn.
+
+**Hình ảnh & chuyển động:** Cắt lớp · hạt đất thưa và sít, hai đường nhiệt ban đêm.
+
+### Khung 08 — Đối chiếu   `[69 tiếng · 1:57–2:17]`
+
+**Voice:** Bây giờ mình đặt cả hai cây thước về đúng vị trí. Cây ngắn nằm lọt giữa hai mép hố. Cây dài kéo qua cả vùng đất bị xới tơi. Lúc đầu, ta phải đợi có ánh sáng mới nhận ra chỗ Mặt Trăng vừa bị đâm trúng. Còn để thấy cú đâm ấy đã chạm tới tận đâu, lần này bóng đêm lại giúp mình nhìn xa hơn.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Đất bị xới tơi giữ nhiệt ban đêm kém hơn
+
+**Hình ảnh & chuyển động:** Đối chiếu · hai thước cùng tỷ lệ, phóng ô riêng cho hố.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| 11.04–22.05.2024 · hố McGetchin rộng 728 ft ≈ 222 m · vùng lạnh rộng 4 dặm ≈ 6,4 km · chênh 16 °F ≈ 8,9 °C | [1] |
+
+**Giới hạn cần giữ** — So nhiệt ban đêm với xung quanh. Khoảng ngày do hai ảnh giới hạn.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA · 16.09.2026 · NASA’s Moon Orbiter Spots New, ‘Once-in-Century’ Moon Crater - NASA Science | https://science.nasa.gov/solar-system/moon/nasas-moon-orbiter-spots-new-once-in-century-moon-crater/ |

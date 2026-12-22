@@ -1,0 +1,84 @@
+# Viên mưa đá đã nhỏ đi trước khi đo. Nó từng lớn đến đâu? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #19 · Kích thước mưa đá Vivian và giới hạn suy ngược khi băng tan
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 15   •   89/100   •   491 tiếng   •   8 khung   •   ~2:21 theo mẫu   •   144.3 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[49 tiếng · ~14.5 s]`
+
+**Voice:** Người nhặt được viên mưa đá này đã làm một việc rất hợp lý. Ông đem nó cất ngay vào tủ đông để chờ người tới đo. Rồi có một chuyện chẳng ai muốn xảy ra trong lúc giữ một kỷ lục bằng nước đá. Nhà ông mất điện.
+
+**Kiến thức:** Đo sau khi tan một phần
+
+**Hình ảnh & chuyển động:** Một chiếc thước kề bên viên đá trong ảnh mô phỏng, che số. Đèn tủ đông vụt tắt.
+
+### Khung 02 — 0:14   `[84 tiếng · ~24.5 s]`
+
+**Voice:** Hôm ấy là ngày hai mươi ba tháng bảy năm hai nghìn mười, ở thị trấn Vivian, bang Nam Dakota, nước Mỹ. Lúc nhân viên khí tượng đo được, viên đá vẫn còn rộng hơn hai mươi phân và nặng gần chín lạng. Cả một khối băng như thế vừa rơi từ trên trời xuống. Ban đầu nó còn lớn đến đâu? Cứ cộng lại phần nước đã tan là xong chứ gì? Có điều ai đã hứng nước từ lúc nó chạm đất?
+
+**Kiến thức:** Nơi và ngày thu mẫu
+
+**Hình ảnh & chuyển động:** Đưa bản đồ tới Vivian, hiện thước hai mươi phân và quả cân gần chín lạng.
+
+### Khung 03 — 0:38   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Người ta biết nó đã nhỏ đi đáng kể. Nhưng biết tủ đông từng mất điện đâu có nghĩa là biết chính xác bao nhiêu băng đã tan, hay bao nhiêu băng đã chuyển thẳng thành hơi. Vì vậy, hồ sơ ghi kích thước lúc đo. Đáng tiếc thật. Nhưng trong một viên mưa đá, còn có những dấu vết khác rất đáng đọc.
+
+**Kiến thức:** Kích thước và khối lượng
+
+**Hình ảnh & chuyển động:** Cho ba viên mô hình có bề mặt khác nhau tan dần về cùng một vạch.
+
+### Khung 04 — 0:57   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Mình đổi sang mặt cắt của một viên khác nhé. Ở giữa có một lõi nhỏ. Bao quanh nó là những vành băng, chỗ trắng đục như sữa, chỗ trong đến mức nhìn xuyên qua. Nếu đếm được năm vành, có thể kết luận viên đá đã bị thổi lên rồi rơi xuống trong mây năm lần không?
+
+**Kiến thức:** Cấu trúc lớp của mẫu minh họa
+
+**Hình ảnh & chuyển động:** Đổi sang một lát cắt điển hình, ghi rõ mẫu minh họa. Tô các vành trong và đục.
+
+### Khung 05 — 1:13   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Trong mây dông có những luồng khí đi lên đủ mạnh để giữ hạt băng ở trên cao. Xung quanh, rất nhiều giọt nước dù đã lạnh dưới không độ vẫn còn lỏng. Hạt băng va vào chúng. Từng giọt bám lên mặt hạt. Và ngay lúc này, có một cuộc đua quyết định màu của lớp băng sắp hình thành.
+
+**Kiến thức:** Dòng khí đi lên và nước siêu lạnh
+
+**Hình ảnh & chuyển động:** Đưa hạt vào dòng khí đi lên giữa vô số giọt lỏng, không vẽ vòng tròn quỹ đạo.
+
+### Khung 06 — 1:31   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Đó là cuộc đua giữa nước đang đông lại và những bọt khí nhỏ đang tìm đường thoát. Nước đông rất nhanh, nhiều bọt mắc kẹt. Ánh sáng gặp những bọt ấy bị tán ra nhiều hướng, làm cả lớp trắng đục. Nếu trên mặt viên đá còn một màng nước lỏng lâu hơn, khí kịp thoát, lớp băng có thể trong hơn.
+
+**Kiến thức:** Bọt khí trong băng
+
+**Hình ảnh & chuyển động:** Theo một bọt khí đang tìm đường ra. Chia đôi màn hình cho hai tốc độ đông.
+
+### Khung 07 — 1:49   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Giờ mình cho viên đá đi ngang qua đám mây. Vẫn gần như cùng độ cao, nhưng bên này có nhiều nước lỏng, bên kia ít hơn. Điều kiện đóng băng đã có thể thay đổi, tạo thêm một vành mới. Viên đá thậm chí chưa cần đi hết một chuyến lên rồi xuống nào cả.
+
+**Kiến thức:** Điều kiện đóng băng thay đổi
+
+**Hình ảnh & chuyển động:** Đưa hạt đi ngang qua vùng nhiều nước rồi ít nước. Kẻ đường độ cao làm mốc.
+
+### Khung 08 — 2:05   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Thế nên đếm vành không ra được số chuyến bay, cũng như nhìn lại chiếc tủ đông không tính ra được đường kính ban đầu. Nhưng một bọt khí nhỏ bị nhốt trong băng lại giữ được chuyện xảy ra trên trời. Ngay tại chỗ này, nước đã kịp đóng băng trước khi nó thoát ra.
+
+**Kiến thức:** Số đo thực và giá trị chưa biết
+
+**Hình ảnh & chuyển động:** Đặt cạnh nhau phiếu ghi kích thước và lát cắt minh họa, bỏ ô đếm số chuyến.
+
+## Ghi chú biên tập
+Không suy đoán kích thước ban đầu, quỹ đạo hay số vòng của viên Vivian. Mặt cắt là viên minh họa khác. Chỉ dùng tư liệu hoặc mô hình.
+
+## Số liệu và điều kiện
+Vivian, Nam Dakota, 23/7/2010. Đường kính đo 8 inch = 20,32 cm. Khối lượng 1,9375 pound ≈ 879 g. Dùng số tròn trong lời.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NWS Aberdeen · Phiếu đo và diễn biến ở Vivian | https://www.weather.gov/abr/vivianhailstone |
+| 2 | Hail Basics · nssl.noaa.gov | https://www.nssl.noaa.gov/education/svrwx101/hail/ |

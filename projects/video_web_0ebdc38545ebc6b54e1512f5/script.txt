@@ -1,0 +1,86 @@
+# 109 tỷ mét khối nước biến mất. Ai cân được ngần ấy nước dưới đất? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #04 · GRACE tách biến động nước ngầm khỏi thay đổi khối lượng khu vực
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 20   •   93/100   •   487 tiếng   •   8 khung   •   ~2:20 theo mẫu   •   143.3 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[71 tiếng · ~20.8 s]`
+
+**Voice:** Hãy tưởng tượng trước cửa nhà bạn có một khối nước hình lập phương. Đi bộ dọc một cạnh mất cả cây số. Ngẩng lên, nó cũng cao một cây số. Bây giờ hãy đặt thêm một trăm lẻ tám khối như vậy bên cạnh. Làm thế nào người ta phát hiện một lượng nước lớn đến thế đã biến mất, khi chẳng ai nhìn thấy mặt hồ nào cạn đi?
+
+**Kiến thức:** Quy đổi thể tích sang khối nước
+
+**Hình ảnh & chuyển động:** Dựng một khối nước cao ngang mây thấp, cho hiện các khối còn lại.
+
+### Khung 02 — 0:20   `[52 tiếng · ~15.4 s]`
+
+**Voice:** Ở vùng tây bắc Ấn Độ, người ta đã thấy dấu hiệu nước ngầm suy giảm. Bạn có thể thả dây xuống giếng để kiểm tra. Nhưng ngay cả khi biết mực nước tụt bao nhiêu ngay trong sân nhà, bạn vẫn còn rất xa con số cần tìm cho cả vùng.
+
+**Kiến thức:** Vùng nghiên cứu ở Ấn Độ
+
+**Hình ảnh & chuyển động:** Lật bản đồ tây bắc Ấn Độ, thay các khối xanh bằng giếng nước rải rác.
+
+### Khung 03 — 0:35   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Thử đặt hai hộp trong suốt cạnh nhau, một hộp rỗng, một hộp đầy sỏi. Đánh dấu cùng hai vạch trên thành. Để hạ mực nước từ vạch trên xuống vạch dưới, hộp đầy sỏi cần rút ít nước hơn. Một phần chỗ ấy đã có đá chiếm rồi. Dưới chân ta, khoảng trống chứa nước cũng thay đổi từ nơi này sang nơi khác.
+
+**Kiến thức:** Phân biệt trữ lượng và độ cao cột nước
+
+**Hình ảnh & chuyển động:** Rót cùng lượng nước vào hai hộp có các phần rỗng khác nhau.
+
+### Khung 04 — 0:54   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Nhóm nghiên cứu chọn một thứ mà nước nằm ở khe nào cũng có. Khối lượng. Dù bị vùi dưới đất, lượng nước ấy vẫn hút mọi vật ở xung quanh, kể cả một cặp vệ tinh đang bay nối đuôi nhau trên trời. Việc hai vệ tinh làm là liên tục đo xem chúng cách nhau bao xa.
+
+**Kiến thức:** Giới hạn quan trắc tại giếng
+
+**Hình ảnh & chuyển động:** Rút dây đo khỏi giếng rồi kéo thành đường nối hai vệ tinh GRACE.
+
+### Khung 05 — 1:11   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Giả sử đêm qua cả vùng nhận thêm rất nhiều nước. Chiếc đi đầu đến gần vùng có thêm khối lượng trước, được kéo về phía trước mạnh hơn một chút. Khoảng cách mở ra. Lát sau, chiếc đầu đã qua, bị kéo lại, còn chiếc sau được kéo tới. Khoảng cách thu hẹp. Những thay đổi nhỏ như thế giúp lập bản đồ lực hút.
+
+**Kiến thức:** Biến thiên lực hút và khoảng cách vệ tinh
+
+**Hình ảnh & chuyển động:** Cho hai vệ tinh vượt một vùng vừa nhận thêm nước, phóng đại thay đổi khoảng cách.
+
+### Khung 06 — 1:30   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Nhưng núi cũng hút. Sông cũng hút. Làm sao biết phần nào là nước ngầm? So nhiều tháng với nhau, phần lực hút của dãy núi gần như giữ nguyên sẽ ít ảnh hưởng đến chênh lệch. Còn lượng nước trong đất, trên mặt và những nơi khác, nhóm nghiên cứu phải dùng thêm dữ liệu và mô hình để tính riêng.
+
+**Kiến thức:** Tách các thành phần nước khác
+
+**Hình ảnh & chuyển động:** Chồng hai tháng lên nhau rồi lần lượt bỏ lớp núi, nước mặt, ẩm đất.
+
+### Khung 07 — 1:48   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Từ tháng tám năm hai nghìn lẻ hai đến tháng mười năm hai nghìn lẻ tám, lượng mưa hằng năm ở vùng nghiên cứu gần mức bình thường. Vậy mà sau khi tách các phần khác, họ ước tính lượng nước ngầm đã giảm ròng khoảng một trăm lẻ chín tỷ mét khối.
+
+**Kiến thức:** Khoảng thời gian đo GRACE
+
+**Hình ảnh & chuyển động:** Đưa dòng thời gian từ tháng tám đến tháng 10/2008, tạo dấu trừ cân bằng.
+
+### Khung 08 — 2:03   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Đấy là phần thiếu đi sau khi đã tính cả nước vào lẫn nước ra. Nếu hỏi sáng nay giếng nhà mình còn sâu bao nhiêu, bạn vẫn cần sợi dây. Nhưng để biết cả vùng đã mất bao nhiêu nước, một trong những thước đo hữu ích nhất lại căng giữa hai vật đang bay quanh Trái Đất.
+
+**Kiến thức:** Thay đổi trữ lượng trên cả khu vực
+
+**Hình ảnh & chuyển động:** Thu nhỏ khối nước cuối cùng thành dấu cách giữa hai chấm sáng.
+
+## Ghi chú biên tập
+Ước tính cho vùng tây bắc Ấn Độ giai đoạn nghiên cứu, không quy thành độ sâu một giếng, không gọi toàn bộ là lượng bơm.
+
+## Số liệu và điều kiện
+8/2002–10/2008, 109 km³ = 109 tỷ m³. Khối 1 km mỗi cạnh là quy đổi. Công bố Rodell và cộng sự 2009.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Nature · Thay đổi trữ lượng nước ngầm ở Ấn Độ | https://www.nature.com/articles/nature08238 |
+| 2 | NASA · Kết quả GRACE tại Ấn Độ | https://science.nasa.gov/svs/groundwater-depletion-in-india-revealed-by-grace/ |
+| 3 | The Gravity of Water · science.nasa.gov | https://science.nasa.gov/earth/earth-observatory/the-gravity-of-water/ |
+| 4 | Frequently Asked Questions · grace.jpl.nasa.gov | https://grace.jpl.nasa.gov/about/faq/ |

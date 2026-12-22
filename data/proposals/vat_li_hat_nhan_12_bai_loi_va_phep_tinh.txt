@@ -1,0 +1,268 @@
+﻿VẬT LÍ HẠT NHÂN    /    12 VIDEO    /    LỜI ĐỌC CHỜ DUYỆT
+Bản 1    •    Giờ trên mỗi khung là dự kiến. Chỉ đọc các đoạn có mốc thời gian.
+Số bài dùng để tra cứu trong bản thảo. Khi dựng, giữ chính tả trên hình, dùng J và đọc joule là “jun”.
+
+007    1:58    Vì sao vài hạt bật ngược từ lá vàng lại làm lộ hạt nhân?
+015    2:00    Thêm một neutron, carbon có còn là carbon?
+023    2:02    Còn một phần tư carbon-14, mẩu gỗ này bao nhiêu tuổi?
+031    2:00    120 viên xúc xắc giúp ta hiểu chu kì bán rã thế nào?
+039    2:00    Hạt nhân helium có đủ 4 hạt, vì sao cân lại nhẹ hơn?
+047    2:04    Xoài chiếu xạ có trở thành nguồn phóng xạ không?
+055    2:01    Máy PET ghép hai chớp sáng thành ảnh bằng cách nào?
+063    2:01    Alpha, beta và gamma qua điện trường, tia nào đi thẳng?
+071    2:02    Thứ gì thực sự quay turbine trong nhà máy điện hạt nhân?
+079    2:04    Vì sao Mặt Trời sáng hàng tỉ năm mà không cần oxygen để cháy?
+087    2:02    Lùi xa gấp đôi, số đếm bức xạ có giảm đúng 4 lần?
+095    2:00    Có thể đổi thẳng từ becquerel sang sievert không?
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#007    Vì sao vài hạt bật ngược từ lá vàng lại làm lộ hạt nhân?
+Bài 21 +    /    1:58 dự kiến
+
+TRÊN HÌNH    Chùm hạt tới → đếm chớp ở nhiều góc → tua chậm một hạt quay đầu vì lực đẩy điện. Hình phóng đại, không theo tỉ lệ.
+
+LỜI ĐỌC
+
+0:00    Bạn ném cả nắm bi vào một tấm rèm. Gần như tất cả bay xuyên qua và rơi xuống phía bên kia. Bỗng một viên quay ngược lại, rơi ngay dưới chân bạn. Nếu muốn biết bên trong tấm rèm có gì, bạn sẽ nhìn theo đám đông, hay tua chậm đường bay của đúng viên bi vừa quay lại?
+
+0:18    Hơn một thế kỉ trước, hai nhà vật lí Geiger và Marsden gặp một chuyện tương tự. Tấm rèm là một lá vàng cực mỏng. Những viên bi là các hạt alpha mang điện dương. Khi một hạt đập vào màn phủ chất phát sáng, người ta thấy một chớp nhỏ qua kính hiển vi. Thay đổi vị trí quan sát và đếm chớp ở từng góc, họ biết có bao nhiêu hạt đi về mỗi phía.
+
+0:40    Nếu điện tích dương của nguyên tử trải đều khắp một vùng rộng, hạt alpha lao nhanh qua đó thường chỉ bị bẻ hướng chút ít. Trong mô phỏng nhìn từ trên xuống, đúng là phần lớn hạt đi qua gần như thẳng. Một số hạt lệch đi. Và rất hiếm khi, có hạt bị bẻ ngoặt về phía xuất phát.
+
+0:58    Hãy tua lại đúng đường bay hiếm hoi đó. Hạt alpha đang tiến rất gần một vùng mang nhiều điện tích dương. Hai điện tích cùng dấu đẩy nhau. Càng tới gần, lực càng mạnh. Nếu đường bay gần như đâm thẳng vào tâm vùng này, hạt có thể chậm lại rồi quay đầu dù chưa hề chạm một bề mặt cứng nào.
+
+1:16    Bây giờ cho hai hạt tới lệch tâm một chút, rồi lệch thêm chút nữa. Quỹ đạo cong ít dần. Nếu vùng tích điện dương rất nhỏ so với cả nguyên tử, xác suất đi sát nó cũng rất thấp. Một vùng dương nhỏ xíu như vậy giải thích được cả biển chấm sáng phía trước lẫn vài chấm lẻ loi phía sau.
+
+1:35    Từ những phép đếm ở nhiều góc, Rutherford đi tới mô hình nguyên tử có một hạt nhân rất nhỏ, mang điện dương và chứa gần hết khối lượng nguyên tử. Thử tưởng tượng người quan sát lúc đó chỉ đặt màn ở ngay phía trước để hứng nơi sáng nhất. Họ sẽ đếm được rất nhiều hạt, nhưng có lẽ lại bỏ lỡ chính những hạt kể cho mình nghe nhiều nhất về cấu trúc bên trong.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#015    Thêm một neutron, carbon có còn là carbon?
+Bài 21 +    /    2:00 dự kiến
+
+TRÊN HÌNH    ¹²₆C và ¹³₆C cùng Z = 6. Với ¹³₇N, số neutron bằng 13 − 7 = 6. Lấy đi 1 electron tạo C⁺. Với ¹⁴₆C, số khối bằng 6 + 8 = 14.
+
+LỜI ĐỌC
+
+0:00    Trước mặt bạn có ba chiếc hộp đựng ba nguyên tử đã giấu tên. Chiếc thứ nhất có mười hai hạt trong lõi. Chiếc thứ hai có mười ba. Chiếc thứ ba cũng có mười ba. Nếu được chọn hai hộp chứa cùng một nguyên tố, bạn có đặt cược vào cặp cuối cùng không?
+
+0:16    Mở nắp nào. Mình tô đỏ proton mang điện dương, tô xám neutron trung hòa điện. Hộp đầu tiên có sáu viên đỏ và sáu viên xám. Sang hộp thứ hai, vẫn sáu đỏ nhưng có thêm một xám. Còn hộp cuối cùng chứa bảy đỏ và sáu xám. Bây giờ nhìn lại bảng tuần hoàn, bạn muốn đổi đáp án chứ?
+
+0:34    Ô số sáu là carbon. Ô số bảy là nitrogen. Số proton trong hạt nhân quyết định nguyên tố nằm ở ô nào. Thế nên hai hộp đầu cùng là carbon, dù tổng số hạt trong lõi khác nhau. Người ta gọi hai phiên bản này là hai đồng vị, lần lượt mang tên carbon mười hai và carbon mười ba. Còn hai chiếc hộp cùng ghi mười ba lúc đầu thì sao?
+
+0:56    Ta thử đọc kí hiệu của hộp thứ ba nhé. Số mười ba ở trên bên trái là tổng số proton và neutron. Số bảy ở dưới cho biết riêng số proton. Vậy có bao nhiêu neutron? Lấy mười ba trừ bảy, còn sáu. Đúng sáu viên xám lúc mở nắp. Hai hộp cuối chỉ giống nhau về số khối. Một bên là carbon mười ba, bên kia là nitrogen mười ba.
+
+1:17    Giờ mình giữ nguyên hạt nhân của hộp đầu, nhưng lấy bớt một electron ở lớp vỏ. Cả nguyên tử ban đầu trung hòa điện nay mang điện dương. Nó có nhảy sang ô thứ bảy vì điện tích tăng lên không? Đếm lại những viên đỏ trong lõi. Vẫn là sáu. Ta vừa tạo ra một ion của carbon.
+
+1:35    Bây giờ mình trả electron về chỗ cũ và đổi câu đố. Nếu trong lõi có sáu proton và tám neutron thì đây là gì? Sáu proton vẫn cho ta carbon. Cộng thêm tám neutron, số khối bằng mười bốn. Đó là carbon mười bốn, đồng vị giúp người ta ước tính tuổi của gỗ cổ. Lần tới, nếu chỉ được mở một ngăn để đoán tên nguyên tố, bạn biết mình cần tìm ngăn đựng những viên màu nào rồi đấy.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#023    Còn một phần tư carbon-14, mẩu gỗ này bao nhiêu tuổi?
+Bài 23 +    /    2:02 dự kiến
+
+TRÊN HÌNH    100% → 50% → 25%. Hai chu kì cho 2 × 5 730 = 11 460 năm theo mô hình. Tách tuổi vòng gỗ, lúc đốt và lúc xây nhà.
+
+LỜI ĐỌC
+
+0:00    Giả sử một nhà khảo cổ tìm được mẩu than củi dưới nền nhà cũ. Phòng thí nghiệm báo tỉ lệ carbon mười bốn còn khoảng một phần tư so với mức ban đầu ước tính. Một phép nhân rất ngắn cho ta ngay một con số. Nhưng con số đó là tuổi của ngôi nhà, của đám lửa hay của một vòng gỗ?
+
+0:19    Khi cái cây còn sống, nó liên tục lấy carbon dioxide từ không khí để tạo chất hữu cơ. Trong số rất nhiều nguyên tử carbon đi vào thân cây, có một lượng nhỏ carbon mười bốn mang hạt nhân không bền. Cây tiếp nhận thêm carbon mới trong khi một số hạt nhân cũ vẫn tiếp tục phân rã.
+
+0:36    Hãy tập trung vào một vòng gỗ vừa hình thành. Khi phần gỗ ấy ngừng trao đổi carbon với môi trường, lượng carbon mười bốn trong đó tiếp tục giảm, còn carbon bền vẫn được giữ lại nếu mẫu được bảo quản tốt. So tỉ lệ hai loại với nhau, người ta có một chiếc đồng hồ nằm ngay bên trong thớ gỗ.
+
+0:55    Trên màn hình có một đám chấm sáng đại diện cho carbon mười bốn. Sau khoảng năm nghìn bảy trăm ba mươi năm, trung bình còn một nửa. Thêm từng ấy thời gian nữa, ta lại chia đôi phần còn lại. Một nửa của năm mươi phần trăm là hai mươi lăm phần trăm. Lúc này ta có một phần tư ban đầu, ứng với khoảng mười một nghìn bốn trăm sáu mươi năm trong mô hình đơn giản.
+
+1:18    Đến đây, khoan ghi năm xây nhà lên biển bảo tàng. Khí quyển trong quá khứ đâu phải lúc nào cũng có cùng tỉ lệ carbon mười bốn. Các nhà khoa học dùng những mẫu có tuổi lịch đã biết, chẳng hạn các vòng cây đếm được, để xây dựng đường hiệu chuẩn. Một kết quả đo khi quy ra năm lịch có thể cho một khoảng tuổi, đôi lúc còn có nhiều khoảng phù hợp.
+
+1:40    Còn một cái bẫy cuối cùng nằm ngay dưới nền nhà. Nếu người xưa đem đốt một khúc gỗ lấy từ lõi cây đã sống hàng trăm năm, vòng gỗ đó có thể già hơn đám lửa rất nhiều. Đồng hồ này cho ta thông tin về lúc carbon được giữ lại trong mẫu. Muốn biết thời điểm dựng nhà, nhà khảo cổ còn phải đọc cả vị trí và câu chuyện của mẩu than.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#031    120 viên xúc xắc giúp ta hiểu chu kì bán rã thế nào?
+Bài 23 +    /    2:00 dự kiến
+
+TRÊN HÌNH    120 × 5/6 = 100. Lượt 4 còn trung bình 120 × (5/6)⁴ ≈ 58, lượt 8 còn khoảng 28. Tách đường kì vọng khỏi kết quả của từng lần mô phỏng.
+
+LỜI ĐỌC
+
+0:00    Trên khay có một trăm hai mươi viên xúc xắc. Mình đánh dấu một viên màu vàng rồi nhờ bạn đoán sau mấy lần lắc nó sẽ biến mất. Luật chơi chỉ có một dòng. Sau mỗi lần lắc, viên nào ra mặt sáu sẽ bị lấy khỏi khay. Những viên còn lại được lắc tiếp. Bạn chọn lượt nào cho viên màu vàng?
+
+0:19    Lượt đầu, dự kiến khoảng hai mươi viên rời cuộc chơi. Nhưng ở lượt tiếp theo ta chỉ còn khoảng một trăm viên để lắc, nên số bị lấy đi trung bình giảm xuống còn gần mười bảy. Nếu bạn cứ trừ đều hai mươi viên mỗi lượt, đến lần thứ sáu chiếc khay đáng lẽ phải trống trơn. Nhìn xem, vẫn còn khá nhiều.
+
+0:38    Mỗi viên có năm cơ hội trên sáu để ở lại sau một lượt. Muốn tính số còn lại trung bình, mình cứ nhân tiếp với năm phần sáu. Sau bốn lượt, dự kiến còn khoảng năm mươi tám viên, gần một nửa ban đầu. Sau tám lượt, còn chừng hai mươi tám viên. Thử lại với mười hai nghìn viên, đường biểu diễn tỉ lệ còn lại thường bám sát đường dự kiến hơn.
+
+1:00    Chúng ta vừa mô phỏng một đặc tính quan trọng của phân rã phóng xạ. Với rất nhiều hạt nhân cùng loại, ta có thể dự báo khá tốt phần còn lại sau một khoảng thời gian. Khoảng thời gian để số hạt nhân chưa phân rã trung bình giảm còn một nửa được gọi là chu kì bán rã.
+
+1:17    Giờ chỉ còn một nhóm nhỏ và viên vàng vẫn ở trên khay. Nó đã thoát tám lượt liên tiếp. Có phải lần sau cơ hội xuất hiện mặt sáu sẽ cao hơn để bù lại? Với xúc xắc cân đối, mỗi lượt độc lập, cơ hội vẫn là một phần sáu. Một hạt nhân thuộc loại đang xét cũng chẳng có chiếc đồng hồ đếm ngược riêng để báo nó đã quá hạn.
+
+1:39    Ngoài tự nhiên, phân rã xảy ra liên tục trong thời gian, chẳng cần ai lắc khay. Hãy chạy lại trò chơi lần nữa. Viên vàng có thể biến mất ngay ở lượt đầu, trong khi hình dáng đường cong của cả khay vẫn rất quen thuộc. Bạn có thể thắng khi dự báo số đông mà chẳng có cách nào bảo đảm đoán đúng số phận của riêng một viên.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#039    Hạt nhân helium có đủ 4 hạt, vì sao cân lại nhẹ hơn?
+Bài 22 +    /    2:00 dự kiến
+
+TRÊN HÌNH    Khối lượng hạt rời ≈ 4,031883 u. Hạt nhân ≈ 4,001506 u. Lấy hiệu ≈ 0,030377 u. Nhân 931,494 MeV/u được khoảng 28,3 MeV. Dùng số chưa làm tròn khi tính.
+
+LỜI ĐỌC
+
+0:00    Trên một chiếc cân tưởng tượng, mình đặt hai proton và hai neutron cách xa nhau, tất cả đều đứng yên. Ghi lại tổng khối lượng. Trên chiếc cân thứ hai là hạt nhân của đồng vị helium bốn gồm đúng hai proton và hai neutron ấy đã liên kết với nhau. Bốn hạt vẫn đủ, thế mà bên thứ hai lại nhẹ hơn. Có phải chiếc cân bị lỗi?
+
+0:20    Trước khi trả lời, mình sẽ đổi sang một câu hỏi khác. Nếu muốn tháo hạt nhân helium ấy thành bốn hạt tự do rồi đưa chúng ra xa nhau, bạn có phải cung cấp năng lượng không? Câu trả lời là có. Khi các hạt ở rất gần nhau trong hạt nhân bền, tương tác hạt nhân giữ chúng trong một trạng thái có năng lượng thấp.
+
+0:40    Hãy hình dung một viên bi nằm dưới đáy hõm. Bạn phải bỏ công đưa nó lên mặt bàn. Chiều ngược lại, khi bi lăn xuống và nằm yên dưới đáy, phần năng lượng chênh lệch phải truyền đi đâu đó. Hình ảnh này giúp ta theo dõi mức năng lượng, dù lực giữ các hạt trong lõi nguyên tử khác hẳn trọng lực kéo viên bi.
+
+1:00    Khi hình thành hạt nhân, bức xạ hoặc các hạt khác có thể mang năng lượng đi. Lúc cân, ta chỉ đặt hạt nhân lên đĩa. Năng lượng nghỉ của nó thấp hơn tổng năng lượng nghỉ của bốn hạt rời. Nếu tính cả phần đã truyền ra ngoài, năng lượng toàn hệ vẫn được bảo toàn.
+
+1:17    Giờ nhìn hai số trên cân, cùng tính bằng đơn vị khối lượng nguyên tử. Lấy tổng khối lượng bốn hạt rời trừ đi khối lượng hạt nhân, ta được độ hụt khối, xấp xỉ không phẩy không ba đơn vị khối lượng nguyên tử. Theo hệ thức của Einstein, nhân phần chênh lệch này với bình phương tốc độ ánh sáng, ta được năng lượng liên kết, khoảng hai mươi tám phẩy ba triệu electron volt.
+
+1:40    Nếu bạn bấm ra một số hơi khác, hãy xem lại tên cột trong bảng tra. Khối lượng nguyên tử helium trung hòa còn tính cả hai electron. Chiếc cân của mình chỉ so các hạt trong lõi nên phải dùng đúng khối lượng hạt nhân. Bốn hạt vẫn đủ. Chính độ lệch trên cân cho biết năng lượng tối thiểu cần để tách chúng ra xa nhau.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#047    Xoài chiếu xạ có trở thành nguồn phóng xạ không?
+Bài 24 +    /    2:04 dự kiến
+
+TRÊN HÌNH    Theo một thùng xoài và vị trí nguồn gamma. Phóng to lớp electron rồi chuyển vào hạt nhân. Phân biệt chiếu xạ với nhiễm bẩn phóng xạ.
+
+LỜI ĐỌC
+
+0:00    Một thùng xoài đi qua cơ sở chiếu xạ trước khi xuất khẩu. Bạn nhìn thấy kí hiệu xử lí trên bao bì và tự hỏi, nếu tia đã xuyên qua lớp vỏ, liệu quả xoài có mang theo thứ gì tiếp tục phát tia trên đường về nhà? Muốn trả lời, hãy theo dõi hai thứ riêng biệt. Năng lượng đi đâu? Còn chất phát ra tia ở đâu?
+
+0:20    Trước hết hãy nhìn hình cắt ngang một hệ thống dùng tia gamma. Nguồn phát được quản lí trong khu vực chuyên dụng, còn thực phẩm đi qua vùng nhận bức xạ theo quy trình kiểm soát. Thùng xoài không chạm vào chất phóng xạ. Các photon truyền năng lượng cho vật chất trên đường đi, trong đó có mô quả và cả những sinh vật nhỏ có mặt bên trong.
+
+0:42    Với năng lượng thích hợp, bức xạ có thể làm bật electron khỏi nguyên tử và gây ra những thay đổi hóa học. Tổn thương ở vật chất di truyền có thể khiến một số côn trùng mất khả năng sinh sản hoặc làm giảm số lượng vi sinh vật. Mục tiêu và liều xử lí được lựa chọn tùy loại thực phẩm và yêu cầu cụ thể.
+
+1:02    Hãy phóng to một nguyên tử trong quả xoài. Bật một electron ra khỏi lớp vỏ là một chuyện. Làm thay đổi hạt nhân để nó trở thành một hạt nhân phóng xạ lại là chuyện khác. Với những phương pháp và mức năng lượng được phép dùng để chiếu xạ thực phẩm, quá trình xử lí không làm cho quả xoài trở nên phóng xạ.
+
+1:22    Để thấy sự khác biệt, hãy nghĩ tới lúc bạn chụp X-quang. Chùm tia đi qua cơ thể trong lúc máy hoạt động. Khi máy dừng, chùm tia ấy cũng dừng theo. Bạn có thể mang phim về nhà, còn tia X thì không. Còn nếu một chất phóng xạ thực sự bám vào vật, ta đang nói về nhiễm bẩn phóng xạ, một tình huống khác hẳn.
+
+1:42    Trở về thùng xoài, kí hiệu trên nhãn cho bạn biết sản phẩm đã trải qua một công đoạn xử lí. Nó cũng chẳng hứa rằng đồ ăn có thể để mãi hay bỏ qua bảo quản và vệ sinh. Quả xoài vẫn tiếp tục chín và tiếp xúc với môi trường. Điều nó mang theo từ căn phòng kia là kết quả của quá trình xử lí, chứ chẳng mang theo nguồn phát.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#055    Máy PET ghép hai chớp sáng thành ảnh bằng cách nào?
+Bài 24 +    /    2:01 dự kiến
+
+TRÊN HÌNH    Một cặp đầu dò → một đường. Mỗi photon xấp xỉ 511 keV khi hủy cặp gần như đứng yên. Đối chiếu đo thời gian bay và tích lũy nhiều hướng, dùng dữ liệu mô phỏng.
+
+LỜI ĐỌC
+
+0:00    Trên vòng tròn này, hai đèn chớp gần như cùng lúc. Nếu mình nhờ bạn đánh dấu nơi vừa phát ra tín hiệu, có lẽ bạn sẽ chấm vào chính giữa hai đèn. Nhưng thử nhìn xem. Mình dời điểm phát sang bên trái, vẫn đúng hai đèn ấy sáng lên. Vậy bằng cách nào máy chụp có thể dựng được cả một bức ảnh?
+
+0:19    Đây là mô hình máy PET. Trước khi chụp, người ta đưa một lượng nhỏ chất đánh dấu vào cơ thể theo chỉ định chuyên môn. Chất này mang một đồng vị phóng xạ có thể phát ra hạt gọi là positron. Tùy chất được chọn, nó tập trung nhiều hay ít ở từng mô, giúp ta theo dõi một quá trình đang diễn ra trong cơ thể.
+
+0:39    Trong kiểu phân rã ta đang xét, positron được phát ra và đi một quãng ngắn trong mô. Positron có cùng khối lượng với electron nhưng điện tích trái dấu. Khi đã chậm lại và gặp một electron, hai hạt có thể hủy cặp, thường tạo thành hai photon năng lượng cao bay theo hai hướng gần như ngược nhau.
+
+0:58    Thử che đi một nửa vòng máy. Một đầu dò ghi nhận tín hiệu, nhưng photon có thể đã đến từ nhiều hướng. Mở nửa vòng còn lại ra, ta thấy đầu dò phía đối diện cũng vừa sáng. Máy kiểm tra xem hai tín hiệu có đến đủ gần nhau về thời gian và có năng lượng phù hợp hay không.
+
+1:17    Nối hai điểm vừa sáng bằng một đường thẳng. Vị trí hủy cặp nhiều khả năng nằm đâu đó gần đường ấy. Chỉ biết hai đèn nào sáng thì chưa thể chốt một điểm. Một số máy còn so xem bên nào nhận trước để thu hẹp vùng tìm kiếm. Giờ cho chạy tiếp hàng nghìn sự kiện. Vùng có nhiều đường đi qua theo những góc khác nhau bắt đầu gợi ra nơi có nhiều chất đánh dấu. Thuật toán còn phải xử lí cả tín hiệu tán xạ và những cặp ghép nhầm.
+
+1:44    Bức ảnh cuối cùng cho biết chất đánh dấu tập trung ở đâu. Mô hoạt động bình thường cũng có thể sáng lên, nên bác sĩ cần thêm bối cảnh để đọc ảnh. Quay lại hai đèn ban đầu. Một cặp cho ta một đường. Rất nhiều cặp ở đủ góc mới giúp ta dựng hình.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#063    Alpha, beta và gamma qua điện trường, tia nào đi thẳng?
+Bài 23 +    /    2:01 dự kiến
+
+TRÊN HÌNH    Bản trên âm, bản dưới dương. ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. Số khối 226 − 4 = 222 và số proton 88 − 2 = 86. Beta trừ tăng Z thêm 1. Gamma giữ A, Z.
+
+LỜI ĐỌC
+
+0:00    Từ một chiếc hộp trong mô phỏng, ba chùm bức xạ hẹp cùng bay ra theo phương ngang. Mình bật điện trường giữa hai bản kim loại. Một vệt cong lên, một vệt cong xuống, vệt còn lại cứ thế đi thẳng. Chỉ từ hướng rẽ ấy, bạn có thể đoán đâu là tia alpha, đâu là beta trừ và đâu là gamma?
+
+0:19    Trước tiên hãy đọc dấu trên hai bản. Bản phía trên mang điện âm, bản dưới mang điện dương. Một hạt mang điện dương đi ngang qua sẽ chịu lực hướng lên trên. Với hạt mang điện âm, hướng lực đảo lại. Còn bức xạ không mang điện sẽ không bị điện trường đều bẻ hướng theo cách này.
+
+0:36    Vệt đi lên là hạt alpha, gồm hai proton và hai neutron. Đó chính là một hạt nhân helium bốn. Khi cụm này rời đi, số khối giảm bốn, số proton giảm hai. Hãy nhìn ví dụ radium trên màn hình. Hai trăm hai mươi sáu trừ bốn còn hai trăm hai mươi hai. Tám mươi tám proton trừ hai còn tám mươi sáu. Lùi hai ô trên bảng tuần hoàn, ta gặp radon.
+
+0:58    Vệt đi xuống trong thí nghiệm này là beta trừ, tức electron phát ra khi một neutron trong hạt nhân biến đổi thành proton, đồng thời sinh ra electron và một phản neutrino. Tổng số proton cộng neutron vẫn giữ nguyên, nhưng số proton tăng thêm một. Vậy nguyên tố mới tiến một ô. Electron ấy được tạo ra trong quá trình biến đổi hạt nhân.
+
+1:19    Còn vệt đi thẳng là photon gamma. Hạt nhân đang ở trạng thái kích thích có thể chuyển về mức năng lượng thấp hơn và phát photon. Số proton, số neutron vẫn như cũ. Nếu chỉ nhìn tên nguyên tố và số khối trước sau, bạn có thể bỏ lỡ cả một lần phát bức xạ.
+
+1:36    Bây giờ mình đảo dấu hai bản. Hai chùm hạt đi vào sau đó cong về phía ngược lại, còn đường của gamma vẫn thẳng. Ngoài ba loại đã chọn, còn có những hạt trung hòa khác cũng đi thẳng được, nên một đường thẳng riêng lẻ chưa đủ để nhận dạng mọi loại bức xạ. Nhưng với ba ứng viên đã biết hôm nay, hướng rẽ đã giúp ta đọc ra ba kiểu thay đổi hoàn toàn khác nhau trong lõi nguyên tử.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#071    Thứ gì thực sự quay turbine trong nhà máy điện hạt nhân?
+Bài 24 +    /    2:02 dự kiến
+
+TRÊN HÌNH    Hai sơ đồ che nguồn nhiệt. Phân hạch → nhiệt → hơi nước → turbine → máy phát. Ba tuyến nước tách biệt trong sơ đồ lò nước áp lực.
+
+LỜI ĐỌC
+
+0:00    Mình che phần bên trái của hai sơ đồ nhà máy điện. Một bên dùng than, bên kia dùng năng lượng hạt nhân. Bạn thử đoán xem đâu là nhà máy nào. Cả hai đều có ống dẫn hơi, những dãy cánh turbine và một máy phát ở cuối trục. Muốn tìm điểm khác biệt, ta phải lần ngược đường đi của hơi nước.
+
+0:19    Ở nhà máy điện hạt nhân kiểu nước áp lực trên hình, hơi đến từ một bộ trao đổi nhiệt rất lớn. Một bên là nước sẽ biến thành hơi chạy sang turbine. Bên kia có một dòng nước khác nóng hơn đang đi qua những ống kim loại. Hai dòng trao đổi năng lượng qua vách ống và trong vận hành bình thường được giữ tách biệt. Mũi tên chỉ nhiệt đi xuyên qua thành ống. Còn nước thì ở lại mỗi bên.
+
+0:43    Hãy theo dòng nóng hơn trở lại lõi lò phản ứng. Ở đó, khi một hạt nhân nặng thích hợp hấp thụ neutron, nó có thể phân chia thành những hạt nhân nhẹ hơn, đồng thời phát thêm neutron và giải phóng năng lượng. Một phần lớn năng lượng ban đầu nằm trong chuyển động rất nhanh của hai mảnh phân hạch.
+
+1:02    Các mảnh này tương tác với vật chất xung quanh và chậm lại trên quãng đường rất ngắn. Năng lượng chuyển động được phân tán vào vật liệu, làm nhiên liệu nóng lên. Nước chạy qua nhận nhiệt và mang nó tới bộ trao đổi. Ở vòng này, áp suất cao giúp nước vẫn ở dạng lỏng dù nhiệt độ vượt xa điểm sôi của nước trong căn bếp.
+
+1:22    Quay về vòng thứ hai, hơi nước giãn nở qua các dãy cánh, làm trục turbine quay. Máy phát chuyển một phần cơ năng thành điện năng nhờ cảm ứng điện từ. Ra khỏi turbine, hơi được làm lạnh, ngưng tụ thành nước rồi quay lại. Một hệ thống giải nhiệt khác mang phần năng lượng còn lại ra môi trường.
+
+1:40    Giờ mình bỏ tấm che. Bên này, nhiệt đến từ việc đốt than. Bên kia, nhiệt đến từ phân hạch. Từ chỗ tạo ra hơi nước, hai sơ đồ đã rất giống nhau. Trong một vòng quay của trục máy, ta gặp cả ba chương vật lí. Hạt nhân giải thích nguồn nhiệt, nhiệt học giải thích cách hơi nước sinh công, còn cảm ứng điện từ giải thích cách trục quay làm máy phát tạo ra điện.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#079    Vì sao Mặt Trời sáng hàng tỉ năm mà không cần oxygen để cháy?
+Bài 22 +    /    2:04 dự kiến
+
+TRÊN HÌNH    Nến và quang cầu. Mô phỏng xuyên hầm và các chặng của chuỗi proton. Tính gộp 4 proton tạo 1 hạt nhân helium-4 cùng các hạt khác. Không vẽ va chạm đồng thời.
+
+LỜI ĐỌC
+
+0:00    Khi úp chiếc cốc lên một ngọn nến, ngọn lửa yếu dần rồi tắt vì không còn đủ oxygen cho sự cháy tiếp tục. Vậy trên Mặt Trời, thứ gì đang cấp oxygen để một quả cầu lửa khổng lồ có thể sáng suốt hàng tỉ năm? Nếu bạn đang tìm một bình khí thật to, hãy cùng nhìn sâu vào trong ngôi sao này.
+
+0:19    Trong ngọn nến, các phân tử nhiên liệu phản ứng với oxygen. Những nguyên tử được sắp xếp lại thành các phân tử mới, chủ yếu liên quan tới lớp electron bên ngoài. Còn ở sâu trong lõi Mặt Trời, nơi nhiệt độ lên tới hàng triệu độ, vật chất ở trạng thái mà electron đã tách khỏi nhiều hạt nhân.
+
+0:38    Ở đây có rất nhiều proton, tức hạt nhân của dạng hydrogen phổ biến nhất. Hai proton đều mang điện dương nên đẩy nhau. Mặc dù chuyển động rất nhanh, phần lớn các lần chúng tiến gần vẫn kết thúc bằng việc tách xa. Nhưng trong điều kiện của lõi sao, có một hiện tượng gọi là xuyên hầm lượng tử. Nhờ đó, dù chưa đủ năng lượng để vượt rào theo cách thông thường, hai proton vẫn có một cơ hội rất nhỏ để tiến đủ gần và kết hợp. Trong lõi sao có vô số hạt tham gia nên dù cơ hội riêng lẻ rất thấp, tổng số phản ứng vẫn lớn.
+
+1:11    Qua một chuỗi phản ứng gồm nhiều bước, kết quả tổng cộng là bốn hạt nhân hydrogen có thể tạo thành một hạt nhân helium, cùng các hạt khác và năng lượng. Trong quá trình đó có những proton chuyển thành neutron. Bạn đừng hình dung bốn viên bi phải đâm trúng cùng một chỗ trong cùng một khoảnh khắc.
+
+1:29    Thử cộng khối lượng nghỉ của tất cả các hạt trước và sau cả chuỗi. Tổng phía sau nhỏ hơn một chút. Phần chênh lệch ứng với năng lượng giải phóng. Các hạt neutrino mang đi một phần. Phần còn lại góp vào dòng năng lượng truyền dần ra các lớp ngoài của Mặt Trời.
+
+1:45    Hình ảnh Mặt Trời ta thấy là ánh sáng phát ra từ lớp gọi là quang cầu. Năng lượng đã đi cả một chặng đường dài từ lõi ra tới đó. Vậy chiếc bình oxygen ban đầu có thể cất đi rồi. Ở ngọn nến, các nguyên tử đổi cách ghép thành phân tử. Còn trong Mặt Trời, chính hạt nhân biến đổi.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#087    Lùi xa gấp đôi, số đếm bức xạ có giảm đúng 4 lần?
+Bài 24 +    /    2:02 dự kiến
+
+TRÊN HÌNH    Số xung mỗi phút. Tách nền 420 − 20 = 400. Bán kính ×2 làm diện tích mặt cầu ×4. Tín hiệu nguồn 400 ÷ 4 = 100. Cộng lại nền 100 + 20 = 120.
+
+LỜI ĐỌC
+
+0:00    Trên màn hình là một nguồn phát bức xạ giả lập và một máy đếm nhỏ. Ở vị trí đầu tiên, máy ghi trung bình bốn trăm hai mươi xung trong một phút. Mình kéo đầu dò ra xa gấp đôi. Có bạn đoán còn hai trăm mười xung. Có bạn chia bốn, ra một trăm lẻ năm. Điều thú vị là cả hai đều chưa trúng.
+
+0:20    Trước tiên, ta bỏ nguồn ra khỏi mô phỏng. Chiếc máy vẫn ghi trung bình hai mươi xung mỗi phút. Trong những phép đo thật, tín hiệu nền có thể đến từ bức xạ tự nhiên và những đóng góp khác của hệ đo. Ta lấy bốn trăm hai mươi trừ hai mươi, còn bốn trăm xung mỗi phút do riêng nguồn này.
+
+0:38    Giờ hãy tưởng tượng nguồn này rất nhỏ, phát photon đều theo mọi hướng và môi trường gần như không hấp thụ chúng. Mình vẽ một mặt cầu bao quanh nguồn. Các photon tỏa ra khắp mặt cầu. Đầu dò chỉ hứng được phần lọt vào diện tích nhỏ nó chiếm. Mình giữ nguyên ô vuông đánh dấu diện tích đầu dò trên cả hai mặt cầu để bạn có thể so ngay bằng mắt.
+
+1:01    Khi bán kính tăng gấp đôi, diện tích mặt cầu tăng gấp bốn. Cùng số photon giờ trải ra diện tích lớn gấp bốn, nên một đầu dò nhỏ đặt vuông góc với hướng tới sẽ nhận trung bình khoảng một phần tư tín hiệu ban đầu. Bốn trăm chia bốn còn một trăm. Vậy màn hình sẽ hiện một trăm ư? Nhớ cột màu xám lúc đầu nhé.
+
+1:21    Cộng hai mươi xung nền vào một trăm, ta dự kiến khoảng một trăm hai mươi xung mỗi phút. Chạy đồng hồ vài lượt, số đếm thực tế lên xuống quanh mức ấy do tính ngẫu nhiên. Nếu nguồn rộng, có tường làm tán xạ hoặc môi trường hấp thụ đáng kể, quy luật đơn giản của mặt cầu còn cần điều chỉnh.
+
+1:40    Khoảng cách là một trong ba nguyên tắc giảm chiếu xạ ngoài, bên cạnh rút ngắn thời gian và che chắn phù hợp. Đây là bài mô phỏng để đọc số liệu, không dùng nó để tự quyết định khoảng cách an toàn với vật nghi có phóng xạ. Chi tiết khiến cả hai dự đoán đầu phim trượt đáp án chính là hai mươi tiếng đếm vẫn có mặt ngay cả khi nguồn đã được đưa đi.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#095    Có thể đổi thẳng từ becquerel sang sievert không?
+Bài 23 +    /    2:00 dự kiến
+
+TRÊN HÌNH    1 000 Bq tương ứng trung bình 1 000 phân rã mỗi giây. Ví dụ độc lập về hấp thụ 1 J / 1 kg = 1 Gy rồi 1 J / 2 kg = 0,5 Gy. Không đổi trực tiếp Bq sang Sv.
+
+LỜI ĐỌC
+
+0:00    Trên nhãn của một mẫu vật trong tài liệu có ghi một nghìn becquerel. Một người đọc xong hỏi ngay, vậy đứng cạnh nó thì cơ thể nhận bao nhiêu bức xạ? Nếu bạn đang tìm một phép đổi đơn vị giống như đổi kilômét sang mét, hãy tạm cất máy tính. Chúng ta còn thiếu gần như toàn bộ hành trình từ nguồn đến người.
+
+0:19    Bắt đầu với chiếc đồng hồ thứ nhất đặt ngay tại nguồn. Một becquerel tương ứng với trung bình một phân rã hạt nhân mỗi giây. Vậy mẫu có hoạt độ một nghìn becquerel đang có tốc độ phân rã trung bình một nghìn lần mỗi giây ở thời điểm xét. Con số ấy mô tả những gì diễn ra bên trong mẫu.
+
+0:38    Mỗi kiểu phân rã có thể phát ra những loại hạt hoặc photon với năng lượng khác nhau. Một phần bức xạ đi về hướng khác, một phần bị vật liệu xung quanh giữ lại. Ngay cả phần đi tới cơ thể cũng có thể truyền một phần năng lượng rồi tiếp tục đi. Đếm sự kiện ở nguồn vẫn chưa cho biết bao nhiêu năng lượng dừng lại trong mô.
+
+0:59    Đồng hồ thứ hai đo liều hấp thụ. Ta lấy năng lượng mà một phần vật chất hấp thụ chia cho khối lượng của phần đó. Một gray nghĩa là mỗi kilôgam hấp thụ một joule. Thử chia đều cùng một joule cho hai kilôgam vật chất xem. Mỗi kilôgam giờ nhận nửa joule, nên liều hấp thụ trung bình cũng chỉ còn nửa gray.
+
+1:18    Tới chiếc đồng hồ thứ ba, ta cần cân nhắc thêm loại bức xạ. Cùng liều hấp thụ, những loại bức xạ khác nhau có thể gây tác động sinh học khác nhau. Trong bảo vệ bức xạ, người ta tính đến loại bức xạ khi xác định liều tương đương. Khi tính liều hiệu dụng, người ta còn xét độ nhạy của từng mô. Các đại lượng ấy dùng đơn vị sievert.
+
+1:40    Quay lại nhãn ban đầu, một nghìn becquerel chỉ trả lời câu hỏi nguồn đang biến đổi nhanh chừng nào. Muốn đi tiếp cần biết đồng vị, đường phơi nhiễm, khoảng cách, thời gian và nhiều điều kiện khác. Lần tới thấy hai bản tin đưa hai con số bức xạ rất khác nhau, hãy xem tên chiếc đồng hồ mà mỗi bản tin đang đọc trước khi so độ lớn.
+

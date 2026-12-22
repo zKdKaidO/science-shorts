@@ -1,0 +1,19 @@
+Chạm hai lần bẫy vẫn mở, sao chạm một lần bẫy lại sập?
+
+Hai đoạn phim cây bắt ruồi tưởng như mâu thuẫn được giải bằng cách đếm xung điện trong lá thay vì đếm lần chạm bằng mắt, dựa trên nghiên cứu tín hiệu canxi và phép thử uốn một lần bằng đầu dò robot.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Đại học Zürich · Phép thử một lần uốn | https://news.uzh.ch/en/articles/2020/Venus-Flytrap.html |
+| 2 | PubMed · Tín hiệu canxi khi khép bẫy | https://pubmed.ncbi.nlm.nih.gov/33020606/ |
+| 3 | The Venus Flytrap Dionaea muscipula Counts Prey-Induced Action Potentials to Induce Sodium Uptake · pubmed.ncbi.nlm.nih.gov | https://pubmed.ncbi.nlm.nih.gov/26804557/ |
+| 4 | A single touch can provide sufficient mechanical stimulation to trigger Venus flytrap closure · pmc.ncbi.nlm.nih.gov | https://pmc.ncbi.nlm.nih.gov/articles/PMC7351144/ |
+
+
+Tư liệu
+Dùng diễn họa. Dựng mô phỏng Dionaea bằng hình học để hai bẫy cùng góc nhìn và đồng bộ đường điện. Ảnh động của Mnolf (https://commons.wikimedia.org/wiki/File:Dionaea_muscipula_closing_trap_animation.gif) chỉ 480 × 360, không thể hiện được hai tín hiệu trong một lần uốn, không đưa vào phim. Đồ thị minh họa định tính theo UZH và nghiên cứu tín hiệu canxi, không dùng dữ liệu đo giả.

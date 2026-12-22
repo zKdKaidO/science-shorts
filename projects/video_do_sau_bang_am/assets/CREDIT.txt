@@ -1,0 +1,2 @@
+Tiếng vọng về sau bốn giây, đáy biển sâu bao nhiêu?
+Toàn bộ hình vẽ gốc trong scenes/. Nhạc nền và hiệu ứng tổng hợp tại máy bằng engine của kênh. Giọng mẫu nội bộ. Không dùng media của bên thứ ba.

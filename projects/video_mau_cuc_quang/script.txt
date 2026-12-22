@@ -1,0 +1,56 @@
+# Vì sao cùng một dải cực quang lại có nhiều màu?
+
+### Khung 01 — ửng đỏ   `0:00–0:16 · 50 tiếng`
+
+**Voice:** Một dải cực quang xanh lá đang chuyển động. Phía trên nó, bầu trời lại ửng đỏ. Nếu bạn đoán hai màu ấy do hai loại khí khác nhau phát ra, có một chi tiết rất bất ngờ. Cả hai đều có thể đến từ cùng một loại nguyên tử.
+
+### Khung 02 — Gió Mặt Trời   `0:16–0:32 · 51 tiếng`
+
+**Voice:** Muốn tìm ra nguyên tử ấy, trước hết phải biết ai đã cung cấp năng lượng cho bầu trời. Gió Mặt Trời mang theo hạt tích điện và từ trường. Khi nó tương tác với vùng từ trường bao quanh Trái Đất, năng lượng có thể được truyền vào hệ này.
+
+### Khung 03 — electron   `0:32–0:47 · 46 tiếng`
+
+**Voice:** Một số hạt, đặc biệt là electron, được gia tốc và đi dọc theo đường sức xuống vùng khí quyển ở vĩ độ cao. Khi gặp một nguyên tử trong khí quyển, một hạt nhỏ như thế làm nó phát sáng bằng cách nào?
+
+### Khung 04 — nâng một quả bóng   `0:47–1:00 · 44 tiếng`
+
+**Voice:** Hãy theo dõi một nguyên tử oxygen. Trong một cú va chạm, nguyên tử có thể nhận thêm năng lượng và chuyển sang trạng thái kích thích. Cứ hình dung ta vừa nâng một quả bóng từ bậc thấp lên một bậc cao hơn.
+
+### Khung 05 — nhiều màu   `1:00–1:17 · 56 tiếng`
+
+**Voice:** Khi trở về một mức năng lượng thấp hơn, nó có thể phát ra một hạt ánh sáng, gọi là photon. Chênh lệch giữa hai mức quyết định ánh sáng ấy mang màu gì. Một nguyên tử có nhiều mức để chuyển qua. Vì thế, cùng một nguyên tử lại cho nhiều màu khác nhau.
+
+### Khung 06 — một trăm   `1:17–1:30 · 41 tiếng`
+
+**Voice:** Oxygen nguyên tử tạo nên sắc xanh lá quen thuộc ở độ cao cỡ một trăm kilômét. Chính nó cũng phát ra ánh sáng đỏ qua một chuyển mức khác. Vậy tại sao màu đỏ lại hay nằm ở trên cao?
+
+### Khung 07 — cuộc đua   `1:30–1:48 · 55 tiếng`
+
+**Voice:** Có một cuộc đua rất lạ ở đây. Một bên là thời gian chờ để nguyên tử phát sáng. Bên kia là thời gian chờ đến lần va chạm kế tiếp. Điểm đặc biệt là trạng thái tạo ra vệt đỏ thường phải chờ lâu hơn nhiều so với trạng thái tạo ra vệt xanh.
+
+### Khung 08 — va vào   `1:48–2:05 · 53 tiếng`
+
+**Voice:** Ở thấp, nhiều hàng xóm chen chúc, nguyên tử dễ va chạm và truyền mất năng lượng trước khi kịp phát photon đỏ. Trong lượt thử này, nguyên tử vừa va vào một hạt khác. Năng lượng đã chuyển đi. Chấm sáng màu đỏ mà ta đang đợi đã không xuất hiện.
+
+### Khung 09 — kịp phát   `2:05–2:17 · 41 tiếng`
+
+**Voice:** Lên cao hơn, khí thưa dần, cơ hội chờ đủ lâu tăng lên. Lần này nguyên tử kịp phát ánh sáng trước khi va vào hạt khác. Đó là một lý do màu đỏ hay nổi bật ở phần trên cao.
+
+### Khung 10 — nitrogen   `2:17–2:34 · 53 tiếng`
+
+**Voice:** Các phân tử nitrogen và ion của chúng cũng góp những sắc xanh lam, hồng và tím. Hạt đi vào mang bao nhiêu năng lượng sẽ ảnh hưởng tới độ sâu mà chúng tới được. Vì thế, bạn thấy các dải màu xen vào nhau, thay đổi từ lúc này sang lúc khác.
+
+### Khung 11 — đủ thời gian   `2:34–2:46 · 40 tiếng`
+
+**Voice:** Nhìn lại dải cực quang lúc đầu. Hai màu có thể do cùng một loại nguyên tử phát ra. Trên cao, nơi không khí thưa hơn, nguyên tử dễ có đủ thời gian chờ để phát ra ánh sáng đỏ.
+
+## Nguồn đối chiếu
+
+1. NASA · Màu phát xạ và độ cao điển hình của ánh xanh lá · Khung 1–6, 10
+https://science.nasa.gov/sun/auroras/
+2. Đại học Illinois · Thời gian sống của các trạng thái và va chạm, trang 43 · Khung 6–9
+https://acshist.scs.illinois.edu/projects/Files/Chemistry%20and%20Inuit%20Life%20%26%20Culture.pdf#page=43
+3. NASA · Phim tua nhanh từ ảnh ISS, kiểm đúng dải màu trong đoạn chọn · Khung 1, 11
+https://science.nasa.gov/svs/iss-views-aurora-from-the-november-11-13-2025-geomagnetic-storm/
+4. Đại học Michigan · Các màu của cực quang · Khung 7–11
+https://clasp.engin.umich.edu/aurora/art-and-science/

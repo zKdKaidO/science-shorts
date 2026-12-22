@@ -1,0 +1,1 @@
+Dùng diễn họa. Mô phỏng cơ cấu thạch anh và bộ chia nhịp theo số liệu giả định, làm chậm dao động cho dễ thấy.

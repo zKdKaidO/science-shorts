@@ -1,0 +1,16 @@
+Thấy xe Sao Hỏa sắp đâm vào đá, bấm phanh còn kịp không?
+
+Giả định 10 phút mỗi chiều, xử lý tức thì. Xe cần quyết định trong 10 giây. Hình lúc 10:00, nhận lúc 10:10, lệnh về lúc 10:20.
+
+Nguồn khoa học
+NASA · Độ trễ một chiều khoảng 4–22 phút và cách lập lộ trình
+https://www.nasa.gov/podcasts/on-a-mission/how-to-drive-a-mars-rover-s4e8/
+NASA/JPL · Chuỗi ảnh thật từ hành trình ngày Sao Hỏa thứ 200
+https://science.nasa.gov/resource/perseverances-sol-200-auto-nav-drive/
+
+sequence.mp4, ground.jpg · Khung 1, 8 và 12 · Perseverance’s Sol 200 Auto-Nav Drive
+NASA/JPL-Caltech · https://science.nasa.gov/resource/perseverances-sol-200-auto-nav-drive/
+https://assets.science.nasa.gov/content/dam/science/psd/mars/videos/2024/6085_sol_200_autonav.mp4
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/6/26306_sol_200_autonav.jpg?w=1024&h=768&fit=clip
+Sử dụng trong nội dung giáo dục theo https://www.nasa.gov/nasa-brand-center/images-and-media/ và https://www.jpl.nasa.gov/jpl-image-use-policy/
+Science Shorts chia chuỗi ảnh làm hai đoạn tua nhanh. Tuyến đường và vùng tránh ở khung 8 là minh họa riêng.

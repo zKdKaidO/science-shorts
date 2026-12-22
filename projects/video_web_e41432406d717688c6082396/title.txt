@@ -1,0 +1,21 @@
+Một chiếc bật lửa đã làm lộ trí nhớ của kim loại thế nào?
+
+Dải kim loại đàn xếp gợi chuyện nhớ hình một chiều qua cách các miền tinh thể đổi hướng rồi phục hồi dưới nhiệt.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NNCI · The Story of Nitinol, dải gấp và cuộc họp | https://nnci.net/sites/default/files/2020-02/Story%20of%20Nitinol.pdf#page=2 |
+| 2 | NASA · Lịch sử và cơ chế hợp kim nhớ hình | https://ntrs.nasa.gov/api/citations/20205009686/downloads/Shape-Memory-Alloys_Book_Final.pdf#page=5 |
+| 3 | How Shape Memory Alloys work · depts.washington.edu | https://depts.washington.edu/matseed/mse_resources/Webpage/Memory%20metals/how_shape_memory_alloys_work.htm |
+| 4 | SMA Shape Training Tutorial · openlab.citytech.cuny.edu | https://openlab.citytech.cuny.edu/smaengine/files/2012/07/SMA-Shape-Training-Tutorial.pdf#page=23 |
+
+Nguồn chính https://nnci.net/sites/default/files/2020-02/Story%20of%20Nitinol.pdf
+
+
+Tư liệu
+Dùng diễn họa. Minh họa lịch sử bằng mô hình đồ vật, giản lược cấu trúc tinh thể. Không tái dựng chân dung người thật.

@@ -1,0 +1,90 @@
+# Muốn thử dù cho Sao Hỏa, sao lại thả từ trên trời Thụy Điển? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #41 · Cùng tán dù nhưng thay mật độ khí và tốc độ sẽ đổi lực cản
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:17 theo nhịp 20 phim gần nhất · 477 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:20.
+
+**Ý chính** — Cùng tán dù nhưng thay mật độ khí và tốc độ sẽ đổi lực cản.
+
+### Khung 01 — Phim   `[40 tiếng · 0:00–0:12]`
+
+**Voice:** Ở miền bắc Thụy Điển có một quả bóng khổng lồ đang kéo một kiện hàng lên trời. Những người đứng dưới đất bỏ công đưa nó lên gần ba mươi cây số, chỉ để cắt cho nó rơi xuống.
+
+**Kiến thức:** Câu hỏi mở · Muốn thử dù cho Sao Hỏa, sao lại thả từ trên trời Thụy Điển?
+
+**Hình ảnh & chuyển động:** Phim · khí cầu Esrange chở mô hình, giữ bí mật kích cỡ hai dù.
+
+### Khung 02 — Cận hàng thử   `[24 tiếng · 0:12–0:18]`
+
+**Voice:** Bí mật nằm trong hai chiếc túi. Đó là hai chiếc dù được thiết kế cho một nơi cách đây hàng triệu cây số.
+
+**Kiến thức:** Điều cần giải thích · Cùng tán dù nhưng thay mật độ khí và tốc độ sẽ đổi lực cản
+
+**Hình ảnh & chuyển động:** Cận hàng thử · hai túi dù trên mô hình, nối với ảnh Sao Hỏa bằng đường viền tán dù khép.
+
+### Khung 03 — Tự quay   `[61 tiếng · 0:18–0:36]`
+
+**Voice:** Sao không thả từ máy bay cho tiện? Mình mượn chiếc ô của bạn một lát. Cầm ô đứng yên trong phòng, tay bạn chẳng thấy bị kéo mấy. Đưa cùng chiếc ô ra trước luồng gió, bàn tay lập tức phải giữ chặt hơn. Muốn hãm một vật đang rơi, cái dù cần đẩy vào không khí trên đường đi.
+
+**Kiến thức:** Đưa cùng chiếc ô ra trước luồng gió, bàn tay lập tức phải giữ chặt hơn.
+
+**Hình ảnh & chuyển động:** Tự quay · quạt bàn và ô mô hình, gắn dải giấy chỉ luồng.
+
+### Khung 04 — Mô hình   `[65 tiếng · 0:36–0:55]`
+
+**Voice:** Bây giờ cho hai chiếc dù giống nhau đi qua không khí với cùng tốc độ. Ở nơi khí loãng, mỗi giây chiếc dù gặp ít phân tử khí hơn để đẩy sang bên. Lực cản vì thế cũng nhỏ đi. Ngay gần bề mặt Sao Hỏa, mật độ khí chỉ cỡ một phần trăm so với không khí ngang mực biển ở Trái Đất.
+
+**Kiến thức:** Ngay gần bề mặt Sao Hỏa, mật độ khí chỉ cỡ một phần trăm so với không khí ngang mực biển ở Trái Đất.
+
+**Hình ảnh & chuyển động:** Mô hình · cùng quãng thời gian và diện tích quét, ghi tỷ lệ mật độ xấp xỉ.
+
+### Khung 05 — Phim   `[69 tiếng · 0:55–1:15]`
+
+**Voice:** Trên Trái Đất, cứ lên cao thì không khí cũng loãng dần. Trong lần thử này, quả bóng đưa mô hình lên khoảng hai mươi chín cây số. Tách khỏi bóng, nó còn rơi tự do chừng hai mươi giây, nhanh gần bằng âm thanh. Nhóm kỹ sư cần cả hai thứ cùng lúc, đúng độ loãng của khí và tốc độ thích hợp khi dù bắt đầu bung.
+
+**Kiến thức:** Nhóm kỹ sư cần cả hai thứ cùng lúc, đúng độ loãng của khí và tốc độ thích hợp khi dù bắt đầu bung.
+
+**Hình ảnh & chuyển động:** Phim · nhả mô hình, tua thời gian có đồng hồ ghi khoảng 20 giây.
+
+### Khung 06 — 2D   `[75 tiếng · 1:15–1:36]`
+
+**Voice:** Chiếc dù chính đầu tiên bung ra rộng mười lăm mét. Sau khi mô hình đã chậm đi, mới đến lượt tán thứ hai rộng ba mươi lăm mét. Thử tưởng tượng hai vòng tròn mình vừa vẽ trên sân. Đường kính tán sau lớn hơn gấp đôi, diện tích hình tròn tương ứng còn lớn hơn gấp năm. Khi tốc độ đã giảm, diện tích lớn giúp nó tiếp tục đón được nhiều khí.
+
+**Kiến thức:** Đường kính tán sau lớn hơn gấp đôi, diện tích hình tròn tương ứng còn lớn hơn gấp năm.
+
+**Hình ảnh & chuyển động:** 2D · hai vòng 15 và 35 m, ghi chỉ so hình tròn, không suy ra tỷ số lực.
+
+### Khung 07 — Phim   `[71 tiếng · 1:36–1:57]`
+
+**Voice:** Còn một chi tiết bạn dễ bỏ qua nếu quay phim từ quá xa. Mỗi chiếc dù lớn lại có một chiếc dù nhỏ đi trước để kéo nó ra khỏi túi. Chỉ riêng bộ dây của tán thứ hai đã dài tổng cộng hơn bốn cây số. Làm sao để cả đám dây ấy đi ra đúng thứ tự, không vướng, cũng là việc cần xem trong lần thả thật.
+
+**Kiến thức:** Thử mô hình ở khí quyển cao, kiểm phần bung dù. Chưa phải hạ cánh trên Sao Hỏa.
+
+**Hình ảnh & chuyển động:** Phim · dù mồi kéo tán chính, tách ô nhìn chậm đoạn dây duỗi.
+
+### Khung 08 — Thật   `[72 tiếng · 1:57–2:17]`
+
+**Voice:** Tới khi mô hình chạm đất, nó vẫn ở Thụy Điển. Chuyến hạ cánh trên Sao Hỏa còn cần cả tấm chắn nhiệt và hệ động cơ hãm ở chặng cuối. Nhưng có một đoạn ngắn của hành trình ấy đã được thử ngay trên trời nhà mình. Muốn biết cái dù gặp gì ở xa đến thế, người ta đã đưa nó lên cao, rồi đợi đúng lúc rơi đủ nhanh.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Cùng tán dù nhưng thay mật độ khí và tốc độ sẽ đổi lực cản
+
+**Hình ảnh & chuyển động:** Thật · cảnh hạ cánh thử, ghi rõ Trái Đất và ngày thử.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| 07.07.2025 · cao 29 km, rơi tự do khoảng 20 giây · hai dù chính rộng 15 m và 35 m | [1] |
+
+**Giới hạn cần giữ** — Thử mô hình ở khí quyển cao, kiểm phần bung dù. Chưa phải hạ cánh trên Sao Hỏa.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | ESA · 21.07.2025 · ESA - ExoMars parachutes ready for martian deployment | https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_parachutes_ready_for_martian_deployment |

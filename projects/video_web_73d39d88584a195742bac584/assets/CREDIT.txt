@@ -1,0 +1,1 @@
+Dùng diễn họa. Vẽ mô phỏng để giữ đúng hai đầu thước và kiểm soát biến duy nhất là hướng vạch, minh họa hình học của đường bay.

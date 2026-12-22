@@ -1,0 +1,90 @@
+# Giọt nước vừa rơi xuống, những giọt bắn lên tách ra lúc nào? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #35 · Khoang lõm và màn nước trồi lên diễn biến đồng thời
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:22 theo nhịp 20 phim gần nhất · 495 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:25.
+
+**Ý chính** — Khoang lõm và màn nước trồi lên diễn biến đồng thời.
+
+### Khung 01 — Tự quay   `[36 tiếng · 0:00–0:10]`
+
+**Voice:** Mình có một bức ảnh mà có lẽ bạn từng thấy trên lịch. Một giọt nước rơi xuống, từ mặt nước dựng lên cả chiếc vương miện, mỗi cái răng đội một viên tròn long lanh.
+
+**Kiến thức:** Câu hỏi mở · Giọt nước vừa rơi xuống, những giọt bắn lên tách ra lúc nào?
+
+**Hình ảnh & chuyển động:** Tự quay · giọt trên chậu, ảnh vương miện dùng nguồn thí nghiệm hoặc minh họa ghi nhãn.
+
+### Khung 02 — Đố hình   `[39 tiếng · 0:10–0:22]`
+
+**Voice:** Bây giờ mình xóa mấy giọt nhỏ đang lơ lửng trên ảnh. Nhờ bạn đặt chúng trở lại đúng lúc. Chúng rời chiếc vương miện khi nó còn đang cao lên, hay khi nó đã bắt đầu đổ xuống?
+
+**Kiến thức:** Điều cần giải thích · Khoang lõm và màn nước trồi lên diễn biến đồng thời
+
+**Hình ảnh & chuyển động:** Đố hình · dùng mô phỏng để ẩn các giọt, cho vành nước đi lên rồi đi xuống qua cùng vạch.
+
+### Khung 03 — Phim   `[72 tiếng · 0:22–0:42]`
+
+**Voice:** Muốn biết ai thắng, mình cần một chiếc đồng hồ chạy rất nhanh. Trong một thí nghiệm, nhóm nghiên cứu đã quay tới mười hai nghìn năm trăm hình mỗi giây. Bạn thử chia đoạn một giây ấy ra thành từng bức, rồi mỗi lần chỉ cho mình lật sang đúng một bức. Hóa ra có cả một câu chuyện bên dưới mặt nước mà bức ảnh trên lịch đã cắt mất.
+
+**Kiến thức:** Bạn thử chia đoạn một giây ấy ra thành từng bức, rồi mỗi lần chỉ cho mình lật sang đúng một bức.
+
+**Hình ảnh & chuyển động:** Phim · hiện từng hình tư liệu MIT, ghi tốc độ quay tối đa.
+
+### Khung 04 — Ghép   `[68 tiếng · 0:42–1:02]`
+
+**Voice:** Mình kẻ một đường ngang ở chỗ mặt nước ban đầu. Ngay khi giọt chạm xuống, nó vẫn còn đà đi tiếp. Nước ở giữa bị ép xuống và tách ra xung quanh, để lại một cái hõm giống lòng bát. Cái bát ấy càng mở ra thì phần nước ở sát mép lại càng đáng xem. Chuyển mắt lên phía trên đường ngang ngay lúc này nhé.
+
+**Kiến thức:** Nước ở giữa bị ép xuống và tách ra xung quanh, để lại một cái hõm giống lòng bát.
+
+**Hình ảnh & chuyển động:** Ghép · giữ đường tham chiếu xuyên qua cảnh quay ngang bể.
+
+### Khung 05 — 3D   `[68 tiếng · 1:02–1:21]`
+
+**Voice:** Một màn nước rất mỏng đang dựng lên thành vòng bao lấy chỗ vừa bị khoét. Nhìn nghiêng bạn chỉ thấy hai bên thành. Nhìn từ trên xuống mới biết chúng là cùng một vòng. Nước chạy lên dọc theo màn mỏng, dồn vào cái vành ở mép trên. Vành ấy không còn đều tăm tắp nữa, nó phồng lên ở chỗ này, thắt lại ở chỗ kia.
+
+**Kiến thức:** Vành ấy không còn đều tăm tắp nữa, nó phồng lên ở chỗ này, thắt lại ở chỗ kia.
+
+**Hình ảnh & chuyển động:** 3D · xoay từ ngang lên đỉnh, giữ đồng hồ ở cùng thời điểm.
+
+### Khung 06 — Phim   `[71 tiếng · 1:21–1:42]`
+
+**Voice:** Dừng ở chỗ thắt này đã. Một giọt tròn đang nằm trên đầu đoạn nước mảnh nối nó với vành. Đoạn nối cứ nhỏ lại rồi đứt. Giọt ấy đã bay riêng. Giờ mình kẻ thêm một vạch ngang đúng bằng độ cao của vành lúc đó. Bạn đừng dõi theo giọt vừa bay đi. Hãy nhìn xem chiếc vành có còn vượt được qua vạch mình vừa kẻ hay không.
+
+**Kiến thức:** Hãy nhìn xem chiếc vành có còn vượt được qua vạch mình vừa kẻ hay không.
+
+**Hình ảnh & chuyển động:** Phim · mốc tách đầu tiên, không dùng đỉnh giọt bay làm độ cao vành.
+
+### Khung 07 — Đối chiếu   `[71 tiếng · 1:42–2:02]`
+
+**Voice:** Có đấy. Trong những lần thử của nhóm, các giọt con đã bắn ra trước khi chiếc vương miện đạt độ cao lớn nhất. Họ thay đổi cả cỡ giọt lẫn độ cao thả. Đường kính giọt trung bình khoảng năm milimét, bể đủ sâu để chuyển động dưới cái hõm còn cách xa đáy. Một lớp nước rất mỏng trên bàn có thể cho bạn một cảnh khác.
+
+**Kiến thức:** Chỉ kết luận trong phạm vi giọt va vào bể đủ sâu đã khảo sát. Không suy ra mọi giọt đều bắn.
+
+**Hình ảnh & chuyển động:** Đối chiếu · ảnh thời điểm tách cạnh ảnh cực đại, cùng tỷ lệ.
+
+### Khung 08 — Kết   `[70 tiếng · 2:02–2:22]`
+
+**Voice:** Mình đặt lại mấy viên tròn lên bức ảnh nhé. Nếu muốn chụp khoảnh khắc những giọt đầu tiên rời khỏi vành, chờ chiếc vương miện cao nhất mới bấm máy là đã muộn. Còn nếu muốn hiểu ai đã đưa chúng lên cao, bạn phải lùi thêm một đoạn nữa, tới đúng lúc giữa mặt nước vừa lõm xuống và hai thành của cái bát bắt đầu dựng lên.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Khoang lõm và màn nước trồi lên diễn biến đồng thời
+
+**Hình ảnh & chuyển động:** Kết · phát chậm rồi trả tốc độ thật, giữ cả khoang dưới và vành trên.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Giọt đường kính trung bình khoảng 5 mm · ghi tới 12.500 khung hình/giây · bể thử sâu từ 20 cm | [1] |
+
+**Giới hạn cần giữ** — Chỉ kết luận trong phạm vi giọt va vào bể đủ sâu đã khảo sát. Không suy ra mọi giọt đều bắn.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT · 21.02.2025 · High-speed videos show what happens when a droplet splashes into a pool · MIT News · Massachusetts Institute of Technology | https://news.mit.edu/2025/high-speed-videos-show-what-happens-when-droplet-splashes-pool-0221 |

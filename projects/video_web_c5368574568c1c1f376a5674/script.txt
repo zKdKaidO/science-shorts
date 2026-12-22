@@ -1,0 +1,87 @@
+# Nếu tiếng động chạy sau con chuột, cú sẽ vồ vào đâu? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #02 · Cú định vị con mồi trong bóng tối bằng âm thanh
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 34   •   94/100   •   472 tiếng   •   8 khung   •   ~2:16 theo mẫu   •   138.9 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Đêm nay, bạn làm trọng tài cho một con cú đi săn. Dưới sàn, một con chuột chạy ngang qua. Kéo lê phía sau đuôi nó là một mẩu giấy nhàu. Đèn tắt hẳn. Con cú lao xuống. Nếu nó chộp trúng mẩu giấy mà để tuột con chuột, bạn chấm cú vồ ấy bao nhiêu điểm?
+
+**Kiến thức:** Tách vị trí con mồi khỏi tiếng động
+
+**Hình ảnh & chuyển động:** Cho chuột và giấy dừng trước hai vòng tròn, giữ kín chỗ cú đáp.
+
+### Khung 02 — 0:16   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Trước khi chấm, hãy xem vì sao các nhà nghiên cứu lại mất công buộc thêm mẩu giấy. Từ lâu người ta đã thấy cú lợn có thể bắt chuột trong bóng tối. Nhưng cứ mỗi lần nó tìm đúng con chuột thì cuộc tranh luận lại trở về chỗ cũ. Chuột vừa có mùi, vừa tỏa nhiệt, vừa gây ra tiếng động.
+
+**Kiến thức:** Lượt đối chứng với chuột
+
+**Hình ảnh & chuyển động:** Bỏ mẩu giấy ở lượt đầu, cho tất cả dấu hiệu trùng lên con chuột.
+
+### Khung 03 — 0:35   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Muốn biết con cú theo dấu nào, phải làm cho những dấu ấy đi về những chỗ khác nhau. Trong một thí nghiệm kinh điển, người ta cho chuột đi trên lớp cao su xốp. Bàn chân chuột gần như im bặt. Tiếng sột soạt rõ nhất bây giờ nằm cách nó một quãng, ở mẩu giấy kéo phía sau.
+
+**Kiến thức:** Đích nhiệt và đích âm khác nhau
+
+**Hình ảnh & chuyển động:** Tách dấu nhiệt và nguồn tiếng trên nền cao su xốp.
+
+### Khung 04 — 0:52   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Và con cú nhắm vào giấy. Chấm theo vị trí con chuột, nó đã vồ hụt. Chấm theo vị trí tiếng động, nó nhắm rất trúng. Đến đây lại có một câu khó hơn. Tiếng giấy sột soạt ở dưới sàn với tiếng giấy sột soạt ngay phía trên, trên một cành cây, khác nhau ở chỗ nào?
+
+**Kiến thức:** So đích vồ với chỗ giấy sột soạt
+
+**Hình ảnh & chuyển động:** Đóng băng đích vồ rồi đặt hai nguồn âm trên cùng đường thẳng đứng.
+
+### Khung 05 — 1:08   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Đầu tiên hãy thử dịch mẩu giấy sang trái. Âm thanh phải đi thêm một quãng nhỏ mới vòng sang được tai phải. Con cú có thể nhận ra độ trễ cực ngắn ấy. Cứ như nó có hai người bấm giờ ngồi hai bên đầu. Bên nào báo trước, nó có một manh mối để xoay mặt về phía đó.
+
+**Kiến thức:** Chênh lệch thời gian âm tới hai tai
+
+**Hình ảnh & chuyển động:** Kéo hai đường âm từ trái, đồng hồ tai trái sáng trước.
+
+### Khung 06 — 1:26   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Bây giờ đưa mẩu giấy ra chính giữa trước mặt. Nâng nó lên cao rồi hạ xuống sát sàn. Ở cả hai chỗ, âm có thể đến hai tai gần như cùng lúc. Hai người bấm giờ đều giơ bảng hòa. Vậy mà cái đầu hình trái tim kia vẫn còn một cách để phân thắng bại.
+
+**Kiến thức:** So tín hiệu ở độ cao khác nhau
+
+**Hình ảnh & chuyển động:** Đưa nguồn lên và xuống ở chính giữa, cả hai đồng hồ cùng sáng.
+
+### Khung 07 — 1:42   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Dưới vành lông giúp gom âm, hai cửa tai của cú lợn nằm lệch nhau. Với những âm thích hợp, chuyển nguồn từ cao xuống thấp làm thay đổi bên tai nào nghe rõ hơn. Trong não cú, có những tế bào đặc biệt nhạy với từng tổ hợp riêng của độ trễ và độ mạnh giữa hai tai.
+
+**Kiến thức:** Vành lông và hai tai
+
+**Hình ảnh & chuyển động:** Mở lớp lông, lần theo hai đường dẫn âm lệch nhau và hai cột cường độ.
+
+### Khung 08 — 1:59   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Ghép hai manh mối ấy, con cú có cả hướng để quay đầu lẫn góc để chúi xuống. Giờ bật đèn lên. Bạn thấy một con chuột chạy thoát và một mẩu giấy bị nhắm trúng. Hiếm có cú săn hụt nào lại cho người ta biết chính xác đến thế con cú đã săn bằng gì.
+
+**Kiến thức:** Phân biệt định vị tiếng động với bắt trúng mồi
+
+**Hình ảnh & chuyển động:** Giữ chấm sáng tại nguồn âm, tắt các đường phụ trước khi bật đèn.
+
+## Ghi chú biên tập
+Tái hiện thí nghiệm lịch sử bằng sơ đồ. Không dàn dựng với động vật. Giới hạn ở cú lợn và tín hiệu trong điều kiện khảo sát.
+
+## Số liệu và điều kiện
+Hai vị trí và hai loa là cách minh họa hình học, không phải kích thước hay số lần thử công bố.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Thí nghiệm chuột kéo giấy · How the Owl Tracks Its Prey | https://www.utsc.utoronto.ca/~amason/courses/coursepage/presentations/files/How%20the%20Owl%20Tracks%20Its%20Prey%20-%20Review%20Paper.pdf#page=2 |
+| 2 | How the owl tracks its prey II · đối chiếu âm và đích vồ | https://pmc.ncbi.nlm.nih.gov/articles/PMC2948474/ |
+| 3 | How Owls Hunt in the Dark · web.stanford.edu | https://web.stanford.edu/group/stanfordbirds/text/uessays/earlier%20versions/How_Owls_Hunt.html |
+
+Nguồn chính https://www.utsc.utoronto.ca/~amason/courses/coursepage/presentations/files/How%20the%20Owl%20Tracks%20Its%20Prey%20-%20Review%20Paper.pdf

@@ -1,0 +1,18 @@
+Đầu giọt kính chịu được búa, sao gãy đuôi lại tan cả giọt?
+
+Một vết gãy ở đuôi mở đường cho năng lượng tích sẵn trong giọt kính giải phóng.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Purdue · Ảnh tốc độ cao và bản đồ ứng suất | https://engineering.purdue.edu/IE/news/2022/chandrasekar-coe-blog |
+| 2 | Glass in Energy · Glass basics II · lehigh.edu | https://www.lehigh.edu/imi/teched/GlassInEnergy/Lecture2_GlassBasicsII.pdf#page=21 |
+| 3 | CSC 297 Robot Construction: Materials · cs.rochester.edu | https://www.cs.rochester.edu/u/nelson/courses/csc_robocon/robot_manual/materials.html |
+
+
+Tư liệu
+Dùng diễn họa. Hình tự mô phỏng giọt Rupert cho thấy đồng thời vỏ, lõi và đường nứt trong kính mà cảnh vỡ thông thường không tách được.

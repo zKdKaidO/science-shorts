@@ -1,0 +1,20 @@
+Khung 2 — bỏ ứng viên không xác minh được nguồn, chất lượng hoặc quyền.
+
+Khung 7 — bỏ ứng viên không xác minh được nguồn, chất lượng hoặc quyền.
+
+Dùng diễn họa. Có 2 ảnh trên Wikimedia Commons đáng dùng. Kết quả tìm kiếm ghi cả hai thuộc phạm vi công cộng (USGS và NOAA), không thấy thêm lớp quyền nào. Đây không phải CC BY hay CC0 như yêu cầu ưu tiên, nên cần mở trang tệp để kiểm lại trước khi dùng. Chưa tìm được video thật nào đạt yêu cầu, nên mảng không có clip.
+
+Cảnh 2: dùng BlackSmoker.jpg. Ảnh chụp chân ống khói đen ở East Pacific Rise 21°N năm 1981 (W.R. Normark, Dudley Foster; USGS), cùng khu vực với chuyến lặn tháng 4/1979. Ảnh cho người xem thấy ngay vì sao đoàn lặn ví nó với ống khói nhà máy. Vì ảnh chụp năm 1981, phải ghi rõ đây là ảnh minh họa, không phải ảnh của chính chuyến lặn hay lần đo 1979. Ảnh nằm ngang 4000×2669 nên phải cắt dọc, giữ thân ống và luồng khói ở giữa khung.
+
+Cảnh 7: dùng Blacksmoker_in_Atlantic_Ocean.jpg. Ảnh dọc 1208×1780, chủ thể ở giữa; tác giả P. Rona, thuộc chương trình OAR/NURP của NOAA. Ảnh cho thấy hạt khoáng đen bị cuốn lên thành khói, đúng lúc lời đọc nói tới việc này. Ảnh chụp ở Đại Tây Dương nên chỉ dùng để minh họa cơ chế và ghi rõ vai trò này. Không đặt ảnh ở cảnh 2 để khỏi gây nhầm về địa điểm.
+
+Các cảnh không có ảnh:
+- Cảnh 1, 3, 4, 5 và 6 tự dựng theo kế hoạch. Nội dung các cảnh này là màn hình số, thang đo, ống đo mưa như một ví dụ so sánh, và mặt cắt áp suất. Không có ảnh thật nào giải thích tốt hơn, và không có ảnh thật của đầu đo nhựa đã chảy.
+- Cảnh 8: kế hoạch dùng lại lớp ô cửa của cảnh 2. Chưa tìm được ảnh cận ô cửa Alvin đã xác nhận được giấy phép. Tệp Alvins_mechanical_arms.jpg có trong Category:Alvin (DSV-2) nhưng chưa xem được tác giả và giấy phép, nên chưa đề xuất. Ảnh ALVIN_submersible.jpg (NOAA, 1978) có thể dùng thay ở cảnh 2 nếu muốn cho thấy con tàu, nhưng mỗi cảnh chỉ được một ảnh, và ảnh ống khói giải thích tốt hơn.
+
+Nguồn:
+- https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg
+- https://commons.wikimedia.org/wiki/File:Blacksmoker_in_Atlantic_Ocean.jpg
+- https://commons.wikimedia.org/wiki/Category:Black_smokers
+- https://commons.wikimedia.org/wiki/File:ALVIN_submersible.jpg
+- https://commons.wikimedia.org/wiki/Category:Alvin_(DSV-2)

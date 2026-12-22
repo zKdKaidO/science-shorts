@@ -1,0 +1,90 @@
+# Cửa sổ giữa sa mạc lấy đâu ra nước để nhỏ giọt? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #02 · Chu trình giữ hơi, nhả hơi rồi ngưng trên kính
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:19 theo nhịp 20 phim gần nhất · 482 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:22.
+
+**Ý chính** — Chu trình giữ hơi, nhả hơi rồi ngưng trên kính.
+
+### Khung 01 — Thật   `[35 tiếng · 0:00–0:10]`
+
+**Voice:** Trên bàn là một cái cốc rỗng. Ngoài kia là Thung lũng Chết ở Mỹ. Mình dựng một tấm trông như cửa sổ giữa khoảng đất khô, kê cốc bên dưới, rồi bỏ đi ngủ.
+
+**Kiến thức:** Câu hỏi mở · Cửa sổ giữa sa mạc lấy đâu ra nước để nhỏ giọt?
+
+**Hình ảnh & chuyển động:** Thật · mở trên địa hình và ảnh thiết bị MIT, cốc là minh họa tự quay.
+
+### Khung 02 — Cận cảnh   `[30 tiếng · 0:10–0:19]`
+
+**Voice:** Sáng ra bạn chạy tới tìm nước. Khoan đã, có khi bạn đến sớm quá. Phần đáng xem nhất của chiếc cửa sổ này phải chờ đến lúc nắng lên.
+
+**Kiến thức:** Điều cần giải thích · Chu trình giữ hơi, nhả hơi rồi ngưng trên kính
+
+**Hình ảnh & chuyển động:** Cận cảnh · cố định vạch đáy cốc, ánh bình minh quét qua cửa mà chưa hé lộ đường nước.
+
+### Khung 03 — Tự quay   `[64 tiếng · 0:19–0:37]`
+
+**Voice:** Ở nhà, lúc bạn phơi một chiếc khăn, nắng giúp nước rời khỏi khăn. Nếu mục đích là hứng nước, đợi đến khi nắng lên nghe có vẻ ngược đời. Nhưng giả sử mình nhốt chiếc khăn ẩm trong một hộp kính, chỉ cho hơi nước đi từ khăn tới thành hộp. Bạn bắt đầu thấy chỗ có thể đặt cái cốc rồi đấy.
+
+**Kiến thức:** Nhưng giả sử mình nhốt chiếc khăn ẩm trong một hộp kính, chỉ cho hơi nước đi từ khăn tới thành hộp.
+
+**Hình ảnh & chuyển động:** Tự quay · khăn ẩm và hộp trong, lia tới góc hứng.
+
+### Khung 04 — 2D   `[67 tiếng · 0:37–0:56]`
+
+**Voice:** Vấn đề còn lại là ở giữa sa mạc, lấy đâu ra chiếc khăn ẩm ban đầu? Bạn nhìn xuyên qua không khí khô chẳng thấy giọt nào. Dù vậy vẫn có những phân tử nước đang bay qua. Khi đêm xuống, không khí thường mát đi, độ ẩm tương đối tăng. Lúc ấy một loại vật liệu đặc biệt bắt đầu thu gom từng chút nước.
+
+**Kiến thức:** Lúc ấy một loại vật liệu đặc biệt bắt đầu thu gom từng chút nước.
+
+**Hình ảnh & chuyển động:** 2D · hạ nhiệt kế, giữ các chấm hơi rời nhau.
+
+### Khung 05 — Thật   `[66 tiếng · 0:56–1:15]`
+
+**Voice:** Trong tấm cửa sổ của nhóm nghiên cứu có một lớp gel chứa muối hút ẩm. Muối giúp giữ nước, còn mạng lưới bên trong gel cho phép nó trương lên. Người ta làm cả một dãy nếp gấp. Bạn thử xếp một tờ giấy thành quạt rồi kéo hé ra. Trong cùng một khoảng ngang, giờ có thêm rất nhiều bề mặt đón không khí.
+
+**Kiến thức:** Trong cùng một khoảng ngang, giờ có thêm rất nhiều bề mặt đón không khí.
+
+**Hình ảnh & chuyển động:** Thật · gấp quạt giấy rồi nối hình sang mặt gel gấp nếp.
+
+### Khung 06 — Cắt lớp   `[64 tiếng · 1:15–1:34]`
+
+**Voice:** Khi trời sáng, ánh nắng làm lớp gel nóng lên. Một phần nước nó giữ suốt đêm thoát ra dưới dạng hơi. Gặp mặt kính mát hơn trong khoang, hơi nước ngưng lại. Từng giọt bé nhập vào nhau, đủ nặng thì chạy xuống máng. Chiếc cốc bên dưới mới bắt đầu nhận được thứ mà tấm gel đã gom từ nhiều giờ trước.
+
+**Kiến thức:** Chiếc cốc bên dưới mới bắt đầu nhận được thứ mà tấm gel đã gom từ nhiều giờ trước.
+
+**Hình ảnh & chuyển động:** Cắt lớp · theo một hạt nước từ gel sang kính, ghi ngày và đêm.
+
+### Khung 07 — Tự quay   `[65 tiếng · 1:34–1:53]`
+
+**Voice:** Bây giờ nhìn vạch chia trên cốc. Trong bảy ngày đo ở Thung lũng Chết, có ngày thiết bị thu được khoảng năm mươi bảy mililít. Đầu kia của khoảng đo là hơn một trăm sáu mươi mililít một ngày. Mình rót hai lượng ấy ra hai cốc giống nhau. Khoảng cách giữa hai vạch nước cho thấy thời tiết quan trọng đến mức nào.
+
+**Kiến thức:** Năng suất của một nguyên mẫu phụ thuộc thời tiết. Không suy ra mọi tấm đều tạo nước đạt chuẩn uống.
+
+**Hình ảnh & chuyển động:** Tự quay · đong 57 và 161,5 ml vào hai cốc giống hệt, ghi số liệu phép thử.
+
+### Khung 08 — Ghép   `[91 tiếng · 1:53–2:19]`
+
+**Voice:** Nếu kê một chai nửa lít vào máng và chỉ chờ một ngày thì ngay hôm thu được nhiều nhất, chai vẫn chưa đầy một nửa. Bạn sẽ cần cân nhắc khá nhiều diện tích nếu muốn đổ đầy cả một bình lớn. Nhưng mình thích nhất cái cách chiếc cửa sổ chia công việc cho hai buổi. Ban đêm, khi ta nhìn vào cốc và tưởng chẳng có gì xảy ra, nước đang vào tấm gel. Đến trưa, đúng lúc nắng làm khô nó, cái cốc của mình lại ướt.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Chu trình giữ hơi, nhả hơi rồi ngưng trên kính
+
+**Hình ảnh & chuyển động:** Ghép · cùng góc máy, gel dày lên trong tối rồi cốc đầy dần ngoài sáng.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| 7 ngày đo ở Thung lũng Chết · 57–161,5 ml/ngày trên thiết bị thử | [1] |
+
+**Giới hạn cần giữ** — Năng suất của một nguyên mẫu phụ thuộc thời tiết. Không suy ra mọi tấm đều tạo nước đạt chuẩn uống.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT · 11.06.2025 · Window-sized device taps the air for safe drinking water · MIT News · Massachusetts Institute of Technology | https://news.mit.edu/2025/window-sized-device-taps-air-safe-drinking-water-0611 |

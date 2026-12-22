@@ -1,0 +1,28 @@
+Một màng nhĩ, sao ta nghe được cả trống lẫn sáo?
+
+Nghe riêng, nghe cùng lúc, rồi lần theo dao động từ màng nhĩ đến ốc tai. Dùng mức âm lượng dễ chịu.
+
+Nguồn khoa học
+NIDCD · Đường truyền âm, ba xương con và tế bào cảm giác
+https://www.nidcd.nih.gov/health/how-do-we-hear
+UTHealth · Màng đáy và vị trí nhạy tần số
+https://nba.uth.tmc.edu/neuroscience/s2/chapter12.html
+
+Tư liệu và ghi công
+Versilian Studios Chamber Orchestra 2 CE · CC0 1.0 · trống trầm và sáo ngang, cắt từ đầu nốt, hòa mono và làm êm đuôi.
+https://github.com/sgossner/VSCO-2-CE
+https://creativecommons.org/publicdomain/zero/1.0/
+bass.wav · https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Percussion/BDrumNewhit_v3_rr1_Sum.wav
+c5.wav · https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Flute/expvib/LDFlute_expvib_C5_v1_1.wav
+Các cảnh 1–3 và 12. Dạng sóng cảnh 5–6 lấy từ hai bản thu đã chỉnh mức.
+cao.wav và tram.wav · Science Shorts tự tạo âm đơn 880 Hz và 330 Hz cho cảnh 9–10.
+
+percussion.jpg · Yooperz · Mounted concert bass drum.jpg
+https://commons.wikimedia.org/wiki/File:Mounted_concert_bass_drum.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+Thu phóng và cắt khung theo cùng giấy phép.
+
+wind.jpg · Thea Paraskevaides · Western Concert Flute.jpg
+https://commons.wikimedia.org/wiki/File:Western_Concert_Flute.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+Thu phóng và cắt khung theo cùng giấy phép.

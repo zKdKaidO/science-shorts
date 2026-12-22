@@ -1,0 +1,90 @@
+# Máy bay bớt gây tiếng nổ, sao phi công lại mất cửa sổ phía trước? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #42 · Tạo hình để các bước nhảy áp suất hạn chế nhập thành cú lớn
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:20 theo nhịp 20 phim gần nhất · 485 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:23.
+
+**Ý chính** — Tạo hình để các bước nhảy áp suất hạn chế nhập thành cú lớn.
+
+### Khung 01 — Ảnh thật   `[38 tiếng · 0:00–0:11]`
+
+**Voice:** Bạn thử ngồi vào ghế lái chiếc máy bay này. Bên trái có cửa kính, bên phải cũng có. Nhưng ngay trước mặt, đúng chỗ lẽ ra mình phải nhìn thấy đường băng, lại là một màn hình.
+
+**Kiến thức:** Câu hỏi mở · Máy bay bớt gây tiếng nổ, sao phi công lại mất cửa sổ phía trước?
+
+**Hình ảnh & chuyển động:** Ảnh thật · buồng lái X-59, chỉ kính bên và màn hình trước.
+
+### Khung 02 — Đổi góc   `[20 tiếng · 0:11–0:17]`
+
+**Voice:** Vì sao phải bỏ ô kính này? Muốn hiểu, bạn thử đứng dưới đất nghe tiếng máy bay lướt qua.
+
+**Kiến thức:** Điều cần giải thích · Tạo hình để các bước nhảy áp suất hạn chế nhập thành cú lớn
+
+**Hình ảnh & chuyển động:** Đổi góc · từ màn hình phi công hạ máy xuống điểm quan sát dưới đất, đánh dấu vị trí tai nghe.
+
+### Khung 03 — Tư liệu   `[72 tiếng · 0:17–0:37]`
+
+**Voice:** Mình đặt một máy đo áp suất ngay cạnh người ấy. Ở rất xa phía trên, một chiếc máy bay đang rẽ không khí để tiến về phía trước. Không chỉ cái mũi, từng chỗ thân phình ra, từng mép cánh và cửa hút khí đều làm thay đổi áp suất. Nếu có cách nhìn thấy không khí bị nén ở đâu, quanh thân máy bay sẽ hiện lên khá nhiều đường.
+
+**Kiến thức:** Không chỉ cái mũi, từng chỗ thân phình ra, từng mép cánh và cửa hút khí đều làm thay đổi áp suất.
+
+**Hình ảnh & chuyển động:** Tư liệu · ảnh schlieren của NASA, phân biệt máy bay thật và mẫu hầm gió.
+
+### Khung 04 — 2D   `[72 tiếng · 0:37–0:58]`
+
+**Voice:** Khi máy bay đi nhanh hơn âm thanh, những thay đổi ấy có thể dồn thành các mặt sóng mà qua đó áp suất nhảy vọt rất đột ngột. Chúng đi ra xa máy bay. Trên đường xuống mặt đất, nhiều mặt sóng có thể nhập lại. Thế là từ rất nhiều thay đổi nhỏ dọc theo cả thân máy bay, người dưới này lại nhận được vài cú thay đổi lớn.
+
+**Kiến thức:** Khi máy bay đi nhanh hơn âm thanh, những thay đổi ấy có thể dồn thành các mặt sóng mà qua đó áp suất nhảy vọt rất đột ngột.
+
+**Hình ảnh & chuyển động:** 2D · mặt sóng tách gần thân, hội lại ở xa, giãn tỷ lệ theo chiều đứng.
+
+### Khung 05 — Đồ thị   `[72 tiếng · 0:58–1:19]`
+
+**Voice:** Bạn nhìn cây kim trên máy đo. Chỗ đáng chú ý là nó bị hất nhanh đến thế nào. Tai người cũng nhận chính những biến đổi áp suất đó thành tiếng nổ. Giờ thay vì tìm cách bọc một lớp cách âm quanh động cơ, nhóm thiết kế thử một việc khác. Liệu có thể làm cho mấy cú nhảy áp suất tới dưới này cách nhau ra một chút không?
+
+**Kiến thức:** Giờ thay vì tìm cách bọc một lớp cách âm quanh động cơ, nhóm thiết kế thử một việc khác.
+
+**Hình ảnh & chuyển động:** Đồ thị · hai dạng áp suất giả định, chung trục và cùng mức phóng đại.
+
+### Khung 06 — Ảnh   `[72 tiếng · 1:19–1:40]`
+
+**Voice:** Đó là lúc chiếc mũi dài bất thường xuất hiện. Trên chiếc máy bay thử nghiệm của NASA, riêng mũi đã chiếm gần một phần ba chiều dài cả máy bay. Dọc đường không khí đi qua, hình dáng thon dài được tính để chia tác động phía trước thành nhiều sóng nhỏ. Gầm được làm nhẵn, còn động cơ chuyển lên trên, nơi cánh giúp che bớt sóng từ cửa hút.
+
+**Kiến thức:** Dọc đường không khí đi qua, hình dáng thon dài được tính để chia tác động phía trước thành nhiều sóng nhỏ.
+
+**Hình ảnh & chuyển động:** Ảnh · lia dọc X-59 từ mũi tới lưng theo đúng lời.
+
+### Khung 07 — Cắt dọc   `[73 tiếng · 1:40–2:01]`
+
+**Voice:** Nhưng chiếc mũi dài ấy đẩy chỗ ngồi của phi công lùi xa về sau. Nếu làm một vòm kính nhô lên thật cao cho dễ nhìn qua mũi, ta lại đưa vào đường đi của không khí một chỗ phình mà mình vừa vất vả tránh. Thế là phía trước buồng lái không có cửa kính nhìn thẳng. Hình ảnh bên ngoài được camera chuyển tới màn hình trước mặt phi công.
+
+**Kiến thức:** Mục tiêu hạ tiếng nổ tới mặt đất. Không khẳng định máy bay im lặng hay đã được thương mại hóa.
+
+**Hình ảnh & chuyển động:** Cắt dọc · so đường nhìn trực tiếp và hình từ camera, không làm mất kính bên.
+
+### Khung 08 — Ghép   `[66 tiếng · 2:01–2:20]`
+
+**Voice:** Trở lại máy đo dưới đất nhé. Điều người ta muốn đạt tới là một tiếng thụp nhẹ hơn khi máy bay vượt qua, dù nó vẫn đang bay nhanh hơn âm thanh. Còn trên kia, một trong những cái giá cho tiếng thụp ấy nằm ngay trước mắt người lái. Nhìn về phía đường băng, anh phải nhìn qua mắt của một chiếc máy quay.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Tạo hình để các bước nhảy áp suất hạn chế nhập thành cú lớn
+
+**Hình ảnh & chuyển động:** Ghép · buồng lái và điểm thu dưới đất, ghi mục tiêu thử nghiệm.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Mũi X-59 chiếm gần 1/3 chiều dài thân khoảng 30 m · buồng lái dùng hình camera phía trước | [1] |
+
+**Giới hạn cần giữ** — Mục tiêu hạ tiếng nổ tới mặt đất. Không khẳng định máy bay im lặng hay đã được thương mại hóa.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA Quesst · 03.12.2026 · NASA X-59 Explainer: Science Behind X-59’s Quiet Supersonic Shape - NASA | https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/ |

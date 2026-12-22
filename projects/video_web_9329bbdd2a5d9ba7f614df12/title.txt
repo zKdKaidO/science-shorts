@@ -1,0 +1,17 @@
+Con sông hẹp thế này, một phút có đổ đầy ba bể bơi?
+
+Bề rộng và chiều sâu chưa đủ để tính lưu lượng. Cần biết cả tốc độ nước trên mỗi phần của mặt cắt.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | USGS · Lập quan hệ mực nước và lưu lượng | https://www.usgs.gov/centers/wyoming-montana-water-science-center/creating-rating-curve |
+| 2 | How Streamflow is Measured · usgs.gov | https://www.usgs.gov/water-science-school/science/how-streamflow-measured |
+
+
+Tư liệu
+Dùng diễn họa. Vẽ đúng các kích thước và vận tốc của bài toán giả định bằng hình khối và mặt cắt nhìn thẳng, đồng hồ chỉ thời gian mô hình.

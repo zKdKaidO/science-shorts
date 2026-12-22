@@ -1,0 +1,2 @@
+Đường có thể thay một phần dầu mỏ trong nhà máy vật liệu không?
+Toàn bộ hình vẽ gốc trong scenes/. Nhạc nền và hiệu ứng tổng hợp tại máy bằng engine của kênh. Giọng mẫu nội bộ. Không dùng media của bên thứ ba.

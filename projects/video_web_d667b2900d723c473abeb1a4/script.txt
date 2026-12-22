@@ -1,0 +1,91 @@
+# Hai chiếc đồng hồ cách nhau một milimét, chiếc nào đi trước? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #44 · Thế hấp dẫn khác nhau làm nhịp thời gian khác khi so từ xa
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:20 theo nhịp 20 phim gần nhất · 487 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:23.
+
+**Ý chính** — Thế hấp dẫn khác nhau làm nhịp thời gian khác khi so từ xa.
+
+### Khung 01 — Tự quay   `[30 tiếng · 0:00–0:09]`
+
+**Voice:** Mình đặt hai chiếc đồng hồ giống nhau lên bàn, chỉnh cho cùng giờ. Mình lót một miếng bìa dày đúng một milimét dưới chân chiếc bên trái.
+
+**Kiến thức:** Câu hỏi mở · Hai chiếc đồng hồ cách nhau một milimét, chiếc nào đi trước?
+
+**Hình ảnh & chuyển động:** Tự quay · bìa 1 mm và hai đồng hồ minh họa, giữ kim cùng giờ.
+
+### Khung 02 — Thử đoán   `[20 tiếng · 0:09–0:14]`
+
+**Voice:** Từ giờ, chiếc nào sẽ đi nhanh hơn? Hai chiếc đồng hồ càng tốt, câu hỏi này càng thú vị.
+
+**Kiến thức:** Điều cần giải thích · Thế hấp dẫn khác nhau làm nhịp thời gian khác khi so từ xa
+
+**Hình ảnh & chuyển động:** Thử đoán · kéo một đường ngang qua hai mặt số, cận mép bìa, chưa làm lệch hai kim.
+
+### Khung 03 — Mô hình   `[67 tiếng · 0:14–0:34]`
+
+**Voice:** Nếu bạn chọn chiếc nằm cao hơn, bạn đã đoán giống Einstein. Gần mặt đất, hai chiếc đồng hồ được giữ yên ở hai độ cao khác nhau, chiếc ở trên tích lũy thêm được một chút thời gian so với chiếc ở dưới. Nhưng bạn cứ để chúng trên bàn cả ngày, mắt mình chẳng tài nào bắt gặp hai chiếc kim giây tách nhau ra.
+
+**Kiến thức:** Gần mặt đất, hai chiếc đồng hồ được giữ yên ở hai độ cao khác nhau, chiếc ở trên tích lũy thêm được một chút thời gian so với chiếc ở dưới.
+
+**Hình ảnh & chuyển động:** Mô hình · hai vạch thời gian có nhãn phóng đại rất lớn, tách khỏi mặt đồng hồ thật.
+
+### Khung 04 — Cắt cảnh   `[70 tiếng · 0:34–0:54]`
+
+**Voice:** Thử đổi miếng bìa lấy một ngọn núi. Muốn đưa một vật từ chân núi lên đỉnh, ta phải cung cấp năng lượng nâng nó lên. Người ta dùng một đại lượng gọi là thế hấp dẫn để mô tả sự khác nhau giữa hai vị trí ấy, tính trên cùng một đơn vị khối lượng. Theo Einstein, chính sự chênh lệch này còn liên quan đến nhịp thời gian.
+
+**Kiến thức:** Người ta dùng một đại lượng gọi là thế hấp dẫn để mô tả sự khác nhau giữa hai vị trí ấy, tính trên cùng một đơn vị khối lượng.
+
+**Hình ảnh & chuyển động:** Cắt cảnh · theo một vật từ chân tới đỉnh, thước độ cao bên cạnh.
+
+### Khung 05 — Ghép   `[73 tiếng · 0:54–1:15]`
+
+**Voice:** Vậy có phải người trên núi sẽ thấy kim giây của mình chạy hối hả hơn? Nếu ngồi ngay cạnh đồng hồ, bạn vẫn thấy mọi thứ bình thường. Muốn phát hiện chênh lệch phải có cách so nhịp của hai nơi với nhau. Và khi đưa hai nơi về cách nhau chỉ một milimét, mình cần thứ đều đặn và tinh hơn rất nhiều so với một chiếc kim giây.
+
+**Kiến thức:** Và khi đưa hai nơi về cách nhau chỉ một milimét, mình cần thứ đều đặn và tinh hơn rất nhiều so với một chiếc kim giây.
+
+**Hình ảnh & chuyển động:** Ghép · hai người quan sát tại chỗ, nối hai tín hiệu vào cùng phép so.
+
+### Khung 06 — Ảnh thật   `[73 tiếng · 1:15–1:36]`
+
+**Voice:** Trong một chiếc đồng hồ nguyên tử quang học, người ta dùng một chuyển đổi rất xác định của nguyên tử làm chuẩn để chỉnh nhịp ánh sáng laser. Nhóm ở Mỹ đã làm một việc rất khéo. Họ giữ một đám nguyên tử cực lạnh, rồi so phần trên với phần dưới của chính đám ấy. Nhiều tác động chung lên cả hai phần nhờ vậy ít làm rối phép so hơn.
+
+**Kiến thức:** Trong một chiếc đồng hồ nguyên tử quang học, người ta dùng một chuyển đổi rất xác định của nguyên tử làm chuẩn để chỉnh nhịp ánh sáng laser.
+
+**Hình ảnh & chuyển động:** Ảnh thật · hệ đồng hồ JILA, phóng vùng nguyên tử và hai lát theo chiều cao.
+
+### Khung 07 — Phim   `[79 tiếng · 1:36–1:59]`
+
+**Voice:** Họ đo được sự khác biệt đúng chiều dự đoán ngay trên khoảng cao cỡ một milimét. Còn mùa hè năm hai nghìn không trăm hai mươi lăm, một nhóm ở Colorado đưa cả đồng hồ quang học lên núi. Mục tiêu lần này là đối chiếu hai nơi chênh nhau hơn hai nghìn năm trăm mét. Khoảng cao lớn hơn giúp hiệu ứng rõ hơn, nhưng giữ thiết bị ổn định trên núi lại khó hơn.
+
+**Kiến thức:** Tách phép đo đã công bố khỏi dự án so đồng hồ trên núi. So ở cùng trạng thái chuyển động tương đối với mặt đất.
+
+**Hình ảnh & chuyển động:** Phim · hành trình lên Blue Sky của NIST, ghi thử nghiệm riêng.
+
+### Khung 08 — Kết   `[75 tiếng · 1:59–2:20]`
+
+**Voice:** Mình rút miếng bìa khỏi chiếc đồng hồ ban đầu. Đặt chúng trở về cùng độ cao thì phần chênh nhịp do độ cao ấy cũng hết. Nhưng một chút thời gian đã tích lũy khác nhau trong lúc kê bìa đâu có tự quay ngược lại. Một miếng bìa mỏng đến mức thổi một hơi là bay. Vậy mà chiều dày của nó đã đủ để ta đo được thời gian trôi khác nhau.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Thế hấp dẫn khác nhau làm nhịp thời gian khác khi so từ xa
+
+**Hình ảnh & chuyển động:** Kết · hai đường trở lại song song, ghi bỏ qua lúc di chuyển.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Đo chênh nhịp theo chiều cao cỡ 1 mm · chiến dịch núi Blue Sky mùa hè 2025, chênh cao hơn 2.500 m | [1] [2] |
+
+**Giới hạn cần giữ** — Tách phép đo đã công bố khỏi dự án so đồng hồ trên núi. So ở cùng trạng thái chuyển động tương đối với mặt đất.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NIST và JILA · 16.02.2022, 25.02.2026 · Putting Einstein to the Test With the World’s Most Accurate Clocks · NIST | https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks |
+| 2 | JILA Atomic Clocks Measure Einstein’s General Relativity at Millimeter Scale · NIST | https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale |

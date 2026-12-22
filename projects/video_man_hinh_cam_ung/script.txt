@@ -1,0 +1,54 @@
+# Gõ bằng móng tay, sao điện thoại có lúc chẳng phản ứng?
+
+### Khung 01 — chạm rất nhẹ   `0:00–0:15 · 45 tiếng`
+
+**Voice:** Bạn dùng móng tay gõ khá mạnh lên màn hình, điện thoại có khi chẳng phản ứng. Chuyển sang chạm rất nhẹ bằng phần thịt đầu ngón tay, biểu tượng mở ra ngay. Vậy lớp kính vừa nhận ra đặc điểm nào của ngón tay?
+
+### Khung 02 — hai ngón   `0:15–0:27 · 39 tiếng`
+
+**Voice:** Thử thêm một việc nữa. Đặt hai ngón lên tấm ảnh rồi kéo chúng ra xa nhau. Điện thoại cần biết có hai ngón, mỗi ngón đang ở đâu, và khoảng cách giữa chúng vừa thay đổi thế nào.
+
+### Khung 03 — hàng và cột   `0:27–0:41 · 45 tiếng`
+
+**Voice:** Mình bóc từng lớp của một màn hình cảm ứng điện dung trên mô hình. Ngay dưới mặt kính có những đường dẫn điện rất mỏng và gần như trong suốt. Trong một thiết kế phổ biến, chúng được sắp thành các hàng và cột.
+
+### Khung 04 — đo được   `0:41–0:54 · 41 tiếng`
+
+**Voice:** Nhìn gần chỗ một hàng gặp một cột. Hai đường dẫn vẫn cách điện với nhau. Nhưng khi mạch điện thay đổi điện áp ở một bên, điện trường giữa chúng thay đổi. Đầu bên kia đo được một tín hiệu.
+
+### Khung 05 — mỗi ô   `0:54–1:05 · 37 tiếng`
+
+**Voice:** Mức ghép nối điện giữa hàng và cột ở mỗi ô gọi là điện dung tương hỗ. Điện thoại liên tục quét qua các ô, giống như mắt bạn đang đọc từng dòng trên một trang sách.
+
+### Khung 06 — vừa thay đổi   `1:05–1:19 · 45 tiếng`
+
+**Voice:** Khi chưa có ngón tay, bộ điều khiển có một bản đồ nền cho toàn bộ bề mặt. Các ô hơi khác nhau, nên điều máy đặc biệt quan tâm là chỗ nào vừa thay đổi so với trạng thái quen thuộc của chính nó.
+
+### Khung 07 — đầu ngón tay   `1:19–1:32 · 40 tiếng`
+
+**Voice:** Cơ thể bạn có khả năng dẫn điện. Khi đầu ngón tay đến gần, nó làm thay đổi cách điện trường phân bố quanh các điện cực. Điện dung mà mạch đo cảm nhận được ở vùng ấy thay đổi.
+
+### Khung 08 — rê ngón tay   `1:32–1:50 · 57 tiếng`
+
+**Voice:** Trên bản đồ màu minh họa, bạn thấy một cụm nhiều ô cùng sáng lên. Phần mềm dùng hình dạng và mức thay đổi của cả cụm để ước tính vị trí chạm. Nếu bạn rê ngón tay từ từ, ô bên trái mờ dần còn ô bên phải sáng lên. Điểm chạm ước tính trượt theo.
+
+### Khung 09 — ngón thứ hai   `1:50–2:07 · 53 tiếng`
+
+**Voice:** Đặt thêm ngón thứ hai, xuất hiện một cụm khác. Hai cụm đi xa nhau dần, ứng dụng có thể hiểu bạn đang muốn phóng lớn bức ảnh. Giờ thì bạn biết vì sao thao tác đầu phim cần cả một dãy số đo, chứ chỉ báo có người chạm là chưa đủ.
+
+### Khung 10 — găng tay dày   `2:07–2:21 · 47 tiếng`
+
+**Voice:** Một chiếc găng tay dày khiến phần dẫn điện của tay nằm xa lưới hơn, nên tín hiệu có thể xuống dưới ngưỡng nhận biết. Một số găng dành cho màn hình cảm ứng đưa sợi dẫn điện ra gần đầu ngón để khắc phục điều này.
+
+### Khung 11 — bằng móng tay   `2:21–2:38 · 55 tiếng`
+
+**Voice:** Chỉ chạm bằng đầu móng cũng có thể khiến phần thịt dẫn điện ở xa, hoặc vùng tiếp xúc quá nhỏ. Bây giờ nhìn lại cú gõ bằng móng tay. Tiếng gõ nghe rất to, nhưng thay đổi mà chiếc điện thoại thật sự lắng nghe lại nằm trong một bản đồ điện vô hình.
+
+## Nguồn đối chiếu
+
+1. MIT · Cảm ứng điện dung và tác động của ngón tay · Khung 1–5, 7, 10–11
+https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work
+2. Infineon · Ma trận điện cực và cảm ứng điện dung tương hỗ, mục 3 · Khung 3–9
+https://www.infineon.com/assets/row/public/documents/30/59/infineon-a-differentiated-hmi-solution-using-capacitive-touch-sensing-technology-whitepaper-en.pdf#page=4
+3. Commons · Tham khảo động tác tách hai ngón. Ưu tiên quay trực tiếp thao tác trên thiết bị · Khung 2, 9
+https://commons.wikimedia.org/wiki/File%3AGesture_Unpinch.ogv

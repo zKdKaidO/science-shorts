@@ -1,0 +1,157 @@
+# Sông đổ nước ngọt, sao biển lại mặn? — kịch bản (bản 1, người dùng duyệt 21/12/2026)
+
+**Bộ 100, bài #034** — Khoa học quanh ta. Giữ nguyên lời trong bản ngày 18/12/2026.
+
+**Thời lượng:** khoảng 122.4 giây · 6 khung · 418 tiếng
+
+**Nhịp đọc:** 3,5 tiếng/giây, cộng 0,5 giây mỗi khung.
+
+**Đọc:** Giữ cách viết tên gốc. Chỉ đọc các dòng Voice.
+
+**Ranh giới nội dung:** Cặn có thể chứa hạt lơ lửng. Không đồng nhất cặn với muối ăn hoặc suy ra mọi vùng biển đều mặn lên.
+
+**Nguồn chính:** https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/
+
+## Bố cục
+
+Giọt nước xanh, chất tan vàng. Theo giọt mưa xuống đất rồi trở về chiếc cốc.
+
+Chiếc cốc và đại dương → Thứ còn lại trên đĩa → Từ đá ra sông → Nước rời đi → Muối cũng có lối ra → Trở lại cửa sông
+
+---
+
+### Khung 01 — Chiếc cốc và đại dương   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Mỗi lần đứng ở cửa sông, bạn thấy một lượng nước ngọt khổng lồ đang đổ ra biển. Nếu cứ rót nước ngọt vào cốc nước muối, sớm muộn nước trong cốc cũng nhạt đi. Vậy tại sao các con sông đã chảy suốt một thời gian dài đến thế mà đại dương vẫn còn mặn?
+
+**Kiến thức:** Thêm nước ngọt làm giảm nồng độ muối cục bộ. Cần xét cả chu trình nước khi so với biển. [1]
+
+**Hình ảnh & chuyển động:** Rót nước ngọt vào cốc nước muối. Ghép hình cửa sông đổ ra biển.
+
+**Góc máy:** Cận cốc rồi mở toàn cảnh
+
+**Chữ trên hình:** Vì sao biển vẫn mặn?
+
+**Công thức:** —
+
+**Âm thanh:** question
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 02 — Thứ còn lại trên đĩa   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Mình múc một cốc nước sông trong và đặt vào chiếc đĩa sạch. Nếu cho nước bay hơi hết, bạn có thể thấy một ít cặn còn lại. Bao nhiêu trong đó là chất tan còn phụ thuộc nguồn nước và những hạt lơ lửng đi cùng. Nhưng chỉ riêng tên gọi nước ngọt đã dễ khiến ta quên rằng nước sông vẫn mang theo nhiều ion hòa tan.
+
+**Kiến thức:** Nước sông chứa chất hòa tan và có thể mang hạt lơ lửng. Không gán toàn bộ cặn cho muối. [2, 3]
+
+**Hình ảnh & chuyển động:** Mặt nước rút dần, cặn hiện ra. Phóng đại riêng phần hòa tan và hạt lơ lửng.
+
+**Góc máy:** Nhìn thẳng xuống đĩa
+
+**Chữ trên hình:** Chất tan và hạt lơ lửng
+
+**Công thức:** —
+
+**Âm thanh:** bubble
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 03 — Từ đá ra sông   `[95 tiếng · ~27.6 s]`
+
+**Voice:** Theo một giọt mưa xuống mặt đất. Nó hòa tan một phần carbon dioxide, len qua những khe đá và tham gia quá trình phong hóa hóa học. Từng lượng nhỏ ion được giải phóng khỏi khoáng vật. Nước ngầm, suối và sông vận chuyển chúng ra biển. Mỗi cốc có thể chứa rất ít, còn cả một con sông thì chở hàng liên tục suốt năm. Thử cộng tất cả những chuyến hàng vô hình ấy qua hàng triệu năm, bạn sẽ hiểu tại sao lượng rất nhỏ trong mỗi lít lại đáng kể.
+
+**Kiến thức:** Phong hóa giải phóng ion từ khoáng vật. Nước đưa các ion qua sông ra biển. [1, 2]
+
+**Hình ảnh & chuyển động:** Theo giọt mưa qua một khe đá. Một ít chất tan theo nước suối ra biển.
+
+**Góc máy:** Cắt lớp rồi bám theo dòng
+
+**Chữ trên hình:** Phong hóa đá
+
+**Công thức:** —
+
+**Âm thanh:** swish
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 04 — Nước rời đi   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Khi Mặt Trời làm nước biển bay hơi, các phân tử nước có thể rời mặt biển, còn phần lớn muối hòa tan vẫn ở lại. Hơi nước đi xa, tạo mây, rơi thành mưa rồi lại chảy qua đất đá. Chiếc cốc dùng để ví von lúc đầu còn thiếu chính lối ra đặc biệt này.
+
+**Kiến thức:** Khi nước bay hơi, phần lớn muối vẫn nằm trong phần nước còn lại. [1]
+
+**Hình ảnh & chuyển động:** Đưa hơi nước lên mây. Chấm vàng ở lại, mưa rơi trên đất liền.
+
+**Góc máy:** Từ mặt biển ngước lên
+
+**Chữ trên hình:** Muối ở lại
+
+**Công thức:** —
+
+**Âm thanh:** shimmer
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 05 — Muối cũng có lối ra   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Vậy biển có mặn lên mãi không? Bây giờ ta cần nhìn cả dưới đáy. Nước biển có thể phản ứng với đá nóng trong vỏ đại dương, nhận thêm một số chất và mất đi những chất khác. Sinh vật cũng lấy ion để tạo phần cứng. Một phần vật chất cuối cùng nằm lại trong trầm tích hoặc kết tinh thành các lớp muối.
+
+**Kiến thức:** Trao đổi với đá, sinh vật và trầm tích tạo ra các nguồn và nơi giữ ion khác nhau. [1, 3]
+
+**Hình ảnh & chuyển động:** Theo dòng nước qua đá nóng, rồi dẫn tới vỏ sinh vật và lớp trầm tích.
+
+**Góc máy:** Lặn xuống đáy
+
+**Chữ trên hình:** Trao đổi chất ở đáy biển
+
+**Công thức:** —
+
+**Âm thanh:** downlifter
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 06 — Trở lại cửa sông   `[75 tiếng · ~21.9 s]`
+
+**Voice:** Độ mặn còn khác nhau giữa từng vùng biển. Gần cửa sông vừa có lũ lớn, nước bề mặt hoàn toàn có thể nhạt đi như cốc nước bạn dự đoán. Nhưng để hiểu cả đại dương, ta phải theo dõi đồng thời lượng nước và lượng muối đi qua từng cửa vào, cửa ra. Dòng sông tưởng chỉ đến để pha loãng lại chính là một trong những con đường chở muối ra biển.
+
+**Kiến thức:** Độ mặn cục bộ có thể giảm trong khi sông vẫn cung cấp thêm chất tan cho đại dương. [1, 3]
+
+**Hình ảnh & chuyển động:** So sánh vùng nước lợ gần cửa sông và vùng xa bờ. Nối lại chiếc cốc đầu phim.
+
+**Góc máy:** Lùi từ cửa sông ra toàn cảnh
+
+**Chữ trên hình:** Nước và muối
+
+**Công thức:** —
+
+**Âm thanh:** reveal
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+## Hiểu sai phổ biến đã tránh
+
+Cặn có thể chứa hạt lơ lửng. Không đồng nhất cặn với muối ăn hoặc suy ra mọi vùng biển đều mặn lên.
+
+## Số liệu dùng trong kịch bản
+
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Tích lũy trong thời gian địa chất | Hàng triệu năm, mô tả định tính | WHOI, USGS | chắc |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày đối chiếu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | What makes the ocean salty? | WHOI | 2026-12-21 | https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/ | 1–6 |
+| 2 | Why is the ocean salty? | USGS | 2026-12-21 | https://www.usgs.gov/faqs/why-ocean-salty | 2–4 |
+| 3 | Why is the ocean salty, but rivers flowing into it are not? | NOAA | 2026-12-21 | https://oceanservice.noaa.gov/facts/riversnotsalty.html | 3–6 |

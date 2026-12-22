@@ -1,0 +1,86 @@
+# Chạm hai lần bẫy vẫn mở, sao chạm một lần bẫy lại sập? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #03 · Xung điện và tín hiệu canxi ở bẫy cây bắt ruồi
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 37   •   94/100   •   485 tiếng   •   8 khung   •   ~2:20 theo mẫu   •   142.6 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Trên cây bắt ruồi bên trái, một chiếc lông bị chạm hai lần. Cái bẫy vẫn mở. Bên phải, chiếc lông chỉ bị bẻ cong một lần. Bẫy sập. Nếu bạn từng nghe cây bắt ruồi phải đếm đến hai mới chịu khép lá, ít nhất một trong hai đoạn phim này nghe có vẻ sai. Thực ra cả hai chuyện đều có thể xảy ra.
+
+**Kiến thức:** Số lần chạm và số xung
+
+**Hình ảnh & chuyển động:** Chia đôi màn hình, hiện số lần chạm dưới từng bẫy, chưa cho xem đồ thị.
+
+### Khung 02 — 0:19   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Hãy đứng về phía cái cây một chút. Một mẩu lá khô rơi xuống, chạm vào bẫy rồi nằm im. Một con kiến đặt chân xuống cũng có thể làm chiếc lông ấy rung y hệt.Mỗi lần sập hụt lại mất công mở ra. Có cách nào để phân biệt hai vị khách?
+
+**Kiến thức:** Lông cảm giác nhận kích thích
+
+**Hình ảnh & chuyển động:** Đưa một hạt vụn và một con kiến vào hai mép lá, dừng ở chân lông.
+
+### Khung 03 — 0:34   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Một cách khá hay là đợi xem có chuyện gì xảy ra tiếp theo. Khi một sợi lông cảm giác bị uốn đủ mức, các tế bào ở chân lông phát ra một tín hiệu điện chạy qua lá. Thêm một tín hiệu nữa trong khoảng nửa phút, bẫy thường khép lại. Đợi lâu quá, hai lần chạm có thể thành hai lần chờ vô ích.
+
+**Kiến thức:** Phản ứng sau xung đầu tiên
+
+**Hình ảnh & chuyển động:** Ghi xung ngắn đầu tiên, chừa trống đồ thị ở bên phải.
+
+### Khung 04 — 0:53   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Nhưng cái cây cất dấu vết của lần đầu ở đâu trong lúc chờ? Một nhóm nghiên cứu đã làm cho sự thay đổi lượng ion canxi tự do bên trong tế bào hiện lên bằng tín hiệu phát sáng. Lần đầu chạm vào lông, tín hiệu tăng lên. Rồi ngay cả khi chiếc lông đã đứng yên, dấu vết ấy vẫn chưa biến mất hẳn.
+
+**Kiến thức:** Canxi trong tế bào thay đổi
+
+**Hình ảnh & chuyển động:** Chuyển sang ảnh mô phỏng tín hiệu canxi có chú thích màu quy ước.
+
+### Khung 05 — 1:13   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Nếu chạm thêm khi mức canxi còn cao, lần tăng sau có thể đưa nó vượt qua một ngưỡng gắn với việc khép lá. Nếu đợi cho mức ấy hạ xuống, lần sau gần như phải bắt đầu lại. Vậy là ta giải được đoạn phim bên trái. Hai lần chạm, cách nhau quá lâu.
+
+**Kiến thức:** Tác động của khoảng cách thời gian
+
+**Hình ảnh & chuyển động:** Hai lượt cách xa và sát nhau, giữ cùng tỉ lệ đồ thị.
+
+### Khung 06 — 1:29   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Còn đoạn phim bên phải mới là chỗ bất ngờ. Tại Thụy Sĩ, các nhà nghiên cứu dùng một cánh tay robot cực nhỏ. Nó có thể uốn đúng một chiếc lông, đúng góc họ muốn, với tốc độ họ chọn. Nhờ vậy, họ thử được một kiểu chạm rất khó lặp lại cho thật đều bằng tay.
+
+**Kiến thức:** Đầu dò uốn một lông cảm giác
+
+**Hình ảnh & chuyển động:** Đổi sang đầu dò robot, một đường chuyển động duy nhất liên tục.
+
+### Khung 07 — 1:45   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Ở một khoảng tốc độ thích hợp, đầu dò từ từ đẩy chiếc lông trong một lần duy nhất. Trên đường ghi điện xuất hiện một đỉnh. Rồi thêm một đỉnh nữa. Trong lúc ta còn đang nhìn theo một động tác, bên trong lá đã có đủ hai tín hiệu. Và hai nửa chiếc bẫy khép lại.
+
+**Kiến thức:** Một lần uốn có thể sinh hai xung
+
+**Hình ảnh & chuyển động:** Giữ nguyên nét chuyển động phía trên, hiện hai đỉnh điện phía dưới.
+
+### Khung 08 — 2:02   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Xem lại từ đầu nhé. Bên trái, hai đỉnh nằm cách nhau quá xa. Bên phải, hai đỉnh chen nhau trong một lần uốn. Cả hai lần, cái bẫy đều làm đúng việc của nó. Chính người ngồi xem đã đếm nhầm. Mắt mình đếm xem có mấy lần chạm. Chiếc lá nhận được mấy tín hiệu, lại là chuyện khác.
+
+**Kiến thức:** Điều kiện khép bẫy
+
+**Hình ảnh & chuyển động:** Chiếu lại hai màn hình với đường điện và thước thời gian bên dưới.
+
+## Ghi chú biên tập
+Hai thí nghiệm riêng. Tín hiệu canxi liên hệ ngưỡng khép, không đồng nhất với điện thế hoạt động. Một lần uốn chỉ đủ trong điều kiện nhất định.
+
+## Số liệu và điều kiện
+Khoảng 30 giây là cửa sổ thường gặp, không phải hẹn giờ cố định. Thí nghiệm một tác động tạo hai tín hiệu theo UZH.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Đại học Zürich · Phép thử một lần uốn | https://news.uzh.ch/en/articles/2020/Venus-Flytrap.html |
+| 2 | PubMed · Tín hiệu canxi khi khép bẫy | https://pubmed.ncbi.nlm.nih.gov/33020606/ |
+| 3 | The Venus Flytrap Dionaea muscipula Counts Prey-Induced Action Potentials to Induce Sodium Uptake · pubmed.ncbi.nlm.nih.gov | https://pubmed.ncbi.nlm.nih.gov/26804557/ |
+| 4 | A single touch can provide sufficient mechanical stimulation to trigger Venus flytrap closure · pmc.ncbi.nlm.nih.gov | https://pmc.ncbi.nlm.nih.gov/articles/PMC7351144/ |

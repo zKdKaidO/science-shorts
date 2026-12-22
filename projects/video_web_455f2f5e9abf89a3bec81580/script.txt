@@ -1,0 +1,90 @@
+# Vẫn từng ấy cà phê, nhấc ấm lên có làm cốc đậm hơn? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #04 · Động lượng tia nước làm đảo lớp hạt và thay đổi chiết xuất
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:16 theo nhịp 20 phim gần nhất · 474 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:19.
+
+**Ý chính** — Động lượng tia nước làm đảo lớp hạt và thay đổi chiết xuất.
+
+### Khung 01 — Tự quay   `[30 tiếng · 0:00–0:09]`
+
+**Voice:** Mình cân cà phê cho hai người, cùng một túi hạt, cùng cỡ xay, cả nước cũng lấy từ một chiếc ấm. Bạn bảo thích uống đậm hơn một chút.
+
+**Kiến thức:** Câu hỏi mở · Vẫn từng ấy cà phê, nhấc ấm lên có làm cốc đậm hơn?
+
+**Hình ảnh & chuyển động:** Tự quay · cân hai phần bằng nhau, giữ máy ngang tầm vòi.
+
+### Khung 02 — Góc ngang   `[35 tiếng · 0:09–0:19]`
+
+**Voice:** Tay mình đã đặt lên lọ cà phê, rồi lại thôi. Có một thứ ngay trước mắt mà mình chưa thử thay đổi. Khoảng cách từ cái vòi ấm đến mặt cà phê trong phễu.
+
+**Kiến thức:** Điều cần giải thích · Động lượng tia nước làm đảo lớp hạt và thay đổi chiết xuất
+
+**Hình ảnh & chuyển động:** Góc ngang · khóa mặt phễu, nâng vòi theo thước dọc, không đổi lượng bột.
+
+### Khung 03 — 2D   `[64 tiếng · 0:19–0:37]`
+
+**Voice:** Hãy nhìn tia nước lúc mình rót sát mặt phễu. Bây giờ mình nâng ấm lên, cố giữ cho mỗi giây vẫn chảy ra từng ấy nước. Trên đoạn đường dài thêm, trọng lực có thêm chỗ để làm nước tăng tốc. Cùng một lượng nước đi qua trong một giây, nhưng lúc chạm vào lớp bột, nó có thể khuấy mạnh hơn hẳn.
+
+**Kiến thức:** Cùng một lượng nước đi qua trong một giây, nhưng lúc chạm vào lớp bột, nó có thể khuấy mạnh hơn hẳn.
+
+**Hình ảnh & chuyển động:** 2D · hai tia cùng lưu lượng, vẽ mũi tên tại mặt hạt.
+
+### Khung 04 — Ghép   `[65 tiếng · 0:37–0:56]`
+
+**Voice:** Khuấy tới đâu thì mình chịu. Ngay sau khi rót, trong phễu đã là một màu nâu đục. Một nhóm nghiên cứu ở Mỹ gặp đúng trở ngại này. Họ thay phễu bằng thủy tinh, rồi làm một việc khiến chiếc phễu ấy chẳng còn cho ra tách cà phê nào nữa. Họ lấy hết cà phê ra, đổ vào đó những hạt trong suốt.
+
+**Kiến thức:** Họ thay phễu bằng thủy tinh, rồi làm một việc khiến chiếc phễu ấy chẳng còn cho ra tách cà phê nào nữa.
+
+**Hình ảnh & chuyển động:** Ghép · kéo màn màu nâu để lộ mô hình phễu hạt silica.
+
+### Khung 05 — Tư liệu   `[70 tiếng · 0:56–1:16]`
+
+**Voice:** Một lát sáng mỏng chiếu xuyên qua phễu, máy quay tốc độ cao nhìn vào lát ấy. Điểm tia nước chạm xuống giống như chỗ ai vừa xúc mất một thìa hạt. Những hạt ở bên cạnh trượt ào xuống lấp chỗ trống. Khi tia nước vẫn còn chảy, lại có hạt khác trượt theo. Bạn đang xem những vụ lở đất tí hon diễn ra ngay dưới vòi ấm.
+
+**Kiến thức:** Một lát sáng mỏng chiếu xuyên qua phễu, máy quay tốc độ cao nhìn vào lát ấy.
+
+**Hình ảnh & chuyển động:** Tư liệu · tìm phim lát laser của nhóm Penn, ghi rõ hạt thay thế.
+
+### Khung 06 — Mô hình   `[69 tiếng · 1:16–1:36]`
+
+**Voice:** Với cà phê thật, nước quanh mỗi hạt dần nhận các chất hòa tan từ hạt ấy. Đảo được lớp bột sẽ đưa nước khác tới tiếp xúc, mang phần đã hòa tan đi. Nhưng nhìn những hạt trong suốt trượt đẹp đến mấy cũng chưa trả lời được câu hỏi của bạn. Phải thay cà phê trở lại rồi đo xem trong cốc có bao nhiêu chất tan.
+
+**Kiến thức:** Nhưng nhìn những hạt trong suốt trượt đẹp đến mấy cũng chưa trả lời được câu hỏi của bạn.
+
+**Hình ảnh & chuyển động:** Mô hình · đổi dòng nước quanh một hạt, chuyển sang cốc đo.
+
+### Khung 07 — Đồ họa   `[67 tiếng · 1:36–1:55]`
+
+**Voice:** Kết quả có một chỗ rất hay. Với dòng nước tương đối dày, rót cao hơn trong khoảng họ thử đã cho cà phê đậm hơn. Còn với tia mảnh, thay đổi độ cao lại ít tạo khác biệt. Để rót hết cùng một lượng nước bằng tia mảnh, bạn phải đứng rót lâu hơn. Bản thân thời gian khuấy kéo dài cũng có thể góp phần.
+
+**Kiến thức:** Không quy nồng độ thành độ ngon. Ở dòng mảnh ảnh hưởng của độ cao yếu hơn.
+
+**Hình ảnh & chuyển động:** Đồ họa · hai dòng dày, mảnh, đánh dấu thời điểm cạn ấm khác nhau.
+
+### Khung 08 — Tự quay   `[74 tiếng · 1:55–2:16]`
+
+**Voice:** Vậy muốn đậm gấp đôi, mình cứ nhấc ấm lên cao gấp đôi có được không? Bạn nhìn kỹ đầu dưới của tia nước nhé. Tới một lúc nó đứt ra thành từng giọt, cuốn cả không khí vào phễu, và hiệu quả có thể giảm. Lần tới pha cho hai đứa, mình sẽ giữ nguyên cái cân, để ý thêm cái vòi. Còn cốc nào ngon hơn thì phần ấy để bạn nếm.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Động lượng tia nước làm đảo lớp hạt và thay đổi chiết xuất
+
+**Hình ảnh & chuyển động:** Tự quay · cận tia nước thường tách giọt trên chậu, trở lại bàn cà phê.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Với dòng dày hơn, rót cao hơn trong vùng thử làm tăng nồng độ chất tan | [1] |
+
+**Giới hạn cần giữ** — Không quy nồng độ thành độ ngon. Ở dòng mảnh ảnh hưởng của độ cao yếu hơn.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Đại học Pennsylvania · 10.04.2025 · For a better cup of coffee, look to physics · Penn Today | https://penntoday.upenn.edu/news/penn-sas-physics-better-cup-coffee |

@@ -1,0 +1,16 @@
+Vì sao trên trời có một chiếc nhẫn ánh sáng?
+
+Mô hình ba lớp, một nguồn xa. Không gán hai nguồn của trường hợp vòng kép cho ảnh mở đầu.
+
+Nguồn khoa học
+NASA · Hiện tượng vòng Einstein và minh họa đường sáng
+https://science.nasa.gov/svs/hubble-science-einstein-rings-optical-illusions/
+NASA/Hubble · Trường hợp hai nguồn xa tạo hai vòng
+https://science.nasa.gov/missions/hubble/nasa-hubble-finds-rare-double-ring-in-space/
+
+NASA, ESA, R. Gavazzi & T. Treu (UC Santa Barbara)
+https://science.nasa.gov/missions/hubble/nasa-hubble-finds-rare-double-ring-in-space/
+Science Shorts thu phóng tư liệu cho mục đích giáo dục theo https://www.nasa.gov/nasa-brand-center/images-and-media/ . Các sơ đồ tính toán là mô phỏng riêng.
+webb.jpg · ESA/Webb, NASA & CSA, G. Mahler · Spying a spiral through a cosmic lens
+https://esawebb.org/images/potm2503a/ · https://esawebb.org/copyright/ · https://creativecommons.org/licenses/by/4.0/
+Thu phóng nhẹ cho video giáo dục.

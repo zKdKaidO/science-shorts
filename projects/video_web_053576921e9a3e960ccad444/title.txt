@@ -1,0 +1,16 @@
+Thanh bên trong đã gãy, sao cả miếng nhựa vẫn kéo dài được?
+
+Một mẫu kéo có hai khoảnh khắc đáng dừng hình. Điều gì xảy ra giữa lần gãy đầu tiên và lúc hai nửa thật sự rời nhau?
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT · 23.04.2025 · MIT engineers print synthetic “metamaterials” that are both strong and stretchy · MIT News · Massachusetts Institute of Technology | https://news.mit.edu/2025/mit-engineers-print-synthetic-metamaterials-strong-and-stretchy-0423 |
+
+
+Tư liệu
+Dùng diễn họa. Người dùng duyệt tự dựng khi không có quyền phim gốc. Ảnh cuộn filament máy đùn khác với nhựa in bằng ánh sáng trong nghiên cứu MIT. Dùng giàn và cuộn tự dựng xuyên suốt theo cơ chế.

@@ -1,0 +1,90 @@
+# Mây che nắng, máy lọc nước lợ lấy điện ở đâu khi chẳng có pin dự trữ? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #33 · Khớp lưu lượng với dòng điện tách ion khi nguồn thay đổi
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:21 theo nhịp 20 phim gần nhất · 489 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:24.
+
+**Ý chính** — Khớp lưu lượng với dòng điện tách ion khi nguồn thay đổi.
+
+### Khung 01 — Thật   `[32 tiếng · 0:00–0:09]`
+
+**Voice:** Trưa nay nắng đẹp, nước từ giếng lợ đang đi vào một chiếc máy chạy bằng điện mặt trời. Mình đặt cốc dưới vòi để bạn xem nước sau khi tách muối.
+
+**Kiến thức:** Câu hỏi mở · Mây che nắng, máy lọc nước lợ lấy điện ở đâu khi chẳng có pin dự trữ?
+
+**Hình ảnh & chuyển động:** Thật · máy thử ở New Mexico và bóng mây minh họa trên dãy quang điện.
+
+### Khung 02 — Đối chiếu   `[40 tiếng · 0:09–0:21]`
+
+**Voice:** Bỗng một đám mây che ngang dãy tấm thu nắng. Máy chẳng có bộ pin dự trữ điện đáng kể nào. Nếu vẫn cứ bơm nước qua nhanh như lúc nãy, thứ chảy vào cốc sẽ thay đổi ra sao?
+
+**Kiến thức:** Điều cần giải thích · Khớp lưu lượng với dòng điện tách ion khi nguồn thay đổi
+
+**Hình ảnh & chuyển động:** Đối chiếu · che nắng nửa dàn pin, theo đường ống xuống cốc bằng một góc máy.
+
+### Khung 03 — Cắt lớp   `[69 tiếng · 0:21–0:41]`
+
+**Voice:** Để tìm câu trả lời, mình mở cái hộp nằm giữa giếng và vòi. Bên trong có nhiều khe nước rất hẹp nằm sát nhau. Thứ tạo vị mặn đang đi qua những khe ấy dưới dạng những hạt mang điện gọi là ion. Có loại dương, có loại âm. Khi đặt chúng trong điện trường, hai loại có xu hướng rời nhau, đi về hai phía trái ngược.
+
+**Kiến thức:** Khi đặt chúng trong điện trường, hai loại có xu hướng rời nhau, đi về hai phía trái ngược.
+
+**Hình ảnh & chuyển động:** Cắt lớp · hai ion trái dấu trong khe giữa, điện cực ở hai đầu.
+
+### Khung 04 — 2D   `[69 tiếng · 0:41–1:00]`
+
+**Voice:** Điều giúp mình lấy được một dòng nước nhạt hơn là những vách ngăn. Vách bên này cho ion dương đi qua dễ hơn, vách bên kia lại ưu tiên ion âm. Xếp các vách xen kẽ cho đúng, có những khe mất bớt cả hai loại ion, trong khi các khe hàng xóm nhận thêm. Ra cuối hộp, mình gom riêng nước ít muối và nước đậm muối.
+
+**Kiến thức:** Xếp các vách xen kẽ cho đúng, có những khe mất bớt cả hai loại ion, trong khi các khe hàng xóm nhận thêm.
+
+**Hình ảnh & chuyển động:** 2D · năm khe liên tiếp, theo cùng cặp ion tới hai khe kề.
+
+### Khung 05 — Đồ họa   `[68 tiếng · 1:00–1:20]`
+
+**Voice:** Giờ quay lại đám mây. Khi công suất điện giảm, mỗi giây máy có thể chuyển được ít ion hơn. Nếu trong giây ấy mình vẫn đưa qua từng ấy nước lợ, lượng muối lấy ra trên mỗi cốc có thể giảm. Bạn thử nghĩ đến một quầy soát vé vừa bớt đi một nhân viên, trong khi số khách ùa đến mỗi phút vẫn y như cũ.
+
+**Kiến thức:** Bạn thử nghĩ đến một quầy soát vé vừa bớt đi một nhân viên, trong khi số khách ùa đến mỗi phút vẫn y như cũ.
+
+**Hình ảnh & chuyển động:** Đồ họa · giữ nguyên lưu lượng, giảm số dấu rời khe mỗi giây.
+
+### Khung 06 — Ghép   `[72 tiếng · 1:20–1:41]`
+
+**Voice:** Cách nhóm kỹ sư chọn là cho cái bơm cùng tham gia. Khi điện ít đi, máy có thể giảm lượng nước đưa qua và điều chỉnh dòng điện cho phù hợp. Vừa ló nắng, có thêm điện, nó lại tăng nhịp làm việc. Hệ điều khiển kiểm tra công suất nhiều lần mỗi giây. Lúc này thứ thay đổi thấy rõ ở vòi là mất bao lâu chiếc cốc mới đầy.
+
+**Kiến thức:** Khi điện ít đi, máy có thể giảm lượng nước đưa qua và điều chỉnh dòng điện cho phù hợp.
+
+**Hình ảnh & chuyển động:** Ghép · đồng bộ công suất, lưu lượng và cốc đang hứng, nhãn nguyên lý.
+
+### Khung 07 — Tư liệu   `[71 tiếng · 1:41–2:01]`
+
+**Voice:** Trong sáu tháng thử ở New Mexico, có ngày hệ thống cho tới năm nghìn lít nước. Tính trung bình, nó dùng được hơn chín mươi tư phần trăm lượng điện do dãy pin mặt trời tạo ra. Cẩn thận với con số ấy nhé. Nó kể có bao nhiêu điện được tận dụng, còn muốn biết cốc nước đã mất bao nhiêu muối, ta phải đo nước ở hai đầu.
+
+**Kiến thức:** Số điện sử dụng không phải tỷ lệ muối đã tách hay hiệu suất tấm pin. Đối tượng là nước ngầm lợ.
+
+**Hình ảnh & chuyển động:** Tư liệu · ảnh giếng thử, tách rõ lít mỗi ngày và tỷ lệ dùng điện.
+
+### Khung 08 — Tự quay   `[68 tiếng · 2:01–2:21]`
+
+**Voice:** Vậy buổi tối không còn nắng thì sao? Nếu cả nhà cần nước vào giờ ăn tối, đâu nhất thiết phải đợi đúng giờ ấy mới cho máy lọc chạy. Mình có thể hứng phần nước đã xử lý lúc trời sáng vào bồn để dùng sau. Bạn đi tìm chỗ cất điện từ đầu phim. Có khi thứ đáng dành chỗ để cất trước lại là nước.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Khớp lưu lượng với dòng điện tách ion khi nguồn thay đổi
+
+**Hình ảnh & chuyển động:** Tự quay · cốc lấy từ bồn đầy, ghi phương án dùng nước giả định.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Thử 6 tháng ở New Mexico · tới 5.000 lít/ngày · dùng trung bình trên 94% điện do tấm quang điện tạo ra | [1] |
+
+**Giới hạn cần giữ** — Số điện sử dụng không phải tỷ lệ muối đã tách hay hiệu suất tấm pin. Đối tượng là nước ngầm lợ.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT · 08.10.2024 · Solar-powered desalination system requires no extra batteries · MIT News · Massachusetts Institute of Technology | https://news.mit.edu/2024/solar-powered-desalination-system-requires-no-extra-batteries-1008 |

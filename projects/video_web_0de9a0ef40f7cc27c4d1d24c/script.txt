@@ -1,0 +1,90 @@
+# Tấm lưới đan lệch lại đoán đúng chỗ bạn chạm hơn sao? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #27 · Bất đối xứng giúp các vị trí tạo mẫu tín hiệu dễ phân biệt
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:20 theo nhịp 20 phim gần nhất · 488 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:23.
+
+**Ý chính** — Bất đối xứng giúp các vị trí tạo mẫu tín hiệu dễ phân biệt.
+
+### Khung 01 — Tự quay   `[29 tiếng · 0:00–0:08]`
+
+**Voice:** Có hai tấm lưới được in ra, một tấm ngay ngắn như trang vở ô vuông, tấm kia thì xiêu vẹo, cái tâm còn bị kéo hẳn lên trên.
+
+**Kiến thức:** Câu hỏi mở · Tấm lưới đan lệch lại đoán đúng chỗ bạn chạm hơn sao?
+
+**Hình ảnh & chuyển động:** Tự quay · hai khung lưới minh họa, nhìn thẳng để thấy độ lệch tâm.
+
+### Khung 02 — Thử đoán   `[37 tiếng · 0:08–0:19]`
+
+**Voice:** Bây giờ mình bịt mắt bạn, đặt mấy ngón tay bạn ở mép lưới rồi bí mật ấn vào một chỗ bên trong. Muốn đoán đúng mình vừa ấn vào đâu, bạn xin giữ lại tấm nào?
+
+**Kiến thức:** Điều cần giải thích · Bất đối xứng giúp các vị trí tạo mẫu tín hiệu dễ phân biệt
+
+**Hình ảnh & chuyển động:** Thử đoán · che điểm ấn bằng nắp giấy, chỉ để lộ các điểm tiếp xúc ở vành hai lưới.
+
+### Khung 03 — 2D   `[68 tiếng · 0:19–0:39]`
+
+**Voice:** Mình sẽ thử trước với tấm lưới rất đều. Ấn ở đây, mấy sợi gần ngón tay võng xuống, kéo theo các sợi bên cạnh. Nếu đặt đầu đo ở rìa, ta có thể nhận ra cả một nhóm tín hiệu thay đổi cùng lúc. Thế là dù chẳng có đầu đo ngay dưới ngón tay, ở tận mép người ta vẫn biết vừa có chuyện xảy ra.
+
+**Kiến thức:** Thế là dù chẳng có đầu đo ngay dưới ngón tay, ở tận mép người ta vẫn biết vừa có chuyện xảy ra.
+
+**Hình ảnh & chuyển động:** 2D · điểm chạm làm biến dạng cả mạng, đồ thị minh họa ở rìa.
+
+### Khung 04 — So đôi   `[70 tiếng · 0:39–0:59]`
+
+**Voice:** Biết có người chạm và biết người ta chạm ở đâu là hai câu hỏi khác nhau. Giờ mình dời ngón tay sang một ô có hàng xóm giống hệt ô cũ. Khi nhiều đường truyền trong lưới na ná nhau, một số chỗ chạm có thể để lại những dấu vết khá giống nhau trên các đầu đo. Để phân biệt, mình muốn mỗi vùng có một nét riêng.
+
+**Kiến thức:** Khi nhiều đường truyền trong lưới na ná nhau, một số chỗ chạm có thể để lại những dấu vết khá giống nhau trên các đầu đo.
+
+**Hình ảnh & chuyển động:** So đôi · các ô tương tự cho mẫu gần nhau, tránh vẽ trùng tuyệt đối.
+
+### Khung 05 — Thật   `[71 tiếng · 0:59–1:19]`
+
+**Voice:** Bạn nhìn một mạng nhện ngoài vườn mà xem. Tưởng là những vòng tròn đều tăm tắp, nhưng đếm từ tâm lên trên rồi từ tâm xuống dưới, số ô và độ dài đường đi có thể khác nhau khá xa. Đặt một điểm chạm ở gần tâm lệch ấy, rồi thử phía bên kia. Lần này ngay cả những đường nối ngón tay tới khung cũng khác nhau rõ rệt.
+
+**Kiến thức:** Tưởng là những vòng tròn đều tăm tắp, nhưng đếm từ tâm lên trên rồi từ tâm xuống dưới, số ô và độ dài đường đi có thể khác nhau khá xa.
+
+**Hình ảnh & chuyển động:** Thật · cận lưới nhện có tâm lệch, đánh dấu đường đi bằng hai màu.
+
+### Khung 06 — Tư liệu   `[74 tiếng · 1:19–1:40]`
+
+**Voice:** Một nhóm nghiên cứu đã in cảm biến mềm bằng vật liệu dẫn điện, thử bốn kiểu hình. Một lưới ô vuông, một kiểu có các vòng đều quanh tâm, hai kiểu còn lại lấy cảm hứng từ mạng nhện thật. Họ ấn vào nhiều chỗ rồi cho máy học cách ghép những tín hiệu nó nhận được với vùng vừa bị ấn. Đến lượt kiểm tra, máy phải tự gọi tên vùng ấy.
+
+**Kiến thức:** Một lưới ô vuông, một kiểu có các vòng đều quanh tâm, hai kiểu còn lại lấy cảm hứng từ mạng nhện thật.
+
+**Hình ảnh & chuyển động:** Tư liệu · bốn mẫu trong công bố Advanced Science dẫn từ Bristol, nhãn mô phỏng nếu vẽ lại.
+
+### Khung 07 — 2D   `[68 tiếng · 1:40–2:00]`
+
+**Voice:** Hai kiểu lấy cảm hứng từ mạng nhện đoán đúng vùng chạm trong hơn chín mươi hai phần trăm số lần thử, tốt hơn cả hai kiểu đều đặn. Mô phỏng còn cho thấy đặt tâm lệch giúp tạo những mẫu tín hiệu dễ phân biệt. Khi nhóm nghiên cứu cắt đi một số đường nối, lợi thế của các tấm lưới phỏng theo mạng nhện vẫn còn.
+
+**Kiến thức:** Kết quả phân vùng trong thử nghiệm. Không suy ra mạng nhện thật có cùng độ chính xác.
+
+**Hình ảnh & chuyển động:** 2D · hiện tỷ lệ đúng vùng, sau đó ngắt vài nhánh trong sơ đồ.
+
+### Khung 08 — Thật   `[71 tiếng · 2:00–2:20]`
+
+**Voice:** Giờ mình quấn thử một tấm cảm biến như vậy quanh đầu ngón tay máy. Lúc nhặt một quả nhỏ, nó cần biết quả đang tì vào giữa ngón hay sắp tuột qua mép. Lần tới nhìn một mạng nhện có cái tâm hơi lệch, chắc mình sẽ ngần ngại trước khi kéo nó về giữa. Kéo cho ngay ngắn có khi lại xóa đi dấu riêng của từng chỗ chạm.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Bất đối xứng giúp các vị trí tạo mẫu tín hiệu dễ phân biệt
+
+**Hình ảnh & chuyển động:** Thật · mẫu đầu ngón robot, quả là tình huống minh họa.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| 4 kiểu mạng · nhóm lấy cảm hứng mạng nhện xác định đúng vùng chạm trên 92% lượt | [1] |
+
+**Giới hạn cần giữ** — Kết quả phân vùng trong thử nghiệm. Không suy ra mạng nhện thật có cùng độ chính xác.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Đại học Bristol và EPFL · 04.12.2026 · December: Spider webs spun into smarter sensors · News and features · University of Bristol | https://www.bristol.ac.uk/news/2026/december/spider-webs-spun-into-smarter-sensors.html |

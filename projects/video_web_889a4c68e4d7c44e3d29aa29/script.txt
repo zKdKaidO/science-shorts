@@ -1,0 +1,90 @@
+# Hòn đảo đứng yên, ai tết hai hàng xoáy trắng trên biển? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #19 · Dòng bị tách sau vật cản và luân phiên cuộn xoáy
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:18 theo nhịp 20 phim gần nhất · 479 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:21.
+
+**Ý chính** — Dòng bị tách sau vật cản và luân phiên cuộn xoáy.
+
+### Khung 01 — Ảnh   `[34 tiếng · 0:00–0:10]`
+
+**Voice:** Nếu mình che đi góc này của bức ảnh vệ tinh và nhờ bạn tìm một hòn đảo, bạn sẽ bắt đầu ở đâu? Trước mặt bạn gần như chỉ có mây và biển.
+
+**Kiến thức:** Câu hỏi mở · Hòn đảo đứng yên, ai tết hai hàng xoáy trắng trên biển?
+
+**Hình ảnh & chuyển động:** Ảnh · cắt che đúng đảo Peter I trên ảnh Landsat, giữ hướng bắc.
+
+### Khung 02 — Đọc ảnh   `[34 tiếng · 0:10–0:20]`
+
+**Voice:** Nhưng hãy nhìn mấy nét cong màu trắng. Một vòng bên này, một vòng bên kia, cứ thế xen kẽ nhau như có ai vừa đi qua và tết tóc cho cả tầng mây.
+
+**Kiến thức:** Điều cần giải thích · Dòng bị tách sau vật cản và luân phiên cuộn xoáy
+
+**Hình ảnh & chuyển động:** Đọc ảnh · lần theo mép mây từ cặp xoáy cuối trở về vị trí đảo bị che.
+
+### Khung 03 — Ghép   `[70 tiếng · 0:20–0:40]`
+
+**Voice:** Mình lấy đầu bút đánh dấu tâm từng vòng, nối riêng những vòng bên trái rồi những vòng bên phải. Đi ngược theo hai hàng ấy về chỗ chúng bắt đầu, ta tới sát mảnh giấy đang che. Bên dưới là một ngọn núi lửa phủ băng nằm giữa biển, cách bờ phía tây Nam Cực khoảng bốn trăm cây số. Nó đứng yên ngay đầu của cả chuỗi xoáy.
+
+**Kiến thức:** Bên dưới là một ngọn núi lửa phủ băng nằm giữa biển, cách bờ phía tây Nam Cực khoảng bốn trăm cây số.
+
+**Hình ảnh & chuyển động:** Ghép · hé góc ảnh sau khi chấm tâm, chỉ đảo và hướng gió.
+
+### Khung 04 — Tự quay   `[67 tiếng · 0:40–0:59]`
+
+**Voice:** Để xem một vật đứng yên có thể làm gì, mình đưa bạn xuống một con suối. Nhìn chỗ dòng nước gặp một hòn đá nhô khỏi mặt suối. Nước phía trước phải rẽ sang hai bên. Ở sau lưng hòn đá có một vùng nước chậm, còn sát bên cạnh, nước vừa lách qua vẫn đang chạy khá nhanh. Ranh giới ấy rất dễ cuộn lên.
+
+**Kiến thức:** Ở sau lưng hòn đá có một vùng nước chậm, còn sát bên cạnh, nước vừa lách qua vẫn đang chạy khá nhanh.
+
+**Hình ảnh & chuyển động:** Tự quay · góc từ cầu nhìn xuống dòng qua trụ, chọn cảnh có xoáy thật.
+
+### Khung 05 — Mô hình   `[69 tiếng · 0:59–1:19]`
+
+**Voice:** Nếu hai bên giống nhau thì tại sao các vòng chẳng đứng thành từng cặp ngay ngắn? Giả sử một bên có xoáy lớn hơn chút xíu. Nó kéo dòng phía sau lệch về phía mình, rồi bị cuốn đi. Dòng đổi chỗ, bên kia lại có dịp cuộn mạnh lên. Trong những điều kiện phù hợp, hai phía cứ thay phiên nhau thả từng vòng xoáy xuống dòng.
+
+**Kiến thức:** Trong những điều kiện phù hợp, hai phía cứ thay phiên nhau thả từng vòng xoáy xuống dòng.
+
+**Hình ảnh & chuyển động:** Mô hình · tô riêng biên hai phía, tách xoáy luân phiên, quay ngược chiều nhau.
+
+### Khung 06 — Hoạt hình   `[67 tiếng · 1:19–1:38]`
+
+**Voice:** Trở lên bầu trời, hòn đảo đóng vai hòn đá, còn thứ chảy qua là cả một lớp không khí. Bình thường bạn đứng trên đảo nhìn ra xa có khi chẳng thấy đường đi của gió. Nhưng hôm vệ tinh bay qua, có cả một lớp mây nằm đúng chỗ. Những giọt nước nhỏ trong mây đã giúp vẽ hộ những đường cong vô hình ấy.
+
+**Kiến thức:** Trở lên bầu trời, hòn đảo đóng vai hòn đá, còn thứ chảy qua là cả một lớp không khí.
+
+**Hình ảnh & chuyển động:** Hoạt hình · tắt lớp mây chỉ còn dòng khí, bật lại cùng vị trí.
+
+### Khung 07 — 2D   `[69 tiếng · 1:38–1:58]`
+
+**Voice:** Một hòn đảo như thế có vẽ được bức tranh này mỗi ngày không? Thử đẩy gió mạnh lên thật nhiều. Dòng phía sau có thể trở nên hỗn loạn đến mức các xoáy khó giữ hình. Cũng có hôm dòng khí vẫn cuộn rất đẹp mà trời lại quang, chẳng có tầng mây nào để ta lần theo từ trên cao. Máy ảnh khi ấy chỉ thấy biển.
+
+**Kiến thức:** Một ảnh tĩnh cho thấy mẫu xoáy. Chiều chuyển động dựng theo cơ chế, không gọi là phim vệ tinh liên tục.
+
+**Hình ảnh & chuyển động:** 2D · so ba tình huống có mây, gió rối và thiếu mây.
+
+### Khung 08 — Ảnh   `[69 tiếng · 1:58–2:18]`
+
+**Voice:** Mình che hòn đảo lại lần cuối nhé. Bây giờ bạn đã có thể chỉ ngược về phía nơi gió đi tới, tìm ra chỗ từng làm nó rẽ đôi. Hôm chụp bức ảnh này, nếu vệ tinh chỉ kịp giữ lại phần trời phía sau hòn đảo, hóa ra chính phần trời ấy đã vẽ cho mình một tấm biển chỉ đường về nơi hòn đảo đang nằm.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Dòng bị tách sau vật cản và luân phiên cuộn xoáy
+
+**Hình ảnh & chuyển động:** Ảnh · dừng ở đầu chuỗi xoáy rồi mở trọn khung NASA.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Ảnh Landsat 8 năm 2026 · đảo Peter I cách bờ Tây Nam Cực khoảng 400 km | [1] |
+
+**Giới hạn cần giữ** — Một ảnh tĩnh cho thấy mẫu xoáy. Chiều chuyển động dựng theo cơ chế, không gọi là phim vệ tinh liên tục.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA Earth Observatory · 07.05.2026 · A Sea of Spinning Clouds - NASA Science | https://science.nasa.gov/earth/earth-observatory/a-sea-of-spinning-clouds/ |

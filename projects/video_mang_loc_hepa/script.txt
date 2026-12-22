@@ -1,0 +1,58 @@
+# Vì sao bụi nhỏ hơn khe lọc vẫn bị giữ lại?
+
+### Khung 01 — vụn gạo   `0:00–0:12 · 40 tiếng`
+
+**Voice:** Đổ một nắm gạo vào rổ, hạt gạo ở lại, vụn gạo nhỏ thì lọt qua. Nếu máy lọc không khí cũng hoạt động như thế, cứ hạt bụi nào nhỏ hơn khe lọc là sẽ thoát. Thử xem nhé.
+
+### Khung 02 — lớp sợi   `0:12–0:26 · 42 tiếng`
+
+**Voice:** Nhìn từ bên ngoài, bộ lọc trông như một tờ giấy xếp nếp. Cắt ngang một nếp rồi phóng to, bạn sẽ thấy cả một lớp sợi đan chéo. Có những khoảng trống rộng hơn nhiều so với hạt bụi cần bắt.
+
+### Khung 03 — khe đầu tiên   `0:26–0:39 · 41 tiếng`
+
+**Voice:** Qua một cái rổ, hạt gạo chỉ cần vượt qua một hàng nan. Còn ở đây, lọt qua được khe đầu tiên mới là bắt đầu. Phía sau nó vẫn còn sợi thứ hai, thứ ba, rồi cả một rừng sợi.
+
+### Khung 04 — uốn cong   `0:39–0:52 · 40 tiếng`
+
+**Voice:** Bây giờ cho không khí chạy qua. Từng đường mảnh trên hình là đường đi của dòng khí. Tới gần một sợi, chúng uốn cong để vòng qua hai bên. Ta sẽ lần lượt thả vào đó ba hạt bụi.
+
+### Khung 05 — quán tính   `0:52–1:07 · 48 tiếng`
+
+**Voice:** Hạt đầu tiên tương đối lớn. Khi luồng không khí ngoặt gấp để vòng qua một sợi, quán tính khiến hạt khó đổi hướng kịp. Nó tiếp tục lao về trước, va vào sợi rồi bám lại. Xe hàng chất đầy đồ cũng khó rẽ gấp như thế.
+
+### Khung 06 — chấm giữa   `1:07–1:20 · 37 tiếng`
+
+**Voice:** Đến hạt thứ hai. Nó nhẹ hơn và rẽ theo dòng khí rất tốt. Bạn nhìn vào chấm giữa hạt xem. Chấm đó đã lách qua sợi. Thế còn cái mép bên ngoài của hạt thì sao?
+
+### Khung 07 — gương chiếu hậu   `1:20–1:30 · 34 tiếng`
+
+**Voice:** Hãy tưởng tượng một chiếc ô tô đi sát tường. Bánh xe vẫn nằm trong làn mà gương chiếu hậu đã quệt vào tường. Mép hạt vẫn chạm sợi rồi dính lại như vậy.
+
+### Khung 08 — mọi phía   `1:30–1:44 · 45 tiếng`
+
+**Voice:** Đến hạt nhỏ nhất. Dường như nó có thừa chỗ để lách qua. Nhưng các phân tử không khí liên tục va vào nó từ mọi phía. Lúc lệch sang trái một chút, lúc bật sang phải, đường đi của hạt cứ thế ngoằn ngoèo.
+
+### Khung 09 — sát bề mặt   `1:44–1:56 · 38 tiếng`
+
+**Voice:** Những lần đổi hướng ấy cho hạt thêm cơ hội tới sát bề mặt sợi. Trong cùng một luồng khí, hạt càng nhỏ thì những cú va chạm ngẫu nhiên ấy càng dễ làm nó đi chệch đường.
+
+### Khung 10 — khoảng giữa   `1:56–2:11 · 49 tiếng`
+
+**Voice:** Hạt lớn lao vào sợi. Hạt vừa đi sát thì quệt vào. Hạt siêu nhỏ bị va đập đến lệch đường. Vậy nhóm khó bắt nhất thường nằm ở khoảng giữa. Chỗ lõm trên đường cong này sẽ dịch chuyển khi ta đổi loại lọc hay tốc độ gió.
+
+### Khung 11 — đem ra thử   `2:11–2:23 · 38 tiếng`
+
+**Voice:** Vì thế, khi đọc thông số bộ lọc HEPA, bạn đừng hình dung có một cái lỗ rộng đúng bằng cỡ hạt được đem ra thử. Hạt nhỏ hơn cỡ ấy vẫn có thể bị bắt rất tốt.
+
+### Khung 12 — khe hở   `2:23–2:40 · 53 tiếng`
+
+**Voice:** Nếu không khí đi tắt qua khe hở ở khung lắp, mọi sợi lọc đều bị bỏ qua. Quay lại cái rổ. Với rổ, bạn nhìn xem khe rộng bao nhiêu. Với lớp lọc bằng sợi, hãy nhìn xem trên cả đoạn đường, hạt bụi có bao nhiêu cơ hội chạm vào sợi.
+
+## Nguồn đối chiếu
+
+1. EPA · Mốc thử 0,3 µm, hiệu suất theo kích thước · Khung 10–12
+https://www.epa.gov/indoor-air-quality-iaq/what-hepa-filter
+2. NIOSH · Va đập, chặn và khuếch tán trong lớp lọc sợi · Khung 2–10
+https://www.cdc.gov/niosh/blogs/2009/respirators-and-masks.html
+3. Commons · Tệp ảnh HEPA lắp trong hệ thống cấp khí, đối chiếu hình dạng · Khung 2
+https://commons.wikimedia.org/wiki/File%3A1619_Hepa_filter_-_fresh_makeup_air_for_Building_1_%287735110216%29.jpg

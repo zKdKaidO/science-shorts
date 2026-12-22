@@ -1,0 +1,85 @@
+# Từ 10 vé thành 100 vé, cây bút nào đã thêm số 0? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #20 · Đối chiếu mực bằng sắc ký giấy trong tình huống giả định
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 29   •   89/100   •   488 tiếng   •   8 khung   •   ~2:20 theo mẫu   •   143.4 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Hội chợ ở trường sắp mở cửa. Cô giáo vừa đi lấy phần thưởng về thì phát hiện giải nhất trên tấm bảng đã tăng từ mười vé lên một trăm vé. Ai đó vẽ thêm một số không. Trên bàn còn hai cây bút đen. Bạn có thể tìm ra số không mới viết bằng cây nào không?
+
+**Kiến thức:** Dữ kiện hư cấu về tấm vé
+
+**Hình ảnh & chuyển động:** Viết bảng giải thưởng bằng tay. Kéo khung rộng để lộ ba lô vé giấy, cố định số 100.
+
+### Khung 02 — 0:17   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Cây của cô giáo có nắp xanh. Cây của lớp có nắp đỏ. Còn mực của cả hai đều đen. Nhìn dưới kính lúp, cả hai số không cũng đen như nhau. Nhưng trong ngăn bàn còn một xấp giấy lọc cà phê. Và đây là chỗ hai cây bút có thể để lộ bí mật.
+
+**Kiến thức:** Các mẫu mực có vẻ giống nhau
+
+**Hình ảnh & chuyển động:** Đặt ba nét cong giống nhau cạnh nhau rồi tháo nhãn hai bút.
+
+### Khung 03 — 0:33   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Đây là câu đố dựng trên giấy mẫu nhé. Mình lấy một ít mực từ số không cuối cùng. Chấm nó ở giữa dải giấy lọc. Hai bên là mực mới lấy từ hai cây bút, thẳng hàng với nhau. Kẻ vạch xuất phát bằng bút chì. Nếu kẻ bằng một cây bút mực nữa, có khi lát sau mình phải điều tra luôn cả cái vạch.
+
+**Kiến thức:** Bố trí mẫu đối chiếu
+
+**Hình ảnh & chuyển động:** Trên bản sao mô phỏng, đặt mẫu cuối vào cột giữa, hai mẫu bút ở hai bên.
+
+### Khung 04 — 0:52   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Cho chân giấy chạm nước, để ba chấm nằm cao hơn mặt nước một chút. Nhìn kìa, nước tự len lên những khe rất nhỏ giữa các sợi giấy. Tới vạch xuất phát, nó kéo theo những chất màu tan được trong nước. Mình vừa nói những chất màu, vì để viết ra một nét đen, người ta có thể trộn nhiều màu khác nhau.
+
+**Kiến thức:** Dung môi dâng qua giấy
+
+**Hình ảnh & chuyển động:** Đưa chân giấy vào nước thấp hơn hàng chấm. Theo vệt ướt leo qua mực.
+
+### Khung 05 — 1:11   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Hình dung cả nhóm cùng đi hội chợ. Có bạn cứ bám theo đoàn. Có bạn tới gian hàng nào cũng ghé lại một lúc. Mỗi chất màu cũng có lúc đi theo nước, có lúc bị giữ trên giấy. Chất nào nán lại lâu hơn sẽ đi được quãng ngắn hơn. Một chấm đen dần tách thành mấy vạch, cao thấp khác nhau.
+
+**Kiến thức:** Tương tác với giấy và dung môi
+
+**Hình ảnh & chuyển động:** Chọn hai chất màu. Dùng đồng hồ nhỏ ghi phần thời gian một hạt nán lại trên sợi.
+
+### Khung 06 — 1:30   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Trong lượt thử này, bút nắp xanh cho một vạch vàng rất rõ. Nắp đỏ cho một vạch tím và một vạch xanh lam. Mẫu ở giữa cũng tím và xanh lam, lại đứng ngang hàng với bên nắp đỏ. Hình như có thể về báo cô rồi. Nhưng còn một chấm mực nữa đáng kiểm tra. Bạn biết chấm nào không?
+
+**Kiến thức:** Đọc dải màu trong cùng điều kiện
+
+**Hình ảnh & chuyển động:** Lộ từng cột từ dưới lên, mẫu giữa ban đầu khớp cột nắp đỏ.
+
+### Khung 07 — 1:47   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Số không ban đầu, do chính cô giáo viết. Mình chạy lại trên cùng một tờ giấy mới, có cả hai bút làm mốc. Bất ngờ chưa? Nó cũng ra tím và xanh lam. Cô nhớ ra, lúc viết bảng cô đã mượn cây bút của lớp. Manh mối tưởng sắp chỉ được một người hóa ra chẳng loại được ai.
+
+**Kiến thức:** Lặp lại để kiểm tra
+
+**Hình ảnh & chuyển động:** Chạy lượt hai với số không vốn có. Cho ba dải cần so trên cùng tờ giấy.
+
+### Khung 08 — 2:05   `[54 tiếng · ~15.9 s]`
+
+**Voice:** Phép thử vừa rồi gọi là sắc ký giấy. Kết quả khác nhau cho mình lý do gạt bớt một cây bút. Kết quả giống nhau chưa đủ để nhận đúng cây bút, càng chưa biết ai cầm nó. Riêng chuyện giải nhất, lần sau cô quyết định viết luôn bằng chữ. Mười vé.
+
+**Kiến thức:** Giới hạn suy luận từ sự trùng khớp
+
+**Hình ảnh & chuyển động:** Tắt tên người, giữ biểu tượng hai bút, khoanh riêng dòng màu khác.
+
+## Ghi chú biên tập
+Câu đố hư cấu, dùng bản sao và bút tan trong nước. Kết quả minh họa có thể loại bớt mẫu bút, không xác định thủ phạm hoặc thứ tự viết.
+
+## Số liệu và điều kiện
+10 và 100 vé là dữ kiện truyện. Hai bút, ba cột, hai lượt và các dải màu đều là mô phỏng sắc ký giấy, không phải dữ liệu vụ án.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | ACS · Tách mực đen thành các dải màu | https://www.acs.org/education/activities/investigating-ink.html |
+| 2 | Vanderbilt · Tổ chức phép so mẫu mực | https://cdn.vanderbilt.edu/vu-studentorg/wp-content/uploads/sites/25/2019/02/14203228/VSVS-Manual-5th-grade-2019-2.pdf#page=19 |
+| 3 | Mystery Markers · acs.org | https://www.acs.org/education/activities/mystery-markers.html |

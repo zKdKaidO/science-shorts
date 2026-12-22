@@ -1,0 +1,88 @@
+# Chân tắc kè dính chặt như thế, làm sao nó đi được bước thứ hai? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #10 · Tắc kè điều khiển độ bám bằng hướng kéo và góc tách sợi
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 35   •   91/100   •   481 tiếng   •   8 khung   •   ~2:18 theo mẫu   •   141.5 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Giả sử bạn vừa phát minh ra một đôi găng tay giúp người đeo bám chặt vào trần nhà. Bạn đeo thử, áp cả hai tay lên trần. Thành công. Rồi bạn nhận ra một vấn đề khá lớn. Bây giờ làm sao gỡ một tay ra để bò về phía cái thang?
+
+**Kiến thức:** Chân bám rồi rời tường
+
+**Hình ảnh & chuyển động:** Tách khoảnh khắc chân đặt xuống và chân sau đang cuộn lên, giữ chân sau sáng.
+
+### Khung 02 — 0:15   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Con tắc kè phải giải bài toán ấy ở mỗi bước chân. Nó cần bám đủ chắc để đỡ cả người. Nhưng nhìn kỹ lúc chạy, bạn có thấy nó dừng lại lấy đà giật chân bao giờ không? Muốn bắt chước đôi găng tay của nó, có lẽ nên bắt đầu bằng việc đo xem một ngón chân nhả ra thế nào.
+
+**Kiến thức:** Dõi chuyển động của ngón
+
+**Hình ảnh & chuyển động:** Đặt dấu mốc trên ngón chân tắc kè, quay chậm lúc nhấc.
+
+### Khung 03 — 0:33   `[80 tiếng · ~23.4 s]`
+
+**Voice:** Một nhóm nghiên cứu đã đi xa hơn thế. Họ lấy riêng một sợi lông ở dưới ngón chân tắc kè để đo lực. Chỉ một sợi thôi. Hãy hình dung cầm một cây chổi, tách lấy đúng một sợi. Rồi soi kỹ đầu sợi ấy, bạn lại thấy cả một cây chổi nữa. Tận cùng mỗi nhánh là một miếng dẹt tí hon. Giờ việc đầu tiên là làm sao cho sợi ấy chịu dính vào dụng cụ đo.
+
+**Kiến thức:** Cấu trúc phân cấp của lông bám
+
+**Hình ảnh & chuyển động:** Từ ngón đến phiến, tách một sợi ở mép và đặt lên cảm biến.
+
+### Khung 04 — 0:56   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Nếu bạn nghĩ cứ ấn thẳng xuống rồi kéo lên là biết nó dính chặt đến đâu, kết quả có thể làm bạn thất vọng. Mấu chốt nằm ở một động tác nhỏ xíu. Cho sợi chạm mặt đo, ấn nhẹ, rồi kéo rê một đoạn cực ngắn theo chiều thích hợp. Lúc này, khả năng bám mới tăng lên rõ rệt.
+
+**Kiến thức:** Đặt và kéo có hướng
+
+**Hình ảnh & chuyển động:** So hai lần đặt sợi. Giữ lực ấn như nhau, thêm mũi tên rất ngắn ở lần hai.
+
+### Khung 05 — 1:14   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Cứ hình dung đặt một chiếc thìa nằm nghiêng trên bàn. Lúc đầu chỉ có cạnh thìa chạm bàn. Hạ những đầu dẹt vào đúng tư thế, nhiều phần bề mặt có thể đến gần nhau hơn. Ở cự ly rất nhỏ ấy, lực hút yếu giữa các phân tử, gọi là lực van der Waals, bắt đầu giúp ích cho bàn chân.
+
+**Kiến thức:** Tiếp xúc ở cự ly rất nhỏ
+
+**Hình ảnh & chuyển động:** Góc nghiêng đầu sợi đổi, tô phần diện tích thực sự đến sát mặt.
+
+### Khung 06 — 1:32   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Thế còn chiều ngược lại? Người ta cho sợi lông bám vào một sợi dây nhôm mảnh. Kéo, dây nhôm cong theo. Thay đổi góc nâng của sợi lông, nó bỗng rời ra. Trong phép đo này, điều ấy thường xảy ra khi góc giữa thân sợi và bề mặt lên đến khoảng ba mươi độ.
+
+**Kiến thức:** Góc tách trong phép đo một sợi
+
+**Hình ảnh & chuyển động:** Đặt cung đo góc ở thân sợi sát dây nhôm, cho dây cong rồi bật về.
+
+### Khung 07 — 1:48   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Quay về con tắc kè. Khi đặt chân, nó đưa cả đám đầu sợi vào tư thế bám. Muốn nhấc lên, nó cuộn ngón như khi bạn bóc một miếng băng dính từ mép. Góc của từng nhóm sợi lần lượt thay đổi. Con vật có thể nhả chúng ra từng phần thay vì thắng tất cả cùng lúc.
+
+**Kiến thức:** Gỡ dần từng vùng tiếp xúc
+
+**Hình ảnh & chuyển động:** Ghép hình sợi nâng góc với từng ngón cuộn khỏi kính từ một mép.
+
+### Khung 08 — 2:05   `[45 tiếng · ~13.4 s]`
+
+**Voice:** Vậy bản vẽ đôi găng tay đầu phim còn thiếu một nét. Phải cho đầu ngón cuộn được. Để treo mình trên trần, ta cần một bề mặt biết bám. Để đi được bước thứ hai, phải làm chủ đúng khoảnh khắc nó chịu buông.
+
+**Kiến thức:** Bám và nhả có hướng
+
+**Hình ảnh & chuyển động:** Trở lại găng tay, mở riêng một mép minh họa rồi để tắc kè đi khuất.
+
+## Ghi chú biên tập
+Kết quả trên một sợi trong thiết bị đo. Không nhân thẳng lực cực đại với toàn bộ số sợi để suy sức nâng của con vật.
+
+## Số liệu và điều kiện
+Góc tách khoảng 30° giữa thân sợi và bề mặt trong phép thử trên dây đo. Không phải góc cả bàn chân.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Nature · Đo lực trên một sợi và góc tách | https://polypedal.berkeley.edu/publications/060_Autumn_AdhesiveForceofaSingleGeckoFootHair_Nature_2000.pdf#page=3 |
+| 2 | Adhesive force of a single gecko foot-hair. · pubmed.ncbi.nlm.nih.gov | https://pubmed.ncbi.nlm.nih.gov/10864324/ |
+| 3 | Evidence for van der Waals adhesion in gecko setae. · pubmed.ncbi.nlm.nih.gov | https://pubmed.ncbi.nlm.nih.gov/12198184/ |
+| 4 | How geckos stick to walls · UC Berkeley · newsarchive.berkeley.edu | https://newsarchive.berkeley.edu/news/media/releases/2000/06/07_gecko.html |
+
+Nguồn chính https://polypedal.berkeley.edu/publications/060_Autumn_AdhesiveForceofaSingleGeckoFootHair_Nature_2000.pdf

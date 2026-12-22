@@ -1,0 +1,54 @@
+# Một phần điện, ba phần nhiệt. Hai phần kia từ đâu ra?
+
+### Khung 01 — ba phần nhiệt   `0:00–0:15 · 47 tiếng`
+
+**Voice:** Ở chế độ sưởi, có chiếc điều hòa dùng một phần điện mà đưa được tới ba phần nhiệt vào phòng. Đồng hồ điện chỉ ghi một phần. Hai phần năng lượng còn lại đến từ đâu? Manh mối nằm ở luồng gió lạnh ngoài ban công.
+
+### Khung 02 — âm năm   `0:15–0:29 · 40 tiếng`
+
+**Voice:** Trước hết, thử đặt một viên kim loại rất lạnh vào cốc nước cũng lạnh. Ở đây nước đang ở mười độ C, còn viên kim loại ở âm năm độ C. Thứ nào sẽ truyền nhiệt cho thứ nào?
+
+### Khung 03 — lạnh hơn   `0:29–0:44 · 51 tiếng`
+
+**Voice:** Dù chạm tay vào cốc thấy lạnh, nước vẫn truyền năng lượng cho viên kim loại lạnh hơn. Chỉ cần có một vật lạnh hơn để nhận nhiệt, không khí ngoài trời dù đang lạnh vẫn là một nguồn năng lượng. Đó là chỗ chiếc máy của chúng ta bắt đầu.
+
+### Khung 04 — sôi   `0:44–0:56 · 39 tiếng`
+
+**Voice:** Nhìn ra dàn máy ngoài trời. Bên trong ống là một chất gọi là môi chất lạnh. Máy giữ áp suất ở đây thấp đến mức môi chất sôi ngay ở nhiệt độ thấp hơn không khí ngoài trời.
+
+### Khung 05 — lạnh hơn   `0:56–1:08 · 38 tiếng`
+
+**Voice:** Khi quạt kéo không khí qua dàn ống, môi chất hút nhiệt và hóa hơi. Luồng gió ra khỏi dàn lạnh hơn lúc đi vào. Đó là bước thứ nhất. Ta vừa lấy được nhiệt từ ngoài trời.
+
+### Khung 06 — ngược   `1:08–1:21 · 40 tiếng`
+
+**Voice:** Thử đưa ngay dòng hơi ấy vào phòng. Ống vẫn lạnh hơn căn phòng, nên nhiệt sẽ đi ngược từ phòng vào ống. Muốn hơi nhả nhiệt cho căn phòng, phải làm nó nóng hơn không khí trong nhà đã.
+
+### Khung 07 — nén hơi   `1:21–1:34 · 43 tiếng`
+
+**Voice:** Bước thứ hai, máy nén dùng điện để nén hơi. Áp suất tăng, hơi nóng lên. Sờ vào thân chiếc bơm xe sau khi bơm một lúc, bạn cũng cảm thấy ấm. Giờ thì dòng hơi đã đủ nóng để đi vào nhà.
+
+### Khung 08 — ngưng tụ   `1:34–1:48 · 45 tiếng`
+
+**Voice:** Bước thứ ba, hơi nóng nhả nhiệt qua thành ống, rồi ngưng tụ thành chất lỏng. Quạt thổi luồng khí ấm ra phòng. Nhớ ba việc nhé. Hóa hơi ngoài trời để hút nhiệt. Nén cho nóng lên. Ngưng tụ trong nhà để nhả nhiệt.
+
+### Khung 09 — van tiết lưu   `1:48–2:01 · 40 tiếng`
+
+**Voice:** Còn một việc để khép vòng. Chất lỏng đi qua van tiết lưu. Áp suất hạ xuống, một phần chất lỏng hóa hơi, kéo nhiệt độ xuống theo. Hỗn hợp lạnh trở về dàn ngoài trời để lấy thêm nhiệt.
+
+### Khung 10 — một kilowatt giờ điện   `2:01–2:16 · 46 tiếng`
+
+**Voice:** Hãy đếm ba thẻ năng lượng. Ví dụ, máy lấy từ không khí ngoài trời hai kilowatt giờ nhiệt và dùng thêm một kilowatt giờ điện. Căn phòng nhận được ba kilowatt giờ nhiệt. Đồng hồ điện chỉ ghi nhận phần điện bạn vừa trả tiền.
+
+### Khung 11 — ngoài ban công   `2:16–2:33 · 52 tiếng`
+
+**Voice:** Con số ba ấy thay đổi theo thời tiết. Trời càng lạnh, máy thường càng vất vả. Có lúc máy còn phải dùng năng lượng để làm tan băng bám ở dàn ngoài. Còn luồng gió lạnh ngoài ban công lúc đầu? Nó vừa nhường bớt nhiệt cho căn phòng của bạn.
+
+## Nguồn đối chiếu
+
+1. IEA · Môi chất, máy nén và hệ số hiệu quả · Khung 1–11
+https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works
+2. DOE · Ví dụ và cách sử dụng bơm nhiệt không khí · Khung 3–11
+https://bsesc.energy.gov/sites/default/files/2024-09/CEE_You_Installed_an_ASHP_Now_What_TRC_01.16.24_1.pdf#page=1
+3. Commons · Ảnh dàn ngoài máy bơm nhiệt, minh họa thiết bị · Khung 1, 11
+https://commons.wikimedia.org/wiki/File%3AAir_Source_Heat_Pump_-_Vailliant_aroTherm_Plus_on_a_terraced_house.jpg

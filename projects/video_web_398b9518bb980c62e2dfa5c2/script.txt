@@ -1,0 +1,91 @@
+# Rùa con vẫn ở nguyên bể, sao lại mừng như vừa tới chỗ ăn? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #37 · Rùa liên hệ dấu hiệu từ trường với nơi có thức ăn
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:23 theo nhịp 20 phim gần nhất · 497 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:26.
+
+**Ý chính** — Rùa liên hệ dấu hiệu từ trường với nơi có thức ăn.
+
+### Khung 01 — Phim thật   `[28 tiếng · 0:00–0:08]`
+
+**Voice:** Con rùa biển nhỏ này đang làm một động tác rất buồn cười. Nó ngóc phần trước lên, há miệng, khua hai chân chèo như đang nhảy múa.
+
+**Kiến thức:** Câu hỏi mở · Rùa con vẫn ở nguyên bể, sao lại mừng như vừa tới chỗ ăn?
+
+**Hình ảnh & chuyển động:** Phim thật · rùa đầu to non trong tư liệu của Alayna Mackiewicz, chưa hiện vòng dây.
+
+### Khung 02 — Toàn cảnh   `[43 tiếng · 0:08–0:20]`
+
+**Voice:** Bạn nhìn quanh thành bể xem có ai vừa thả đồ ăn xuống không. Chẳng có gì cả. Thứ vừa thay đổi là một đặc điểm của vùng biển cách cái bể này rất xa, và rùa con có vẻ đã nhận ra.
+
+**Kiến thức:** Điều cần giải thích · Rùa liên hệ dấu hiệu từ trường với nơi có thức ăn
+
+**Hình ảnh & chuyển động:** Toàn cảnh · mở ra thành bể không có thức ăn, kéo lùi tới đường bao bờ biển trên bản đồ.
+
+### Khung 03 — Tự quay   `[70 tiếng · 0:20–0:41]`
+
+**Voice:** Nếu ngày nào đi ngang một ngã tư bạn cũng ngửi thấy mùi bánh mì mới ra lò, sẽ có hôm vừa tới đầu đường bạn đã thấy đói. Muốn biết con rùa có nhận ra một nơi hay không, nhóm nghiên cứu ở Mỹ cũng mượn phản ứng mong chờ bữa ăn như vậy. Vấn đề là giữa đại dương, lấy đâu ra cái ngã tư cho rùa nhớ?
+
+**Kiến thức:** Nếu ngày nào đi ngang một ngã tư bạn cũng ngửi thấy mùi bánh mì mới ra lò, sẽ có hôm vừa tới đầu đường bạn đã thấy đói.
+
+**Hình ảnh & chuyển động:** Tự quay · góc phố và tiệm bánh làm phép ví, tan sang mặt biển.
+
+### Khung 04 — Bản đồ   `[68 tiếng · 0:41–1:00]`
+
+**Voice:** Trái Đất có một từ trường. Ở hai vùng biển xa nhau, độ mạnh của từ trường có thể khác, hướng nó chúi xuống so với mặt nước cũng có thể khác. Mình vẽ một mũi tên ở mỗi nơi, dùng chiều dài để biểu diễn độ mạnh. Giờ thử mang cả cặp thông tin về độ dài và độ nghiêng ở một nơi vào phòng thí nghiệm.
+
+**Kiến thức:** Ở hai vùng biển xa nhau, độ mạnh của từ trường có thể khác, hướng nó chúi xuống so với mặt nước cũng có thể khác.
+
+**Hình ảnh & chuyển động:** Bản đồ · hai vùng biển, thay góc nghiêng trong ô nhìn ngang.
+
+### Khung 05 — Mô phỏng   `[69 tiếng · 1:00–1:20]`
+
+**Voice:** Quanh bể có hệ thống tạo từ trường cho phép nhóm tái hiện điều kiện ở vùng biển gần Haiti hoặc ở một nhóm đảo khác. Suốt hai tháng, với một nhóm rùa, cứ đến bữa ăn là có dấu hiệu từ của một vùng nhất định. Còn với nhóm kia, nơi báo hiệu sắp được ăn lại đổi ngược. Nhìn quanh bể, cảnh vật vẫn y như cũ.
+
+**Kiến thức:** Quanh bể có hệ thống tạo từ trường cho phép nhóm tái hiện điều kiện ở vùng biển gần Haiti hoặc ở một nhóm đảo khác.
+
+**Hình ảnh & chuyển động:** Mô phỏng · đổi màu hai thẻ A và B bên ngoài bể, không đổi ánh sáng trong nước.
+
+### Khung 06 — Phim   `[72 tiếng · 1:20–1:41]`
+
+**Voice:** Đến lúc kiểm tra, chưa có thức ăn, chỉ có từ trường quen thuộc. Những chú rùa thể hiện điệu múa chờ ăn nhiều hơn khi gặp đúng dấu hiệu từng đi cùng bữa ăn của mình. Hay ở chỗ rùa chẳng cần bơi về hướng bắc hay hướng nam để trả lời. Chỉ cần nhìn nó khua chân, người ta đã có cách hỏi nó có nhận ra nơi này không.
+
+**Kiến thức:** Những chú rùa thể hiện điệu múa chờ ăn nhiều hơn khi gặp đúng dấu hiệu từng đi cùng bữa ăn của mình.
+
+**Hình ảnh & chuyển động:** Phim · khua chân, ghi đây là hành vi chờ ăn, không gọi là nhảy theo nhạc.
+
+### Khung 07 — 2D   `[75 tiếng · 1:41–2:02]`
+
+**Voice:** Nhóm còn so phản ứng sau một xung từ mạnh với lần làm các thao tác tương tự mà không phát xung. Sau xung thật, phản ứng nhận ra nơi ăn giảm đi. Kết quả phù hợp với khả năng những hạt vật chất có từ tính rất nhỏ góp phần giúp rùa nhận biết vị trí. Để chỉ chính xác chúng nằm ở đâu trong con rùa thì bằng chứng ấy vẫn chưa đủ.
+
+**Kiến thức:** Xung từ làm giảm phản ứng, ủng hộ vai trò vật liệu từ tính. Chưa xác định vị trí cơ quan cảm nhận.
+
+**Hình ảnh & chuyển động:** 2D · so hai điều kiện, không đánh dấu cơ quan giả định trên đầu rùa.
+
+### Khung 08 — Ghép   `[72 tiếng · 2:02–2:23]`
+
+**Voice:** Bạn đặt một chiếc la bàn lên tấm bản đồ thử nhé. Kim la bàn chỉ cho ta một hướng. Nhưng trước khi quyết định rẽ về hướng nào để đi ăn, ta còn phải tìm chấm mình đang đứng. Trong chiếc bể nhỏ kia, nhóm đã tìm được cách hỏi riêng câu thứ hai. Và rùa con trả lời bằng cả hai chiếc chân chèo, dù chẳng hề rời khỏi bể.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Rùa liên hệ dấu hiệu từ trường với nơi có thức ăn
+
+**Hình ảnh & chuyển động:** Ghép · chấm vị trí và mũi tên hướng tách nhau, trở về rùa thật.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Hai trường từ mô phỏng hai vùng biển · giai đoạn học kéo dài 2 tháng | [1] [2] |
+
+**Giới hạn cần giữ** — Xung từ làm giảm phản ứng, ủng hộ vai trò vật liệu từ tính. Chưa xác định vị trí cơ quan cảm nhận.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Journal of Experimental Biology · 11.2025 · Disruption of the sea turtle magnetic map sense by a magnetic pulse | https://doi.org/10.1242/jeb.251243 |
+| 2 | Mystery of how turtles read their magnetic map solved—they feel the magnetism | https://phys.org/news/2025-11-mystery-turtles-magnetic-magnetism.html |

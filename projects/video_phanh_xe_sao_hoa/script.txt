@@ -1,0 +1,58 @@
+# Thấy xe Sao Hỏa sắp đâm vào đá, bấm phanh còn kịp không?
+
+### Khung 01 — tự tìm đường   `0:00–0:13 · 43 tiếng`
+
+**Voice:** Đây là cảnh chiếc xe Perseverance tự tìm đường trên Sao Hỏa. Các kỹ sư trên Trái Đất đã chọn nơi nó cần đến. Nhưng ai quyết định phải đánh lái sang bên nào khi tảng đá đã nằm ngay trước bánh xe?
+
+### Khung 02 — mười giây   `0:13–0:26 · 42 tiếng`
+
+**Voice:** Thử cho bạn một nút phanh. Trong tình huống giả định này, chiếc xe chỉ còn mười giây nữa là chạm đá. Ngay khi nhìn thấy hình, bạn lập tức bấm nút. Ta sẽ tính xem lệnh phanh đến nơi lúc nào.
+
+### Khung 03 — mười phút   `0:26–0:39 · 39 tiếng`
+
+**Voice:** Việc đầu tiên là tìm xem bức ảnh bạn vừa nhìn thấy đã cũ bao lâu. Hãy chọn một thời điểm giả định khi tín hiệu vô tuyến cần mười phút để đi từ Sao Hỏa về Trái Đất.
+
+### Khung 04 — mười giờ mười   `0:39–0:54 · 43 tiếng`
+
+**Voice:** Lúc camera trên xe ghi được tảng đá, đồng hồ trên màn hình bên trái chỉ mười giờ. Trong ví dụ này, ảnh được gửi ngay. Đến khi bạn nhận được nó, đồng hồ đồng bộ bên phải đã chỉ mười giờ mười.
+
+### Khung 05 — đi ngược lại   `0:54–1:10 · 52 tiếng`
+
+**Voice:** Bạn bấm phanh ngay lúc đó. Lệnh phanh vừa phát đi còn phải đi ngược lại quãng đường ấy. Sớm nhất cũng khoảng mười giờ hai mươi xe mới nhận được. Vậy là từ lúc chụp ảnh đến lúc có thể phanh theo lệnh của bạn, đã trôi qua hai mươi phút.
+
+### Khung 06 — một vạch ngắn   `1:10–1:25 · 45 tiếng`
+
+**Voice:** Còn mười giây ban đầu nằm ở đâu? Kéo cả hai mươi phút lên cùng một thước thời gian. Mười giây chỉ là một vạch ngắn ở tận đầu bên trái. Xe cần quyết định từ khi bức ảnh vẫn còn đang trên đường về.
+
+### Khung 07 — vị trí hai hành tinh   `1:25–1:36 · 37 tiếng`
+
+**Voice:** Đổi camera nét hơn cũng không rút ngắn được đường truyền. Thời gian truyền thật thay đổi theo vị trí hai hành tinh. Việc chờ vệ tinh chuyển tiếp còn có thể làm ảnh về chậm hơn.
+
+### Khung 08 — ảnh địa hình   `1:36–1:47 · 33 tiếng`
+
+**Voice:** Thế nên đội lái trên Trái Đất không cầm vô lăng. Họ nghiên cứu ảnh địa hình, vạch sẵn đích đến và vùng cần tránh, rồi gửi cả một kế hoạch lên xe.
+
+### Khung 09 — mắt trái   `1:47–2:01 · 41 tiếng`
+
+**Voice:** Còn chuyện nhìn đường, bạn thử làm thế này. Giơ một ngón tay trước mặt, lần lượt nhắm mắt trái rồi mắt phải. Giữ yên bàn tay nhé. Ngón tay như nhảy qua nhảy lại trên nền bức tường ở xa.
+
+### Khung 10 — ít hơn   `2:01–2:17 · 51 tiếng`
+
+**Voice:** Đưa tay ra xa thêm một chút. Lần này ngón tay nhảy ít hơn. Hai camera trên xe cũng nhìn cùng một nơi từ hai vị trí hơi khác nhau. Tảng đá gần dịch vị trí rõ rệt giữa hai ảnh, trong khi đường chân trời xa hầu như giữ nguyên.
+
+### Khung 11 — mặt đường   `2:17–2:30 · 42 tiếng`
+
+**Voice:** Từ độ lệch ấy, máy tính ước tính được chỗ nào gần, chỗ nào xa. Dần dần hiện ra cả mặt đường gồ ghề. Xe có thể cân nhắc đường vòng, hoặc dừng lại nếu chưa tìm được lối đi an toàn.
+
+### Khung 12 — ngay trên Sao Hỏa   `2:30–2:43 · 43 tiếng`
+
+**Voice:** Trở lại chiếc xe lúc đầu. Để quyết định đến đâu tìm dấu vết địa chất, ta cần cả đội ngũ trên Trái Đất. Còn quyết định tránh một tảng đá ngay trước mặt lại cần được đưa ra ngay trên Sao Hỏa.
+
+## Nguồn đối chiếu
+
+1. NASA · Độ trễ một chiều khoảng 4–22 phút và cách lập lộ trình · Khung 1–8
+https://www.nasa.gov/podcasts/on-a-mission/how-to-drive-a-mars-rover-s4e8/
+2. NASA/JPL · Chuỗi ảnh thật từ hành trình ngày Sao Hỏa thứ 200 · Khung 1, 12
+https://science.nasa.gov/resource/perseverances-sol-200-auto-nav-drive/
+3. NASA/JPL · Camera và tự chọn đường đi · Khung 9–12
+https://science.nasa.gov/resource/autonav-drives-perseverance-forward/

@@ -1,0 +1,85 @@
+# Hạt ngô bật khỏi chảo trước hay sau tiếng nổ? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #06 · Đối chiếu âm thanh và lực bật của hạt ngô nổ
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 21   •   93/100   •   491 tiếng   •   8 khung   •   ~2:21 theo mẫu   •   144.4 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Thử làm người ghép tiếng cho một đoạn phim quay chậm hạt ngô nổ nhé. Mình đưa bạn hai bản. Bản thứ nhất, bạn nghe tiếng bụp rồi hạt ngô mới nhảy. Bản thứ hai, hạt ngô nhảy lên, va vào nắp nồi, lúc ấy mới nghe tiếng bụp. Một trong hai bản đã bị mình kéo lệch tiếng. Bạn đặt cược vào bản nào?
+
+**Kiến thức:** Thứ tự ba sự kiện
+
+**Hình ảnh & chuyển động:** Chỉ giữ một hạt trên nền đen. Tắt tiếng trước khi chiếu hai đoạn đảo thứ tự.
+
+### Khung 02 — 0:19   `[87 tiếng · ~25.4 s]`
+
+**Voice:** Có một cách phân xử rất tốn công cho một chuyện tưởng như nhỏ xíu. Hai nhà nghiên cứu đã đặt máy quay tốc độ cao và micro để theo dõi bắp rang. Chỉ cần tiếng micro lệch khỏi hình vài khoảnh khắc là ta có thể đổ oan cho cái nắp nồi. Họ cần bắt cho được ba khoảnh khắc mà tai với mắt chúng ta vẫn thường gộp làm một. Lúc vỏ rách. Lúc tiếng nổ vang lên. Và lúc hạt ngô rời mặt nóng.
+
+**Kiến thức:** Đồng bộ hình và tiếng
+
+**Hình ảnh & chuyển động:** Chạy ba đường thời gian cho vết nứt, âm thanh và lúc chân hạt rời mặt nóng.
+
+### Khung 03 — 0:44   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Trước khi tua chậm, thử nhặt hạt ngô cứng ngắc nằm lại dưới đáy túi. Có thể hạt ấy thiếu nước. Cũng có thể vỏ nó đã nứt từ trước. Nghe hơi ngược đời, muốn làm cho một hạt ngô nổ tung thì lúc đầu lại rất cần cái vỏ của nó thật khó vỡ.
+
+**Kiến thức:** Vỏ giữ hơi nước
+
+**Hình ảnh & chuyển động:** Bổ hạt trên hình, tách một nhánh vỏ nứt cho hơi rò dần.
+
+### Khung 04 — 1:00   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Bên trong hạt còn một ít nước. Khi nóng lên, hơi nước bị giữ lại khiến áp suất tăng. Cùng lúc, phần tinh bột bên trong mềm dẻo dần. Trong thí nghiệm, đến khoảng một trăm tám mươi độ C, phần lớn hạt đã nổ. Vừa khi vỏ bục, áp suất giảm mạnh, nước nóng hóa hơi rất nhanh, làm khối tinh bột bung ra.
+
+**Kiến thức:** Áp suất và tinh bột nóng
+
+**Hình ảnh & chuyển động:** Phóng vào lõi đang mềm, hiện áp suất bằng độ căng các mũi tên.
+
+### Khung 05 — 1:18   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Đây rồi. Dừng đúng ở đỉnh nhọn trên bản ghi âm. Vỏ đang bung ra, nhưng nhìn xuống dưới chân hạt xem. Nó còn chạm mặt nóng. Thế là loại được tiếng va vào nắp nồi. Nhóm nghiên cứu cho rằng chính việc hơi nước bị nén thoát ra đột ngột đã tạo nên tiếng bụp quen thuộc.
+
+**Kiến thức:** Thời điểm phát âm
+
+**Hình ảnh & chuyển động:** Đóng băng hình có đỉnh âm thanh, khoanh điểm hạt còn chạm mặt nóng.
+
+### Khung 06 — 1:35   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Nếu đã nổ rồi mà vẫn chưa nhảy, cái gì sẽ đẩy nó lên? Hãy nhìn cục trắng đầu tiên thò ra khỏi vết rách. Nó còn đang nở. Nó vươn xuống, chạm mặt nóng, tiếp tục duỗi ra. Trong vài khoảnh khắc, hạt ngô có một cái chân làm bằng chính phần ruột của mình.
+
+**Kiến thức:** Tinh bột trồi ra chạm mặt đỡ
+
+**Hình ảnh & chuyển động:** Giữ hình tua chậm, tô phần tinh bột đầu tiên chui qua vết nứt.
+
+### Khung 07 — 1:51   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Giống như người đang khuỵu gối rồi đạp chân xuống sàn để bật lên, phần tinh bột ấy tì xuống, mặt bên dưới đẩy ngược trở lại. Nếu chân chống lệch sang một bên, hạt còn có thể lộn cả vòng trên không. Đến lúc nó rơi xuống, cái chân đã hòa lẫn vào đám bắp trắng xốp.
+
+**Kiến thức:** Lực đẩy từ mặt đỡ
+
+**Hình ảnh & chuyển động:** Đặt hình vận động viên giậm nhảy cạnh điểm tì lệch tâm của hạt.
+
+### Khung 08 — 2:08   `[47 tiếng · ~13.9 s]`
+
+**Voice:** Vậy bản thứ nhất giữ đúng thứ tự của lần quay này. Nghe tiếng bụp, hãy dừng phim. Bạn đã bỏ lỡ khoảnh khắc cái vỏ chịu thua. Nhưng nếu kịp nhìn ngay sát đáy hạt ngô, bạn vẫn còn nguyên một cú nhào lộn để xem.
+
+**Kiến thức:** Tách nguyên nhân tiếng nổ và cú bật
+
+**Hình ảnh & chuyển động:** Chiếu lại bản thứ nhất với nhịp bụp, giậm, lộn, đáp.
+
+## Ghi chú biên tập
+Thứ tự dựa trên bản ghi mẫu của nhóm nghiên cứu. Cơ chế âm do hơi thoát là giải thích được đề xuất, không khẳng định mọi hạt đều bật y hệt.
+
+## Số liệu và điều kiện
+Nghiên cứu năm 2015, ngưỡng nổ khoảng 180 °C trong điều kiện bài báo. Không coi là chỉ dẫn thao tác.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Journal of the Royal Society Interface · Nhiệt độ, cú nhảy và tiếng nổ | https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/ |
+| 2 | You can pop corn grown on campus lands · news.plantsciences.ucdavis.edu | https://news.plantsciences.ucdavis.edu/news/popping-corn |
+| 3 | Popping Popcorn · exploratorium.edu | https://www.exploratorium.edu/food/popping-popcorn |

@@ -1,0 +1,54 @@
+# Muốn lấy nước ngọt từ biển, vì sao phải đẩy ngược dòng?
+
+### Khung 01 — ngược lại   `0:00–0:13 · 41 tiếng`
+
+**Voice:** Muốn lấy nước ngọt, ta lại đang mất nước ngọt. Nhìn mực nước bên trái kìa. Nó đang hạ xuống. Để tách nước ngọt từ nước biển mà không đun sôi, ta phải tìm cách làm cho nước đi ngược lại.
+
+### Khung 02 — ngang nhau   `0:13–0:29 · 50 tiếng`
+
+**Voice:** Đây là chiếc bình chia đôi bằng một màng đặc biệt. Phân tử nước đi qua, còn phần lớn ion muối bị giữ lại. Mình cho nước ngọt vào bên trái, nước muối vào bên phải. Ban đầu hai mặt nước ngang nhau và cùng chịu áp suất khí quyển.
+
+### Khung 03 — chạy qua chạy lại   `0:29–0:44 · 46 tiếng`
+
+**Voice:** Trước khi có muối, thử để cả hai bên đều là nước tinh khiết. Phân tử nước vẫn liên tục chạy qua chạy lại. Trong cùng một khoảng thời gian, trung bình có bao nhiêu phân tử đi sang thì cũng có bấy nhiêu đi về.
+
+### Khung 04 — phía mặn nhiều hơn   `0:44–0:52 · 25 tiếng`
+
+**Voice:** Khi bên phải có muối, nước vẫn đi qua lại cả hai chiều. Chỉ là số phân tử nước đi sang phía mặn nhiều hơn.
+
+### Khung 05 — dâng lên   `0:52–1:04 · 38 tiếng`
+
+**Voice:** Vậy là bên đang có nước ngọt lại mất bớt nước. Mặt nước bên mặn dâng lên. Hiện tượng này gọi là thẩm thấu. Nếu để yên thì bên mặn có lấy hết nước của bên kia không?
+
+### Khung 06 — cân bằng   `1:04–1:19 · 48 tiếng`
+
+**Voice:** Cột nước dâng cao hơn cũng tạo ra sức ép lớn hơn ở phía dưới, đẩy nước trở lại. Đến lúc hai tác dụng vừa cân bằng, mực nước đứng yên. Các phân tử vẫn đi qua màng, nhưng hai bên không còn bên nào được thêm nước.
+
+### Khung 07 — vượt ngưỡng   `1:19–1:35 · 47 tiếng`
+
+**Voice:** Muốn lấy nước ngọt, ta cần làm bên mặn bị ép mạnh hơn nữa. Thử đặt một pít tông lên bên đó rồi ấn xuống. Khi chênh lệch áp suất vượt ngưỡng cần thiết, lượng nước đi từ bên mặn sang bên nhạt bắt đầu nhiều hơn.
+
+### Khung 08 — máy bơm   `1:35–1:48 · 43 tiếng`
+
+**Voice:** Đó là nguyên lý thẩm thấu ngược. Trong nhà máy, máy bơm làm công việc của pít tông. Nước đầu vào càng mặn, sức ép cần thiết để đảo chiều thường càng lớn. Và muốn giữ được sức ép ấy thì cần điện.
+
+### Khung 09 — sáu mươi   `1:48–2:03 · 46 tiếng`
+
+**Voice:** Bây giờ hãy tìm số muối mất tích. Ví dụ, từ một trăm lít nước biển đầu vào ta lấy được bốn mươi lít nước rất ít muối. Phía còn lại còn bao nhiêu? Một trăm lít trừ bốn mươi lít, còn khoảng sáu mươi lít.
+
+### Khung 10 — mặn hơn   `2:03–2:19 · 50 tiếng`
+
+**Voice:** Phần lớn lượng muối ban đầu vẫn còn trong khoảng sáu mươi lít nước kia. Nghĩa là ta vừa tạo ra một dòng nước còn mặn hơn nước biển ban đầu. Dòng cô đặc cần được quản lí cẩn thận, đặc biệt ở vùng ven biển ít trao đổi nước.
+
+### Khung 11 — ba việc   `2:19–2:34 · 47 tiếng`
+
+**Voice:** Vậy một nhà máy khử muối cần giải cùng lúc ba việc. Lấy đủ năng lượng để ép nước đi ngược chiều tự nhiên, xử lý tiếp phần nước vừa lấy được, và tìm cách trả phần muối còn lại về môi trường một cách phù hợp.
+
+## Nguồn đối chiếu
+
+1. DOE · Áp suất và công nghệ khử muối bằng màng · Khung 6–11
+https://www.energy.gov/cmei/ito/desalination-basics
+2. USGS · Hai dung dịch, màng bán thấm và áp suất thẩm thấu · Khung 2–8
+https://pubs.usgs.gov/wsp/1473/report.pdf#page=54
+3. USGS · Ảnh thật cụm ống thẩm thấu ngược · Khung 1, 8
+https://www.usgs.gov/media/images/reverse-osmosis-desalination

@@ -1,0 +1,90 @@
+# Ba tiếng lách tách giữa cơn lốc Sao Hỏa do đâu? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #10 · Tiếp xúc và tách hạt tích điện, phóng điện tạo xung
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:22 theo nhịp 20 phim gần nhất · 492 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:25.
+
+**Ý chính** — Tiếp xúc và tách hạt tích điện, phóng điện tạo xung.
+
+### Khung 01 — Tư liệu   `[38 tiếng · 0:00–0:11]`
+
+**Voice:** Trên bản ghi của một chiếc micro, giữa hai đợt gió có ba tiếng lách tách rất nhỏ. Nếu đang ngồi trong phòng thu, có lẽ mình đã tháo dây micro ra, cắm lại rồi thu từ đầu.
+
+**Kiến thức:** Câu hỏi mở · Ba tiếng lách tách giữa cơn lốc Sao Hỏa do đâu?
+
+**Hình ảnh & chuyển động:** Tư liệu · micro SuperCam và sơ đồ ba xung minh họa. Chỉ chèn đúng bản ngày 12.10.2024 khi đã xác minh quyền.
+
+### Khung 02 — Đổi cỡ cảnh   `[33 tiếng · 0:11–0:20]`
+
+**Voice:** Tiếc là chiếc micro ấy đang đậu trong một miệng hố trên Sao Hỏa. Và mấy tiếng tưởng như lỗi thu âm lại là thứ người ta đã chờ nghe suốt nhiều năm.
+
+**Kiến thức:** Điều cần giải thích · Tiếp xúc và tách hạt tích điện, phóng điện tạo xung
+
+**Hình ảnh & chuyển động:** Đổi cỡ cảnh · từ ba vệt ngang trên bản ghi về vị trí micro trên Perseverance ở hố Jezero.
+
+### Khung 03 — Thật   `[68 tiếng · 0:20–0:40]`
+
+**Voice:** Chiếc xe tự hành mang theo micro để làm một việc khá cụ thể. Khi nó dùng tia sáng mạnh bắn vào một mẩu đá, người dưới đất còn muốn nghe cả tiếng phát ra từ cú bắn ấy. Trong những lúc khác, chiếc micro thu được tiếng gió. Có lần một cột bụi xoáy đã đi qua ngay chỗ xe đứng, mang theo vô số hạt nhỏ.
+
+**Kiến thức:** Khi nó dùng tia sáng mạnh bắn vào một mẩu đá, người dưới đất còn muốn nghe cả tiếng phát ra từ cú bắn ấy.
+
+**Hình ảnh & chuyển động:** Thật · cận SuperCam và cảnh lốc qua camera định hướng, ghi khác thời điểm.
+
+### Khung 04 — 2D   `[68 tiếng · 0:40–1:00]`
+
+**Voice:** Bây giờ đứng vào vị trí chiếc xe nhé. Phần ngoài của cột bụi đi tới trước, gió nổi lên. Khi vùng giữa đi qua, âm thanh thay đổi, rồi phần bên kia quét tới. Thế là trên bản ghi có hai mốc giúp ta nhận ra quãng thời gian xe nằm trong cơn lốc. Ba tiếng lách tách bạn vừa nghe nằm gọn giữa hai mốc đó.
+
+**Kiến thức:** Thế là trên bản ghi có hai mốc giúp ta nhận ra quãng thời gian xe nằm trong cơn lốc.
+
+**Hình ảnh & chuyển động:** 2D · vòng lốc đi qua chấm xe, neo hai vách vào dạng sóng thật.
+
+### Khung 05 — Tự quay   `[73 tiếng · 1:00–1:21]`
+
+**Voice:** Một hạt cát đập vào micro cũng có thể tạo tiếng động. Vậy làm sao phân biệt? Thử nhớ lần bạn cởi áo len giữa ngày khô, đưa tay tới gần tay nắm cửa kim loại và nghe tách một cái. Lúc áo cọ vào người rồi tách ra, một ít điện tích đã chuyển từ bên này sang bên kia. Trong đám bụi cũng có những cuộc chạm rồi tách như thế.
+
+**Kiến thức:** Thử nhớ lần bạn cởi áo len giữa ngày khô, đưa tay tới gần tay nắm cửa kim loại và nghe tách một cái.
+
+**Hình ảnh & chuyển động:** Tự quay · tay áo, sau đó bám hai hạt bụi tách nhau.
+
+### Khung 06 — Mô phỏng   `[72 tiếng · 1:21–1:41]`
+
+**Voice:** Nếu các hạt mang điện khác nhau bị cuốn về những vùng khác nhau, điện trường giữa chúng có thể lớn dần. Đến một mức nào đó, khí ở giữa cho phép điện phóng qua. Trong điều kiện khí quyển loãng gần mặt đất trên Sao Hỏa, những tia lửa nhỏ như vậy có thể xuất hiện với lượng điện tích thấp hơn nhiều so với ở gần mặt đất Trái Đất.
+
+**Kiến thức:** Trong điều kiện khí quyển loãng gần mặt đất trên Sao Hỏa, những tia lửa nhỏ như vậy có thể xuất hiện với lượng điện tích thấp hơn nhiều so với ở gần mặt đất Trái Đất.
+
+**Hình ảnh & chuyển động:** Mô phỏng · tia phóng điện nhỏ giữa các vùng hạt, không dùng cảnh giông.
+
+### Khung 07 — Đồ họa   `[73 tiếng · 1:41–2:02]`
+
+**Voice:** Điều thú vị nằm ở chiếc micro. Một lần phóng điện có thể gây nhiễu lên phần điện của thiết bị, đồng thời tạo một tiếng nổ nhỏ truyền qua khí tới micro. Nhóm nghiên cứu tìm thấy cả dấu điện từ lẫn âm thanh của những lần phóng điện. Giờ cái tiếng tách có thêm một dấu vết để đối chiếu, bên cạnh việc nó xuất hiện đúng lúc lốc đi qua.
+
+**Kiến thức:** Phân biệt tiếng hạt va, nhiễu điện từ và tiếng nổ nhỏ. Không minh họa thành tia sét dài.
+
+**Hình ảnh & chuyển động:** Đồ họa · hai đường từ cùng sự kiện, tách tín hiệu điện và sóng âm.
+
+### Khung 08 — Đối chiếu   `[67 tiếng · 2:02–2:22]`
+
+**Voice:** Trở lại bản ghi ban đầu nhé. Hai vách gió đi qua. Ở giữa là ba tiếng lách tách. Nếu mình tự tay lọc sạch hết những gì nghe giống nhiễu để giữ lại một bản tiếng gió thật êm, có lẽ mình vừa bỏ đi phần hay nhất. Ở một nơi chưa có người đứng nghe, những hạt bụi đã làm bật ra các tia lửa.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Tiếp xúc và tách hạt tích điện, phóng điện tạo xung
+
+**Hình ảnh & chuyển động:** Đối chiếu · trở về ba dấu giữa hai vách gió, ưu tiên âm gốc khi có phép, không giả tiếng.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Bản thu ngày 12.10.2024 có 3 tiếng phóng điện giữa hai vách lốc | [1] |
+
+**Giới hạn cần giữ** — Phân biệt tiếng hạt va, nhiễu điện từ và tiếng nổ nhỏ. Không minh họa thành tia sét dài.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA · 03.12.2025 · NASA Rover Detects Electric Sparks in Mars Dust Devils, Storms - NASA | https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasa-rover-detects-electric-sparks-in-mars-dust-devils-storms/ |

@@ -1,0 +1,161 @@
+# Tiếng vọng về sau bốn giây, đáy biển sâu bao nhiêu? — kịch bản (bản 1, người dùng duyệt 21/12/2026)
+
+**Bộ 100, bài #070** — Khoa học quanh ta. Giữ nguyên lời trong bản ngày 18/12/2026.
+
+**Thời lượng:** khoảng 122.0 giây · 6 khung · 416 tiếng
+
+**Nhịp đọc:** 3,5 tiếng/giây, cộng 0,5 giây mỗi khung.
+
+**Đọc:** Giữ cách viết tên gốc. Chỉ đọc các dòng Voice.
+
+**Ranh giới nội dung:** Độ sâu ví dụ tính từ đầu dò, giả định đáy phẳng, âm truyền thẳng đều theo phương đứng. Không dùng số liệu này để dẫn đường.
+
+**Nguồn chính:** https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf#page=1
+
+## Bố cục
+
+Tàu trắng, xung đi màu vàng, xung về xanh ngọc. Chiếc đồng hồ theo suốt phép đo.
+
+Sáu hay ba? → Đồng hồ khứ hồi → Chia đôi quãng đường → Sườn dốc dưới tàu → Dải quét → Một chiếc thước biết cong
+
+---
+
+### Khung 01 — Sáu hay ba?   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Một con tàu chạy qua vùng biển xanh thẫm. Dưới đáy tàu, máy phát ra một xung âm rất ngắn. Bốn giây sau, đầu thu bắt được tiếng vọng. Nếu âm thanh đi trong nước biển với tốc độ khoảng một nghìn năm trăm mét mỗi giây, đáy biển cách tàu sáu kilômét hay chỉ có ba?
+
+**Kiến thức:** Trong bài toán giả định, vận tốc trung bình là 1.500 m/s, thời gian đi và về là 4 s. [1]
+
+**Hình ảnh & chuyển động:** Một xung rời đầu dò của tàu, đồng hồ bắt đầu đếm. Giữ kín đáp số.
+
+**Góc máy:** Từ boong tàu sang mặt cắt
+
+**Chữ trên hình:** 6 km hay 3 km?
+
+**Công thức:** —
+
+**Âm thanh:** sonar
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 02 — Đồng hồ khứ hồi   `[86 tiếng · ~25.1 s]`
+
+**Voice:** Mình đặt một chiếc đồng hồ ngay cạnh xung âm. Qua một giây, nó đã đi được khoảng một kilômét rưỡi. Hết giây thứ hai, trong mô hình đáy phẳng này, nó chạm nền biển rồi phản xạ. Hai giây còn lại dành cho hành trình trở về. Máy trên tàu đã bấm giờ cho cả chuyến khứ hồi. Nếu nền biển nằm sâu thêm bảy trăm năm mươi mét, tín hiệu phải đi thêm từng ấy theo cả hai chiều, mất thêm khoảng một giây.
+
+**Kiến thức:** Mỗi chiều truyền dài 3 km. Nếu tăng 750 m mỗi chiều thì quãng đường tăng 1.500 m. [1]
+
+**Hình ảnh & chuyển động:** Theo xung chạm đáy ở giây thứ hai và trở về ở giây thứ tư. Đối chiếu đáy sâu thêm.
+
+**Góc máy:** Mặt cắt đứng cố định
+
+**Chữ trên hình:** Lượt đi và lượt về
+
+**Công thức:** —
+
+**Âm thanh:** tick
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 03 — Chia đôi quãng đường   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Vậy lấy tốc độ nhân thời gian rồi chia đôi, ta được ba nghìn mét tính từ đầu dò hướng thẳng xuống. Nếu muốn ghi độ sâu tính từ mặt biển, người khảo sát còn phải tính vị trí đầu dò bên dưới mặt nước. Khi ghép nhiều chuyến đo, họ cũng cần một mốc độ cao chung để xử lí ảnh hưởng của thủy triều.
+
+**Kiến thức:** Chia đôi độ dài khứ hồi để tìm khoảng cách một chiều. Mốc đầu dò khác mặt nước và mốc thủy triều. [1, 3, 4]
+
+**Hình ảnh & chuyển động:** Gấp đường về lên đường đi. Đánh dấu đầu dò, mặt biển và đường chuẩn thủy triều.
+
+**Góc máy:** Cận thước đo
+
+**Chữ trên hình:** Tính từ đầu dò
+
+**Công thức:** d=vt/2
+
+**Âm thanh:** ding
+
+**Tham chiếu engine:** core.visual, core.the_chu, core.cong_thuc.draw_formula
+
+---
+
+### Khung 04 — Sườn dốc dưới tàu   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Mọi chuyện bắt đầu thú vị khi đáy biển nghiêng. Một xung phát rộng có thể nhận phản xạ từ nhiều điểm ở khoảng cách khác nhau. Tiếng vọng quay về đầu tiên chưa chắc đến từ đúng điểm thẳng dưới sống tàu. Nếu cứ đặt tất cả các điểm đo ngay dưới chân mình, bản đồ sườn núi ngầm sẽ bị vẽ sai.
+
+**Kiến thức:** Trên sườn dốc, điểm gần nhất trong vùng phát rộng có thể lệch khỏi phương thẳng đứng. [2, 3]
+
+**Hình ảnh & chuyển động:** Tô điểm hồi âm gần nhất trên sườn dốc và điểm thẳng dưới đầu dò.
+
+**Góc máy:** Cắt ngang sườn dốc
+
+**Chữ trên hình:** Điểm gần nhất
+
+**Công thức:** —
+
+**Âm thanh:** pop
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 05 — Dải quét   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Trên tàu khảo sát hiện đại, hệ thống nhiều chùm âm có thể đo theo cả một dải hướng sang hai bên. Biết hướng và thời gian truyền, người ta ước lượng vị trí từng mảnh đáy biển. Mỗi lần tàu tiến lên, thêm một hàng điểm xuất hiện. Những hàng điểm nối nhau dần hiện thành thung lũng, sườn dốc và các đỉnh núi.
+
+**Kiến thức:** Thời gian và góc của từng chùm cho phép dựng dải độ sâu. [2, 3]
+
+**Hình ảnh & chuyển động:** Các chùm âm xòe hình quạt, từng hàng điểm ghép thành địa hình.
+
+**Góc máy:** Nghiêng dần qua góc nhìn trên cao
+
+**Chữ trên hình:** Quét nhiều chùm
+
+**Công thức:** —
+
+**Âm thanh:** reveal
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 06 — Một chiếc thước biết cong   `[78 tiếng · ~22.8 s]`
+
+**Voice:** Còn một việc phải làm trước khi tin chiếc thước âm thanh này. Tốc độ âm thay đổi theo nhiệt độ, độ mặn và áp suất, khiến đường truyền có thể cong qua các lớp nước. Vì thế tàu còn đo đặc tính của cột nước bên dưới. Bốn giây ban đầu đủ để ta tính nhẩm một con số, nhưng để vẽ cả đáy đại dương, ta cần biết âm thanh đã đi theo con đường nào.
+
+**Kiến thức:** Nhiệt độ, độ mặn và áp suất ảnh hưởng đến vận tốc âm. Cần hiệu chỉnh khúc xạ. [3, 4]
+
+**Hình ảnh & chuyển động:** Qua các lớp nước khác nhau, so sánh đường âm cong với đường lý tưởng rồi trở về con tàu.
+
+**Góc máy:** Cắt lớp rồi kéo rộng
+
+**Chữ trên hình:** Nhiệt độ, độ mặn, áp suất
+
+**Công thức:** —
+
+**Âm thanh:** shimmer
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+## Hiểu sai phổ biến đã tránh
+
+Độ sâu ví dụ tính từ đầu dò, giả định đáy phẳng, âm truyền thẳng đều theo phương đứng. Không dùng số liệu này để dẫn đường.
+
+## Số liệu dùng trong kịch bản
+
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Tốc độ âm gần đúng | 1.500 m/s | NOAA, nguồn 1 | chắc |
+| Thời gian khứ hồi giả định | 4 s, mỗi chiều 2 s | Ví dụ tính với nguồn 1 | chắc |
+| Quãng đường | 1,5 km trong 1 s, 6 km khứ hồi, 3.000 m một chiều | 1.500 × 4 ÷ 2 | chắc |
+| Đáy sâu thêm | 750 m làm tăng 1 s khứ hồi | 2 × 750 ÷ 1.500 | chắc |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày đối chiếu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Sonar: Seeing with Sound | NOAA Ocean Exploration | 2026-12-21 | https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf#page=1 | 1–3 |
+| 2 | Multibeam sonar | NOAA Ocean Exploration | 2026-12-21 | https://oceanexplorer.noaa.gov/technology/sonar-multibeam/ | 4–5 |
+| 3 | Hydrographic Survey Equipment | NOAA Coast Survey | 2026-12-21 | https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html | 3–6 |
+| 4 | Hydrographic Surveys Specifications and Deliverables | NOAA Coast Survey | 2026-12-21 | https://www.nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/specs/HSSD_2022.pdf#page=76 | 3, 6 |

@@ -1,0 +1,86 @@
+# Hai ngôi sao không còn che nhau. Thứ gì vừa làm cả hệ tối đi? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #12 · Phát hiện Kepler-16 b qua các lần che sáng trong hệ sao đôi
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 19   •   91/100   •   488 tiếng   •   8 khung   •   ~2:20 theo mẫu   •   143.3 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Thử đọc lại dữ liệu của một đêm quan sát nhé. Trên màn hình có hai ngôi sao đang quay quanh nhau. Khi ngôi sao này đi ngang che ngôi sao kia, tổng ánh sáng giảm xuống. Chuyện bình thường. Bây giờ nhìn kỹ nhé. Hai ngôi sao đã tách hẳn ra, giữa chúng có cả một khoảng trống. Tại sao đèn báo độ sáng lại tụt thêm lần nữa?
+
+**Kiến thức:** Sụt sáng ngoài kỳ hai sao che nhau
+
+**Hình ảnh & chuyển động:** Vẽ hai đĩa sáng rời nhau, biểu đồ dưới chúng vẫn tụt thêm một nấc.
+
+### Khung 02 — 0:20   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Thật ra mình vừa cho bạn một lợi thế mà kính thiên văn Kepler không có. Mình đã vẽ riêng hai ngôi sao trên màn hình. Với hệ sao mang tên Kepler mười sáu, thứ các nhà thiên văn phải đọc là ánh sáng gộp lại. May thay, mỗi lần che nhau, hai ngôi sao để lại một dấu khác nhau.
+
+**Kiến thức:** Đường cong độ sáng
+
+**Hình ảnh & chuyển động:** Xóa hai đĩa mô phỏng, chỉ để một chấm và đồ thị có hai loại vết lõm.
+
+### Khung 03 — 0:38   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Hãy lấy một bóng đèn lớn rất sáng và một bóng nhỏ mờ hơn. Bóng nhỏ đi ra trước, bạn mất một phần ánh sáng của bóng lớn. Nửa sau của câu chuyện, bóng nhỏ đi khuất ra sau, lần này bạn mất ánh sáng của chính bóng nhỏ. Cứ thế, các vết lõm sâu rồi nông lặp lại trên đồ thị.
+
+**Kiến thức:** Độ sâu hai lần che sáng
+
+**Hình ảnh & chuyển động:** Đổi hai bóng đèn lớn nhỏ đi qua nhau theo hai thứ tự.
+
+### Khung 04 — 0:56   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Khi đã thuộc lịch của cặp sao, ta biết lúc nào nên đợi trời tối bớt. Những lần giảm sáng thừa ra mới đáng chú ý. Có vẻ một vật thứ ba đang lướt ngang. Nếu thế, cứ đợi xem bao lâu nó quay lại một lần, có phải sẽ tính được một năm của nó dài bao nhiêu không?
+
+**Kiến thức:** Dự đoán lịch che nhau
+
+**Hình ảnh & chuyển động:** Đặt lịch dự báo lên đường sáng và giữ lại ba phần lõm thừa ngoài lịch.
+
+### Khung 05 — 1:13   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Rắc rối là những vết lõm thừa đó lại đến không đều. Hình dung bạn chạy đều quanh sân vận động. Vòng nào bạn cũng đến khán đài đúng giờ. Nhưng người bạn muốn chạy ngang qua để vẫy tay lại đang đi đi lại lại trên khán đài. Có vòng gặp nhau sớm, có vòng phải chạy thêm một đoạn.
+
+**Kiến thức:** Đích chuyển động làm đổi lúc đi qua
+
+**Hình ảnh & chuyển động:** Cho người chạy qua hai cửa sổ đặt trên một mâm quay chậm.
+
+### Khung 06 — 1:30   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Ở đây cả hai ngọn đèn đều di chuyển. Khi ghép thời điểm các lần giảm sáng với vị trí từng ngôi sao, nhóm nghiên cứu tìm ra một quỹ đạo rộng bao lấy cả hai. Vật tối có lúc đi qua trước ngôi sao lớn, có lúc lại đi qua trước ngôi sao nhỏ.
+
+**Kiến thức:** Vị trí sao vào thời điểm quá cảnh
+
+**Hình ảnh & chuyển động:** Đồng bộ vị trí hai sao với các lần vật tối chắn từng đĩa.
+
+### Khung 07 — 1:46   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Còn một cách để kiểm tra xem vật ấy có đủ nặng để tự làm một ngôi sao nữa hay không. Nó cũng hút hai ngôi sao, làm thời điểm chúng che nhau xê dịch đôi chút. Độ xê dịch giúp ước tính khối lượng. Cùng các phép đo khác, kết quả chỉ về một hành tinh cỡ Sao Thổ.
+
+**Kiến thức:** Đối chiếu các lần sụt sáng
+
+**Hình ảnh & chuyển động:** Phóng hai vết lõm ứng với cùng một đĩa tối. Thêm đồng hồ báo lệch lịch.
+
+### Khung 08 — 2:03   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Một năm ở đó dài khoảng hai trăm hai mươi chín ngày Trái Đất. Và nếu được ngắm đường chân trời từ một điểm nhìn thích hợp, bạn có thể thấy hai mặt trời lặn. Dấu vết đầu tiên của cảnh hoàng hôn đó trên màn hình chúng ta lại là mấy lần ánh sáng tắt bớt sai hẹn.
+
+**Kiến thức:** Hành tinh quay quanh cả hai sao
+
+**Hình ảnh & chuyển động:** Lùi ra thấy trọn quỹ đạo chung, đánh dấu một vòng rồi hai sao lặn.
+
+## Ghi chú biên tập
+Hệ Kepler-16. Không dùng một vết lõm riêng lẻ để kết luận quỹ đạo hoặc khối lượng.
+
+## Số liệu và điều kiện
+Chu kỳ hành tinh 228,8 ngày, lời làm tròn 229 ngày. Nguồn NASA.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA JPL · Cách phát hiện hành tinh quanh hai sao | https://www.jpl.nasa.gov/news/nasas-kepler-discovery-confirms-first-planet-orbiting-two-stars/ |
+| 2 | NASA · Số liệu Kepler-16 b | https://science.nasa.gov/exoplanet-catalog/kepler-16b/ |
+| 3 | What’s a transit? · science.nasa.gov | https://science.nasa.gov/exoplanets/whats-a-transit/ |
+| 4 | Mathematics of Transit Tracks · nasa.gov | https://www.nasa.gov/wp-content/uploads/2016/09/tt-apr-13-2011.pdf#page=3 |

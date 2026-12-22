@@ -1,0 +1,56 @@
+# Từ con trai bám đá đến keo dán tủ bằng đậu nành
+
+### Khung 01 — một lớp keo   `0:00–0:15 · 47 tiếng`
+
+**Voice:** Thứ nối con trai biển này với chiếc tủ gỗ trong nhà bạn là một đường mỏng đến mức phải nhìn nghiêng mới thấy. Đây, giữa hai lớp gỗ là một lớp keo. Và có loại keo làm công việc ấy bằng nguyên liệu từ đậu nành.
+
+### Khung 02 — hướng thớ   `0:15–0:29 · 47 tiếng`
+
+**Voice:** Hãy bóc một góc tấm ván ép trên màn hình. Bên trong là nhiều lớp gỗ mỏng, thường được xếp với hướng thớ thay đổi qua từng lớp. Chỉ cần một đường keo yếu đi khi hút ẩm, cả mảng gỗ có thể bắt đầu tách lớp.
+
+### Khung 03 — chịu được ẩm   `0:29–0:41 · 38 tiếng`
+
+**Voice:** Nhiều loại keo dán gỗ truyền thống dùng formaldehyde khi sản xuất. Ta muốn giảm lượng chất này thoát ra trong nhà. Muốn thay keo, còn một thử thách lớn. Tấm ván dán xong phải chịu được ẩm.
+
+### Khung 04 — khi gặp nước   `0:41–0:55 · 46 tiếng`
+
+**Voice:** Đậu nành từng được dùng để làm keo từ lâu. Khó ở chỗ một mối dán giữ rất tốt khi khô lại có thể yếu đi khi gặp nước. Vậy ngoài tự nhiên, có loài nào giải được bài toán bám dính ngay giữa nước không?
+
+### Khung 05 — chùm sợi   `0:55–1:12 · 50 tiếng`
+
+**Voice:** Một con trai biển bám trên tảng đá ướt. Ngày này qua ngày khác, sóng cứ đập vào mà nó vẫn giữ được chỗ của mình. Nhìn kỹ bên dưới vỏ, bạn sẽ thấy một chùm sợi. Đầu những sợi này có những đĩa bám nhỏ áp lên mặt đá.
+
+### Khung 06 — trên cạn   `1:12–1:27 · 49 tiếng`
+
+**Voice:** Con trai sử dụng những protein đặc biệt để tạo hệ bám dính trong môi trường ướt. Điều đó gợi cho nhà hóa học Kaichang Li một câu hỏi. Nếu protein có thể tham gia công việc ấy, liệu một nguồn protein dồi dào trên cạn có ích không?
+
+### Khung 07 — sợi chỉ   `1:27–1:43 · 51 tiếng`
+
+**Voice:** Sau khi tách dầu từ đậu nành, phần bột còn lại vẫn rất giàu protein. Bây giờ hãy tưởng tượng những phân tử protein dài giống như những sợi chỉ. Trải một lớp chỉ lên gỗ là một chuyện. Giữ cho cả lớp ấy khỏi rời nhau lại là chuyện khác.
+
+### Khung 08 — cầu nối   `1:43–1:58 · 50 tiếng`
+
+**Voice:** Trong công nghệ được phát triển cho gỗ, protein đậu nành được kết hợp với một thành phần giúp tạo liên kết chéo. Hình dung nhiều sợi nằm cạnh nhau giờ có thêm những chiếc cầu nối. Khi một sợi bị kéo, những sợi bên cạnh cũng cùng chịu lực.
+
+### Khung 09 — vết gãy   `1:58–2:10 · 39 tiếng`
+
+**Voice:** Có hai chỗ cần kiểm tra. Lớp keo có bám được vào mặt gỗ không? Và bản thân lớp keo có còn liền thành một khối sau khi gặp ẩm không? Hãy tìm manh mối trên chính vết gãy.
+
+### Khung 10 — thớ gỗ   `2:10–2:24 · 44 tiếng`
+
+**Voice:** Chẳng hạn, sau khi thử ẩm rồi kéo tách hai miếng gỗ, ta thấy thớ gỗ bị xé ra mà đường keo vẫn giữ. Đó là một dấu hiệu tốt. Người ta còn phải đo lực và thử nhiều mẫu trong cùng điều kiện.
+
+### Khung 11 — đồng ruộng   `2:24–2:39 · 48 tiếng`
+
+**Voice:** Quay lại chiếc tủ. Người ta đâu cần gom từng chùm tơ của trai biển để làm keo. Thứ đi từ bờ biển về phòng thí nghiệm là ý tưởng giữ các phân tử protein lại với nhau. Còn nguyên liệu chính thì mọc ngay trên đồng ruộng.
+
+## Nguồn đối chiếu
+
+1. EPA · Nhóm Kaichang Li, bột đậu nành, chất đóng rắn và ứng dụng thực tế · Khung 2–8, 11
+https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2007-greener-synthetic-pathways-award
+2. Oregon State University · Quá trình phát triển chất kết dính · Khung 3–8
+https://news.oregonstate.edu/news/oregon-state-university-researcher-receives-national-award-soy-based-adhesive
+3. Commons · Ảnh thật trai và sợi bám · Khung 1, 5
+https://commons.wikimedia.org/wiki/File%3AMussel_%26_Byssal_Threads.jpg
+4. USDA Forest Service · Kiểm tra mối dán và chất kết dính từ đậu nành · Khung 9–10
+https://research.fs.usda.gov/download/treesearch/66341.pdf#page=39

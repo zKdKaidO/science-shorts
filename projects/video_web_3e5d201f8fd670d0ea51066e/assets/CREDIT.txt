@@ -1,0 +1,1 @@
+Dùng diễn họa. Vẽ thí nghiệm giả định trên giấy mô phỏng để kiểm soát thứ tự mẫu và màu, tránh gán kết quả cho người thật.

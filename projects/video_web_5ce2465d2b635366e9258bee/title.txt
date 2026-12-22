@@ -1,0 +1,17 @@
+Viên mưa đá đã nhỏ đi trước khi đo. Nó từng lớn đến đâu?
+
+Đường kính lúc nhặt không thể phục hồi từ một phép đo sau khi tan. Độ trong của một lớp băng có thể cho biết khí có kịp thoát không.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NWS Aberdeen · Phiếu đo và diễn biến ở Vivian | https://www.weather.gov/abr/vivianhailstone |
+| 2 | Hail Basics · nssl.noaa.gov | https://www.nssl.noaa.gov/education/svrwx101/hail/ |
+
+
+Tư liệu
+Dùng diễn họa. Vẽ mô hình theo dữ kiện đã duyệt, tách hẳn lát cắt ví dụ với viên kỷ lục ở Vivian, không suy diễn đường kính gốc.

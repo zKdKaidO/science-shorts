@@ -1,0 +1,265 @@
+KHÍ LÍ TƯỞNG    /    TÁM BÀI CÒN LẠI
+Lời đề xuất và các bước giải. Mốc dự kiến tính từ đầu mỗi bài. Mã bài chỉ dùng để tra cứu.
+
+043    Những chấm sáng nhảy múa dưới kính có phải phân tử khí?
+051    Một hạt khí có thể tạo áp suất lên thành hộp không?
+059    Khinh khí cầu hở miệng vì sao vẫn bay lên?
+067    Bong bóng dưới hồ nở thêm bao nhiêu trên đường lên?
+075    Bình khí nặng gấp bảy có chứa nhiều hạt hơn không?
+083    Rò qua một lỗ tí hon, bình nào mất nhiều khí hơn?
+091    Đường thẳng nối hai điểm cùng nhiệt độ có phải đường đẳng nhiệt?
+099    Nén khí đến đâu thì công thức trong sách bắt đầu lệch?
+
+043   Những chấm sáng nhảy múa dưới kính có phải phân tử khí?
+418 tiếng    |    khoảng 2:01
+
+TRÊN HÌNH
+Chấm sáng là hạt khói tán xạ ánh sáng. So chuyển động chung với đường gấp khúc của từng hạt sau khi trừ độ trôi. Mô phỏng buồng kín, lấy mẫu mỗi 0,1 s trên đồng hồ mô hình.
+
+LỜI ĐỌC
+
+0:00    Chấm sáng trong buồng kính
+Bạn thấy những chấm sáng này không nhỉ? Hàng trăm chấm li ti nhảy múa trên nền tối. Mình đang nhìn qua kính hiển vi, vào một buồng kín có chứa chút khói. Nếu chọn một chấm và phóng to nó lên, liệu ta có được thấy một phân tử không khí đang bay lượn ngay trước mắt mình?
+
+0:17    Vì sao hạt sáng?
+Nhìn từ bên hông của buồng kính nhé. Một chùm sáng đi ngang qua buồng. Khi gặp một hạt khói, một phần ánh sáng bị tán xạ về phía ống kính. Thế là mình thấy một chấm sáng. Một hạt khói như thế lớn hơn hẳn một phân tử không khí. Nhưng chính cách hạt khói di chuyển lại giúp ta tìm ra những thứ nhỏ hơn nó.
+
+0:37    Theo dấu một hạt
+Mình chọn một hạt khói. Cứ mỗi phần mười giây, mình lại đánh dấu vị trí của nó. Nối các điểm này lại, ta được một nét gấp khúc, lúc ngoặt trái, lúc rẽ phải. Có khi nào trong buồng có một luồng gió nhỏ đang đẩy hạt khói đi? Muốn biết, mình sẽ theo dõi vài chục hạt ở ngay bên cạnh.
+
+0:55    Có phải do gió?
+Giả sử cả đám đều trôi sang phải. Mình cho khung hình chạy theo đúng tốc độ trôi trung bình của cả đám. Bây giờ nhìn lại, cả nhóm gần như đứng yên tại chỗ. Thế mà từng hạt vẫn liên tục đổi hướng. Hai hạt sát nhau, một hạt vừa lệch lên, hạt kia đã rẽ xuống. Điều gì đang đẩy riêng từng hạt như vậy?
+
+1:14    Phóng to va chạm
+Hãy phóng to mô hình thêm một lần nữa. Quanh hạt khói là vô số phân tử không khí luôn chuyển động và va vào nó từ mọi phía. Trong một khoảnh khắc, những cú đẩy từ bên trái có thể nhỉnh hơn một chút. Hạt khói lệch sang phải. Đến khoảnh khắc tiếp theo, phía khác lại thắng. Vì hạt khói rất nhỏ, chênh lệch nhỏ như thế cũng đủ làm nó rung rinh.
+
+1:36    Chuyển động Brown
+Hiện tượng này gọi là chuyển động Brown. Một quả bóng đá trên sân cũng bị các phân tử khí va vào liên tục. Nhưng những cú đẩy ấy gần như bù nhau, mà quả bóng lại quá nặng để ta thấy nó rung lên theo cách này. Quay lại đường gấp khúc lúc đầu nhé. Giữa hai chấm mình ghi, vô số va chạm đã xảy ra. Ta thấy hạt khói. Cách nó chuyển động để lộ dấu vết của những phân tử vô hình.
+
+NGUỒN ĐỐI CHIẾU
+Buồng quan sát hạt khói, Harvard    https://sciencedemonstrations.fas.harvard.edu/presentations/brownian-motion-smoke-particles
+Mô hình phân tử, OpenStax    https://openstax.org/books/university-physics-volume-2/pages/2-summary
+
+─────────────────────────────────────────────
+
+051   Một hạt khí có thể tạo áp suất lên thành hộp không?
+409 tiếng    |    khoảng 1:58
+
+TRÊN HÌNH
+Một vách, va chạm đàn hồi. Xung lượng 2m|vₓ|, thời gian khứ hồi 2L/|vₓ|. Trong ví dụ, L = 1 m, v = 2 rồi 4 m/s. Gấp đôi tốc độ thì lực trung bình tăng 2 × 2 = 4 lần. Chỉ dùng hệ số 1/3 cho nhiều hạt đẳng hướng.
+
+LỜI ĐỌC
+
+0:00    Một cú chạm
+Bóp nhẹ một quả bóng, bạn cảm thấy nó đẩy tay mình trở lại. Lực đẩy ấy có vẻ đều đặn đến lạ. Vì nếu nhìn thật gần, mỗi phân tử khí chỉ chạm vào thành bóng trong một thoáng rồi bật đi ngay. Vậy nếu trong hộp chỉ còn đúng một hạt, ta có đo được áp suất do nó gây ra không?
+
+0:19    Đồng hồ trên vách
+Hãy theo dõi chấm vàng trong chiếc hộp này. Mình đặt một cảm biến trên vách bên phải. Hạt chạm vách, màn hình nhô lên một vạch nhọn. Rồi im lặng. Hạt phải bay sang trái, chạm vách bên kia rồi quay trở về, ta mới thấy vạch tiếp theo. Nếu hộp dài một mét, giữa hai lần đập vào cùng vách phải, hạt đi tổng cộng hai mét.
+
+0:39    Tăng tốc gấp đôi
+Cho hạt bay với tốc độ hai mét mỗi giây. Đi hai mét mất một giây. Bây giờ tăng tốc lên bốn mét mỗi giây. Quãng đường vẫn như cũ, nhưng hạt chỉ mất nửa giây để quay lại. Cứ nhìn khoảng cách giữa các vạch nhọn, bạn sẽ thấy số lần chạm vách trong mỗi giây đã tăng lên gấp đôi.
+
+0:56    Vì sao gấp bốn?
+Còn một điều nữa. Khi hạt bật ngược lại với cùng tốc độ, động lượng của nó đổi từ hướng sang phải thành hướng sang trái. Độ thay đổi ấy cho ta biết mỗi cú va truyền cho tường bao nhiêu xung lượng. Tốc độ gấp đôi, xung lượng mỗi lần cũng gấp đôi. Số lần đã gấp hai, mỗi lần lại gấp hai. Vậy lực trung bình tăng tới bốn lần.
+
+1:17    Ba phương chuyển động
+Nếu hạt bay xiên, chỉ phần vận tốc vuông góc với vách quyết định lực ép lên vách. Giờ thả vào hộp thật nhiều hạt khí. Các vạch nhọn chen nhau dày đến mức đường tín hiệu trung bình trông gần như phẳng. Khi mọi hướng đều như nhau, mỗi trục trong không gian đóng góp trung bình một phần ba vào bình phương tốc độ.
+
+1:36    Từ lực đến áp suất
+Để tính áp suất, ta lấy lực trung bình chia cho diện tích vách. Thử che bớt đồ thị, chỉ nhìn một khoảng cực ngắn giữa hai cú chạm của hạt đầu tiên nhé. Lúc đó vách chẳng nhận cú đẩy nào cả. Nhưng đo đủ lâu, ngay cả một hạt cũng tạo được áp suất trung bình lên vách ấy. Còn bàn tay bạn đang cảm nhận cùng lúc vô số cú chạm như thế.
+
+NGUỒN ĐỐI CHIẾU
+Áp suất và chuyển động phân tử, OpenStax    https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+Mô hình phân tử, OpenStax    https://openstax.org/books/university-physics-volume-2/pages/2-summary
+
+─────────────────────────────────────────────
+
+059   Khinh khí cầu hở miệng vì sao vẫn bay lên?
+426 tiếng    |    khoảng 2:03
+
+TRÊN HÌNH
+Ví dụ cùng áp suất và thành phần. 300/360 = 5/6. Khối lượng riêng từ 1,2 xuống 1,0 kg/m³. Chênh 0,2 × 2 000 = 400 kg trước khi trừ vỏ, giỏ, thiết bị và nhiên liệu. Nếu tổng khối lượng các phần đó là 250 kg thì còn 150 kg để cân bằng.
+
+LỜI ĐỌC
+
+0:00    Miệng túi để mở
+Nhìn lên từ chiếc giỏ khinh khí cầu, bạn sẽ thấy một chi tiết hơi khó tin. Ngay trên đầu người lái là một lỗ mở rất lớn. Thổi căng một quả bóng bay rồi buông tay ra, khí sẽ thoát ra ngoài. Vậy tại sao chiếc túi vải khổng lồ này vẫn nâng được cả giỏ và những người bên trong?
+
+0:18    Cân một mét khối
+Mình sẽ thử cân một mét khối không khí. Hãy hình dung một khối hộp mỗi cạnh dài một mét. Trong ví dụ này, không khí ngoài trời nằm trong chiếc hộp ấy có khối lượng khoảng một phẩy hai kilôgam. Bây giờ đưa một khung hộp giống hệt như thế vào trong khinh khí cầu. Ở đó không khí nóng hơn. Bạn đoán bên nào sẽ có nhiều phân tử hơn?
+
+0:39    Không khí nóng đi đâu?
+Để ý cái miệng túi nhé. Vì nó để mở, áp suất bên trong gần bằng áp suất bên ngoài ở cùng độ cao. Khi được đốt nóng, không khí trong túi có xu hướng nở ra. Đến khi vỏ túi đã căng gần hết, một phần khí có thể thoát qua miệng. Trong cùng một thể tích, bên trong túi giờ chứa ít phân tử hơn bên ngoài.
+
+0:59    Khối lượng riêng giảm
+Ít hơn bao nhiêu? Giả sử nhiệt độ ngoài trời là ba trăm kelvin, còn trong túi trung bình là ba trăm sáu mươi kelvin. Cùng loại khí, gần cùng áp suất, khi nhiệt độ tuyệt đối tăng lên bao nhiêu lần, khối lượng riêng giảm đi bấy nhiêu lần. Ta lấy ba trăm chia cho ba trăm sáu mươi, được năm phần sáu. Nhân với một phẩy hai, mỗi mét khối trong túi chỉ còn một kilôgam khí.
+
+1:22    Cả túi nâng được gì?
+Một mét khối chênh nhau hai trăm gam. Với một túi khí hai nghìn mét khối, hãy lấy không phẩy hai nhân với hai nghìn. Kết quả là bốn trăm kilôgam. Khí quyển đẩy túi lên bằng trọng lượng của phần không khí bị túi chiếm chỗ. Trừ đi trọng lượng khí nóng trong túi, lực còn lại vừa đủ để đỡ bốn trăm kilôgam.
+
+1:40    Trừ phần phải mang
+Thế chở được luôn bốn trăm kilôgam khách ư? Ta còn phải tính cả vỏ túi, giỏ, thiết bị và nhiên liệu nữa. Nếu tất cả những thứ đó nặng hai trăm năm mươi kilôgam, phần còn lại chỉ đủ đỡ một trăm năm mươi kilôgam. Muốn bay lên, lực đẩy còn phải thắng tổng trọng lượng ấy. Bí mật nằm ở chỗ cả túi khí nóng rất lớn chứa khối khí nhẹ hơn lượng khí nó chiếm chỗ.
+
+NGUỒN ĐỐI CHIẾU
+Phương trình trạng thái và đơn vị, OpenStax    https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+Lực đẩy Archimedes, OpenStax    https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy
+
+─────────────────────────────────────────────
+
+067   Bong bóng dưới hồ nở thêm bao nhiêu trên đường lên?
+418 tiếng    |    khoảng 2:01
+
+TRÊN HÌNH
+Bọt giữ nguyên lượng khí, gần cân bằng, bỏ qua sức căng bề mặt. Ở 10 m, p ≈ 100 + 100 = 200 kPa. Từ 290 K đến 300 K, thể tích 1 mL thành 2,07 mL. Nếu chỉ tăng gấp đôi thể tích thì đường kính tăng khoảng 26%. Khi thể tích tăng 2,07 lần, đường kính tăng khoảng 27%.
+
+LỜI ĐỌC
+
+0:00    Bọt khí đang lớn lên
+Một bọt khí nổi lên từ đáy hồ. Càng gần mặt nước, bọt càng phình to. Có phải nó vừa nuốt thêm không khí trên đường đi? Mình sẽ đánh dấu đúng một bọt, giả sử từ đầu đến cuối chẳng có phân tử khí nào đi vào hay thoát ra. Để xem chỉ riêng việc nổi lên gần mặt nước đã khiến nó lớn thêm bao nhiêu nhé.
+
+0:20    Hai phần áp suất
+Hãy nhìn thước đo bên cạnh bọt khí. Ở độ sâu mười mét trong nước ngọt, có hai phần sức ép cộng lại với nhau. Phần màu vàng là áp suất khí quyển, gần một trăm kilopascal. Phần màu xanh do cột nước phía trên, cũng gần một trăm kilopascal. Bỏ qua sức căng bề mặt, áp suất tuyệt đối trong bọt lúc này xấp xỉ hai trăm kilopascal.
+
+0:40    Từ đáy lên mặt hồ
+Bây giờ cho bọt nổi lên. Cột nước phía trên ngắn dần đi. Nhìn phần màu xanh đang co lại kìa. Ngay sát mặt hồ, phần ấy gần như biến mất. Còn phần màu vàng vẫn nguyên như cũ. Áp suất quanh bọt giảm từ hai trăm xuống còn một trăm kilopascal. Nói cách khác, sức ép của môi trường chỉ còn khoảng một nửa.
+
+0:59    Thêm nhiệt độ
+Nếu nhiệt độ giữ nguyên, áp suất giảm một nửa thì thể tích tăng gấp đôi. Một bọt khí một mililít sẽ thành hai mililít. Nhưng giả sử nước sát đáy mát hơn nước trên mặt. Khí trong bọt kịp ấm lên từ hai trăm chín mươi đến ba trăm kelvin. Ta lấy hai mililít vừa rồi, nhân thêm với ba trăm chia cho hai trăm chín mươi. Kết quả xấp xỉ hai phẩy không bảy mililít.
+
+1:21    Đo đường kính
+Khoan, nếu đo trên phim, bạn có thấy bọt rộng ra gấp đôi đâu? Thứ chiếc thước đo được là đường kính. Thể tích hình cầu tỉ lệ với lập phương đường kính. Thử lấy trường hợp thể tích tăng đúng gấp đôi. Lấy căn bậc ba của hai, ta được khoảng một phẩy hai sáu. Đường kính chỉ tăng khoảng hai mươi sáu phần trăm.
+
+1:40    Bọt thật khác gì?
+Với bọt vừa nổi lên vừa ấm thêm lúc nãy, đường kính tăng khoảng hai mươi bảy phần trăm. Ngoài hồ, bọt thật có thể méo đi, nhập với bọt khác hoặc trao đổi khí với nước. Mình đã tạm bỏ qua những chuyện ấy. Vậy lần sau thấy một bọt khí lớn dần, hãy nhớ chiếc thước chỉ đo được một chiều, còn khí đang nở ra theo cả ba chiều.
+
+NGUỒN ĐỐI CHIẾU
+Áp suất trong chất lỏng, OpenStax    https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure
+Phương trình trạng thái và đơn vị, OpenStax    https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+
+─────────────────────────────────────────────
+
+075   Bình khí nặng gấp bảy có chứa nhiều hạt hơn không?
+411 tiếng    |    khoảng 1:59
+
+TRÊN HÌNH
+Mỗi bình 1 L ở 100 kPa, 300 K. pV = 100 J. n ≈ 0,040 mol, N ≈ 2,4 × 10²² hạt. Với M làm tròn 4 và 28 g/mol, khối lượng 0,16 và 1,12 g. Phân biệt số hạt với số nguyên tử.
+
+LỜI ĐỌC
+
+0:00    Cân hai bình khí
+Trên bàn có hai bình giống hệt nhau, mỗi bình chứa đúng một lít khí. Mình đã trừ đi khối lượng vỏ bình. Bên trái là helium, bên phải là nitrogen. Số đo bên nitrogen lớn gần gấp bảy lần. Nếu mỗi hạt khí được tính là một, bạn có dám cá bình nặng hơn cũng chứa số hạt nhiều gấp bảy lần không?
+
+0:19    Mở đồng hồ
+Trước khi đếm, mình mở hai chiếc đồng hồ lúc đầu đã che đi. Áp suất tuyệt đối của cả hai bình đều là một trăm kilopascal. Nhiệt độ cùng bằng ba trăm kelvin. Bây giờ ta có đủ ba dữ kiện, áp suất, thể tích và nhiệt độ. Nếu coi hai khí là lí tưởng, chỉ ba con số ấy đã đủ để tính số hạt.
+
+0:38    Từ một lít đến số mol
+Mình sẽ tính số mol trước. Một trăm kilopascal là một trăm nghìn pascal. Một lít bằng một phần nghìn mét khối. Nhân hai số ấy với nhau, ta được một trăm joule. Tiếp theo, lấy hằng số khí xấp xỉ tám phẩy ba một, nhân với nhiệt độ ba trăm kelvin. Lấy một trăm chia cho kết quả vừa tính, ta được khoảng không phẩy không bốn mol. Cả hai bình đều như vậy.
+
+1:00    Đếm từng hạt
+Một mol chứa khoảng sáu phẩy không hai nhân mười mũ hai mươi ba hạt. Nhân với số mol vừa tính, mỗi bình có khoảng hai phẩy bốn nhân mười mũ hai mươi hai hạt khí. Bây giờ hãy phóng to từng hạt một. Bên helium, mỗi hạt là một nguyên tử riêng lẻ. Bên nitrogen, mỗi hạt lại là một phân tử gồm hai nguyên tử liên kết với nhau.
+
+1:20    Quay lại bàn cân
+Vậy chiếc cân có sai không? Một mol helium nặng khoảng bốn gam. Một mol nitrogen nặng khoảng hai mươi tám gam. Nhân với cùng số mol, bên helium có khoảng không phẩy mười sáu gam, còn bên nitrogen có khoảng một phẩy mười hai gam. Lấy số lớn chia số nhỏ, ta được gần bảy. Hai bên cùng số hạt, nhưng từng hạt bên phải lại nặng hơn.
+
+1:40    Hạt hay nguyên tử?
+Đó là nguyên lí Avogadro. Cùng thể tích, cùng áp suất và cùng nhiệt độ, hai khí lí tưởng có cùng số hạt. Giờ mình đổi câu hỏi nhé. Nếu đếm từng nguyên tử, bình nào sẽ thắng? Cứ một chấm bên helium, ta thấy một cặp ở bên nitrogen. Bình nặng gần gấp bảy lại chỉ có số nguyên tử gấp đôi bình kia.
+
+NGUỒN ĐỐI CHIẾU
+Phương trình trạng thái và đơn vị, OpenStax    https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+Mô hình phân tử, OpenStax    https://openstax.org/books/university-physics-volume-2/pages/2-summary
+
+─────────────────────────────────────────────
+
+083   Rò qua một lỗ tí hon, bình nào mất nhiều khí hơn?
+416 tiếng    |    khoảng 2:00
+
+TRÊN HÌNH
+So lúc đầu qua lỗ nhỏ hơn nhiều quãng đường tự do trung bình, cùng p, T. Cùng tiết diện lỗ mỏng, phía nhận là chân không. He ra nhiều hạt hơn khoảng √(40/4) ≈ 3,16 lần. Ar mất khối lượng nhanh hơn khoảng 10/3,16 ≈ 3,16 lần.
+
+LỜI ĐỌC
+
+0:00    Hai bình cùng áp suất
+Hai bình khí đang đặt trên hai chiếc cân. Bên trái là helium, bên phải là argon. Cả hai bình cùng thể tích, cùng áp suất và cùng nhiệt độ. Trên mỗi bình có một lỗ cực nhỏ như nhau, dẫn ra vùng chân không. Khi mở hai lỗ cùng lúc, bình nào sẽ mất khí nhanh hơn nhỉ? Câu trả lời còn tùy bạn đang nhìn vào đâu.
+
+0:20    Lỗ nhỏ đến đâu?
+Hãy phóng to một lỗ. Trước khi đụng hạt khác, một hạt khí bay được một quãng đường nào đó. Quãng đường ấy lúc dài, lúc ngắn. Đo nhiều lần rồi lấy trung bình, ta gọi đó là quãng đường tự do trung bình. Lỗ đang xét nhỏ hơn rất nhiều so với quãng đó. Vách lại rất mỏng. Một hạt bay trúng cửa có thể đi thẳng ra ngoài.
+
+0:40    Gác bên cửa
+Bây giờ hãy tưởng tượng bạn đang đứng gác bên cửa. Những hạt khí trong phòng bay tứ phía, chạm vào tường rồi bật trở lại. Thỉnh thoảng mới có một hạt trúng lỗ. Muốn biết trong một giây có bao nhiêu hạt đi qua, ta cần biết trong phòng có bao nhiêu hạt trên mỗi đơn vị thể tích, và chúng di chuyển nhanh đến mức nào.
+
+1:00    Hạt nào nhanh hơn?
+Lúc đầu, hai khí lí tưởng cùng áp suất và nhiệt độ, nên trong mỗi mét khối đều có cùng số hạt. Nhưng một nguyên tử argon nặng gần gấp mười lần một nguyên tử helium. Ở cùng nhiệt độ, tốc độ trung bình của helium lớn hơn. Vì thế, mỗi giây, chúng có nhiều cơ hội hơn để gặp đúng cái lỗ.
+
+1:18    Đếm hạt mỗi giây
+Định luật Graham cho ta con số cụ thể. Lấy khối lượng mol của argon là bốn mươi, chia cho của helium là bốn, được mười. Lấy căn bậc hai của mười, ta được khoảng ba phẩy mười sáu. Vậy nếu bên argon có một trăm hạt đi qua, thì trong cùng khoảng thời gian ban đầu ấy, bên helium có khoảng ba trăm mười sáu hạt, tính theo trung bình.
+
+1:39    Đổi sang cân khối lượng
+Nhưng giờ nhìn xuống cân. Mỗi hạt argon nặng gấp mười, nên một trăm hạt argon nặng bằng khoảng một nghìn hạt helium. So một nghìn với ba trăm mười sáu, bên argon lại mất khối lượng nhanh hơn khoảng ba phẩy hai lần. Kết quả này chỉ áp dụng cho giai đoạn đầu với lỗ thoát cực nhỏ. Đếm hạt thì helium thắng. Đặt lên cân, argon mới là bên nhẹ đi nhanh hơn.
+
+NGUỒN ĐỐI CHIẾU
+Định luật Graham, OpenStax    https://openstax.org/books/chemistry-2e/pages/9-4-effusion-and-diffusion-of-gases
+Áp suất và chuyển động phân tử, OpenStax    https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+
+─────────────────────────────────────────────
+
+091   Đường thẳng nối hai điểm cùng nhiệt độ có phải đường đẳng nhiệt?
+416 tiếng    |    khoảng 2:00
+
+TRÊN HÌNH
+Cùng số mol. A và B đều có pV = 300 J. Trên đoạn thẳng, M có pV = 400 J và T = 400 K. Ở V = 2 L, muốn giữ 300 K phải có p = 150 kPa.
+
+LỜI ĐỌC
+
+0:00    Nhiệt kế ở hai đầu
+Mình có hai lần đọc nhiệt kế. Lúc bắt đầu, ba trăm kelvin. Lúc kết thúc, vẫn ba trăm kelvin. Trên đồ thị, mình nối hai trạng thái ấy bằng một đoạn thẳng. Nếu khí đi theo đúng đoạn thẳng này, liệu có lúc nào nhiệt kế lại chỉ tới bốn trăm kelvin không? Câu trả lời nằm ngay giữa hai điểm.
+
+0:18    Đọc đúng hai trục
+Hãy đọc hai trục trước. Trục ngang cho biết thể tích khí trong xilanh. Trục đứng cho biết áp suất tuyệt đối. Ở điểm đầu, khí chiếm một lít, áp suất ba trăm kilopascal. Ở điểm cuối, thể tích tăng lên ba lít, còn áp suất giảm xuống một trăm kilopascal. Từ đầu đến cuối, lượng khí vẫn giữ nguyên.
+
+0:35    So sánh hai tích
+Khi ta giữ nguyên lượng khí lí tưởng, nhiệt độ tuyệt đối tỉ lệ với tích của áp suất và thể tích. Ở điểm đầu, ta lấy một nhân ba trăm được ba trăm. Ở điểm cuối, ba nhân một trăm, cũng bằng ba trăm. Hai tích bằng nhau, hai lần đo nhiệt độ giống nhau là đúng rồi. Nhưng phép tính ấy chưa cho biết chuyện gì xảy ra trên đường đi.
+
+0:56    Dừng ở điểm giữa
+Dừng lại ở chính giữa đoạn thẳng nhé. Thể tích là hai lít, áp suất hai trăm kilopascal. Hai nhân hai trăm bằng bốn trăm. So với ba trăm lúc đầu, tích này lớn gấp bốn phần ba lần. Vậy nhiệt độ cũng phải tăng theo đúng tỉ lệ ấy. Lấy ba trăm kelvin nhân với bốn phần ba, ta được bốn trăm kelvin. Khí đã nóng lên rồi lại nguội đi.
+
+1:17    Đường đẳng nhiệt
+Vậy muốn giữ khí ở ba trăm kelvin suốt hành trình thì sao? Ta cần giữ tích của áp suất và thể tích luôn bằng ba trăm theo các đơn vị đang dùng. Tại hai lít, lấy ba trăm chia hai, áp suất chỉ được là một trăm năm mươi kilopascal. Hạ chấm giữa xuống đúng mức ấy. Tính thêm vài điểm, ta có một đường cong nằm dưới đoạn thẳng.
+
+1:38    Đo bằng diện tích
+Còn một mẹo rất nhanh. Từ điểm đang xét, kẻ hai đường vuông góc xuống hai trục có gốc bằng không. Chiều ngang là thể tích, chiều cao là áp suất. Diện tích hình chữ nhật cho ta đúng tích vừa tính. Trên đường đẳng nhiệt, hình lúc cao gầy, lúc thấp bè, nhưng diện tích giữ nguyên. Còn trên đoạn thẳng, nhìn hình chữ nhật phình to ở giữa, bạn biết ngay lúc nào khí nóng nhất.
+
+NGUỒN ĐỐI CHIẾU
+Phương trình trạng thái và đơn vị, OpenStax    https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+Mô hình phân tử, OpenStax    https://openstax.org/books/university-physics-volume-2/pages/2-summary
+
+─────────────────────────────────────────────
+
+099   Nén khí đến đâu thì công thức trong sách bắt đầu lệch?
+434 tiếng    |    khoảng 2:06
+
+TRÊN HÌNH
+Đường Z theo p ở nhiệt độ cố định mang tính định tính. Z = pV/(nRT). Vạch 1 ứng với khí lí tưởng. Dải 0,98–1,02 là ví dụ ngưỡng sai lệch 2% tính theo giá trị lí tưởng, không phải giới hạn cho mọi khí.
+
+LỜI ĐỌC
+
+0:00    Đồng hồ và máy tính
+Trong phòng thí nghiệm, bạn nén một bình khí. Đồng hồ báo một con số, còn công thức vừa học lại cho một con số khác. Bạn kiểm tra nhiệt kế, đọc lại thể tích, thử cả đồng hồ áp suất. Tất cả vẫn hoạt động tốt. Vậy nén đến mức nào thì mô hình khí lí tưởng bắt đầu sai đáng kể?
+
+0:18    Mô hình hạt điểm
+Hãy nhìn hai hạt khí trên màn hình. Mình vẽ chúng như hai chấm nhỏ. Khi chúng ở rất xa nhau, kích thước của mỗi hạt nhỏ đến mức ta có thể bỏ qua khi so với khoảng cách giữa hai hạt. Ta cũng tạm bỏ qua lực hút và lực đẩy giữa những lần va chạm. Đó là hai cách đơn giản hóa giúp công thức khí lí tưởng trở nên gọn như vậy.
+
+0:40    Vạch chuẩn bằng một
+Bây giờ giữ nguyên lượng khí và nhiệt độ, rồi nén thật chậm. Tại mỗi vị trí piston, mình so áp suất đo được với áp suất lí tưởng tính cho cùng thể tích ấy. Lấy số đo chia cho kết quả tính toán, ta được một tỉ số gọi là hệ số nén. Nếu hai bên khớp nhau, tỉ số bằng một. Mình kẻ một đường ngang ngay tại vạch này.
+
+1:01    Khi lực hút chiếm ưu thế
+Với một số khí ở nhiệt độ phù hợp, khi các phân tử xích lại gần nhau, lực hút bắt đầu thể hiện rõ. Hãy nhìn hạt sắp đập vào thành bình. Những hạt phía trong có thể kéo nó lại, khiến lực ép lên thành nhỏ hơn dự đoán. Áp suất đo được thấp hơn áp suất lí tưởng. Thế là đường cong võng xuống dưới vạch một.
+
+1:21    Khi các hạt quá gần
+Tiếp tục nén, các hạt đã sát nhau. Lúc này thử thay những chấm nhỏ ban đầu bằng các quả cầu có kích thước rõ ràng. Tâm của một hạt đâu thể tùy ý chui vào giữa một hạt khác. Ép chúng quá gần, lực đẩy tăng rất mạnh. Áp suất có thể tăng nhanh hơn công thức dự đoán, và đường cong vượt lên trên vạch một.
+
+1:40    Chọn mức sai lệch
+Vậy công thức dùng được đến áp suất nào? Thử chấp nhận sai lệch tối đa hai phần trăm so với dự đoán lí tưởng. Nếu tính ra một trăm mà đo được chín mươi chín, ta mới lệch một phần trăm. Đo được chín mươi bảy, ta đã lệch ba phần trăm, vượt mức vừa chọn. Đổi loại khí hay nhiệt độ, đường cong cũng đổi. Có khi khí còn hóa lỏng. Vì vậy chẳng có một mốc áp suất chung cho tất cả các khí.
+
+NGUỒN ĐỐI CHIẾU
+Hệ số nén của khí thực, OpenStax    https://openstax.org/books/chemistry-2e/pages/9-6-non-ideal-gas-behavior
+Phương trình trạng thái và đơn vị, OpenStax    https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law

@@ -1,0 +1,85 @@
+# Ai nuôi sinh vật đáy biển khi lượng thức ăn đo được chẳng đủ? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #13 · Nhà nhầy của larvacean vận chuyển carbon xuống biển sâu
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 07   •   91/100   •   494 tiếng   •   8 khung   •   ~2:22 theo mẫu   •   145.3 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bạn đi vắng một tháng, để sẵn ba mươi phần thức ăn cho đàn cá. Về nhà, cá vẫn no, nhưng máy cho ăn ghi lại nó mới thả có một nửa. Hoặc chiếc máy đếm sai, hoặc lúc bạn đi vắng còn ai đó đến cho cá ăn. Dưới đáy đại dương từng có một bài toán khá giống thế.
+
+**Kiến thức:** Chênh lệch giữa hai ước tính carbon
+
+**Hình ảnh & chuyển động:** Đặt hai đĩa cân tượng trưng, một bên sinh vật đáy, một bên mẫu bẫy.
+
+### Khung 02 — 0:18   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Ở nơi ánh nắng không tới, nhiều sinh vật sống nhờ thức ăn rơi từ phía trên xuống. Mảnh vụn sinh vật, chất thải, xác phù du dính vào nhau thành những bông nhỏ. Bật đèn tàu lặn lên, trông hệt như tuyết. Muốn biết bên dưới nhận được bao nhiêu thức ăn, ta có thể đặt những chiếc bẫy để hứng thứ tuyết ấy.
+
+**Kiến thức:** Tuyết biển chìm dần
+
+**Hình ảnh & chuyển động:** Theo một mảnh vụn hữu cơ từ tầng sáng xuống chỗ đặt bẫy.
+
+### Khung 03 — 0:36   `[80 tiếng · ~23.4 s]`
+
+**Voice:** Khi so lượng vật chất hữu cơ thu được với nhu cầu của sinh vật dưới đáy, nhiều lúc các nhà khoa học thấy thiếu. Ở vịnh Monterey, ngoài khơi California, một nhóm nghiên cứu để ý đến những thứ xuất hiện rất nhiều trong video quay dưới nước, nhưng lại rất khó mang về nguyên vẹn trong bẫy. Chỉ cần thiết bị khuấy nước hơi mạnh, thứ đang định bắt đã có thể vỡ ra trước mắt người lái.
+
+**Kiến thức:** Giới hạn bẫy thu mẫu
+
+**Hình ảnh & chuyển động:** Đưa mẫu lên cân carbon, rồi cho một khối trong suốt đi ngang ngoài miệng bẫy.
+
+### Khung 04 — 0:59   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Trông chúng giống mấy túi nhầy nhàu nhĩ, cứ thế chìm xuống. Tua ngược cuộc đời một cái túi, bạn sẽ gặp chủ cũ của nó. Một con vật biển có tên larvacean, trông như nòng nọc, có cái đuôi liên tục quẫy. Quanh mình, nó tự tạo ra cả một căn nhà bằng chất nhầy. Lớp lưới phía ngoài có thể rộng tới một mét.
+
+**Kiến thức:** Cấu trúc nhà nhầy
+
+**Hình ảnh & chuyển động:** Tua ngược khối nhầy đang xẹp thành cấu trúc bao lấy con vật nhỏ.
+
+### Khung 05 — 1:18   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Cái đuôi bơm nước xuyên qua nhà. Lớp lưới ngoài giữ những mẩu lớn. Lưới trong thu các hạt nhỏ vừa miệng. Rồi đến lúc bộ lọc bị nghẹt. Bạn đoán nó sẽ dọn nhà thế nào? Nó bơi đi, xây luôn căn khác. Căn cũ xẹp xuống, mang theo cả đống vật chất mắc trong lưới.
+
+**Kiến thức:** Các tầng lọc hạt
+
+**Hình ảnh & chuyển động:** Vẽ hạt lớn mắc lưới ngoài, hạt nhỏ đi vào lưới trong, con vật bơi khỏi nhà.
+
+### Khung 06 — 1:35   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Muốn biết chuyến hàng này đáng giá bao nhiêu, người ta phải lái một robot nặng khoảng ba tấn đi bắt từng cục nhầy đang trôi. Theo lời trưởng nhóm, cứ khoảng bốn lần thử mới được một lần. Họ kiên trì gom hơn một trăm mẫu, rồi đem về đo lượng carbon hữu cơ.
+
+**Kiến thức:** Khó lấy mẫu nguyên vẹn
+
+**Hình ảnh & chuyển động:** Cho robot áp sát, mở một buồng thu mẫu quanh khối nhầy mỏng.
+
+### Khung 07 — 1:51   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Từ video, ước tính có bao nhiêu căn nhà xuống tới đáy. Nhân với lượng carbon trung bình của một căn. Riêng những căn nhà bỏ đi ấy đã vận chuyển xuống gần bằng lượng carbon mà các bẫy trầm tích thu được ở vùng nghiên cứu. Tự nhiên, phần thức ăn bị thiếu lại có chỗ để tìm.
+
+**Kiến thức:** Từ số lượng tới ước tính dòng carbon
+
+**Hình ảnh & chuyển động:** Ghép cột số căn nhà qua camera với lượng carbon mỗi mẫu, so với bẫy.
+
+### Khung 08 — 2:07   `[51 tiếng · ~15.1 s]`
+
+**Voice:** Nếu quay phim về con vật kỳ lạ kia, có lẽ bạn sẽ lia máy đuổi theo nó khi nó bơi đi. Nhưng để biết ai đang nuôi những con vật dưới đáy, lần này phải giữ máy ở lại. Bữa tối của chúng là căn nhà vừa bị bỏ hoang.
+
+**Kiến thức:** Nhà bỏ lại mang theo vật chất hữu cơ
+
+**Hình ảnh & chuyển động:** Giữ khung trống sau khi con vật rời đi, đổi điểm bám từ nó sang căn nhà.
+
+## Ghi chú biên tập
+Ước tính ở vịnh Monterey, không suy rộng tỉ lệ cho toàn đại dương. Phân biệt mảnh vụn nhỏ với khối lưới nhầy chìm nhanh.
+
+## Số liệu và điều kiện
+Lưới ngoài có thể rộng tới 1 m. Robot khoảng 3 tấn. Hơn 100 mẫu, khoảng 1/4 lượt bắt thành công. Ước tính carbon theo MBARI năm 2005.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MBARI · Thu mẫu và cân đối carbon | https://www.mbari.org/news/sinkers-provide-missing-piece-in-deep-sea-puzzle-2/ |
+| 2 | MBARI · Bên trong lưới lọc của larvacean | https://www.mbari.org/news/lasers-shed-light-on-the-inner-workings-of-the-giant-larvacean/ |
+| 3 | What is "marine snow"? · oceanexplorer.noaa.gov | https://oceanexplorer.noaa.gov/ocean-fact/marinesnow/ |

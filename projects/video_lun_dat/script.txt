@@ -1,0 +1,58 @@
+# Mực nước vẫn thế, sao con đường lại ngập sâu hơn?
+
+### Khung 01 — đứng yên   `0:00–0:15 · 49 tiếng`
+
+**Voice:** Một con đường cứ mỗi năm lại ngập sâu hơn. Nhưng giả sử khi đem số đo các mùa lũ ra so, bạn phát hiện mặt sông vẫn lên tới đúng vạch cũ. Vậy nước đã dâng ở đâu? Thử nhìn sang thứ ta vẫn tưởng là đứng yên.
+
+### Khung 02 — hạ xuống   `0:15–0:29 · 40 tiếng`
+
+**Voice:** Năm đầu tiên, mặt đường thấp hơn đỉnh lũ mười xăng ti mét. Năm sau, con đường hạ xuống thêm mười xăng ti mét. Đỉnh lũ vẫn ở đúng chỗ cũ. Thế mà nước trên đường đã sâu gấp đôi.
+
+### Khung 03 — trên cột   `0:29–0:40 · 35 tiếng`
+
+**Voice:** Trong ảnh chụp ở California, những tấm biển trên cột cho biết mặt đất từng cao đến đâu. Muốn biết chuyện gì đã xảy ra, ta phải nhìn xuống dưới chân người đứng cạnh cột.
+
+### Khung 04 — bong bóng khí   `0:40–0:53 · 40 tiếng`
+
+**Voice:** Thử rót nước vào một lọ đã đầy sỏi. Nước vẫn chảy xuống tận đáy lọ. Bạn thấy những bong bóng khí đang nổi lên chứ? Chúng vừa nhường chỗ cho nước trong những khoảng trống giữa các viên sỏi.
+
+### Khung 05 — đất sét   `0:53–1:05 · 40 tiếng`
+
+**Voice:** Ở nhiều nơi, nước dưới đất cũng nằm trong những khoảng trống li ti giữa các hạt cát, hạt sỏi. Xen giữa các lớp cát còn có những lớp đất sét, hạt mịn đến mức mắt thường khó phân biệt.
+
+### Khung 06 — hai mũi tên   `1:05–1:19 · 46 tiếng`
+
+**Voice:** Bây giờ đặt lên trên cả một lớp đất dày và nặng. Ai đỡ sức nặng ấy? Hãy nhìn hai mũi tên. Một phần được đỡ bởi áp lực nước trong các khe nhỏ. Phần còn lại truyền qua chỗ các hạt đất tì lên nhau.
+
+### Khung 07 — áp lực nước   `1:19–1:36 · 52 tiếng`
+
+**Voice:** Bật máy bơm ở một tầng chứa nước. Nếu lượng nước lấy đi lớn hơn khả năng bổ sung, áp lực nước có thể giảm xuống trên một vùng rộng. Trong khi ấy, sức nặng của lớp đất phía trên vẫn gần như cũ. Bộ khung hạt phải gánh phần lớn hơn.
+
+### Khung 08 — cả lớp mỏng đi   `1:36–1:53 · 54 tiếng`
+
+**Voice:** Ở những lớp hạt mịn dễ nén, nước thoát ra chậm, các hạt sắp xếp lại sát nhau hơn và cả lớp mỏng đi. Một lớp mỏng đi một chút, lớp khác cũng mỏng đi một chút. Cộng những thay đổi nhỏ từ nhiều độ sâu, ta đo được chuyển động trên mặt đất.
+
+### Khung 09 — phục hồi   `1:53–2:07 · 46 tiếng`
+
+**Voice:** Bơm nước trở lại, đường có nhô lên như cũ không? Một phần độ lún sẽ phục hồi nếu lớp đất còn đàn hồi. Nếu bị ép quá mức từng chịu, các hạt sắp xếp lại. Nhiều khoảng trống chứa nước bị thu hẹp vĩnh viễn.
+
+### Khung 10 — hai vạch   `2:07–2:19 · 37 tiếng`
+
+**Voice:** Thử chồng hai hình lên nhau. Lúc đầu, lớp đất dày tới vạch này. Bây giờ, nước đã trở lại mà lớp đất vẫn thấp hơn. Khoảng cách giữa hai vạch chính là phần lún còn lại.
+
+### Khung 11 — cần so   `2:19–2:33 · 44 tiếng`
+
+**Voice:** Muốn biết một khu phố có đang gặp quá trình này hay không, cần so chuyển động mặt đất với mực nước dưới đất, địa chất và những tải trọng do xây dựng. Chỉ một tấm ảnh ngập chưa thể chỉ ra thủ phạm.
+
+### Khung 12 — vạch dưới chân   `2:33–2:46 · 44 tiếng`
+
+**Voice:** Quay lại cây thước đầu tiên. Một vạch chỉ mặt nước, một vạch chỉ mặt đường. Muốn biết vì sao nước ngập sâu hơn, hãy nhìn cả hai. Đôi khi không phải nước dâng lên, mà chính vạch dưới chân mình đã lún xuống.
+
+## Nguồn đối chiếu
+
+1. USGS · Cơ chế nén tầng chứa nước, đất hạt mịn · Khung 5–11
+https://pubs.usgs.gov/circ/1999/circ1186/html/gw_storage.html
+2. USGS · Hạ nước ngầm và lún đất · Khung 1–2, 7–12
+https://www.usgs.gov/water-science-school/science/land-subsidence
+3. USGS · Ảnh cột mốc ở thung lũng San Joaquin, các cao độ lịch sử · Khung 3
+https://www.usgs.gov/media/images/location-maximum-land-subsidence-us-levels-1925-and-1977

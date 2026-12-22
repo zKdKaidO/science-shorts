@@ -1,0 +1,9 @@
+buoy.jpg · Nathan C. M. Franzen và Hugh Milburn / NOAA · TAO-NOPP-mooring-afloat-september-1998.jpg
+https://commons.wikimedia.org/wiki/File:TAO-NOPP-mooring-afloat-september-1998.jpg
+Public domain
+Thu phóng và cắt khung.
+
+oisst.npz · NOAA/NCEI OISST v2.1 · 15/12/2023 · trường anom, kinh độ 100–300°Đ, vĩ độ 45°N–45°B, bước 0,25°, hệ số 0,01 °C. Mốc 1971–2000. Bản đồ tự dựng, bão hòa tại ±3 °C. Dữ liệu liên bang công khai.
+https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/access/avhrr/202312/oisst-avhrr-v02r01.20231215.nc
+https://www.ncei.noaa.gov/products/optimum-interpolation-sst
+nhac.wav và nen.wav · Science Shorts tự tạo chuỗi nốt và nền nhiễu mô phỏng phòng, không có hội thoại thu thật.

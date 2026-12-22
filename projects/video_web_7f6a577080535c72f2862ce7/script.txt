@@ -1,0 +1,90 @@
+# Tấm nhựa tan trong nước biển, các mảnh nhựa đi đâu? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #23 · Ion làm mất liên kết chéo có thể đảo ngược giữa các cấu tử
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:22 theo nhịp 20 phim gần nhất · 493 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:25.
+
+**Ý chính** — Ion làm mất liên kết chéo có thể đảo ngược giữa các cấu tử.
+
+### Khung 01 — Tự quay   `[33 tiếng · 0:00–0:09]`
+
+**Voice:** Trong cốc nước muối có một tấm vật liệu trong suốt, cầm lên giống nhựa. Mình đặt một tờ giấy kẻ ô phía sau cho bạn dễ theo dõi đường viền của nó.
+
+**Kiến thức:** Câu hỏi mở · Tấm nhựa tan trong nước biển, các mảnh nhựa đi đâu?
+
+**Hình ảnh & chuyển động:** Tự quay · cốc và giấy ô làm bối cảnh, mẫu rã dùng tư liệu hoặc mô phỏng.
+
+### Khung 02 — Tua thời gian   `[34 tiếng · 0:09–0:19]`
+
+**Voice:** Sau hơn tám tiếng, đường viền biến mất. Bạn nhìn xuyên qua cốc thấy rõ từng ô giấy. Vậy đã đủ để kết luận trong cốc chẳng còn một mảnh nhựa nào hay chưa?
+
+**Kiến thức:** Điều cần giải thích · Ion làm mất liên kết chéo có thể đảo ngược giữa các cấu tử
+
+**Hình ảnh & chuyển động:** Tua thời gian · giữ thước và ô lưới sau cốc khi mép vật liệu biến mất, đánh dấu mốc hơn 8 giờ.
+
+### Khung 03 — Tự quay   `[70 tiếng · 0:19–0:39]`
+
+**Voice:** Chưa đâu. Mình có thể bẻ một miếng nhựa thành nhiều mảnh nhỏ dần, nhỏ đến mức mắt thường chịu thua. Những chuỗi phân tử làm nên miếng nhựa vẫn còn nằm trong từng mảnh. Cũng như xé một chiếc khăn thành từng mẩu, bạn cầm mẩu nào lên vẫn thấy các sợi chỉ. Muốn biết chuyện gì vừa xảy ra, phải nhìn xuống tận chỗ các sợi nối nhau.
+
+**Kiến thức:** Mình có thể bẻ một miếng nhựa thành nhiều mảnh nhỏ dần, nhỏ đến mức mắt thường chịu thua.
+
+**Hình ảnh & chuyển động:** Tự quay · mảnh vải dưới kính phóng, chuyển tỷ lệ sang phân tử.
+
+### Khung 04 — 2D   `[71 tiếng · 0:39–1:00]`
+
+**Voice:** Nhiều loại nhựa quen thuộc có những mắt xích nối thành chuỗi dài bằng các liên kết rất bền. Một nhóm ở Nhật Bản thử cách ghép khác. Họ chọn hai loại thành phần có những chỗ mang điện trái dấu. Khi các chỗ ấy tìm đến nhau, chúng tạo ra nhiều điểm nối ngang. Cả một mạng lưới hình thành từ vô số chỗ bám có thể tháo ra được.
+
+**Kiến thức:** Nhiều loại nhựa quen thuộc có những mắt xích nối thành chuỗi dài bằng các liên kết rất bền.
+
+**Hình ảnh & chuyển động:** 2D · cặp điện tích đối nhau giữ nhiều nhánh, nhãn cầu muối.
+
+### Khung 05 — Mô hình   `[71 tiếng · 1:00–1:20]`
+
+**Voice:** Có một chuyện bất ngờ ngay trong lúc làm mẫu. Hai thành phần được trộn trong nước, rồi hỗn hợp tự chia thành hai tầng. Phía trên loãng, bên dưới sánh đặc. Chính ở tầng dưới, các điểm nối đã gắn những thành phần kia lại với nhau. Nhóm nghiên cứu lấy phần đặc ra, làm khô và thu được một tấm trong suốt có độ bền cơ học đáng kể.
+
+**Kiến thức:** Nhóm nghiên cứu lấy phần đặc ra, làm khô và thu được một tấm trong suốt có độ bền cơ học đáng kể.
+
+**Hình ảnh & chuyển động:** Mô hình · hạ vạch phân tầng, theo phần dưới tới tấm.
+
+### Khung 06 — Cắt lớp   `[70 tiếng · 1:20–1:40]`
+
+**Voice:** Giờ mình đưa tấm ấy trở lại nước, lần này nước có nhiều muối hòa tan. Trong nước muối có sẵn các ion dương và âm. Chúng có thể chen vào, làm mất những chỗ hút giữ giữa hai thành phần của tấm. Khi đủ điểm nối bị tháo, cả mạng lưới mất đi. Các thành phần ban đầu lại có thể phân tán trong nước ở mức phân tử.
+
+**Kiến thức:** Chúng có thể chen vào, làm mất những chỗ hút giữ giữa hai thành phần của tấm.
+
+**Hình ảnh & chuyển động:** Cắt lớp · tháo điểm nối từ ngoài vào, phân biệt mảnh và phân tử.
+
+### Khung 07 — Tư liệu   `[69 tiếng · 1:40–2:00]`
+
+**Voice:** Ở mẫu được báo cáo, tấm vật liệu rã sau tám tiếng rưỡi trong nước muối. Nhóm còn thử phủ lên bề mặt một lớp cản nước. Tấm được bảo vệ cho đến khi có đường xước mở lối cho nước muối đi vào. Bạn có thể hình dung chỉ một vết xước nhỏ đã thay đổi cách cái cốc nước tiếp xúc với toàn bộ mạng bên trong.
+
+**Kiến thức:** Rã thành cấu tử hòa tan khác với phân hủy sinh học hoàn toàn. Không khuyến khích thải ra biển.
+
+**Hình ảnh & chuyển động:** Tư liệu · dùng hình minh họa RIKEN có ghi nhãn, thêm ô phóng vết xước.
+
+### Khung 08 — 2D   `[75 tiếng · 2:00–2:22]`
+
+**Voice:** Mình nhấc cốc lên cho bạn nhìn lại những ô giấy. Vật chất của tấm vẫn còn ở đó, giờ ở dạng có thể hòa tan. Để biết những thành phần ấy về sau được sinh vật phân giải tới đâu, ta phải theo dõi thêm. Có hai câu hỏi rất khác nhau mà một chiếc cốc trong veo dễ làm mình nhập làm một. Tấm đã rã chưa, và vật chất đã đi đâu?
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Ion làm mất liên kết chéo có thể đảo ngược giữa các cấu tử
+
+**Hình ảnh & chuyển động:** 2D · phóng lại cốc trong, giữ các cấu tử tới khung cuối.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Mẫu tấm thử rã trong nước muối sau 8,5 giờ | [1] |
+
+**Giới hạn cần giữ** — Rã thành cấu tử hòa tan khác với phân hủy sinh học hoàn toàn. Không khuyến khích thải ra biển.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | RIKEN · 27.03.2025 · Plastic-like materials that dissolve in the sea · RIKEN | https://www.riken.jp/en/news_pubs/research_news/rr/20250327_1/index.html |

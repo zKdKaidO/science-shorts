@@ -1,0 +1,54 @@
+# Tắt nắng rồi, vì sao nhà máy điện Mặt Trời vẫn chạy?
+
+### Khung 01 — Mặt Trời đã lặn   `0:00–0:15 · 50 tiếng`
+
+**Voice:** Mặt Trời đã lặn, hàng nghìn tấm gương giữa sa mạc không còn nhận nắng. Vậy mà bên trong nhà máy, hơi nước vẫn chạy qua turbine và máy phát vẫn đưa điện lên lưới. Nhà máy điện Mặt Trời này đã cất năng lượng ở đâu từ ban ngày?
+
+### Khung 02 — hai bồn   `0:15–0:29 · 43 tiếng`
+
+**Voice:** Hãy nhìn xuống chân tháp. Có hai bồn lớn, trông hơi giống bồn chứa dầu. Bên trong là một hỗn hợp muối, nóng đến mức đã chảy thành chất lỏng. Muốn biết nó dùng để làm gì, mình phải quay lại buổi trưa.
+
+### Khung 03 — đỉnh tháp   `0:29–0:45 · 51 tiếng`
+
+**Voice:** Nếu đứng đủ xa, bạn sẽ thấy các tấm gương đều nghiêng theo những góc hơi khác nhau. Mỗi tấm được điều chỉnh để hắt ánh nắng lên cùng một khu vực ở đỉnh tháp. Nếu nhìn từ trên cao, cả cánh đồng gương giống như đang chĩa vào một điểm.
+
+### Khung 04 — thành ống   `0:45–0:57 · 41 tiếng`
+
+**Voice:** Nhìn lên đỉnh tháp. Chỗ sáng rực này là cả một dàn ống. Ánh sáng từ hàng loạt tấm gương dồn vào đây, nung nóng thành ống. Bây giờ ta phải mang nhiệt từ trên cao xuống đất. Bằng cách nào?
+
+### Khung 05 — bồn nhiệt độ cao   `0:57–1:10 · 41 tiếng`
+
+**Voice:** Bằng muối. Muối ở đây đã nóng đến mức chảy thành chất lỏng. Bạn nhìn theo chấm cam nhé. Bơm đưa muối từ bồn thứ nhất lên tháp. Qua dàn ống, muối nóng thêm rồi chảy xuống bồn nhiệt độ cao.
+
+### Khung 06 — đủ nóng   `1:10–1:24 · 46 tiếng`
+
+**Voice:** Trên sơ đồ, một bồn ghi nóng, một bồn ghi lạnh. Chữ lạnh ở đây chỉ có nghĩa là nguội hơn bồn kia. Ngay cả bồn lạnh cũng phải đủ nóng để muối còn lỏng. Nếu muối đông cứng, máy bơm sẽ gặp rắc rối ngay.
+
+### Khung 07 — bồn cách nhiệt   `1:24–1:38 · 41 tiếng`
+
+**Voice:** Buổi trưa, nếu chưa cần dùng ngay, ta để muối trong bồn cách nhiệt. Bạn từng rót trà vào bình giữ nhiệt để đến chiều mới uống chưa? Bồn muối này cũng vậy. Nhiệt vẫn thoát ra, chỉ là chậm hơn.
+
+### Khung 08 — vách kim loại   `1:38–1:50 · 39 tiếng`
+
+**Voice:** Đến tối, gương hết nắng. Lúc này ta mở đường từ bồn nóng tới một thiết bị có hai đường ống kề nhau. Một bên là muối nóng chảy. Bên kia là nước. Ở giữa là vách kim loại.
+
+### Khung 09 — chấm muối   `1:50–2:05 · 41 tiếng`
+
+**Voice:** Nhiệt đi qua vách, làm nước sôi. Hơi nước được dẫn tới làm quay turbine, rồi turbine kéo máy phát điện. Còn chấm muối màu cam lúc nãy thì sao? Nó vừa nguội bớt và đang quay về bồn đầu tiên.
+
+### Khung 10 — gấp đôi   `2:05–2:12 · 22 tiếng`
+
+**Voice:** Chẳng hạn, bồn đủ chạy bốn giờ. Phát điện với công suất gấp đôi, hiệu suất giữ nguyên, ta còn hai giờ.
+
+### Khung 11 — bật đèn   `2:12–2:24 · 39 tiếng`
+
+**Voice:** Nhìn lại hai chiếc bồn nhé. Nhờ chúng, nhà máy thu nhiệt vào lúc nắng gắt nhất giữa trưa, rồi dành nhiệt ấy để phát điện khi cả thành phố bật đèn. Lúc ấy, Mặt Trời đã lặn rồi.
+
+## Nguồn đối chiếu
+
+1. DOE · Hai bồn tích nhiệt trực tiếp, ví dụ Solar Two · Khung 4–11
+https://www.energy.gov/cmei/systems/thermal-storage-system-concentrating-solar-thermal-power-basics
+2. DOE · Gương và bộ thu nhiệt · Khung 1–5
+https://www.energy.gov/cmei/systems/concentrating-solar-thermal-technology-basics
+3. DOE · Ảnh trên cao của Crescent Dunes để nhận diện loại công trình · Khung 1–3
+https://www.energy.gov/sites/prod/files/2016/08/f33/CSP%20Fact%20Sheet-508.pdf#page=2

@@ -1,0 +1,64 @@
+# Một màng nhĩ, sao ta nghe được cả trống lẫn sáo?
+
+### Khung 01 — tiếng trống   `0:00–0:04 · 6 tiếng`
+
+**Voice:** Nghe thử tiếng trống này nhé.
+
+### Khung 02 — tiếng sáo   `0:04–0:08 · 5 tiếng`
+
+**Voice:** Bây giờ là tiếng sáo.
+
+### Khung 03 — cùng chơi   `0:08–0:13 · 7 tiếng`
+
+**Voice:** Còn bây giờ, cả hai cùng chơi.
+
+### Khung 04 — một màng nhĩ   `0:13–0:30 · 55 tiếng`
+
+**Voice:** Bạn vẫn nhận ra từng tiếng, ngay cả khi chúng chồng lên nhau. Điều lạ là mỗi bên tai chỉ có một màng nhĩ. Nó đâu thể chia đôi, nửa bên này nghe trống, nửa còn lại nghe sáo. Làm cách nào một màng rung duy nhất đưa được cả ban nhạc vào đầu bạn?
+
+### Khung 05 — áp suất không khí   `0:30–0:47 · 54 tiếng`
+
+**Voice:** Đặt hai bản thu trống và sáo vừa nghe cạnh nhau nhé. Đây là hai đường biểu diễn sự thay đổi áp suất không khí. Tiếng trống bật lên rồi nhỏ dần. Tiếng sáo giữ được một nhịp rung đều hơn. Nếu chỉ có một màng nhĩ, nó sẽ rung theo đường nào?
+
+### Khung 06 — dừng ngay   `0:47–1:01 · 43 tiếng`
+
+**Voice:** Khi cả hai vang lên, những thay đổi áp suất cộng lại. Thử dừng ngay ở đây. Một âm đang có xu hướng đẩy màng vào, âm kia kéo màng ra. Màng nhĩ chỉ rung theo tác dụng tổng hợp của cả hai.
+
+### Khung 07 — ba chiếc xương nhỏ   `1:01–1:15 · 44 tiếng`
+
+**Voice:** Từ màng nhĩ, dao động truyền qua ba chiếc xương nhỏ của tai giữa. Chiếc cuối cùng đẩy vào một cửa sổ nhỏ. Bên kia cửa sổ là một khoang chứa đầy chất dịch. Cả khoang ấy cuộn tròn như một chiếc vỏ ốc.
+
+### Khung 08 — trải nó ra   `1:15–1:29 · 47 tiếng`
+
+**Voice:** Đây là ốc tai. Mình sẽ tạm trải nó ra thành một đường dài. Dọc đường này có một màng mỏng. Gần lối vào, màng khá cứng. Càng về phía đỉnh ốc tai, màng càng mềm hơn. Ta sẽ thử hai âm trên cùng một dải màng.
+
+### Khung 09 — âm cao   `1:29–1:46 · 50 tiếng`
+
+**Voice:** Để dễ nhìn, tạm thay hai nhạc cụ bằng hai âm đơn. Đầu tiên là một âm cao. Sóng chạy trên màng, nhưng vùng rung mạnh nhất lại nằm khá gần lối vào. Màu trên hình chỉ giúp ta tìm chỗ rung mạnh nhất. Bạn nhớ vị trí này nhé.
+
+### Khung 10 — âm trầm   `1:46–2:02 · 45 tiếng`
+
+**Voice:** Giờ phát một âm trầm hơn. Bạn thấy vùng rung mạnh nhất đã chuyển về phía đỉnh ốc tai. Đặt cả hai âm cùng lúc, hai vùng trên dải này cùng rung mạnh. Màng nhĩ bên ngoài vẫn chỉ nhận một chuyển động tổng hợp.
+
+### Khung 11 — bó lông   `2:02–2:20 · 60 tiếng`
+
+**Voice:** Nằm dọc màng là những tế bào cảm giác có các bó lông cực nhỏ. Khi các bó lông bị uốn cong, hoạt động điện trong tế bào thay đổi. Tín hiệu từ nhiều vùng theo dây thần kinh thính giác truyền về não. Đến đây ta đã tách được một phần thông tin về âm cao và âm trầm.
+
+### Khung 12 — nghe lại   `2:20–2:40 · 55 tiếng`
+
+**Voice:** Quay lại ban nhạc. Mỗi nhạc cụ tạo ra cả một tổ hợp tần số. Ngay cả khi chơi cùng một nốt, cách âm thanh bắt đầu và tắt dần cũng khác nhau. Não dùng thêm những dấu hiệu ấy để nhận ra nhạc cụ. Bây giờ nghe lại tiếng sáo giữa tiếng trống nhé.
+
+## Nguồn đối chiếu
+
+1. NIDCD · Đường truyền âm, ba xương con và tế bào cảm giác · Khung 4–8, 11
+https://www.nidcd.nih.gov/health/how-do-we-hear
+2. UTHealth · Màng đáy và vị trí nhạy tần số · Khung 7–11
+https://nba.uth.tmc.edu/neuroscience/s2/chapter12.html
+3. Georgia State University · Âm sắc, họa âm và phần đầu âm · Khung 5–6, 12
+https://hyperphysics.gsu.edu/hbase/Sound/timbre.html
+4. NIDCD · Phim hoạt họa cơ quan thính giác, không phải phim nội soi · Khung 7–8
+https://www.nidcd.nih.gov/news/multimedia/journey-of-sound-video
+5. Commons · Ảnh thật người chơi sáo trúc, chỉ dùng nếu khớp nhạc cụ và đủ quyền · Khung 2
+https://commons.wikimedia.org/wiki/File%3ATh%E1%BB%95i_s%C3%A1o.jpg
+6. Commons · Trống Ginăng, ảnh minh họa nhạc cụ. Không lồng âm thanh của loại trống khác · Khung 1
+https://commons.wikimedia.org/wiki/File%3AGinang%2C_double_sided_drum_from_Cham_people%2C_Vietnam.jpg

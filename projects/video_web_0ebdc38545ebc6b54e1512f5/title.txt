@@ -1,0 +1,19 @@
+109 tỷ mét khối nước biến mất. Ai cân được ngần ấy nước dưới đất?
+
+Hai vệ tinh đo thay đổi khoảng cách để suy ra biến động khối lượng nước trên cả vùng.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Nature · Thay đổi trữ lượng nước ngầm ở Ấn Độ | https://www.nature.com/articles/nature08238 |
+| 2 | NASA · Kết quả GRACE tại Ấn Độ | https://science.nasa.gov/svs/groundwater-depletion-in-india-revealed-by-grace/ |
+| 3 | The Gravity of Water · science.nasa.gov | https://science.nasa.gov/earth/earth-observatory/the-gravity-of-water/ |
+| 4 | Frequently Asked Questions · grace.jpl.nasa.gov | https://grace.jpl.nasa.gov/about/faq/ |
+
+
+Tư liệu
+Dùng diễn họa. Dùng hình tự vẽ theo kịch bản GRACE, ghi rõ mô phỏng để thấy phần dưới đất và phóng đại chuyển động quỹ đạo.

@@ -1,0 +1,1 @@
+Dùng diễn họa. Dựng lại trình tự quan sát đã nêu trong nguồn khí tượng, ghi mô phỏng để phân biệt với dữ liệu radar đo trực tiếp.

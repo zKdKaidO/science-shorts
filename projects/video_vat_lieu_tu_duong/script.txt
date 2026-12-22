@@ -1,0 +1,159 @@
+# Đường có thể thay một phần dầu mỏ trong nhà máy vật liệu không? — kịch bản (bản 1, người dùng duyệt 21/12/2026)
+
+**Bộ 100, bài #080** — Khoa học quanh ta. Giữ nguyên lời trong bản ngày 18/12/2026.
+
+**Thời lượng:** khoảng 119.9 giây · 6 khung · 409 tiếng
+
+**Nhịp đọc:** 3,5 tiếng/giây, cộng 0,5 giây mỗi khung.
+
+**Đọc:** Giữ cách viết tên gốc. Chỉ đọc các dòng Voice.
+
+**Ranh giới nội dung:** Minh họa một trường hợp công nghiệp. Không suy ra mọi vật liệu gốc sinh học đều tự phân hủy hoặc giảm phát thải.
+
+**Nguồn chính:** https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2011-small-business-award
+
+## Bố cục
+
+Hai lọ tinh thể trắng. Đánh dấu carbon từ thực vật màu xanh lá, từ dầu mỏ màu hổ phách.
+
+Hai lọ giống nhau → Carbon từ chiếc lá → Đường biến đổi ra sao? → Một mắt xích → Trước khi vào lọ → Ba câu hỏi trên nhãn
+
+---
+
+### Khung 01 — Hai lọ giống nhau   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Đặt hai lọ tinh thể trắng cạnh nhau, một lọ có nguồn nguyên liệu từ ngành hóa dầu, lọ kia bắt đầu từ đường. Cả hai đều chứa cùng một chất tên succinic acid, có thể dùng làm mắt xích để tạo nhiều vật liệu khác nhau. Bằng cách nào một nguyên liệu ngọt lại bước được vào công việc vốn dành cho dầu mỏ?
+
+**Kiến thức:** Axit succinic có thể được sản xuất từ hai nguồn nguyên liệu khác nhau. [1]
+
+**Hình ảnh & chuyển động:** Hai lọ trắng cạnh nhau. Lùi ra để thấy nguồn nguyên liệu khác nhau.
+
+**Góc máy:** Cận cảnh hai lọ
+
+**Chữ trên hình:** Cùng một chất
+
+**Công thức:** —
+
+**Âm thanh:** question
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 02 — Carbon từ chiếc lá   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Hãy mở bản đồ carbon. Trong phân tử đường có những nguyên tử carbon từng được cây lấy từ khí carbon dioxide qua quang hợp. Cây dùng năng lượng ánh sáng để xây dựng chất hữu cơ. Đến nhà máy, người ta có trong tay những phân tử đã mang sẵn một bộ khung carbon và nhiều nhóm chứa oxygen.
+
+**Kiến thức:** Carbon trong đường thực vật đến từ khí carbon dioxide nhờ quang hợp. [2]
+
+**Hình ảnh & chuyển động:** Theo carbon từ không khí vào lá rồi tới phân tử đường.
+
+**Góc máy:** Phóng đại từ lá vào phân tử
+
+**Chữ trên hình:** Quang hợp
+
+**Công thức:** —
+
+**Âm thanh:** shimmer
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 03 — Đường biến đổi ra sao?   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Muốn biến bộ khung ấy thành sản phẩm khác, một hướng là dùng quá trình lên men. Thay vì tưởng tượng một nồi đường cứ đun lên rồi tự đổi màu, hãy hình dung bên trong tế bào có nhiều phản ứng nối tiếp nhau. Mỗi phản ứng do các enzyme hỗ trợ, giúp chuyển dòng vật chất từ nguyên liệu ban đầu tới những phân tử mới.
+
+**Kiến thức:** Lên men chuyển hóa đường nhờ các phản ứng sinh hóa trong tế bào. [1]
+
+**Hình ảnh & chuyển động:** Mô tả khái niệm lên men qua các biến đổi phân tử nối tiếp nhau.
+
+**Góc máy:** Sơ đồ phóng đại
+
+**Chữ trên hình:** Vai trò của enzyme
+
+**Công thức:** —
+
+**Âm thanh:** pop
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 04 — Một mắt xích   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Một quy trình từng được Cơ quan Bảo vệ Môi trường Hoa Kỳ ghi nhận đã sử dụng quá trình lên men glucose để sản xuất succinic acid ở quy mô công nghiệp. Phân tử sản phẩm có hai đầu có thể tiếp tục tham gia phản ứng tạo liên kết. Nhờ đặc điểm ấy, nó có thể trở thành một thành phần để sản xuất một số loại polymer.
+
+**Kiến thức:** Hai nhóm carboxyl ở hai đầu axit succinic có thể tham gia tạo chuỗi polyester. [1, 3]
+
+**Hình ảnh & chuyển động:** Nối hai đầu axit succinic với những mắt xích khác trong chuỗi vật liệu.
+
+**Góc máy:** Cận mô hình phân tử
+
+**Chữ trên hình:** Công nghệ được EPA ghi nhận năm 2011
+
+**Công thức:** —
+
+**Âm thanh:** click
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 05 — Trước khi vào lọ   `[73 tiếng · ~21.4 s]`
+
+**Voice:** Nhưng khi bước ra khỏi khu vực lên men, bạn chưa có ngay lọ tinh thể trắng ở đầu phim. Sản phẩm còn nằm trong hỗn hợp chứa nước cùng nhiều chất khác. Khâu thu hồi, làm sạch và cô đặc có thể cần năng lượng, hóa chất và thiết bị. Nếu chỉ quay cảnh đường đi vào rồi nhựa đi ra, ta đã bỏ qua một phần đáng kể của nhà máy.
+
+**Kiến thức:** Sản phẩm phải được thu hồi và làm sạch. Các công đoạn này cũng dùng tài nguyên. [1, 4]
+
+**Hình ảnh & chuyển động:** Từ hỗn hợp trong nước tới lọ chất tinh khiết, hiện các đầu vào cần tính đến.
+
+**Góc máy:** Lùi từ lọ ra sơ đồ nhà máy
+
+**Chữ trên hình:** Thu hồi và làm sạch
+
+**Công thức:** —
+
+**Âm thanh:** swish
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+---
+
+### Khung 06 — Ba câu hỏi trên nhãn   `[73 tiếng · ~21.4 s]`
+
+**Voice:** Vậy lần sau gặp nhãn nguyên liệu sinh học, hãy tách ba câu hỏi. Carbon đến từ đâu? Quá trình sản xuất tiêu tốn những gì? Và sau khi dùng xong, vật liệu có thể đi đâu? Đổi từ dầu mỏ sang đường chủ yếu trả lời câu đầu. Muốn biết một sản phẩm có thực sự giảm gánh nặng môi trường, vẫn phải tìm đáp án cho cả hai câu còn lại.
+
+**Kiến thức:** Nguồn gốc nguyên liệu chỉ là một phần của đánh giá tác động toàn vòng đời. [4]
+
+**Hình ảnh & chuyển động:** Trở về hai lọ. Lần lượt hiện nguyên liệu, sản xuất và sau sử dụng.
+
+**Góc máy:** Từ nhãn ra toàn cảnh
+
+**Chữ trên hình:** Vòng đời vật liệu
+
+**Công thức:** —
+
+**Âm thanh:** reveal
+
+**Tham chiếu engine:** core.visual, core.the_chu
+
+## Hiểu sai phổ biến đã tránh
+
+Minh họa một trường hợp công nghiệp. Không suy ra mọi vật liệu gốc sinh học đều tự phân hủy hoặc giảm phát thải.
+
+## Số liệu dùng trong kịch bản
+
+| Số liệu | Giá trị | Nguồn | Trạng thái |
+|---|---|---|---|
+| Giải thưởng cho trường hợp BioAmber | 2011 | EPA, nguồn 1 | chắc |
+| Nhóm chức của axit succinic | Hai nhóm carboxyl | EMBL-EBI, nguồn 3 | chắc |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày đối chiếu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Presidential Green Chemistry Challenge, 2011 Small Business Award | EPA | 2026-12-21 | https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2011-small-business-award | 1, 3–5 |
+| 2 | Photosynthesis | National Geographic Education | 2026-12-21 | https://education.nationalgeographic.org/resource/photosynthesis/ | 2 |
+| 3 | Succinate(2−), CHEBI:30031 | EMBL-EBI | 2026-12-21 | https://www.ebi.ac.uk/chebi/CHEBI%3A30031 | 4 |
+| 4 | Sustainable Materials Management Basics | EPA | 2026-12-21 | https://www.epa.gov/smm/sustainable-materials-management-basics | 5–6 |

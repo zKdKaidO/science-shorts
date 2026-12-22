@@ -1,0 +1,90 @@
+# Thanh bên trong đã gãy, sao cả miếng nhựa vẫn kéo dài được? — kịch bản (bản 2, đã duyệt)
+
+Tuyển chọn #31 · Thanh gãy vướng sợi cuộn làm phân tán tải và tiêu hao năng lượng
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:19 theo nhịp 20 phim gần nhất · 479 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:22.
+
+**Ý chính** — Thanh gãy vướng sợi cuộn làm phân tán tải và tiêu hao năng lượng.
+
+### Khung 01 — Phim   `[33 tiếng · 0:00–0:10]`
+
+**Voice:** Trong đoạn phim này có hai thời điểm mình muốn bạn bấm dừng. Lần thứ nhất, lúc bạn thấy một thanh nhựa gãy. Lần thứ hai, lúc miếng nhựa tách hẳn làm đôi.
+
+**Kiến thức:** Câu hỏi mở · Thanh bên trong đã gãy, sao cả miếng nhựa vẫn kéo dài được?
+
+**Hình ảnh & chuyển động:** Cảnh tự dựng · hai thời điểm gãy thanh và đứt mẫu theo cơ chế MIT, tuyệt đối không gắn tiếng giả làm âm đo.
+
+### Khung 02 — Cận thử kéo   `[34 tiếng · 0:10–0:20]`
+
+**Voice:** Với một tấm nhựa cứng giòn, bạn có thể chẳng kịp bấm lần thứ hai. Còn với mẫu này, sau tiếng gãy mà mình tưởng tượng, hai đầu vẫn tiếp tục đi xa nhau.
+
+**Kiến thức:** Điều cần giải thích · Thanh gãy vướng sợi cuộn làm phân tán tải và tiêu hao năng lượng
+
+**Hình ảnh & chuyển động:** Cận thử kéo · khóa chiều dài ban đầu bằng hai vạch trắng, đánh mốc đứt thanh rồi cho chạy tiếp.
+
+### Khung 03 — Mô hình   `[69 tiếng · 0:20–0:40]`
+
+**Voice:** Hãy lấy cùng một vật liệu làm ra hai món đồ nhỏ. Món đầu là một giàn những thanh thẳng bắt chéo nhau, trông như thành cầu bằng thép. Cầm kéo hai đầu, bạn thấy nó giữ hình rất giỏi. Nhưng khi một thanh bị gãy, phần việc nó đang gánh dồn sang những thanh bên cạnh, tạo cơ hội cho một đường nứt chạy tiếp qua cả giàn.
+
+**Kiến thức:** Nhưng khi một thanh bị gãy, phần việc nó đang gánh dồn sang những thanh bên cạnh, tạo cơ hội cho một đường nứt chạy tiếp qua cả giàn.
+
+**Hình ảnh & chuyển động:** Mô hình · một thanh đỏ gãy, tải phân lại qua nút.
+
+### Khung 04 — Tự quay   `[69 tiếng · 0:40–1:00]`
+
+**Voice:** Món thứ hai vẫn làm từ đúng loại nhựa đó. Lần này mình cho những sợi mảnh cuộn lại như lò xo, luồn qua nhau thành một tấm lưới. Kéo nhẹ, các vòng có thể đổi hình và mở dài ra. Tấm lưới chịu đi theo tay mình một quãng xa, đổi lại nó quá mềm nếu công việc ban đầu là giữ cho hai đầu khỏi xê dịch.
+
+**Kiến thức:** Tấm lưới chịu đi theo tay mình một quãng xa, đổi lại nó quá mềm nếu công việc ban đầu là giữ cho hai đầu khỏi xê dịch.
+
+**Hình ảnh & chuyển động:** Tự quay · kéo dây lò xo minh họa, ghi rõ tỷ lệ phóng đại.
+
+### Khung 05 — Ảnh hiển vi   `[69 tiếng · 1:00–1:20]`
+
+**Voice:** Một nhóm ở Mỹ thử đặt hai món vào chung một chỗ. Họ dùng ánh sáng để in những cấu trúc rất nhỏ, cho các sợi cuộn uốn quanh từng thanh của bộ giàn cứng. Nhìn hai màu trên hình bạn dễ tưởng chỗ này là nhựa cứng, chỗ kia là cao su. Thực ra máy in cả hai mạng trong cùng một lượt bằng cùng một loại nhựa.
+
+**Kiến thức:** Họ dùng ánh sáng để in những cấu trúc rất nhỏ, cho các sợi cuộn uốn quanh từng thanh của bộ giàn cứng.
+
+**Hình ảnh & chuyển động:** Ảnh hiển vi · đối chiếu với đồ họa hai màu, chú thích cùng acrylic.
+
+### Khung 06 — Cắt lớp   `[69 tiếng · 1:20–1:40]`
+
+**Voice:** Giờ kéo lại, thật chậm. Khi còn nguyên, các thanh thẳng giúp mẫu chống lại lực kéo. Đến lúc một thanh gãy, chẳng có khoảng trống nào cho mảnh gãy tự do rơi đi. Xung quanh nó là cả đám sợi cuộn. Mảnh ấy bị kéo theo, vướng thêm vào những vòng nằm dọc đường. Bạn thử hình dung mình lôi một cái que gãy qua búi dây rối.
+
+**Kiến thức:** Đến lúc một thanh gãy, chẳng có khoảng trống nào cho mảnh gãy tự do rơi đi.
+
+**Hình ảnh & chuyển động:** Cắt lớp · bám một mảnh gãy màu cam mắc trên vòng sợi.
+
+### Khung 07 — Tư liệu   `[67 tiếng · 1:40–1:59]`
+
+**Voice:** Càng vướng, các sợi càng phải trượt, cọ và kéo lẫn nhau. Muốn hai đầu mẫu rời thêm một đoạn, máy kéo phải tiếp tục làm việc. Năng lượng bị tiêu hao ở nhiều chỗ, còn đường nứt đầu tiên khó xé thẳng một mạch qua cả mẫu. Trong phép thử, có mẫu dài ra tới nhiều lần chiều dài ban đầu mà vẫn chưa đứt hẳn.
+
+**Kiến thức:** Biến dạng lớn sau hư hại khác với đàn hồi phục hồi. Không suy rộng mọi lỗ khoét đều tăng bền.
+
+**Hình ảnh & chuyển động:** Cảnh tự dựng · kéo mẫu cạnh lưới thường, căn cùng tỷ lệ dài ban đầu.
+
+### Khung 08 — Ghép   `[69 tiếng · 1:59–2:19]`
+
+**Voice:** Nếu buông tay, đừng chờ mọi thanh nhựa đã gãy tự nối lại. Cái mình đang đo là phải tốn bao nhiêu công mới kéo rời được cả miếng. Trở về hai khung hình bạn đã đánh dấu, khoảng cách giữa lần gãy đầu và lần đứt cuối chính là phần thú vị. Có những mảnh đã gãy nhưng vẫn còn góp sức giữ hai nửa ở bên nhau.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Thanh gãy vướng sợi cuộn làm phân tán tải và tiêu hao năng lượng
+
+**Hình ảnh & chuyển động:** Ghép · hai mốc khác nhau trên thước kéo, giữ vết gãy.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Cùng nhựa acrylic · có mẫu mạng kép kéo giãn đến nhiều lần chiều dài ban đầu trước khi tách hẳn | [1] |
+
+**Giới hạn cần giữ** — Biến dạng lớn sau hư hại khác với đàn hồi phục hồi. Không suy rộng mọi lỗ khoét đều tăng bền.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT · 23.04.2025 · MIT engineers print synthetic “metamaterials” that are both strong and stretchy · MIT News · Massachusetts Institute of Technology | https://news.mit.edu/2025/mit-engineers-print-synthetic-metamaterials-strong-and-stretchy-0423 |

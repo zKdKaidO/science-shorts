@@ -1,0 +1,90 @@
+# Đã ngâm trong nước, vì sao hạt lúa còn phản ứng với tiếng mưa? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #21 · Sóng cơ truyền tới hạt đã ngập nước, tác nhân tế bào còn cần kiểm tra
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:20 theo nhịp 20 phim gần nhất · 487 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:23.
+
+**Ý chính** — Sóng cơ truyền tới hạt đã ngập nước, tác nhân tế bào còn cần kiểm tra.
+
+### Khung 01 — Tự quay   `[26 tiếng · 0:00–0:07]`
+
+**Voice:** Mình có hai khay lúa giống, hạt ở cả hai khay đều đã nằm dưới một lớp nước nông. Mực nước hai bên cao bằng nhau.
+
+**Kiến thức:** Câu hỏi mở · Đã ngâm trong nước, vì sao hạt lúa còn phản ứng với tiếng mưa?
+
+**Hình ảnh & chuyển động:** Tự quay · hai khay để giải thích bố trí, không giả nhận đã làm thí nghiệm đối chứng.
+
+### Khung 02 — So sánh   `[40 tiếng · 0:07–0:19]`
+
+**Voice:** Nếu bây giờ có một cơn mưa rơi gần khay bên trái, còn bên phải thì yên tĩnh, bạn đoán khay nào sẽ nhú mầm sớm hơn? Nhớ nhé. Chẳng hạt nào còn phải chờ mưa tới để được ướt.
+
+**Kiến thức:** Điều cần giải thích · Sóng cơ truyền tới hạt đã ngập nước, tác nhân tế bào còn cần kiểm tra
+
+**Hình ảnh & chuyển động:** So sánh · khóa cùng mực nước, vẽ sóng lan về bên trái, không để giọt nào rơi thêm vào hai khay.
+
+### Khung 03 — Âm gốc   `[70 tiếng · 0:19–0:39]`
+
+**Voice:** Thêm một điều kiện nữa. Mình cho những giọt nước rơi cách xa hạt lúa, đủ để chúng chẳng bao giờ đập thẳng vào vỏ hạt. Thứ từ chỗ giọt mưa rơi truyền đến được hạt là những rung động trong nước. Giờ mình hạ một chiếc micro chuyên dùng dưới nước xuống vũng mưa. Bạn thử nghe tiếng lộp bộp quen thuộc ấy từ vị trí của hạt xem.
+
+**Kiến thức:** Mình cho những giọt nước rơi cách xa hạt lúa, đủ để chúng chẳng bao giờ đập thẳng vào vỏ hạt.
+
+**Hình ảnh & chuyển động:** Âm gốc · bản thu dưới vũng nước Massachusetts trong bài MIT, chừa nhịp nghe.
+
+### Khung 04 — Cắt lớp   `[70 tiếng · 0:39–0:59]`
+
+**Voice:** Trên mặt vũng, bạn trông thấy các vòng tròn chạy ra xa. Bên trong nước còn có những thay đổi áp suất rất nhanh truyền đi mỗi lần một giọt chạm mặt. Đấy là âm thanh. Một hạt lúa chẳng có tai như mình, nhưng nếu xung quanh nó rung lên đủ mạnh, bản thân nó cũng có thể bị lay động. Một cái lay thì thay đổi được gì?
+
+**Kiến thức:** Một hạt lúa chẳng có tai như mình, nhưng nếu xung quanh nó rung lên đủ mạnh, bản thân nó cũng có thể bị lay động.
+
+**Hình ảnh & chuyển động:** Cắt lớp · phân biệt sóng mặt nhìn thấy và xung áp suất trong nước.
+
+### Khung 05 — Đồ họa   `[67 tiếng · 0:59–1:19]`
+
+**Voice:** Qua nhiều lần thử với khoảng tám nghìn hạt lúa, nhóm nghiên cứu thay cả cỡ giọt lẫn độ cao cho nước rơi xuống. Họ còn đem thiết bị ra ghi những cơn mưa thật ở nhiều nơi. Bằng cách ấy, họ kiểm tra được những gì truyền tới hạt trong phòng thí nghiệm có giống với rung động mà mưa ngoài trời tạo ra hay không.
+
+**Kiến thức:** Bằng cách ấy, họ kiểm tra được những gì truyền tới hạt trong phòng thí nghiệm có giống với rung động mà mưa ngoài trời tạo ra hay không.
+
+**Hình ảnh & chuyển động:** Đồ họa · giọt lớn nhỏ, hai bản ghi có nhãn phòng thử và ngoài trời.
+
+### Khung 06 — 2D   `[71 tiếng · 1:19–1:39]`
+
+**Voice:** Đến lúc soi hai khay. Trong điều kiện được thử, các nhóm hạt nhận rung động do nước nhỏ giọt có tốc độ nảy mầm cao hơn khoảng ba mươi đến bốn mươi phần trăm so với nhóm yên tĩnh. Nếu đợi đến cuối rồi chỉ đếm xem có bao nhiêu cây, bạn có thể bỏ lỡ điều quan trọng nhất. Phải ghi cả lúc từng hạt bắt đầu nảy mầm.
+
+**Kiến thức:** Trong điều kiện được thử, các nhóm hạt nhận rung động do nước nhỏ giọt có tốc độ nảy mầm cao hơn khoảng ba mươi đến bốn mươi phần trăm so với nhóm yên tĩnh.
+
+**Hình ảnh & chuyển động:** 2D · thời điểm nhú mầm, ghi tốc độ thay vì thêm số cây.
+
+### Khung 07 — Tự quay   `[76 tiếng · 1:39–2:01]`
+
+**Voice:** Thế phần nào của hạt có thể nhận ra rung động? Bên trong một số tế bào có những hạt nhỏ giúp cây cảm nhận hướng trọng lực. Hãy hình dung vài viên bi đang nằm ở đáy một chiếc hộp. Rung nhẹ cái hộp, bi xê dịch. Nhóm nghiên cứu đặt giả thuyết rằng âm thanh của mưa có thể lay những cấu trúc ấy, qua đó góp phần khởi động tín hiệu sinh trưởng.
+
+**Kiến thức:** Cơ chế qua hạt cảm nhận trọng lực là giả thuyết. Không suy ra năng suất hay khuyến cáo phát nhạc.
+
+**Hình ảnh & chuyển động:** Tự quay · hộp bi, chuyển sang tế bào với nhãn giả thuyết suốt cảnh.
+
+### Khung 08 — Thật   `[67 tiếng · 2:01–2:20]`
+
+**Voice:** Muốn biết có đúng là những hạt nhỏ ấy nhận tín hiệu hay còn con đường nào khác, người ta cần thử tiếp. Trở lại hai khay lúa nhé. Cùng một cơn mưa, thứ ta vẫn hay đong bằng chiếc cốc là lượng nước nó đem tới. Còn ở đây, ngay cả một hạt đã ở dưới nước vẫn có thể nhận được thêm một cái lay.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Sóng cơ truyền tới hạt đã ngập nước, tác nhân tế bào còn cần kiểm tra
+
+**Hình ảnh & chuyển động:** Thật · mưa trên vũng nước, hạ máy ngang hạt lúa.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Khoảng 8.000 hạt qua nhiều lần thử · tốc độ nảy mầm cao hơn 30–40% trong điều kiện khảo sát | [1] |
+
+**Giới hạn cần giữ** — Cơ chế qua hạt cảm nhận trọng lực là giả thuyết. Không suy ra năng suất hay khuyến cáo phát nhạc.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT · 22.04.2026 · Plants can sense the sound of rain, a new study finds · MIT News · Massachusetts Institute of Technology | https://news.mit.edu/2026/plants-can-sense-sound-rain-new-study-finds-0422 |

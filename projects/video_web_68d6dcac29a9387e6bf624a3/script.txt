@@ -1,0 +1,86 @@
+# Nhiệt kế chỉ 32,7°C. Vì sao đầu đo lại chảy? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #01 · Giới hạn thang đo ở miệng phun thủy nhiệt
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 08   •   96/100   •   481 tiếng   •   8 khung   •   ~2:18 theo mẫu   •   141.5 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Ba mươi hai phẩy bảy độ C. Nếu là nước trong bồn tắm, có lẽ bạn còn muốn vặn thêm chút nước nóng. Đấy là con số hiện lên khi một chiếc tàu lặn đo nhiệt độ dưới đáy Thái Bình Dương. Cuối ngày, người kỹ sư ra xem lại dụng cụ. Cái đầu nhựa đã chảy.
+
+**Kiến thức:** Đầu nhựa và số chỉ nhiệt độ
+
+**Hình ảnh & chuyển động:** Đặt hai bằng chứng cạnh nhau, chỉ lộ con số trên màn hình trước.
+
+### Khung 02 — 0:16   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Chuyện xảy ra vào tháng tư năm một nghìn chín trăm bảy mươi chín. Qua ô cửa tàu Alvin, đoàn thám hiểm nhìn thấy một thứ giống hệt ống khói nhà máy. Dòng đen từ trên đỉnh phụt ra mạnh đến mức việc điều khiển tàu trở nên khó khăn. Người lái đưa đầu đo vào đó.
+
+**Kiến thức:** Alvin tiếp cận miệng phun
+
+**Hình ảnh & chuyển động:** Theo cánh tay Alvin vào luồng đen, để ô kính tối dần.
+
+### Khung 03 — 0:33   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Lần đầu, con số nhảy vọt lên ba mươi hai phẩy bảy. Họ thử lại. Đúng ba mươi hai phẩy bảy. Hai lần đo giống nhau đến tận số lẻ, nghe rất đáng tin chứ? Người lái còn bỏ qua lần đo ở miệng phun khác vì nghĩ máy đã hỏng. Nhưng trước khi kết luận, mình muốn xem thử con số cuối cùng trên thang đo là bao nhiêu.
+
+**Kiến thức:** Hai lượt cùng chạm trần hiển thị
+
+**Hình ảnh & chuyển động:** Tua hai lượt đo, ngắt âm ở đúng cùng nấc cuối.
+
+### Khung 04 — 0:53   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Tưởng tượng một ống đo mưa đã đầy tràn từ nửa đêm. Sáng ra, nhìn vạch nước bạn có biết sau nửa đêm trời mưa thêm bao nhiêu không? Chiếc máy trên tàu cũng đã chạm giới hạn. Phải đến lúc đầu nhựa biến dạng được đưa lên boong, người ta mới có một manh mối độc lập về sức nóng dưới ấy.
+
+**Kiến thức:** Ống đo mưa chỉ là ví dụ về giới hạn đo
+
+**Hình ảnh & chuyển động:** Nước trong ống đo mưa tràn miệng, cắt về màn hình.
+
+### Khung 05 — 1:11   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Với đầu đo chịu nhiệt thích hợp, các nhà khoa học trên tàu Alvin sau đó đo được dòng phun nóng tới khoảng ba trăm năm mươi độ C. Nhưng khoan. Nếu một nồi nước trên bếp đã sôi sùng sục ở khoảng một trăm độ, thứ đang phun ra kia là nước hay hơi?
+
+**Kiến thức:** Kết quả từ thiết bị có thang đo phù hợp
+
+**Hình ảnh & chuyển động:** Đưa thang đo mới vượt mốc nước sôi và dừng ở khoảng 350 °C.
+
+### Khung 06 — 1:27   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Muốn một bọt hơi lớn lên, nó phải đẩy được nước xung quanh ra. Ở độ sâu này, cả một cột nước khổng lồ đang ép xuống. Dưới áp suất lớn như thế, dòng nước đã len vào những khe đá nóng dưới đáy biển có thể nóng đến mức vừa rồi mà vẫn ở thể lỏng.
+
+**Kiến thức:** Áp suất cao làm thay đổi điều kiện sôi
+
+**Hình ảnh & chuyển động:** Lặn từ mặt biển xuống khe đá, giữ biểu tượng cột nước phía trên.
+
+### Khung 07 — 1:43   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Vậy cái đám đen kịt ngoài cửa tàu là gì? Trên đường qua đá nóng, nước mang theo nhiều chất hòa tan. Vừa ra khỏi miệng phun, nó gặp nước biển lạnh. Những hạt khoáng rất nhỏ, trong đó có sulfide sắt màu đen, xuất hiện. Hạt bị cuốn đi tạo thành đám khói. Hạt bám lại cứ thế xây cao dần chính cái ống.
+
+**Kiến thức:** Khoáng vật kết tủa trong nước lạnh
+
+**Hình ảnh & chuyển động:** Phóng đại ranh giới hai dòng, tách hạt khoáng bám và hạt trôi.
+
+### Khung 08 — 2:02   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Còn một chi tiết mà đến lúc lên boong người ta mới thấm thía. Loại nhựa ở đầu đo nóng chảy ở khoảng một trăm tám mươi độ C. Và cũng chính loại nhựa ấy làm nên những ô cửa mà cả đoàn vừa ghé mắt nhìn qua, cách dòng nước nóng ấy chỉ vài bước chân.
+
+**Kiến thức:** Vật liệu đầu đo và ô cửa
+
+**Hình ảnh & chuyển động:** Chuyển từ mẩu đầu đo sang ô cửa tàu đã xuất hiện ngay đầu phim, giữ im một nhịp.
+
+## Ghi chú biên tập
+Số đầu là trần hiển thị. Số sau từ thiết bị phù hợp, không gán lại cho lần đo đầu. Không tái hiện như lời thoại thật.
+
+## Số liệu và điều kiện
+21/4/1979 · 32,7 °C · tới khoảng 350 °C, theo WHOI. Đầu nhựa nóng chảy ở 180 °C. Cùng loại nhựa làm ô cửa, không suy ra nhiệt độ ô cửa hoặc mức độ nguy hiểm.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | WHOI · Alvin gặp cột phun đen và giới hạn đầu đo | https://divediscover.whoi.edu/archives/ventcd/vent_discovery/thediscovery/trail_summer79_page2.html |
+| 2 | WHOI · Đầu nhựa nóng chảy và vật liệu ô cửa | https://www.divediscover.whoi.edu/archives/ventcd/vent_discovery/thediscovery/trail_summer79_page3.html |
+| 3 | WHOI · Áp suất, nhiệt độ và khoáng vật | https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/seafloor-below/hydrothermal-vents/ |
+| 4 | What is a hydrothermal vent? · oceanservice.noaa.gov | https://oceanservice.noaa.gov/facts/vents.html |

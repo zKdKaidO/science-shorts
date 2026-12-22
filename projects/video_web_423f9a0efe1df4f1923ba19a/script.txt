@@ -1,0 +1,85 @@
+# Ngày xưa đi thuyền mất cả giờ, sao bây giờ chỉ mất ba phút? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #11 · Sông Ucayali cắt cổ khúc uốn và tạo hồ móng ngựa
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+Bài gốc 04   •   91/100   •   491 tiếng   •   8 khung   •   ~2:21 theo mẫu   •   144.2 giây theo quy tắc kênh
+
+### Khung 01 — 0:00   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Có hai bến đò gần đến mức từ bến này người ta có thể vẫy tay chào người đứng bến kia. Vậy mà chiếc thuyền máy phải chạy đúng một giờ mới tới. Nhiều năm sau, vẫn hai cái bến ấy, một chiếc thuyền đi cùng tốc độ chỉ cần ba phút. Chẳng ai đào kênh. Ai đã rút ngắn đường?
+
+**Kiến thức:** Hai bến cố định
+
+**Hình ảnh & chuyển động:** Vẽ một nét đường bút chì quanh hồ, ghim hai đầu bến riêng biệt.
+
+### Khung 02 — 0:18   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Cho bạn xem tấm bản đồ cũ của câu đố này. Hai bến chỉ cách nhau ba trăm mét, nhưng chắn giữa chúng có một doi đất. Muốn đi đường thủy, chiếc thuyền phải ôm trọn một khúc sông hình móng ngựa dài tới sáu cây số. Mỗi giờ đi được sáu cây số so với bờ, nó mất đúng một giờ.
+
+**Kiến thức:** Tính thời gian theo quãng đường mô phỏng
+
+**Hình ảnh & chuyển động:** Mở bản đồ mẫu có đường vòng dài sáu kilômét và doi đất hẹp ba trăm mét.
+
+### Khung 03 — 0:35   `[96 tiếng · ~27.9 s]`
+
+**Voice:** Bây giờ mình cất tấm bản đồ vẽ tay đi. Đây là một nơi có thật, sông Ucayali ở Peru. Từ năm một nghìn chín trăm tám mươi lăm đến năm hai nghìn không trăm hai mươi ba, vệ tinh Landsat đã nhiều lần nhìn xuống dòng sông này. Tua nhanh gần bốn thập kỷ, bạn sẽ thấy những khúc cua cứ như đang bò. Để kiểm tra có phải cả bức ảnh đang trượt hay không, thử ghim một điểm trên đất ở xa bờ. Cái ghim đứng yên, còn lòng sông cứ đổi chỗ.
+
+**Kiến thức:** Chuỗi ảnh Landsat
+
+**Hình ảnh & chuyển động:** Đổi sang bản đồ vệ tinh thật, khóa hai góc ảnh và tua năm.
+
+### Khung 04 — 1:03   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Điều đáng xem nhất trong chuỗi ảnh ấy là đường ranh giữa nước với đất. Ở phía ngoài một vòng cua, dòng nước thường khoét dần vào bờ. Nếu năm nay bạn buộc thuyền vào một gốc cây ở đó, vài năm sau, chỗ bạn từng đứng có thể nằm hẳn giữa dòng.
+
+**Kiến thức:** Xói ở bờ ngoài
+
+**Hình ảnh & chuyển động:** Đánh dấu một gốc cây giả định ở bờ lõm. Mép nước tiến đến gốc.
+
+### Khung 05 — 1:18   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Cùng lúc, phía trong vòng cua, cát dễ lắng xuống thành bãi. Một bên mất đất, một bên được bồi thêm. Khúc sông có thể vươn xa dần, kéo thành một cái vòng lớn. Hãy đo lại hai khoảng cách đầu phim. Đường đi thuyền quanh vòng có thể dài thêm, trong khi quãng đi bộ cắt ngang cái cổ vòng lại ngắn dần.
+
+**Kiến thức:** Bồi ở bờ trong
+
+**Hình ảnh & chuyển động:** Thêm từng dải cát ở bờ lồi. Dùng thước đo ngang chiếc cổ đang hẹp lại.
+
+### Khung 06 — 1:37   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Đến một đợt nước lớn, dòng chảy có thể khoét thông dải đất cuối cùng. Trở lại hai bến đò. Giờ ta đã có đường nước dài ba trăm mét. Với chiếc thuyền mỗi phút đi được một trăm mét như trước, vừa đủ ba phút là cập bến. Nhưng còn sáu cây số sông cũ thì sao?
+
+**Kiến thức:** Dòng nước cắt qua cổ khúc uốn
+
+**Hình ảnh & chuyển động:** Nước vượt qua doi đất ở mô hình, cho người xem đoán lối thuyền chọn.
+
+### Khung 07 — 1:53   `[51 tiếng · ~15.1 s]`
+
+**Voice:** Khi phần lớn nước chuyển qua lối tắt, dòng đi vòng có thể yếu hẳn. Bùn cát lắng dần ở những chỗ nối với dòng chính. Rồi có ngày, chiếc thuyền nằm trong vòng cũ muốn trở ra sông phải được kéo qua một bãi đất. Khúc sông đã thành hồ.
+
+**Kiến thức:** Bồi lấp cửa lòng cũ
+
+**Hình ảnh & chuyển động:** Bồi kín dần hai cửa cũ, giữ một chiếc thuyền con trong hồ.
+
+### Khung 08 — 2:08   `[46 tiếng · ~13.6 s]`
+
+**Voice:** Lần tới, trên bản đồ mà thấy một cái hồ cong nằm bên dòng sông, thử lấy ngón tay nối hai đầu hồ vào bờ gần nhất. Có thể bạn vừa vẽ lại một con đường mà ngày nay chẳng thuyền nào còn đi được nữa.
+
+**Kiến thức:** Dấu tích đường sông cũ
+
+**Hình ảnh & chuyển động:** Xóa hai bến, cho khán giả tự nối lại hồ với sông trên hình cuối.
+
+## Ghi chú biên tập
+Chuyến thuyền, bến và thời gian là tình huống giả định. Ảnh Ucayali cho thấy nhiều biến đổi, không gán số đo minh họa cho địa điểm thật.
+
+## Số liệu và điều kiện
+Mô hình 6 km và 300 m, cùng tốc độ so với bờ 6 km/h cho 60 và 3 phút. Ảnh Landsat 1985–2023.
+## Bảng nguồn
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA SVS · Chuỗi ảnh Ucayali qua 38 năm | https://science.nasa.gov/svs/the-meandering-ucayali-river/ |
+| 2 | A is for Azerbaijan · science.nasa.gov | https://science.nasa.gov/earth/earth-observatory/a-is-for-azerbaijan-153367/ |
+| 3 | Landforms of Fluvial Erosion and Deposition · teachersinstitute.yale.edu | https://teachersinstitute.yale.edu/curriculum/units/files/17.02.07.pdf#page=4 |

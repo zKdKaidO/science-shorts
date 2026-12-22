@@ -1,0 +1,19 @@
+Hai ngôi sao không còn che nhau. Thứ gì vừa làm cả hệ tối đi?
+
+Những lần mờ sáng ngoài lịch che nhau giúp nhận ra hành tinh quay quanh cả hai ngôi sao.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 21.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA JPL · Cách phát hiện hành tinh quanh hai sao | https://www.jpl.nasa.gov/news/nasas-kepler-discovery-confirms-first-planet-orbiting-two-stars/ |
+| 2 | NASA · Số liệu Kepler-16 b | https://science.nasa.gov/exoplanet-catalog/kepler-16b/ |
+| 3 | What’s a transit? · science.nasa.gov | https://science.nasa.gov/exoplanets/whats-a-transit/ |
+| 4 | Mathematics of Transit Tracks · nasa.gov | https://www.nasa.gov/wp-content/uploads/2016/09/tt-apr-13-2011.pdf#page=3 |
+
+
+Tư liệu
+Dùng diễn họa. Dựng mô hình Kepler 16 theo kịch bản, đường sáng minh họa thời điểm và chiều sâu tương đối, không dùng số đo giả.

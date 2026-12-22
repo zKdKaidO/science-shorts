@@ -1,0 +1,14 @@
+Một phần điện, ba phần nhiệt. Hai phần kia từ đâu ra?
+
+Ví dụ nước 10 °C, kim loại −5 °C. Cân bằng minh họa ở chế độ sưởi ổn định với 2 kWh thu ngoài trời và 1 kWh điện.
+
+Nguồn khoa học
+IEA · Môi chất, máy nén và hệ số hiệu quả
+https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works
+DOE · Ví dụ và cách sử dụng bơm nhiệt không khí
+https://bsesc.energy.gov/sites/default/files/2024-09/CEE_You_Installed_an_ASHP_Now_What_TRC_01.16.24_1.pdf#page=1
+
+pump.jpg · Air Source Heat Pump - Vailliant aroTherm Plus on a terraced house.jpg
+Southend-on-Sea Borough Council, UK · Wikimedia Commons · https://commons.wikimedia.org/wiki/File%3AAir_Source_Heat_Pump_-_Vailliant_aroTherm_Plus_on_a_terraced_house.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+Science Shorts hiển thị ảnh minh họa, thu phóng theo tỷ lệ. Mọi điều chỉnh ảnh theo cùng giấy phép.
