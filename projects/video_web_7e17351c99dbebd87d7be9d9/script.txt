@@ -1,0 +1,90 @@
+# Chiếc cầu thừa sức chịu tải, sao kỹ sư vẫn chưa thể bớt bê tông? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #30 · Bề rộng, bán kính cua và tính liên tục của đường in giới hạn tiết diện
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:20 theo nhịp 20 phim gần nhất · 488 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:23.
+
+**Ý chính** — Bề rộng, bán kính cua và tính liên tục của đường in giới hạn tiết diện.
+
+### Khung 01 — Tự quay   `[28 tiếng · 0:00–0:08]`
+
+**Voice:** Nếu mình đưa bạn một cây bút thật to và bảo vẽ một cây cầu bằng đúng một nét, bạn vẽ được chứ? Có thêm một điều kiện.
+
+**Kiến thức:** Câu hỏi mở · Chiếc cầu thừa sức chịu tải, sao kỹ sư vẫn chưa thể bớt bê tông?
+
+**Hình ảnh & chuyển động:** Tự quay · bút nét dày trên giấy ô, nối đúng chuyển động sang vòi in.
+
+### Khung 02 — Nối cảnh   `[41 tiếng · 0:08–0:20]`
+
+**Voice:** Bạn dùng càng ít mực càng tốt, nhưng vẽ xong mình sẽ đặt lên cầu hơn chín trăm kilôgam vật nặng. Đến đây có lẽ bạn muốn xem lại cây bút. Đầu bút này là một cái vòi đang đùn vữa.
+
+**Kiến thức:** Điều cần giải thích · Bề rộng, bán kính cua và tính liên tục của đường in giới hạn tiết diện
+
+**Hình ảnh & chuyển động:** Nối cảnh · nâng thân bút để lộ miệng vòi in, vệt mực chuyển tiếp thành đường vữa.
+
+### Khung 03 — 2D   `[70 tiếng · 0:20–0:40]`
+
+**Voice:** Trước khi máy chạy, ta thử làm công việc của người thiết kế. Đây là hai chỗ kê cầu, đây là mặt cầu cần đỡ. Mình bắt đầu bằng một khối đặc rồi lần lượt lấy bớt vật liệu ở những chỗ ít góp phần gánh tải. Những dải còn lại nối mặt trên với chỗ kê, chỗ phân nhánh, chỗ chụm lại, nom hơi giống một cái mạng nhện.
+
+**Kiến thức:** Những dải còn lại nối mặt trên với chỗ kê, chỗ phân nhánh, chỗ chụm lại, nom hơi giống một cái mạng nhện.
+
+**Hình ảnh & chuyển động:** 2D · mô phỏng phân bố đường truyền lực, không dùng làm bản vẽ thi công.
+
+### Khung 04 — Thật   `[67 tiếng · 0:40–0:59]`
+
+**Voice:** Trên màn hình, chỉ cần đầu bút nhỏ lại là ta tiết kiệm được thêm rất nhiều mực. Nhưng xuống xưởng, mỗi lần vòi đi qua, nó đặt xuống một dải vữa có bề rộng nhất định. Nếu bản vẽ đòi một thanh còn mảnh hơn cả dải ấy, người đứng máy sẽ hỏi ngay, bạn định in thanh đó bằng nửa lượt đi như thế nào?
+
+**Kiến thức:** Nhưng xuống xưởng, mỗi lần vòi đi qua, nó đặt xuống một dải vữa có bề rộng nhất định.
+
+**Hình ảnh & chuyển động:** Thật · đặt bề rộng vệt in lên đường thiết kế mảnh.
+
+### Khung 05 — Tự quay   `[71 tiếng · 0:59–1:20]`
+
+**Voice:** Lại còn khúc cua này nữa. Một nét vẽ trên máy tính có thể đổi hướng đột ngột ngay ở góc nhọn. Cái vòi thật phải ôm được cua, trong khi vữa vẫn đang ra. Và với cách in nhóm này sử dụng, họ còn muốn đi hết đường liên tục. Bạn cứ thử vẽ lại mạng nhện lúc nãy mà không nhấc bút sẽ thấy ngay những nhánh khó đi.
+
+**Kiến thức:** Bạn cứ thử vẽ lại mạng nhện lúc nãy mà không nhấc bút sẽ thấy ngay những nhánh khó đi.
+
+**Hình ảnh & chuyển động:** Tự quay · bút mắc ở nhánh cụt, đường mới đi vòng qua góc.
+
+### Khung 06 — Đồ họa   `[72 tiếng · 1:20–1:40]`
+
+**Voice:** Thế là thay vì đợi có một cây cầu thật đẹp rồi mới mang xuống xưởng hỏi có in nổi không, nhóm nghiên cứu đưa cả ba giới hạn ấy vào ngay lúc máy tính đang chọn hình. Mỗi phương án bớt đi một ít vật liệu phải qua cả hai câu hỏi. Nó còn chịu được tải không, và đầu in có thực sự đi được hết con đường này không?
+
+**Kiến thức:** Thế là thay vì đợi có một cây cầu thật đẹp rồi mới mang xuống xưởng hỏi có in nổi không, nhóm nghiên cứu đưa cả ba giới hạn ấy vào ngay lúc máy tính đang chọn hình.
+
+**Hình ảnh & chuyển động:** Đồ họa · loại lần lượt đường quá mảnh, góc quá gắt, đường rời.
+
+### Khung 07 — Phim   `[71 tiếng · 1:40–2:01]`
+
+**Voice:** Họ in thử một chiếc cầu dài hai mét ba trong khoảng nửa giờ. Đó là thời gian in. Đến lúc thử tải, mẫu cầu nặng khoảng bốn trăm mười kilôgam đỡ được hơn chín trăm kilôgam đặt trải đều bên trên, máy đo hầu như chẳng ghi nhận độ võng. Cây cầu chịu được cả chồng vật nặng mà vẫn còn dư sức so với yêu cầu của bài toán.
+
+**Kiến thức:** Tách thời gian in khỏi thời gian đóng rắn. Tải thử chưa phải giới hạn phá hủy.
+
+**Hình ảnh & chuyển động:** Phim · video in cầu MIT, cắt có nhãn sang thử tải sau đóng rắn.
+
+### Khung 08 — Đối chiếu   `[68 tiếng · 2:01–2:20]`
+
+**Voice:** Giờ mình cho bạn chọn nâng cấp một thứ để thử tiết kiệm thêm vữa. Bạn muốn vật liệu khỏe hơn, hay muốn đầu in vẽ được nét nhỏ hơn và ôm cua gọn hơn? Với bài thử này, hình dáng cây cầu đã vướng giới hạn của máy in trước. Muốn bớt mực trong bức vẽ, có lẽ thứ đáng sửa đầu tiên lại là cây bút.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Bề rộng, bán kính cua và tính liên tục của đường in giới hạn tiết diện
+
+**Hình ảnh & chuyển động:** Đối chiếu · giữ tải, thay độ dày nét trên bản tính giả định.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Mẫu dài 2,3 m · khoảng 900 pound ≈ 408 kg · tải phân bố trên 2.000 pound ≈ 907 kg · in khoảng 30 phút | [1] |
+
+**Giới hạn cần giữ** — Tách thời gian in khỏi thời gian đóng rắn. Tải thử chưa phải giới hạn phá hủy.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT · 15.07.2026 · 3D-printed bridge points the way to greener construction · MIT News · Massachusetts Institute of Technology | https://news.mit.edu/2026/3d-printed-bridge-points-to-greener-construction-0715 |
