@@ -1,0 +1,90 @@
+# Một nghìn tám trăm độ mà vẫn quá nguội, hành tinh ấy giấu gì? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #49 · Lấy hiệu tín hiệu khi hành tinh khuất và xét đường thoát nhiệt
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:21 theo nhịp 20 phim gần nhất · 491 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:24.
+
+**Ý chính** — Lấy hiệu tín hiệu khi hành tinh khuất và xét đường thoát nhiệt.
+
+### Khung 01 — Tự quay   `[25 tiếng · 0:00–0:07]`
+
+**Voice:** Một hành tinh có phía ban ngày nóng tới khoảng một nghìn tám trăm độ C. Đá ở đó có thể chảy thành dung nham.
+
+**Kiến thức:** Câu hỏi mở · Một nghìn tám trăm độ mà vẫn quá nguội, hành tinh ấy giấu gì?
+
+**Hình ảnh & chuyển động:** Tự quay · hai tấm thẻ trên bàn, hình NASA là tranh minh họa có nhãn.
+
+### Khung 02 — Đối chiếu   `[42 tiếng · 0:07–0:19]`
+
+**Voice:** Nếu mình đưa cho bạn hai mảnh giấy, một mảnh ghi nóng quá, một mảnh ghi nguội quá, bạn dán mảnh nào lên bức hình này? Với nhóm quan sát bằng kính Webb, con số ấy lại thấp hơn hẳn dự đoán.
+
+**Kiến thức:** Điều cần giải thích · Lấy hiệu tín hiệu khi hành tinh khuất và xét đường thoát nhiệt
+
+**Hình ảnh & chuyển động:** Đối chiếu · ghim hai thẻ cạnh cùng một đĩa hành tinh mô phỏng, chừa chỗ cho số dự đoán sau.
+
+### Khung 03 — Tự quay   `[60 tiếng · 0:19–0:37]`
+
+**Voice:** Nhưng đo nhiệt độ từ xa thế nào? Hãy nhìn hai đốm đèn, một chiếc rất sáng và một chiếc leo lét đặt sát bên. Mình lùi hai chiếc ra xa đến khi mắt bạn chỉ còn phân biệt được một đốm duy nhất. Giờ làm sao đo riêng phần ánh sáng yếu mà không cần tắt chiếc đèn lớn?
+
+**Kiến thức:** Mình lùi hai chiếc ra xa đến khi mắt bạn chỉ còn phân biệt được một đốm duy nhất.
+
+**Hình ảnh & chuyển động:** Tự quay · hai đèn điện áp thấp hoặc mô hình ánh sáng, giữ máy cố định.
+
+### Khung 04 — Mô hình   `[68 tiếng · 0:37–0:56]`
+
+**Voice:** Mình đưa chiếc đèn nhỏ đi vòng ra sau đèn lớn. Máy đo báo tổng ánh sáng giảm đi một chút. Phần vừa mất chính là đóng góp của đèn nhỏ lúc trước. Với hành tinh này, ta chỉ cần chờ đúng đoạn quỹ đạo đưa nó ra sau ngôi sao. Ngay trước khi bị che, phần hướng về phía chúng ta là phía được sao chiếu sáng.
+
+**Kiến thức:** Ngay trước khi bị che, phần hướng về phía chúng ta là phía được sao chiếu sáng.
+
+**Hình ảnh & chuyển động:** Mô hình · che đèn nhỏ từ phía sau, không dựng cảnh hành tinh đi trước sao.
+
+### Khung 05 — Dữ liệu   `[76 tiếng · 0:56–1:18]`
+
+**Voice:** Kính Webb đo phần ánh sáng bị hụt đi ở nhiều bước sóng hồng ngoại gần. Vật nóng phát ra bức xạ, nên từ lượng nhận được người ta ước tính phía ban ngày trông nóng tới đâu. Đáp án là khoảng một nghìn tám trăm độ. Còn nếu đó chỉ là một bề mặt đá trần phơi mình sát sao, chẳng có khí quyển chở nhiệt đi, dự tính gần hai nghìn bảy trăm độ.
+
+**Kiến thức:** Còn nếu đó chỉ là một bề mặt đá trần phơi mình sát sao, chẳng có khí quyển chở nhiệt đi, dự tính gần hai nghìn bảy trăm độ.
+
+**Hình ảnh & chuyển động:** Dữ liệu · phổ NIRSpec, ghi rõ ước tính từ độ sáng và dự báo mô hình.
+
+### Khung 06 — 3D   `[71 tiếng · 1:18–1:38]`
+
+**Voice:** Gần chín trăm độ chênh lệch. Mình thử bọc hành tinh bằng một lớp khí đủ dày. Ở bên sáng, khí nhận nhiệt. Những luồng gió có thể đưa một phần năng lượng vòng sang bên tối, giống cách quạt đưa hơi nóng từ một góc bếp đi khắp phòng. Cùng nhận ngần ấy ánh sáng từ sao, phía ban ngày bây giờ có cách chia bớt nhiệt cho nơi khác.
+
+**Kiến thức:** Những luồng gió có thể đưa một phần năng lượng vòng sang bên tối, giống cách quạt đưa hơi nóng từ một góc bếp đi khắp phòng.
+
+**Hình ảnh & chuyển động:** 3D · gió đi sang phía tối có nhãn mô hình, không gắn tốc độ thật.
+
+### Khung 07 — Cắt lớp   `[73 tiếng · 1:38–1:59]`
+
+**Voice:** Lớp khí ấy còn nằm ngay trên đường ánh sáng đi tới kính. Có những khí hấp thụ bớt bức xạ ở một số bước sóng. Mây sáng, nếu có, cũng có thể phản xạ bớt ánh sao ngay từ đầu. Vì thế cần so cả dải tín hiệu với nhiều mô hình. Chênh lệch nhiệt độ một mình nó chưa chỉ ra trên trời hành tinh ấy đang có loại mây nào.
+
+**Kiến thức:** Bằng chứng ủng hộ khí quyển dày. Chưa đo trực tiếp gió, mây hay đại dương dung nham.
+
+**Hình ảnh & chuyển động:** Cắt lớp · tách tia sao tới, tia phản xạ và hồng ngoại đi ra.
+
+### Khung 08 — Kết   `[76 tiếng · 1:59–2:21]`
+
+**Voice:** Ghép những quan sát lại, nhóm nghiên cứu thấy có bằng chứng mạnh ủng hộ một bầu khí quyển dày. Bây giờ mình mới biết đặt hai tấm giấy lúc đầu vào đâu. Tấm nóng quá nằm cạnh nhiệt độ ta ước tính từ ánh sáng. Còn tấm nguội quá nằm giữa hai con số. Chính khoảng cách ấy gợi ra thứ có thể đang bao quanh một thế giới mà ta chưa nhìn tách nổi.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Lấy hiệu tín hiệu khi hành tinh khuất và xét đường thoát nhiệt
+
+**Hình ảnh & chuyển động:** Kết · đặt hai nhãn vào hai vị trí, giữ từ có thể.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| TOI-561 b · phía ngày khoảng 1.800 °C theo độ sáng, mô hình đá trần gần 2.700 °C | [1] |
+
+**Giới hạn cần giữ** — Bằng chứng ủng hộ khí quyển dày. Chưa đo trực tiếp gió, mây hay đại dương dung nham.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA Webb · 11.12.2025 · NASA’s Webb Detects Thick Atmosphere Around Broiling Lava World  - NASA Science | https://science.nasa.gov/missions/webb/nasas-webb-detects-thick-atmosphere-around-broiling-lava-world/ |

@@ -1,0 +1,91 @@
+# Bay qua một lần, làm sao ước lượng lớp băng dày gần ba chục cây số? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #15 · So phát xạ nhiệt từ các độ sâu khác nhau với mô hình dẫn nhiệt
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:22 theo nhịp 20 phim gần nhất · 495 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:25.
+
+**Ý chính** — So phát xạ nhiệt từ các độ sâu khác nhau với mô hình dẫn nhiệt.
+
+### Khung 01 — Ảnh   `[33 tiếng · 0:00–0:09]`
+
+**Voice:** Nếu đặt một chiếc máy khoan lên mặt băng này, bạn định mang theo mũi khoan dài bao nhiêu? Nơi mình đang đứng trong hình là Europa, một mặt trăng của Sao Mộc.
+
+**Kiến thức:** Câu hỏi mở · Bay qua một lần, làm sao ước lượng lớp băng dày gần ba chục cây số?
+
+**Hình ảnh & chuyển động:** Ảnh · bề mặt Europa từ Juno, đổi tỷ lệ một mũi khoan giả định.
+
+### Khung 02 — Cắt lớp   `[40 tiếng · 0:09–0:21]`
+
+**Voice:** Bên dưới lớp băng rất có thể có cả một đại dương. Nhưng chỉ riêng câu hỏi phải đi qua bao nhiêu băng đã khiến các nhà khoa học đưa ra những con số cách nhau hàng chục cây số.
+
+**Kiến thức:** Điều cần giải thích · So phát xạ nhiệt từ các độ sâu khác nhau với mô hình dẫn nhiệt
+
+**Hình ảnh & chuyển động:** Cắt lớp · cố định vỏ ngoài Europa, trượt ranh giới giả định giữa băng và biển, chưa ghi số.
+
+### Khung 03 — Thật   `[68 tiếng · 0:21–0:41]`
+
+**Voice:** Một cơ hội đo rất lạ xuất hiện khi tàu Juno bay sượt qua. Ở chỗ gần nhất, nó vẫn còn cách mặt băng khoảng ba trăm sáu mươi cây số. Trên tàu có một thiết bị vốn được mang theo để nhìn xuống dưới những lớp mây của Sao Mộc. Lần này người ta quay nó về phía mặt đất đóng băng của một thế giới khác.
+
+**Kiến thức:** Trên tàu có một thiết bị vốn được mang theo để nhìn xuống dưới những lớp mây của Sao Mộc.
+
+**Hình ảnh & chuyển động:** Thật · tàu Juno và ảnh lần bay qua năm 2022, đường bay là mô hình.
+
+### Khung 04 — Cắt lớp   `[69 tiếng · 0:41–1:00]`
+
+**Voice:** Bạn từng đứng cạnh một bức tường được nắng sưởi cả ngày, tối đến vẫn cảm thấy hơi ấm từ nó. Vật chất tự phát ra bức xạ nhiệt. Ngay cả lớp băng lạnh cóng cũng vậy. Một phần tín hiệu ấy nằm trong vùng sóng vi ba. Và có những bước sóng mà băng đủ trong để một phần tín hiệu ở dưới sâu còn thoát lên được.
+
+**Kiến thức:** Bạn từng đứng cạnh một bức tường được nắng sưởi cả ngày, tối đến vẫn cảm thấy hơi ấm từ nó.
+
+**Hình ảnh & chuyển động:** Cắt lớp · các vạch sóng đi lên từ băng, không vẽ tàu phát xung.
+
+### Khung 05 — Đồ họa   `[74 tiếng · 1:00–1:22]`
+
+**Voice:** Mình bật từng kênh trên máy thu. Ở một kênh, tín hiệu chủ yếu mang thông tin của lớp gần mặt. Đổi sang kênh khác, vật chất nằm sâu hơn góp phần đáng kể hơn. Mỗi kênh giống như bạn lấy trung bình nhiệt độ của cả một vùng, với chỗ được tính nhiều, chỗ được tính ít. Ghép các kênh lại, ta biết thêm nhiệt độ thay đổi thế nào khi đi xuống.
+
+**Kiến thức:** Mỗi kênh giống như bạn lấy trung bình nhiệt độ của cả một vùng, với chỗ được tính nhiều, chỗ được tính ít.
+
+**Hình ảnh & chuyển động:** Đồ họa · dải độ nhạy mềm chồng lên nhau thay cho từng lát sắc.
+
+### Khung 06 — 2D   `[73 tiếng · 1:22–1:43]`
+
+**Voice:** Bây giờ đặt cạnh nhau hai mô hình. Trên cùng là mặt băng lạnh, phía dưới ấm hơn. Với cùng mức chênh nhiệt ấy, nếu lớp băng dẫn nhiệt rất mỏng, đi xuống một quãng ngắn nhiệt độ đã tăng khá nhiều. Nếu lớp này rất dày, sự thay đổi trải ra trên một quãng dài. Hai mô hình vì thế cho những bộ tín hiệu khác nhau khi nhìn từ trên tàu.
+
+**Kiến thức:** Với cùng mức chênh nhiệt ấy, nếu lớp băng dẫn nhiệt rất mỏng, đi xuống một quãng ngắn nhiệt độ đã tăng khá nhiều.
+
+**Hình ảnh & chuyển động:** 2D · hai đường nhiệt cùng đầu mút khác khoảng cách.
+
+### Khung 07 — Mô hình   `[70 tiếng · 1:43–2:03]`
+
+**Voice:** Khi đối chiếu với phép đo, mô hình băng nước tinh khiết cho lớp ngoài cứng dày trung bình khoảng hai mươi chín cây số ở vùng đã quan sát. Bạn đừng vội đặt mua mũi khoan đúng chiều dài ấy. Chỉ cần trong băng có một lượng muối vừa phải, cách sóng đi qua đã khác, và con số suy ra có thể bớt đi khoảng năm cây số.
+
+**Kiến thức:** Giới hạn vùng khảo sát và lớp ngoài dẫn nhiệt. Lớp đối lưu bên dưới nếu có sẽ làm tổng bề dày lớn hơn.
+
+**Hình ảnh & chuyển động:** Mô hình · thanh 29 km có nhãn giả định, thêm dải thay đổi do muối.
+
+### Khung 08 — Trở về   `[68 tiếng · 2:03–2:22]`
+
+**Voice:** Còn nếu bên dưới lớp cứng có thêm lớp băng ấm chuyển động chậm, tổng đường tới nước lại có thể dài hơn. Chiếc máy trên tàu đã giúp ta gạt bớt nhiều đáp án cho câu đố ban đầu. Và để làm việc ấy, trong suốt lần bay qua, nó chỉ việc hứng lấy phần hơi ấm rất yếu mà chính lớp băng đang gửi ra ngoài.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · So phát xạ nhiệt từ các độ sâu khác nhau với mô hình dẫn nhiệt
+
+**Hình ảnh & chuyển động:** Trở về · từ mặt cắt suy luận lên ảnh thật, để mở đáy lớp băng.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Juno bay qua Europa năm 2022, cách mặt băng khoảng 360 km · lớp ngoài khoảng 29 km nếu băng nước tinh khiết · ít muối có thể giảm ước tính khoảng 5 km | [1] [2] |
+
+**Giới hạn cần giữ** — Giới hạn vùng khảo sát và lớp ngoài dẫn nhiệt. Lớp đối lưu bên dưới nếu có sẽ làm tổng bề dày lớn hơn.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA · 27.01.2026 · NASA’s Juno Measures Thickness of Europa’s Ice Shell - NASA | https://www.nasa.gov/missions/juno/nasas-juno-measures-thickness-of-europas-ice-shell/ |
+| 2 | NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io · NASA Jet Propulsion Laboratory (JPL) | https://www.jpl.nasa.gov/news/nasas-juno-takes-temperature-of-jupiters-fiery-moon-io/ |
