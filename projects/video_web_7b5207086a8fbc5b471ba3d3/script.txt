@@ -1,0 +1,158 @@
+# Không bôi gel, máy siêu âm còn thấy được gì? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #05 · Đẩy khí khỏi khe hở và giảm tiêu hao âm trong chính lớp tiếp xúc giúp đầu dò thu được tiếng vọng xuyên qua một miếng đàn hồi khô.
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+Vật liệu và âm học  ·  91/100 theo Ranking V2  ·  486 tiếng  ·  Khoảng 2:23
+
+**Mạch kể** — Theo một người đạp xe lên dốc rồi quay ngược về khe khí dưới đầu dò. Kết thúc bằng cách phân biệt hai chiếc đồng hồ của hai phép thử.
+
+**Ý chính** — Đẩy khí khỏi khe hở và giảm tiêu hao âm trong chính lớp tiếp xúc giúp đầu dò thu được tiếng vọng xuyên qua một miếng đàn hồi khô.
+
+**Bố cục** — Đường lên dốc → Vọng về quá sớm → Chổi cọ chai → Đồng hồ trên xe.
+
+**Màu và góc máy** — Xung đi màu xanh, xung về vàng, túi khí viền trắng. Giữ đường cắt qua đầu dò ở cùng vị trí qua ba vật liệu.
+
+**Lời đọc** — Đọc theo các dòng Voice. Thời gian tính theo 3,5 tiếng mỗi giây và 0,5 giây nghỉ mỗi khung. Căn lại sau khi có bản thu.
+
+### Khung 01 — Đường lên dốc   `[59 tiếng · 0:00–0:17]`
+
+**Voice:** Một người đang đạp xe lên dốc. Một đầu dò siêu âm áp ở cổ, theo dõi dòng máu trong động mạch. Điều khiến mình tò mò là giữa cái đầu dò và da lại có một miếng vật liệu khô trông như cao su. Thế còn lớp gel lành lạnh mà bác sĩ vẫn hay bôi đâu rồi?
+
+**Kiến thức:** Thử nghiệm có thu tín hiệu từ động mạch cổ trong lúc đạp xe [1].
+
+**Hình ảnh & chuyển động:** Bánh xe quay, người đạp xe lên dốc. Cắt sát vùng cổ để lộ đầu dò và lớp vật liệu đứng yên, không cho thiết bị đè vào cổ.
+**Góc máy:** Từ vành xe lên vai
+**Chữ trên hình:** Gel đâu rồi?
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 02 — Khe nhỏ dưới đầu dò   `[55 tiếng · 0:17–0:34]`
+
+**Voice:** Có thể bạn từng nghĩ lớp gel ấy giúp đầu dò trượt cho êm. Thử giữ đầu dò đứng yên xem. Nó vẫn cần một thứ ở giữa. Phóng to chỗ tiếp xúc này lên, bạn sẽ thấy dù hai mặt trông như đã áp sát, vẫn có những hõm nhỏ chứa đầy không khí.
+
+**Kiến thức:** Gel lấp túi khí và cải thiện đường truyền [1, 3].
+
+**Hình ảnh & chuyển động:** Cắt ảnh [4] chỉ lấy đầu dò và tay. Đóng băng bàn tay, chuyển sang lát cắt dưới đầu dò cho thấy các hõm chứa khí.
+**Góc máy:** Cận đến cực cận
+**Chữ trên hình:** Khe khí
+**Công thức:** —
+**Âm thanh:** Giữ lời rõ, không thêm hiệu ứng.
+**Tham chiếu engine:** core.tu_lieu + vector_layer
+
+### Khung 03 — Vọng về quá sớm   `[59 tiếng · 0:34–0:51]`
+
+**Voice:** Mình gửi một xung âm từ đầu dò xuống. Đến ranh giới giữa hai môi trường, một phần âm có thể dội ngược trở lại. Chính nhờ thu được những tiếng vọng từ những chỗ sâu bên trong mà máy dựng được hình. Nhưng nếu âm đã dội lại gần hết ngay ở túi khí đầu tiên thì sao?
+
+**Kiến thức:** Ảnh phụ thuộc vào tiếng vọng từ các ranh giới bên trong. Tiếng vọng sớm tại khe khí cản việc quan sát sâu [3].
+
+**Hình ảnh & chuyển động:** Tách xung phát và xung quay về. Một nhánh chạm túi khí và trở về gần như ngay ở bề mặt, trong khi nhánh từ sâu hơn về muộn.
+**Góc máy:** Mặt cắt tĩnh
+**Chữ trên hình:** Tiếng vọng đến từ đâu?
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 04 — Lớp gel lấp đầy   `[53 tiếng · 0:51–1:07]`
+
+**Voice:** Có tiếng vọng rất mạnh, mà lại chẳng thấy rõ thứ cần tìm. Vì tiếng vọng ấy đến từ ngay sát đầu dò. Gel lấp những khe ấy, đẩy không khí ra. Giờ xung âm đi vào được, và tiếng vọng yếu ớt từ bên trong cũng có đường quay về đầu dò.
+
+**Kiến thức:** Tác dụng của lớp tiếp xúc trên đường truyền hai chiều [1, 3].
+
+**Hình ảnh & chuyển động:** Giữ nguyên các hõm, để gel lấp đầy chúng. Xung đi xuống qua lớp gel, đến mạch rồi tín hiệu quay về yếu hơn. Không gắn số suy giảm tự đặt.
+**Góc máy:** Khóa trục đầu dò
+**Chữ trên hình:** Chiều đi · Chiều về
+**Công thức:** —
+**Âm thanh:** pop nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 05 — Cao su mềm đã đủ chưa   `[66 tiếng · 1:07–1:26]`
+
+**Voice:** Nhưng cho người đạp xe đeo cả một lớp gel lỏng thì hơi phiền. Gel có thể chảy đi, rồi mất nước. Mình thay bằng một miếng cao su thật mềm cho ôm sát da, được không? Vướng ở chỗ nhiều loại cao su lại hút mất khá nhiều năng lượng của sóng âm. Mà nhớ nhé, âm phải đi qua miếng này tới hai lần.
+
+**Kiến thức:** Nhiều vật liệu đàn hồi làm suy giảm mạnh âm ở tần số siêu âm [2].
+
+**Hình ảnh & chuyển động:** Thay gel bằng miếng cao su thường. Cùng độ sáng xung ban đầu, làm mờ xung sau hai lượt đi qua lớp này. Giữ kín khe để tách hai nguyên nhân.
+**Góc máy:** Nhìn ngang
+**Chữ trên hình:** Âm yếu đi trong vật liệu
+**Công thức:** —
+**Âm thanh:** Giữ lời rõ, không thêm hiệu ứng.
+**Tham chiếu engine:** vector_layer
+
+### Khung 06 — Chổi cọ chai   `[70 tiếng · 1:26–1:46]`
+
+**Voice:** Nhóm nghiên cứu đã sắp xếp lại những sợi cực nhỏ tạo nên vật liệu. Hình dung mỗi sợi như một cái chổi cọ chai, có rất nhiều nhánh ngắn mọc san sát dọc thân. Những nhánh ngắn xếp sít vào nhau giúp giảm hao hụt âm. Họ cho hai mạng sợi như thế lồng vào nhau. Kết quả là một miếng rất mềm mà vẫn chịu được kéo giãn.
+
+**Kiến thức:** Cấu trúc nhánh và cách kết nối giúp giảm hao hụt trong khi duy trì độ mềm [1, 2].
+
+**Hình ảnh & chuyển động:** Từ một chổi thật trong đồ họa, chuyển thành chuỗi có nhánh ngắn dày đặc. Lồng hai mạng khác màu rồi trở về miếng vật liệu mềm.
+**Góc máy:** Xoay nhẹ quanh chuỗi
+**Chữ trên hình:** Hai mạng đan xen
+**Công thức:** —
+**Âm thanh:** shimmer nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 07 — Đồng hồ trên bàn thử   `[54 tiếng · 1:46–2:02]`
+
+**Voice:** Họ đem ba vật liệu ra thử khi để mất nước. Gel lỏng mất khả năng truyền âm qua chỗ tiếp xúc trong vòng một ngày. Với loại gel giữ nước trong một mạng lưới, chuyện ấy xảy ra trong vòng hai ngày. Còn miếng khô, sau hơn một tuần vẫn lấy được hình.
+
+**Kiến thức:** Thử dưới điều kiện mất nước, không phải thời gian đeo thực tế trên người [1].
+
+**Hình ảnh & chuyển động:** Ba mẫu trên bàn, tua thời gian. Dùng khoảng “trong vòng” cho hai mốc mất ghép âm. Đánh dấu miếng khô vẫn dùng được sau mốc một tuần, không gán ngày hỏng.
+**Góc máy:** Toàn cảnh ba mẫu
+**Chữ trên hình:** Trong 1 ngày · Trong 2 ngày / Hơn 1 tuần
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 08 — Đồng hồ trên xe   `[70 tiếng · 2:02–2:23]`
+
+**Voice:** Khoan đã, người lúc đầu đạp xe cả tuần à? Đó là phép thử khác, chỉ kéo dài ba mươi phút. Suốt chuyến đi, kể cả lúc lên dốc, họ vẫn thu được tín hiệu dòng máu. Vậy lần sau, khi nhìn thấy vệt gel lành lạnh ấy, bạn thử để ý xem nó vừa đẩy thứ gì ra ngoài. Mấy túi không khí bé tí ngay dưới đầu dò.
+
+**Kiến thức:** Thử chuyển động tách biệt với thử mất nước. Chỉ nói đến ghi được tín hiệu dòng máu [1].
+
+**Hình ảnh & chuyển động:** Cắt sang đồng hồ xe đạp, kim dừng ở ba mươi phút. Từ cổ người đạp xe trở lại hai khe khí đầu phim, rồi lấp đầy bằng lớp tiếp xúc.
+**Góc máy:** Bám xe, kết ở lát cắt
+**Chữ trên hình:** Đạp xe 30 phút
+**Công thức:** —
+**Âm thanh:** ding nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+## Số liệu và điều kiện
+
+| Đại lượng | Kết quả | Nguồn | Trạng thái |
+|---|---|---|---|
+| Đạp xe | 30 phút theo dõi tín hiệu dòng máu ở động mạch cổ của người tham gia | 1 | Đã đối chiếu |
+| Thử mất nước | Gel lỏng mất khả năng ghép âm trong vòng một ngày, hydrogel trong hai ngày. Vật liệu mới vẫn tạo ảnh sau hơn một tuần | 1 | Đã đối chiếu |
+| Thiết kế | Hai mạng polymer kiểu chổi lồng vào nhau | 1, 2 | Đã đối chiếu |
+
+## Hiểu sai cần tránh
+
+Hai phép thử riêng. Không nói đã đeo trên người suốt một tuần, không đưa lời khuyên tự thay gel hay khẳng định đã thay thế quy trình y tế.
+
+## Tư liệu thật dự kiến
+
+Ảnh [4] chỉ minh họa đầu dò thông thường. Cắt cận tay và máy, tránh mặt và dữ liệu nhận dạng. Tái hiện cảnh đạp xe bằng đồ họa. Không trình bày đường sóng tự vẽ như hồ sơ bệnh nhân.
+
+## Căn cứ xếp hạng
+
+Bảng ngày 23/12/2026, đề xuất số 2. Giữ nguyên điểm của đề tài “Siêu âm sao chẳng cần bôi gel?”.
+
+- Khoa học 28/30 — Khe khí và sự hấp thụ âm quyết định khả năng truyền sóng
+- Tò mò 18/20 — Miếng cao su khô thay được gel siêu âm trong thử nghiệm
+- Tin cậy 18/20 — Nhóm SMART công bố thông tin ngày 23/11/2026 và có đối chứng mất nước
+- Hình ảnh 14/15 — Ảnh siêu âm thay đổi theo từng vật liệu
+- Dễ giải thích 9/10 — Từ khe khí đến đường truyền sóng liền mạch
+- Tính mới 4/5 — Hai mạng polymer đan xen cho phép ghép âm không cần pha lỏng
+## Bảng nguồn
+
+Đối chiếu ngày 23/12/2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | SMART WITEC · Công bố về vật liệu ghép âm khô · 23/11/2026 · Khung 1–8 | https://smart.mit.edu/post/smart-researchers-develop-novel-material-to-enable-long-term-ultrasound-monitoring |
+| 2 | Interpenetrating bottlebrush elastomer · Science, DOI 10.1126/science.aef9553 · 19/11/2026 · Khung 4–7 | https://pubmed.ncbi.nlm.nih.gov/43056452/ |
+| 3 | NIBIB · Ultrasound · Nguyên lý xung phản hồi, bản 2022 · Khung 2–4 | https://www.nibib.nih.gov/sites/default/files/2022-05/Fact-Sheet-Ultrasound.pdf |
+| 4 | Shixart1985, Nenad Stojković · Thiết bị siêu âm · CC BY 2.0 · Khung 2 | https://commons.wikimedia.org/wiki/File:Medical_technician_using_ultrasound_equipment_in_a_clinical_setting.jpg |

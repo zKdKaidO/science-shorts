@@ -1,0 +1,51 @@
+"""Thay các khung kỹ thuật theo shot_plan.md. Mỗi lớp nền có thể tắt riêng."""
+from pathlib import Path
+from tools.moc_phu_de import cues_tu_moc
+from .scenes.scene_01 import khung1
+from .scenes.scene_02 import khung2
+from .scenes.scene_03 import khung3
+from .scenes.scene_04 import khung4
+from .scenes.scene_05 import khung5
+from .scenes.scene_06 import khung6
+from .scenes.scene_07 import khung7
+from .scenes.scene_08 import khung8
+from .captions import phu_de_theo_khung, co_phu_de
+TEN = 'Không bôi gel, máy siêu âm còn thấy được gì?'
+CORE_MIN = (1, 0, 1)
+TU_DONG_AM = False
+CHIA_CUM = {1: [('Một người đang đạp xe lên dốc. Một đầu dò siêu âm áp ở cổ, theo dõi dòng máu trong động mạch. Điều khiến mình tò mò là giữa cái đầu dò và da lại có một miếng vật liệu khô trông như cao su. Thế còn lớp gel lành lạnh mà bác sĩ vẫn hay bôi đâu rồi?', 0.0, 15.783333333333333)], 2: [('Có thể bạn từng nghĩ lớp gel ấy giúp đầu dò trượt cho êm. Thử giữ đầu dò đứng yên xem. Nó vẫn cần một thứ ở giữa. Phóng to chỗ tiếp xúc này lên, bạn sẽ thấy dù hai mặt trông như đã áp sát, vẫn có những hõm nhỏ chứa đầy không khí.', 0.0, 14.7)], 3: [('Mình gửi một xung âm từ đầu dò xuống. Đến ranh giới giữa hai môi trường, một phần âm có thể dội ngược trở lại. Chính nhờ thu được những tiếng vọng từ những chỗ sâu bên trong mà máy dựng được hình. Nhưng nếu âm đã dội lại gần hết ngay ở túi khí đầu tiên thì sao?', 0.0, 16.45)], 4: [('Có tiếng vọng rất mạnh, mà lại chẳng thấy rõ thứ cần tìm. Vì tiếng vọng ấy đến từ ngay sát đầu dò. Gel lấp những khe ấy, đẩy không khí ra. Giờ xung âm đi vào được, và tiếng vọng yếu ớt từ bên trong cũng có đường quay về đầu dò.', 0.0, 14.383333333333333)], 5: [('Nhưng cho người đạp xe đeo cả một lớp gel lỏng thì hơi phiền. Gel có thể chảy đi, rồi mất nước. Mình thay bằng một miếng cao su thật mềm cho ôm sát da, được không? Vướng ở chỗ nhiều loại cao su lại hút mất khá nhiều năng lượng của sóng âm. Mà nhớ nhé, âm phải đi qua miếng này tới hai lần.', 0.0, 18.616666666666667)], 6: [('Nhóm nghiên cứu đã sắp xếp lại những sợi cực nhỏ tạo nên vật liệu. Hình dung mỗi sợi như một cái chổi cọ chai, có rất nhiều nhánh ngắn mọc san sát dọc thân. Những nhánh ngắn xếp sít vào nhau giúp giảm hao hụt âm. Họ cho hai mạng sợi như thế lồng vào nhau. Kết quả là một miếng rất mềm mà vẫn chịu được kéo giãn.', 0.0, 20.266666666666666)], 7: [('Họ đem ba vật liệu ra thử khi để mất nước. Gel lỏng mất khả năng truyền âm qua chỗ tiếp xúc trong vòng một ngày. Với loại gel giữ nước trong một mạng lưới, chuyện ấy xảy ra trong vòng hai ngày. Còn miếng khô, sau hơn một tuần vẫn lấy được hình.', 0.0, 16.0)], 8: [('Khoan đã, người lúc đầu đạp xe cả tuần à? Đó là phép thử khác, chỉ kéo dài ba mươi phút. Suốt chuyến đi, kể cả lúc lên dốc, họ vẫn thu được tín hiệu dòng máu. Vậy lần sau, khi nhìn thấy vệt gel lành lạnh ấy, bạn thử để ý xem nó vừa đẩy thứ gì ra ngoài. Mấy túi không khí bé tí ngay dưới đầu dò.', 0.0, 17.883333333333333)]}
+DAN_CHU = {1: [['tc', 'word', 'FFD84A', 'Một người|đang đạp xe lên dốc.'], ['tc', 'word', 'FFD84A', 'Một đầu dò siêu âm|áp ở cổ, theo dõi'], ['tc', 'word', 'FFD84A', 'dòng máu trong động mạch.'], ['tc', 'word', 'FFD84A', 'Điều khiến mình tò mò|là giữa cái đầu dò'], ['tc', 'word', 'FFD84A', 'và da lại có một miếng|vật liệu khô trông như cao su.'], ['tc', 'word', 'FFD84A', 'Thế còn|*lớp gel lành lạnh'], ['tc', 'word', 'FFD84A', 'mà bác sĩ vẫn|hay bôi đâu rồi?']], 2: [['bl', 'word', 'FFD84A', 'Có thể bạn từng|nghĩ lớp gel ấy giúp'], ['bl', 'word', 'FFD84A', 'đầu dò trượt cho êm.'], ['bl', 'word', 'FFD84A', 'Thử giữ đầu dò đứng yên xem.'], ['bl', 'word', 'FFD84A', 'Nó vẫn cần một thứ ở giữa.'], ['bl', 'word', 'FFD84A', 'Phóng to chỗ tiếp xúc này lên,|bạn sẽ thấy dù hai mặt'], ['bl', 'word', 'FFD84A', 'trông như đã áp sát, vẫn|có những hõm nhỏ chứa đầy'], ['bl', 'word', 'FFD84A', '*không khí.']], 3: [['bc', 'word', 'FFD84A', 'Mình gửi một xung âm|từ đầu dò xuống.'], ['bc', 'word', 'FFD84A', 'Đến ranh giới|giữa hai môi trường,'], ['bc', 'word', 'FFD84A', 'một phần âm có thể|*dội ngược'], ['bc', 'word', 'FFD84A', 'trở lại.'], ['bc', 'word', 'FFD84A', 'Chính nhờ thu|được những tiếng vọng'], ['bc', 'word', 'FFD84A', 'từ những chỗ sâu bên trong|mà máy dựng được hình.'], ['bc', 'word', 'FFD84A', 'Nhưng nếu âm đã dội|lại gần hết ngay ở'], ['bc', 'word', 'FFD84A', '*túi khí đầu tiên|thì sao?']], 4: [['bl', 'word', 'FFD84A', 'Có tiếng vọng rất mạnh,|mà lại chẳng thấy'], ['bl', 'word', 'FFD84A', 'rõ thứ cần tìm.'], ['bl', 'word', 'FFD84A', 'Vì tiếng vọng ấy|đến từ ngay sát đầu dò.|Gel lấp những khe ấy,'], ['bl', 'word', 'FFD84A', '*đẩy không khí ra.'], ['bl', 'word', 'FFD84A', 'Giờ xung âm đi vào được,|và tiếng vọng yếu ớt'], ['bl', 'word', 'FFD84A', 'từ bên trong cũng có|đường quay về đầu dò.']], 5: [['br', 'word', 'FFD84A', 'Nhưng cho người đạp xe|đeo cả một lớp gel lỏng'], ['br', 'word', 'FFD84A', 'thì hơi phiền.'], ['br', 'word', 'FFD84A', 'Gel có thể chảy đi,|rồi mất nước.'], ['br', 'word', 'FFD84A', 'Mình thay bằng một miếng|cao su thật mềm cho'], ['br', 'word', 'FFD84A', 'ôm sát da, được không?'], ['br', 'word', 'FFD84A', 'Vướng ở chỗ nhiều loại|cao su lại hút mất khá'], ['br', 'word', 'FFD84A', 'nhiều năng lượng của sóng âm.'], ['br', 'word', 'FFD84A', 'Mà nhớ nhé, âm phải|đi qua miếng này tới'], ['br', 'word', 'FFD84A', '*hai lần.']], 6: [['tc', 'word', 'FFD84A', 'Nhóm nghiên cứu đã sắp xếp|lại những sợi cực nhỏ'], ['tc', 'word', 'FFD84A', 'tạo nên vật liệu.'], ['tc', 'word', 'FFD84A', 'Hình dung mỗi sợi như một cái|*chổi cọ chai,'], ['tc', 'word', 'FFD84A', 'có rất nhiều nhánh ngắn|mọc san sát dọc thân.'], ['tc', 'word', 'FFD84A', 'Những nhánh ngắn xếp sít vào|nhau giúp giảm hao hụt âm.'], ['tc', 'word', 'FFD84A', 'Họ cho hai mạng sợi|như thế lồng vào nhau.'], ['tc', 'word', 'FFD84A', 'Kết quả là một miếng rất mềm|mà vẫn chịu được kéo giãn.']], 7: [['tc', 'word', 'FFD84A', 'Họ đem ba vật liệu|ra thử khi để mất nước.'], ['tc', 'word', 'FFD84A', 'Gel lỏng mất khả năng|truyền âm qua chỗ tiếp xúc'], ['tc', 'word', 'FFD84A', 'trong vòng một ngày.'], ['tc', 'word', 'FFD84A', 'Với loại gel giữ nước|trong một mạng lưới,'], ['tc', 'word', 'FFD84A', 'chuyện ấy xảy ra|trong vòng hai ngày.'], ['tc', 'word', 'FFD84A', 'Còn miếng khô, sau|*hơn một tuần'], ['tc', 'word', 'FFD84A', 'vẫn lấy được hình.']], 8: [['bc', 'word', 'FFD84A', 'Khoan đã, người lúc đầu|đạp xe cả tuần à?'], ['bc', 'word', 'FFD84A', 'Đó là phép thử khác,|chỉ kéo dài'], ['bc', 'word', 'FFD84A', '*ba mươi phút.'], ['bc', 'word', 'FFD84A', 'Suốt chuyến đi,|kể cả lúc lên dốc,'], ['bc', 'word', 'FFD84A', 'họ vẫn thu|được tín hiệu dòng máu.'], ['bc', 'word', 'FFD84A', 'Vậy lần sau, khi nhìn|thấy vệt gel lành lạnh ấy,'], ['bc', 'word', 'FFD84A', 'bạn thử để ý xem nó|vừa đẩy thứ gì ra ngoài.'], ['bc', 'word', 'FFD84A', 'Mấy túi không khí|bé tí ngay dưới đầu dò.']]}
+GIU_CUM = {1: ['siêu âm', 'dòng máu', 'động mạch', 'đầu dò', 'vật liệu khô', 'lớp gel', 'cao su', 'đạp xe'], 2: ['đầu dò', 'chỗ tiếp xúc', 'không khí', 'lớp gel', 'có thể'], 3: ['xung âm', 'đầu dò', 'ranh giới', 'môi trường', 'tiếng vọng', 'túi khí', 'có thể'], 4: ['tiếng vọng', 'đầu dò', 'không khí', 'xung âm'], 5: ['gel lỏng', 'cao su', 'năng lượng', 'sóng âm', 'mất nước', 'đạp xe', 'lớp gel', 'có thể'], 6: ['chổi cọ chai', 'vật liệu', 'hao hụt âm', 'hai mạng sợi', 'kéo giãn', 'sắp xếp', 'cực nhỏ', 'nhánh ngắn'], 7: ['mất nước', 'Gel lỏng', 'một ngày', 'hai ngày', 'một tuần', 'truyền âm', 'chỗ tiếp xúc', 'giữ nước'], 8: ['ba mươi phút', 'dòng máu', 'đầu dò', 'không khí', 'túi không khí', 'bé tí', 'vệt gel', 'tín hiệu']}
+CANH = [
+    (1, 'Người đạp xe lên dốc và cổ có đầu dò áp qua miếng khô.', khung1, 15.783333333333333, False, False),
+    (2, 'Bàn tay cầm đầu dò trong ảnh thật, rồi mặt cắt chỗ tiếp xúc.', khung2, 14.7, 0.18, False),
+    (3, 'Mặt cắt đầu dò, da, mô và động mạch.', khung3, 16.45, 0.18, False),
+    (4, 'Cùng mặt cắt với hai hõm khí rồi lớp gel trong.', khung4, 14.383333333333333, 0.18, False),
+    (5, 'Lớp gel chảy trên cổ rồi miếng cao su thường dưới đầu dò.', khung5, 18.616666666666667, 0.18, False),
+    (6, 'Chổi cọ chai, sợi polymer có nhánh dày và hai mạng đan nhau.', khung6, 20.266666666666666, 0.18, False),
+    (7, 'Ba mẫu trên bàn thử cùng dãy ngày.', khung7, 16.0, 0.18, False),
+    (8, 'Đồng hồ trên ghi đông, người đạp xe và lại hai hõm khí dưới đầu dò.', khung8, 17.883333333333333, 0.18, False),
+]
+GOC = Path(__file__).parent
+CUM = phu_de_theo_khung(GOC, CANH, CHIA_CUM)
+if DAN_CHU:
+    # Whole-scene validation spans are superseded by the actual cards below.
+    CHIA_CUM = {k: v for k, v in CHIA_CUM.items() if k not in DAN_CHU}
+    from core.chu_dong import bind, layout
+    from tools import loi_doc
+    marks = loi_doc.nhip_chu(GOC / "voice")
+    cards = {}
+    for k, _, _, D, *_ in CANH:
+        if k in DAN_CHU:
+            words = " ".join(text for text, _, _ in CUM[k])
+            cards[k] = layout(words, DAN_CHU[k], D, marks.get(f"{k:02d}", ()), keep=GIU_CUM.get(k, ()))
+            CUM[k] = [(card.text, card.start, card.end) for card in cards[k]]
+    if set(cards) != set(DAN_CHU):
+        raise ValueError("DAN_CHU có số khung ngoài CANH")
+# Mốc trong cards đã theo thời gian thực. Chỉ ánh xạ phần còn lại.
+legacy = {k: v for k, v in CUM.items() if k not in DAN_CHU}
+CUES = cues_tu_moc(GOC / "voice", legacy) if legacy else {}
+KHUNG = [(k, ten, bind(fn, cards[k]) if k in DAN_CHU else co_phu_de(fn, CUM[k]), D, vao, ra)
+         for k, ten, fn, D, vao, ra in CANH]
+
+AM_THANH = {'phien_ban': 2, 'giong': 'ban_B', 'nhac': {'mood': 'nhe_nhang', 'duck_db': -12}, 'ambience': 'gio', 'sfx': {'cue': [{'khung': 3, 't_hh': 0.2, 'am': 'sonar', 'muc': -33, 'ly_do': 'Xung đầu tiên rời đầu dò'}, {'khung': 3, 't_hh': 14.5, 'am': 'blip', 'muc': -33, 'ly_do': 'Âm dội sớm ở túi khí'}, {'khung': 4, 't_hh': 6.4, 'am': 'bubble', 'muc': -32, 'ly_do': 'Gel đẩy bọt khí ra hai bên'}, {'khung': 4, 't_hh': 8.7, 'am': 'sonar', 'muc': -34, 'ly_do': 'Xung đi qua lớp gel'}, {'khung': 6, 't_hh': 14.3, 'am': 'shimmer', 'muc': -34, 'ly_do': 'Hai mạng sợi lồng vào nhau'}, {'khung': 8, 't_hh': 4.3, 'am': 'ding', 'muc': -33, 'ly_do': 'Kim đồng hồ đủ ba mươi phút'}, {'khung': 8, 't_hh': 14.2, 'am': 'bubble', 'muc': -33, 'ly_do': 'Túi khí bị đẩy ra, trả lời câu hỏi mở'}], 'duck_db': -4}, 'master': {'lufs': -14.0, 'tran_db': -2.0}, 'khep_cuoi_s': 0.6}
