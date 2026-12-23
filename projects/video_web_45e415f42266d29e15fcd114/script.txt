@@ -1,0 +1,90 @@
+# Xây xong một bức tường kính, có thể tháo ra xây thành đường cong không? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #25 · Hình học khóa chuyển động tương đối và cho xoay từng viên
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:21 theo nhịp 20 phim gần nhất · 491 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:24.
+
+**Ý chính** — Hình học khóa chuyển động tương đối và cho xoay từng viên.
+
+### Khung 01 — Ảnh thật   `[31 tiếng · 0:00–0:09]`
+
+**Voice:** Khi phá một bức tường để chuyển cửa sang chỗ khác, bạn thường giữ lại được bao nhiêu viên gạch nguyên lành? Mình có một bức tường còn khó xử hơn.
+
+**Kiến thức:** Câu hỏi mở · Xây xong một bức tường kính, có thể tháo ra xây thành đường cong không?
+
+**Hình ảnh & chuyển động:** Ảnh thật · mẫu tường kính ở MIT, đường cong mới là tình huống.
+
+### Khung 02 — Mô hình   `[37 tiếng · 0:09–0:20]`
+
+**Voice:** Gạch của nó làm bằng thủy tinh. Mà lần này người ta muốn lấy xuống từng viên, chuyển sang sân bên kia rồi dựng lại thành một bức tường cong. Bạn sẽ bắt đầu tháo từ đâu?
+
+**Kiến thức:** Điều cần giải thích · Hình học khóa chuyển động tương đối và cho xoay từng viên
+
+**Hình ảnh & chuyển động:** Mô hình · nhấc một viên trong suốt thẳng lên, đặt thử tại đường cong trên nền sân mới.
+
+### Khung 03 — 3D   `[67 tiếng · 0:20–0:39]`
+
+**Voice:** Thử nhìn từ trên xuống trước đã. Mỗi viên trông giống một con số tám, hai đầu tròn nối với nhau ở chỗ thắt giữa. Trên mặt có hai chốt tròn. Mình đặt viên thứ hai chồng lệch lên, cho một đầu ăn vào chốt của viên dưới. Đẩy ngang, viên trên bị giữ lại. Nhấc thẳng lên, hai viên lại tách rời, vẫn còn nguyên hình.
+
+**Kiến thức:** Mỗi viên trông giống một con số tám, hai đầu tròn nối với nhau ở chỗ thắt giữa.
+
+**Hình ảnh & chuyển động:** 3D · mặt bằng và mặt đứng cùng lúc, chốt gài vào đúng lỗ.
+
+### Khung 04 — Tự quay   `[71 tiếng · 0:39–0:59]`
+
+**Voice:** Giờ giữ một đầu ở chỗ vừa gài rồi xoay nhẹ đầu kia. Chính hai đầu tròn cho phép mình đổi hướng từng chút ở mỗi mối ghép. Một chỗ chỉ lệch đi một góc nhỏ, nhưng khi nối thêm nhiều viên, cả hàng đã ôm thành một đường cong. Bạn cũng có thể thử xếp những mảnh bìa có hai đầu tròn trên mặt bàn để nhìn ra cách ấy.
+
+**Kiến thức:** Một chỗ chỉ lệch đi một góc nhỏ, nhưng khi nối thêm nhiều viên, cả hàng đã ôm thành một đường cong.
+
+**Hình ảnh & chuyển động:** Tự quay · mảnh bìa hình số tám, dùng ghim mô hình cho phép xoay.
+
+### Khung 05 — Phim   `[75 tiếng · 0:59–1:21]`
+
+**Voice:** Làm ra một viên kính có đường đi vòng vèo như vậy bằng cách nào? Trong chiếc máy in của nhóm nghiên cứu có một lò làm nóng thủy tinh. Khi vật liệu đủ mềm để chảy qua đầu in, đầu in đi theo một đường đã định rồi đặt thêm lớp mới lên trên. Bạn để ý những đường gờ nhỏ chạy vòng quanh thành viên gạch, mỗi đường ghi lại một lượt đi.
+
+**Kiến thức:** Khi vật liệu đủ mềm để chảy qua đầu in, đầu in đi theo một đường đã định rồi đặt thêm lớp mới lên trên.
+
+**Hình ảnh & chuyển động:** Phim · máy in G3DP3 trên trang MIT, chuyển cận sang đường gờ mẫu.
+
+### Khung 06 — Cắt lớp   `[68 tiếng · 1:21–1:40]`
+
+**Voice:** Nhưng nếu đem hai mặt kính cứng tì trực tiếp lên nhau, một chỗ gồ nhỏ có thể bị ép rất mạnh. Người ta đặt thêm vật liệu ở giữa để hạn chế trầy xước và nứt. Lớp ngăn ấy còn phải lấy ra được. Nếu dán chết mọi thứ với nhau, công sức làm hai cái chốt để hôm sau tháo bức tường lại thành công cốc.
+
+**Kiến thức:** Nếu dán chết mọi thứ với nhau, công sức làm hai cái chốt để hôm sau tháo bức tường lại thành công cốc.
+
+**Hình ảnh & chuyển động:** Cắt lớp · tách lớp đệm ra khỏi hai viên, tránh vẽ thành vữa gắn chết.
+
+### Khung 07 — Thật   `[67 tiếng · 1:40–2:00]`
+
+**Voice:** Đến phép thử mình lo nhất. Họ đặt viên gạch vào máy và ép. Mẫu tốt nhất, có phần khóa được chế tạo riêng rồi gắn vào viên in, chịu được áp suất nén tương đương những khối bê tông dùng để so sánh. Bạn vẫn cần những thử nghiệm khác nếu muốn biết cả bức tường chịu được cú va ngang hay gió lớn đến đâu.
+
+**Kiến thức:** Không đồng nhất chịu nén của viên đơn với an toàn va đập hay công trình đã được chứng nhận.
+
+**Hình ảnh & chuyển động:** Thật · hình ba biến thể viên gạch, sơ đồ lực nén hai mặt.
+
+### Khung 08 — 3D   `[75 tiếng · 2:00–2:21]`
+
+**Voice:** Trở về khoảng sân ban đầu, mình sẽ thử nhấc viên trên cùng trước. Thường nhắc đến tái chế thủy tinh, ta nghĩ tới cảnh chai lọ bị đập nhỏ rồi đưa vào lò nấu lại. Ở đây, nếu tháo ra mà các viên vẫn còn dùng tốt, mình có thể để cái lò nghỉ thêm một lượt. Vật liệu đổi từ bức tường thẳng thành bức tường cong chỉ bằng cách đổi vị trí.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Hình học khóa chuyển động tương đối và cho xoay từng viên
+
+**Hình ảnh & chuyển động:** 3D · đánh dấu một viên, theo nó từ tường thẳng sang cung tròn.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| Viên dạng số 8 có 2 chốt · mẫu chịu nén tốt nhất đạt áp suất tương đương khối bê tông trong phép thử | [1] |
+
+**Giới hạn cần giữ** — Không đồng nhất chịu nén của viên đơn với an toàn va đập hay công trình đã được chứng nhận.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT · 20.09.2024 · Engineers 3D print sturdy glass bricks for building structures · MIT News · Massachusetts Institute of Technology | https://news.mit.edu/2024/engineers-3d-print-sturdy-glass-bricks-building-structures-0920 |
