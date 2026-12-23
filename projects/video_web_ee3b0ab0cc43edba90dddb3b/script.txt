@@ -1,0 +1,155 @@
+# Trứng cá chia đôi, sao lòng đỏ vẫn nguyên? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #01 · Ở lần phân chia đầu của cá ngựa vằn, dây co tạo rãnh ở phần chóp rồi màng gấp vào, bám nhau thành vách phía trên khối noãn hoàng.
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+Sinh học phát triển  ·  94/100 theo Ranking V2  ·  474 tiếng  ·  Khoảng 2:19
+
+**Mạch kể** — Quan sát viên trứng từ trên xuống, rồi quay sang bên để phát hiện phần bị khuất. Một vạch trên mặt có thể gần như đứng yên trong lúc vách ở dưới vẫn dài ra.
+
+**Ý chính** — Ở lần phân chia đầu của cá ngựa vằn, dây co tạo rãnh ở phần chóp rồi màng gấp vào, bám nhau thành vách phía trên khối noãn hoàng.
+
+**Bố cục** — Hai góc máy → Giọt trên quả nho → Miệng rãnh đứng yên → Đặt bút lại.
+
+**Màu và góc máy** — Phần chóp xanh ngọc, noãn hoàng vàng hổ phách, vùng áp màng tím. Khóa tâm quả trứng khi đổi góc.
+
+**Lời đọc** — Đọc theo các dòng Voice. Thời gian tính theo 3,5 tiếng mỗi giây và 0,5 giây nghỉ mỗi khung. Căn lại sau khi có bản thu.
+
+### Khung 01 — Hai góc máy   `[49 tiếng · 0:00–0:15]`
+
+**Voice:** Có một quả trứng cá và hai người ngồi đếm tế bào. Người nhìn từ trên xuống bảo “Hai rồi!” Người nhìn ngang chỉ vào khối tròn bên dưới, bảo “Vẫn còn nguyên đây mà!” Nếu là bạn, bạn sẽ đặt nét bút chia đôi quả trứng ở đâu?
+
+**Kiến thức:** Hai góc cho thấy hai phần khác nhau của cùng phôi, đối chiếu Hình 1 [1].
+
+**Hình ảnh & chuyển động:** Khóa hai khung hình của cùng một thời điểm. Nhìn từ đỉnh thấy hai múi, góc ngang lộ khối vàng nguyên dưới chân. Nét bút chờ ở đường giữa.
+**Góc máy:** Cận từ đỉnh rồi nghiêng ngang
+**Chữ trên hình:** Một hay hai?
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 02 — Nét bút thừa   `[56 tiếng · 0:15–0:31]`
+
+**Voice:** Thử lấy bút vẽ tiếp cái rãnh ở giữa nhé. Nếu cứ kéo một đường thẳng xuống tận đáy, bạn sẽ được hai nửa quả trứng rất đẹp. Mỗi nửa có một phần lòng đỏ. Bây giờ cho hình chạy tiếp. Đến sát lòng đỏ, đường chia lại dừng. Nó dừng đúng chỗ ấy vì sao?
+
+**Kiến thức:** Lần phân chia đầu chỉ diễn ra ở phần chóp [1, 2].
+
+**Hình ảnh & chuyển động:** Trên bản vẽ, nét đứt thử đi xuyên khối vàng. Tua ngược nét sai. Đặt hình đúng bên cạnh rồi hạ bút đến đường tiếp giáp.
+**Góc máy:** Mặt cắt cố định
+**Chữ trên hình:** Dừng ở đâu?
+**Công thức:** —
+**Âm thanh:** suck nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 03 — Giọt trên quả nho   `[58 tiếng · 0:31–0:48]`
+
+**Voice:** Đây là trứng cá ngựa vằn vừa thụ tinh. Khối tròn chiếm gần hết quả trứng là phần lòng đỏ, còn gọi là noãn hoàng. Đó là kho thức ăn của phôi. Bạn nhìn lên trên một chút. Có một cái chóp trong veo, nom như giọt nước đọng trên quả nho. Chính chóp ấy đang chia đôi.
+
+**Kiến thức:** Khối noãn hoàng lớn cung cấp dinh dưỡng cho phôi [2].
+
+**Hình ảnh & chuyển động:** Từ ảnh hiển vi thật ở Hình 1, nối sang mặt cắt vẽ theo đường biên. Rọi phần trên trước khi tắt màu bối cảnh. Giữ ảnh gốc tách biệt với sơ đồ.
+**Góc máy:** Trượt sát viền trên
+**Chữ trên hình:** Chóp phôi · Noãn hoàng
+**Công thức:** —
+**Âm thanh:** shimmer nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** core.tu_lieu + vector_layer
+
+### Khung 04 — Sợi dây của túi   `[56 tiếng · 0:48–1:05]`
+
+**Voice:** Mình từng hình dung tế bào tự chia giống như lúc mình kéo dây rút miệng túi. Sợi dây chạy một vòng, càng kéo thì cái lỗ ở giữa càng nhỏ. Nhưng thử luồn sợi dây ấy quanh cả quả trứng xem. Siết đến cùng, mình sẽ thắt luôn cả kho thức ăn ở phía dưới.
+
+**Kiến thức:** Dây rút minh họa kiểu co vòng. Ở phôi này dây co là một cung [2].
+
+**Hình ảnh & chuyển động:** Thu miệng một chiếc túi vải. Chuyển đường dây kín sang hình trứng rồi dừng trước khi siết. Cung trên phát sáng để thay vòng kín.
+**Góc máy:** Từ trên xuống
+**Chữ trên hình:** Vòng kín?
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 05 — Cung co lại   `[67 tiếng · 1:05–1:24]`
+
+**Voice:** Qua kính hiển vi, các nhà nghiên cứu thấy một sợi dây tí hon hiện ra ở trên chóp. Dây này dệt từ những sợi đạm có thể co lại. Nó chỉ ôm thành một cung. Khi cung ấy co, mặt chóp lõm xuống. Các sợi xung quanh dạt ra, giúp dây bớt bị níu lại. Cái rãnh lan sang hai bên, tới chỗ gặp lòng đỏ.
+
+**Kiến thức:** Sự co của bó actomyosin và chuyển động của mạng xung quanh giúp rãnh tiến vào [1, 2].
+
+**Hình ảnh & chuyển động:** Hai đầu cung lan về rìa chóp. Dòng sợi mảnh bên cạnh hướng ra xa sợi chính. Hạ đáy rãnh, giữ noãn hoàng tròn.
+**Góc máy:** Nghiêng ba phần tư
+**Chữ trên hình:** Dây co
+**Công thức:** —
+**Âm thanh:** riser nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 06 — Miệng rãnh đứng yên   `[60 tiếng · 1:24–1:42]`
+
+**Voice:** Giờ đến đoạn dễ bỏ lỡ nhất. Cứ nhìn miệng rãnh, bạn sẽ thấy nó gần như đứng yên rồi. Nhưng thử xoay sang nhìn mặt cắt. Có một đường rất mảnh ở đáy rãnh vẫn đang dài dần xuống dưới. Lúc này, rãnh ở trên mặt gần như đã tạo xong. Đến lượt cái vách phía dưới lớn lên.
+
+**Kiến thức:** Giai đoạn sau, phần lõm ngoài ít thay đổi nhưng màng tiếp tục gập vào [1, 2].
+
+**Hình ảnh & chuyển động:** Dùng cặp ảnh ở Hình 6 của [1] nếu đủ quyền. Đặt một dấu cố định ở đáy rãnh quan sát từ ngoài và một chấm đi cùng mép vách phía trong. Không di chuyển cả hai cùng lúc.
+**Góc máy:** Đổi từ đỉnh sang lát cắt
+**Chữ trên hình:** Rãnh · Vách
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** core.tu_lieu + vector_layer
+
+### Khung 07 — Hai bàn tay   `[65 tiếng · 1:42–2:01]`
+
+**Voice:** Bạn dựng hai bàn tay đối diện nhau, cho mấy đầu ngón tay chạm trước. Giờ áp dần hai bàn tay vào nhau, từ đầu ngón xuống đến cổ tay. Bạn thấy chỗ hai bàn tay dính sát cứ dài ra chứ? Hai bên màng ở đáy rãnh cũng gập vào, gặp nhau rồi bám lấy nhau, tạo thành một vách ngăn ngày càng sâu.
+
+**Kiến thức:** Sự bám dính qua cadherin góp phần tạo vách kép. Bàn tay minh họa diện tích tiếp xúc [1].
+
+**Hình ảnh & chuyển động:** Hai bàn tay chạm đầu ngón rồi áp dần xuống. Nối đúng phần đã áp sát sang hai nếp màng. Tô tím từ trên xuống khi hai mặt tiếp xúc.
+**Góc máy:** Ngang tầm bàn tay
+**Chữ trên hình:** Hai mặt bám nhau
+**Công thức:** —
+**Âm thanh:** pop nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 08 — Đặt bút lại   `[63 tiếng · 2:01–2:19]`
+
+**Voice:** Quay lại hai góc máy lúc đầu. Bây giờ, nếu mình hỏi có mấy phần, bạn phải hỏi lại mình đang đếm cái gì. Đếm những tế bào vừa hình thành trên chóp, có hai. Đếm kho thức ăn dưới chân chúng, vẫn chỉ có một. Thế nên, muốn vẽ đúng đường chia đôi, bạn chỉ cần nhấc bút lên sớm một chút.
+
+**Kiến thức:** Hai phần ở chóp cùng nằm trên khối noãn hoàng vẫn nguyên [1, 2].
+
+**Hình ảnh & chuyển động:** Lặp cú mở, bút vẽ lại lần nữa rồi nhấc lên ở chỗ tiếp giáp. Hai phần trên nhấp sáng lần lượt, phần vàng chỉ sáng một lần, không vẽ đáy kín.
+**Góc máy:** Lùi về toàn quả trứng
+**Chữ trên hình:** Hai tế bào · Một kho chung
+**Công thức:** —
+**Âm thanh:** ding nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+## Số liệu và điều kiện
+
+| Đại lượng | Kết quả | Nguồn | Trạng thái |
+|---|---|---|---|
+| Hai giai đoạn | Tạo rãnh, sau đó màng gập vào và bám dính | 1, 2 | Đã đối chiếu |
+| Cuối lần phân chia đầu | Hai phần ở chóp, một khối noãn hoàng chung | 1, 2 | Đã đối chiếu |
+
+## Hiểu sai cần tránh
+
+Giữ nguyên khối noãn hoàng và đường thông ở đáy. Chỉ bàn lần phân chia đầu của cá ngựa vằn. Sợi dây và khóa kéo là ví dụ hình học, không có chiếc khóa thật trong tế bào.
+
+## Tư liệu thật dự kiến
+
+Ưu tiên ảnh hiển vi ở Hình 1 của [1]. Bài báo ghi CC BY 4.0. Kiểm riêng ghi công từng phần và các phim bổ sung 2–4, 15 trước khi trích. Chỉ dùng phần được cấp phép, ghi Tong, Li và cộng sự, DOI, giấy phép và cách cắt. GIF ở trang tin ISTA dùng đối chiếu.
+
+## Căn cứ xếp hạng
+
+Bảng ngày 22/12/2026, đề xuất số 1. Giữ nguyên điểm của đề tài “Trứng cá chia đôi, sao lòng đỏ vẫn nguyên?”.
+
+- Khoa học 29/30 — Dây actomyosin co rồi màng gấp vào nhờ cadherin
+- Tò mò 19/20 — Trứng phân chia nhưng khối noãn hoàng vẫn nguyên
+- Tin cậy 18/20 — Ảnh huỳnh quang, can thiệp cơ học và mô hình trên phôi cá ngựa vằn
+- Hình ảnh 15/15 — Quan sát được rãnh phân chia qua hai giai đoạn
+- Dễ giải thích 8/10 — Một chuỗi co kéo rồi bám dính, cần giản lược cấu trúc tế bào
+- Tính mới 5/5 — Công bố ngày 21/12/2026 làm rõ cơ chế chuyển giai đoạn
+## Bảng nguồn
+
+Đối chiếu ngày 23/12/2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | Tong, Li và cộng sự · Nature Cell Biology · 21/12/2026 · Hình 1, 6 và phim bổ sung · Khung 1–8 | https://www.nature.com/articles/s41556-026-02116-2 |
+| 2 | ISTA · The Mechanics of a Beginning · 21/12/2026 · Khung 1–8 | https://ista.ac.at/en/news/the-mechanics-of-a-beginning/ |

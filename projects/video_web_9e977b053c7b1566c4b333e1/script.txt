@@ -1,0 +1,156 @@
+# Vì sao kính thiên văn phải che mất ngôi sao đang ngắm? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #02 · Mặt nạ chặn phần sáng chính, hai gương điều chỉnh hình dạng để giảm ánh sao còn lọt vào vùng tìm hành tinh.
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+Thiên văn và quang học  ·  93/100 theo Ranking V2  ·  473 tiếng  ·  Khoảng 2:19
+
+**Mạch kể** — Đố người xem tìm một đốm sáng cạnh đèn pha. Sau đó cho họ nhìn đúng vùng tối mà nhóm nghiên cứu đã mất hàng chục lượt chỉnh để tạo ra.
+
+**Ý chính** — Mặt nạ chặn phần sáng chính, hai gương điều chỉnh hình dạng để giảm ánh sao còn lọt vào vùng tìm hành tinh.
+
+**Bố cục** — Đèn pha → Mục tiêu kỳ lạ → Mặt gương đổi hình → Điểm đáng nhìn.
+
+**Màu và góc máy** — Đèn trắng, chấm cam và các tia hiệu chỉnh lam. Giữ tỉ lệ khung hình của chuỗi ảnh NASA, dành khoảng trống ở trên cho lời.
+
+**Lời đọc** — Đọc theo các dòng Voice. Thời gian tính theo 3,5 tiếng mỗi giây và 0,5 giây nghỉ mỗi khung. Căn lại sau khi có bản thu.
+
+### Khung 01 — Đèn pha   `[49 tiếng · 0:00–0:15]`
+
+**Voice:** Bạn thấy chấm sáng bé xíu cạnh đèn pha bên trái không? Mình che đèn lại nhé. Thấy rồi chứ? Cái chấm ấy sáng suốt từ đầu. Giờ mình bỏ tay ra, và lần này cho bạn hẳn một chiếc kính thiên văn. Bạn định phóng to chỗ nào?
+
+**Kiến thức:** Ví dụ về độ tương phản, không quy đổi khoảng cách đèn thành số đo thiên văn [1].
+
+**Hình ảnh & chuyển động:** Giữ độ sáng chấm cam cố định cạnh đèn trái. Một tấm bìa che đúng đèn rồi nhấc lên, để người xem tự bắt được chấm.
+**Góc máy:** Chính diện, khóa phơi sáng
+**Chữ trên hình:** Chấm sáng ở đâu?
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 02 — Phóng to chỗ lóa   `[60 tiếng · 0:15–0:32]`
+
+**Voice:** Mình thử phóng to ngay chỗ vừa thấy cái chấm. Rắc rối là mảng sáng lóa cũng to theo. Mà ngoài vũ trụ, tình thế còn khó hơn rất nhiều. Một ngôi sao có thể sáng gấp hàng trăm triệu lần hành tinh đang quay quanh nó. Chỉ cần một chút ánh sao tràn sang, hành tinh đã chìm nghỉm.
+
+**Kiến thức:** Sao có thể sáng gấp hàng trăm triệu lần hành tinh đồng hành [1].
+
+**Hình ảnh & chuyển động:** Phóng cùng lúc điểm nhỏ và quầng trắng trên ảnh. Thu đèn thành sao trên bản vẽ riêng và cho chấm lệch cạnh nó.
+**Góc máy:** Tiến vào vùng đã chọn
+**Chữ trên hình:** Chói gấp hàng trăm triệu lần
+**Công thức:** —
+**Âm thanh:** whoosh nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 03 — Mục tiêu kỳ lạ   `[60 tiếng · 0:32–0:50]`
+
+**Voice:** Đây là ngôi sao mà nhóm vận hành kính thiên văn Roman chọn để thử. Ngôi sao này tên là Beta Carinae. Có điều này mới lạ. Họ muốn tập chụp hành tinh, nhưng lại thích ngôi sao này vì đến hôm ấy, chưa ai biết có hành tinh nào quanh nó cả. Lát nữa bạn sẽ thấy vì sao.
+
+**Kiến thức:** Khi công bố, đây là sao sáng và chưa biết có hành tinh, thuận tiện cho lần thử đầu [1].
+
+**Hình ảnh & chuyển động:** Đưa ảnh mở chuỗi của Roman lên khung dọc. Để hình thật không có chấm cam. Chuyển sang hình kính để xác định thiết bị quan sát.
+**Góc máy:** Cố định tâm sao
+**Chữ trên hình:** Beta Carinae
+**Công thức:** —
+**Âm thanh:** shimmer nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** core.tu_lieu + vector_layer
+
+### Khung 04 — Tấm chắn   `[69 tiếng · 0:50–1:10]`
+
+**Voice:** Đầu tiên, họ làm gần giống bàn tay mình lúc nãy. Bên trong kính có những tấm chắn được đặt rất chính xác. Ánh sáng đến từ chính giữa bị chặn đi phần lớn. Ánh sáng đến từ một điểm lệch sang bên, như vị trí một hành tinh, vẫn có đường đi tiếp tới máy ảnh. Mình tưởng che đến đấy là có thể bấm máy được rồi.
+
+**Kiến thức:** Hệ mặt nạ và quang học làm giảm sáng sao, giữ ánh sáng ở góc lệch phù hợp [2].
+
+**Hình ảnh & chuyển động:** Hai chùm tia đi từ các hướng khác nhau qua hệ quang. Ở mặt phẳng ảnh, tia giữa gặp mặt nạ, chùm lệch vẫn đi tiếp.
+**Góc máy:** Cắt dọc đường truyền
+**Chữ trên hình:** Mặt nạ che sao
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer
+
+### Khung 05 — Đốm còn sót   `[57 tiếng · 1:10–1:27]`
+
+**Voice:** Nhưng bạn nhìn những đốm sáng còn sót lại này. Chúng ở đâu ra? Ánh sáng có tính chất sóng. Khi đi qua mép một vật cản, nó có thể lan cả vào vùng khuất. Chỉ một sai lệch cực nhỏ trên mặt gương cũng làm ánh sao lọt sang đúng nơi mình muốn tìm hành tinh.
+
+**Kiến thức:** Nhiễu xạ và sai lệch quang học góp phần tạo phần sáng dư [2].
+
+**Hình ảnh & chuyển động:** Phóng mép tấm chắn rồi lần theo dải sóng bị loe. Một gợn trên mặt gương làm đổi đường tia, chuyển về đốm dư trong chuỗi ảnh.
+**Góc máy:** Cận mép rồi trả ảnh
+**Chữ trên hình:** Ánh sao còn lọt
+**Công thức:** —
+**Âm thanh:** Giữ lời rõ, không thêm hiệu ứng.
+**Tham chiếu engine:** vector_layer
+
+### Khung 06 — Mặt gương đổi hình   `[58 tiếng · 1:27–1:44]`
+
+**Voice:** Muốn dọn mấy đốm ấy, các kỹ sư dùng hai chiếc gương có thể đổi hình. Mỗi chiếc chỉ rộng chừng năm xăng ti mét, vậy mà phía sau có hơn một nghìn sáu trăm bộ phận tí hon có thể đẩy từng chỗ trên mặt gương. Chỉnh một chút, đường đi của ánh sáng thay đổi theo.
+
+**Kiến thức:** Thông số cho từng gương biến dạng, không cộng hai gương [2].
+
+**Hình ảnh & chuyển động:** Cho thấy hai gương. Đặt thước ngang một gương, lật mặt sau rồi phóng một cụm điểm điều khiển. Thay đổi độ cong thật nhỏ và cập nhật đường tia.
+**Góc máy:** Cận từ mặt sau
+**Chữ trên hình:** 5 cm · Hơn 1.600 điểm chỉnh
+**Công thức:** —
+**Âm thanh:** pop nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer + Mesh3D
+
+### Khung 07 — Tua nhanh hàng chục giờ   `[57 tiếng · 1:44–2:01]`
+
+**Voice:** Họ chụp một tấm, xem ánh sao còn lọt vào đâu, chỉnh gương, rồi chụp lại. Mỗi lượt mất khoảng một giờ. Bạn đang nhìn kết quả của hàng chục lượt như thế, tua thật nhanh. Cuối cùng, cứ một triệu phần ánh sáng ban đầu của ngôi sao, phần lọt qua còn chưa đến một phần.
+
+**Kiến thức:** Từ mức chặn hơn 99,9999% suy ra phần dư dưới một phần triệu. Lưới chỉ diễn giải tỉ lệ [1].
+
+**Hình ảnh & chuyển động:** Dùng chuỗi quan sát thật trong [1] theo đúng thứ tự, khóa vị trí. Tách ra một lưới một nghìn hàng và một nghìn cột trên đồ họa, phóng đến một ô làm mốc so sánh.
+**Góc máy:** Khóa ảnh, sau đó phóng lưới
+**Chữ trên hình:** Còn dưới 1 phần triệu
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** core.tu_lieu + vector_layer
+
+### Khung 08 — Điểm đáng nhìn   `[63 tiếng · 2:01–2:19]`
+
+**Voice:** Vậy hành tinh đâu? Lần này, vùng tối ấy chính là thứ họ cần chụp. Chọn một ngôi sao chưa thấy hành tinh đi kèm giúp họ đỡ phải phân vân, đốm sáng còn dư là ánh chói hay một hành tinh thật. Còn lần sau, khi chĩa kính về một ngôi sao khác, chính khoảng tối này là chỗ đáng nhìn nhất.
+
+**Kiến thức:** Đây là kết quả thử giảm chói, chưa có phát hiện hành tinh quanh sao này [1].
+
+**Hình ảnh & chuyển động:** Lặp chiếc đèn và chấm cam một nhịp rồi cắt hẳn sang ảnh cuối. Khoanh nhẹ vùng tối xung quanh sao, không trỏ vào bất kỳ đốm sáng nào.
+**Góc máy:** Lùi chậm
+**Chữ trên hình:** Vùng tìm hành tinh
+**Công thức:** —
+**Âm thanh:** ding nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** core.tu_lieu + vector_layer
+
+## Số liệu và điều kiện
+
+| Đại lượng | Kết quả | Nguồn | Trạng thái |
+|---|---|---|---|
+| Ánh sáng sao bị chặn | Hơn 99,9999% trong lần thử. Quy đổi còn dưới một phần triệu | 1 | Đã đối chiếu |
+| Gương điều chỉnh | 2 gương, mỗi gương rộng khoảng 5 cm, hơn 1.600 bộ truyền động mỗi gương | 2 | Đã đối chiếu |
+| Quy trình | Hàng chục lượt, khoảng một giờ mỗi lượt | 1 | Đã đối chiếu |
+
+## Hiểu sai cần tránh
+
+Beta Carinae chưa có hành tinh nào được biết vào thời điểm công bố. Chấm nhỏ trong phần giải thích chỉ xuất hiện trên sân khấu đèn, tách hẳn khỏi ảnh quan sát. Tỉ lệ chặn sáng không đo độ mờ của hành tinh.
+
+## Tư liệu thật dự kiến
+
+Chuỗi quan sát trong [1], ưu tiên bản không nhạc. Ghi NASA, JPL, Caltech/IPAC, STScI. Xử lý ảnh Garreth Ruane, Joon Seo, Robert Hurt theo đúng bản sử dụng. Kiểm điều khoản của từng tệp, không gắn hành tinh vào dữ liệu thật.
+
+## Căn cứ xếp hạng
+
+Bảng ngày 20/12/2026, đề xuất số 1. Giữ nguyên điểm của đề tài “Vì sao kính thiên văn phải che sao?”.
+
+- Khoa học 28/30 — Mặt nạ và gương biến dạng xử lý ánh sao lọt qua
+- Tò mò 18/20 — Muốn thấy vật mờ lại phải che nguồn sáng nhất
+- Tin cậy 19/20 — NASA công bố chuỗi ảnh thử nghiệm Beta Carinae ngày 07/12/2026
+- Hình ảnh 15/15 — Ảnh thật thể hiện vùng chói giảm dần qua từng lần hiệu chỉnh
+- Dễ giải thích 8/10 — Một mạch từ ánh sáng lấn át đến hiệu chỉnh quang học
+- Tính mới 5/5 — Bằng chứng trực tiếp từ thiết bị che sao điều chỉnh được trên không gian
+## Bảng nguồn
+
+Đối chiếu ngày 23/12/2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | NASA Goddard · Roman quan sát Beta Carinae · 07/12/2026 · Khung 1, 3, 6–8 | https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/ |
+| 2 | NASA · Coronagraph Systems · Cấu tạo thiết bị, truy cập 23/12/2026 · Khung 2–6 | https://science.nasa.gov/mission/roman-space-telescope/coronagraph-systems/ |
