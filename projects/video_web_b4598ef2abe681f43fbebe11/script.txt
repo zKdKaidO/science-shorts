@@ -1,0 +1,90 @@
+# Nước triều đổi hướng, vì sao vệ tinh đo từ trường cũng nhận ra? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #47 · Dòng nước dẫn điện chuyển động ngang từ trường tạo dòng điện và tín hiệu từ phụ
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Thời lượng dự kiến** 2:23 theo nhịp 20 phim gần nhất · 497 tiếng · 8 khung. Dự trù theo quy tắc 3,5 tiếng/giây và 0,5 giây mỗi khung là 2:26.
+
+**Ý chính** — Dòng nước dẫn điện chuyển động ngang từ trường tạo dòng điện và tín hiệu từ phụ.
+
+### Khung 01 — Tư liệu   `[42 tiếng · 0:00–0:12]`
+
+**Voice:** Mình có hai bản ghi, một bản của máy theo dõi dòng triều ngoài biển, bản kia của một thiết bị trên quỹ đạo cách mặt nước gần năm trăm cây số. Mình che tên máy thứ hai lại để bạn đoán.
+
+**Kiến thức:** Câu hỏi mở · Nước triều đổi hướng, vì sao vệ tinh đo từ trường cũng nhận ra?
+
+**Hình ảnh & chuyển động:** Tư liệu · ba vệ tinh Swarm trong đồ họa ESA, đường tín hiệu minh họa.
+
+### Khung 02 — Đồ thị   `[32 tiếng · 0:12–0:21]`
+
+**Voice:** Nó bắt được một tín hiệu thay đổi theo nhịp triều, dù chẳng chụp ảnh hay đo độ cao sóng nước. Thứ nó đo suốt chuyến bay là từ trường Trái Đất.
+
+**Kiến thức:** Điều cần giải thích · Dòng nước dẫn điện chuyển động ngang từ trường tạo dòng điện và tín hiệu từ phụ
+
+**Hình ảnh & chuyển động:** Đồ thị · giữ nhịp lên xuống của triều, hé tên đại lượng từ trường sau khi đã thấy chu kỳ.
+
+### Khung 03 — Tự quay   `[71 tiếng · 0:21–0:42]`
+
+**Voice:** Thường khi nói tới từ trường, ta nghĩ ngay tới chiếc kim la bàn và vùng kim loại lỏng rất sâu bên trong Trái Đất. Vậy giữa cái kim ấy với một cốc nước biển có mối liên hệ nào? Mình phóng lớn cốc nước ra. Trong đó có rất nhiều hạt mang điện trái dấu đang chuyển động, do các muối hòa tan tạo thành. Nước biển dẫn được điện.
+
+**Kiến thức:** Thường khi nói tới từ trường, ta nghĩ ngay tới chiếc kim la bàn và vùng kim loại lỏng rất sâu bên trong Trái Đất.
+
+**Hình ảnh & chuyển động:** Tự quay · cốc nước bên la bàn, không cho kim tự quay, phóng đại ion.
+
+### Khung 04 — 3D   `[72 tiếng · 0:42–1:02]`
+
+**Voice:** Giờ trả cốc nước ra một eo biển rộng. Dòng triều đang kéo cả khối nước đi, mang theo các hạt điện tích. Khi chúng chuyển động cắt ngang từ trường của Trái Đất, lực từ tác động lên hạt dương và hạt âm theo hai chiều ngược nhau. Bạn nhìn hai chấm màu này. Chúng cùng trôi theo dòng nước, nhưng lại có xu hướng lệch về hai bên khác nhau.
+
+**Kiến thức:** Khi chúng chuyển động cắt ngang từ trường của Trái Đất, lực từ tác động lên hạt dương và hạt âm theo hai chiều ngược nhau.
+
+**Hình ảnh & chuyển động:** 3D · chọn từ trường thẳng đứng trong ví dụ, hai hướng lệch đúng quy tắc.
+
+### Khung 05 — Mô hình   `[66 tiếng · 1:02–1:21]`
+
+**Voice:** Trong vùng biển dẫn điện có những đường cho dòng điện yếu chạy thành vòng. Mà quanh một dòng điện lại xuất hiện từ trường. Vậy ngoài từ trường sẵn có đang đi xuyên qua nước, bây giờ còn thêm một phần từ trường nhỏ xíu do chính nước chuyển động góp vào. Khi dòng triều đảo chiều, phần tín hiệu ấy cũng thay đổi theo.
+
+**Kiến thức:** Vậy ngoài từ trường sẵn có đang đi xuyên qua nước, bây giờ còn thêm một phần từ trường nhỏ xíu do chính nước chuyển động góp vào.
+
+**Hình ảnh & chuyển động:** Mô hình · đảo dòng nước rồi đổi chiều phần trường do dòng điện, giữ trường nền.
+
+### Khung 06 — Âm thanh   `[72 tiếng · 1:21–1:42]`
+
+**Voice:** Rắc rối là máy đo trên vệ tinh nhận tất cả cùng lúc. Có tín hiệu mạnh từ sâu bên trong hành tinh, có phần do đá trong lớp vỏ, có cả những nhiễu động liên quan đến Mặt Trời. Mình thử đặt một tiếng tích tắc bé xíu vào giữa một căn phòng đông người. Muốn nghe ra nó, sẽ dễ hơn nếu ta biết trước phải chờ đúng nhịp nào.
+
+**Kiến thức:** Có tín hiệu mạnh từ sâu bên trong hành tinh, có phần do đá trong lớp vỏ, có cả những nhiễu động liên quan đến Mặt Trời.
+
+**Hình ảnh & chuyển động:** Âm thanh · tích tắc minh họa, ghi rõ dữ liệu từ trường không phải âm thật.
+
+### Khung 07 — Dữ liệu   `[70 tiếng · 1:42–2:02]`
+
+**Voice:** Thủy triều có những nhịp mà người ta tính được. Nhóm nghiên cứu dùng dữ liệu qua nhiều năm của ba vệ tinh để tách phần biến đổi rất yếu ấy. Có một quãng đặc biệt thuận lợi quanh năm hai nghìn không trăm mười bảy, khi Mặt Trời tương đối yên. Tiếng ồn trong căn phòng tưởng tượng nhỏ xuống, dấu hiệu của đại dương dễ nhận ra hơn.
+
+**Kiến thức:** Đo tín hiệu từ yếu theo nhịp triều. Suy nhiệt độ và độ mặn dài hạn vẫn là hướng nghiên cứu.
+
+**Hình ảnh & chuyển động:** Dữ liệu · dùng minh họa tín hiệu triều ESA, chỉ rõ giai đoạn ít nhiễu.
+
+### Khung 08 — Ghép   `[72 tiếng · 2:02–2:23]`
+
+**Voice:** Phép đo còn phụ thuộc vào độ dẫn điện của cả cột nước. Độ mặn và nhiệt độ đều có thể ảnh hưởng đến chuyện đó. Muốn dùng nó để theo dõi những thay đổi lâu dài dưới biển thì còn nhiều việc phải làm. Nhưng với bản ghi thứ hai, bạn đã biết tại sao một chiếc máy đo từ ngoài không gian lại nhận ra lúc dòng nước đổi chiều.
+
+**Kiến thức:** Kết luận trong phạm vi nguồn · Dòng nước dẫn điện chuyển động ngang từ trường tạo dòng điện và tín hiệu từ phụ
+
+**Hình ảnh & chuyển động:** Ghép · trả tên từ kế lên bản ghi, thu lại toàn bộ cột nước.
+
+## Kiểm chứng
+
+| Dữ kiện | Tham khảo |
+|---|---|
+| 3 vệ tinh Swarm · độ cao trong nghiên cứu khoảng 462–511 km · giai đoạn ít nhiễu quanh năm 2017 | [1] |
+
+**Giới hạn cần giữ** — Đo tín hiệu từ yếu theo nhịp triều. Suy nhiệt độ và độ mặn dài hạn vẫn là hướng nghiên cứu.
+
+Ưu tiên xen ảnh hoặc video thật nhận dạng chủ thể với diễn họa giải thích. Tìm trên Wikimedia Commons nếu nguồn nghiên cứu không cho phép dùng. Kiểm giấy phép và ghi công từng tệp. Ghi nhãn ảnh minh họa hoặc mô phỏng khi cần. Không nhận đã quay, đo hoặc thu âm nếu không có bản gốc.
+## Bảng nguồn
+
+Đối chiếu ngày 22.12.2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | ESA Swarm · 22.01.2025 · Swarm detects tidal signatures of our oceans | https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-detects-tidal-signatures-of-our-oceans |
