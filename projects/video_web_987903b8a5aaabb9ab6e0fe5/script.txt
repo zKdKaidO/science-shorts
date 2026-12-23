@@ -1,0 +1,158 @@
+# Đang bơi dưới nước, làm sao robot vỗ cánh bay thẳng lên? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #04 · Cánh mềm uốn nhiều khi chịu lực cản dưới nước và quét rộng hơn trong không khí. Góc thân khi thoát nước giữ đầu cánh khỏi chạm mặt hồ.
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+Cơ học chất lưu và robot  ·  92/100 theo Ranking V2  ·  474 tiếng  ·  Khoảng 2:19
+
+**Mạch kể** — Đóng băng đúng lúc thân đã lên khỏi hồ mà hai đầu cánh còn có thể chạm nước. Cho khán giả chỉnh góc thoát, rồi thử một góc quá dốc.
+
+**Ý chính** — Cánh mềm uốn nhiều khi chịu lực cản dưới nước và quét rộng hơn trong không khí. Góc thân khi thoát nước giữ đầu cánh khỏi chạm mặt hồ.
+
+**Bố cục** — Dưới bụng có gì → Một cái quạt tay → Cú vỗ dễ hụt → Bay luôn.
+
+**Màu và góc máy** — Cắt dọc mặt hồ cố định. Chóp cánh vàng, trục thân trắng, đường nước xanh. Gắn cùng dấu vàng ở mọi góc nhìn.
+
+**Lời đọc** — Đọc theo các dòng Voice. Thời gian tính theo 3,5 tiếng mỗi giây và 0,5 giây nghỉ mỗi khung. Căn lại sau khi có bản thu.
+
+### Khung 01 — Dưới bụng có gì   `[55 tiếng · 0:00–0:16]`
+
+**Voice:** Con robot này đang ở dưới nước. Chỉ một lát nữa, nó sẽ lao lên khỏi mặt hồ rồi bay luôn. Bạn thử tìm xem chân vịt của nó giấu ở đâu nhé. Mình xoay hẳn cái bụng lên cho bạn xem. Trống trơn. Đến một đôi chân để đạp nước nó cũng chẳng có.
+
+**Kiến thức:** Thiết bị dùng cánh đập và đuôi điều khiển được để bơi và bay [1, 2].
+
+**Hình ảnh & chuyển động:** Robot lướt vào khung. Lia dưới thân để thấy hai cánh nằm hai bên và đuôi nhỏ, dừng ngay dưới mặt nước trước khi bật lên.
+**Góc máy:** Từ dưới nhìn lên
+**Chữ trên hình:** Chân vịt ở đâu?
+**Công thức:** —
+**Âm thanh:** whoosh nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer + Mesh3D
+
+### Khung 02 — Con chim gợi ý   `[57 tiếng · 0:16–0:33]`
+
+**Voice:** Ý tưởng đến từ những con chim lặn. Nhìn con chim này trên mặt biển, bạn dễ đoán đôi cánh dùng để làm gì. Nhưng khi lặn đuổi cá, nó vẫn vỗ cánh để bơi. Thế là các kỹ sư muốn biết một đôi cánh làm được cả hai việc ấy thì phải có gì đặc biệt.
+
+**Kiến thức:** Chim lặn dùng cánh để bơi là cảm hứng thiết kế. Ảnh cho thấy loài chim, không phải phép đo [1, 2].
+
+**Hình ảnh & chuyển động:** Cắt sang ảnh chim thật [3]. Nối đường bao thân chim đang nổi sang hình cắt ngang con chim dùng cánh dưới nước, sau đó thay bằng hai cánh của robot.
+**Góc máy:** Ngang mặt hồ
+**Chữ trên hình:** Một đôi cánh
+**Công thức:** —
+**Âm thanh:** shimmer nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** core.tu_lieu + vector_layer + Mesh3D
+
+### Khung 03 — Một cái quạt tay   `[59 tiếng · 0:33–0:50]`
+
+**Voice:** Bạn thử xòe bàn tay, quạt một cái trong không khí. Giờ tưởng tượng làm y hệt như thế khi bàn tay đang chìm trong bể bơi. Muốn quạt nhanh và rộng như cũ, bạn phải gắng sức hơn hẳn. Nếu là một cỗ máy, bạn sẽ phải tính xem động cơ có chịu nổi cú quạt ấy không.
+
+**Kiến thức:** Nước gây tải lên cánh lớn hơn nhiều ở chuyển động tương đương [1].
+
+**Hình ảnh & chuyển động:** Cùng một bàn tay quạt trên mặt bể và dưới nước. Ở nửa dưới, mũi tên sức cản dài hơn khi so cùng kiểu chuyển động.
+**Góc máy:** Từ trên nhìn xuống
+**Chữ trên hình:** Quạt trong nước
+**Công thức:** —
+**Âm thanh:** Giữ lời rõ, không thêm hiệu ứng.
+**Tham chiếu engine:** vector_layer + Mesh3D
+
+### Khung 04 — Chấm vàng   `[63 tiếng · 0:50–1:09]`
+
+**Voice:** Mình chấm màu vàng lên đầu cánh robot. Dưới nước, sức cản lớn làm cánh mềm uốn đi, nên chấm vàng chỉ quét một quãng ngắn. Lên không trung, cánh quét rộng hơn mà vẫn đủ cứng để nâng thân lên. Trong ba cỡ đem thử, đôi cánh có sải tám mươi xăng ti mét làm được cả hai việc rất ổn định.
+
+**Kiến thức:** So sánh biên độ vỗ khi cánh chịu tải khác nhau, không gán toàn bộ thay đổi cho tần số [1, 2].
+
+**Hình ảnh & chuyển động:** Gắn dấu vào đúng chóp cánh. Chồng đường đi của hai lượt vỗ, nhấn khác biệt độ uốn. Tách riêng ba sải cánh rồi giữ lại cỡ giữa.
+**Góc máy:** Ngang chính diện
+**Chữ trên hình:** Dưới nước · Trên không / Sải 80 cm
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer + Mesh3D
+
+### Khung 05 — Đếm một giây   `[62 tiếng · 1:09–1:27]`
+
+**Voice:** Thử đếm cùng mình trong một giây nhé. Khi vỗ khoảng năm lần mỗi giây, con robot này bơi được gần một mét mỗi giây. Trên không, cũng ở nhịp vỗ gần như thế, nó bay được khoảng sáu mét mỗi giây. Bơi được rồi. Bay cũng được rồi. Nhưng ở giữa hai việc ấy còn đúng một cú vỗ rất khó.
+
+**Kiến thức:** Tốc độ điển hình ở nhịp tương tự trong hai môi trường, không phải gia tốc xuyên mặt nước [1].
+
+**Hình ảnh & chuyển động:** Tách thành hai đường đua có chung lưới mét. Cho chạy một giây với bộ đếm năm nhịp. Ghim hai quãng đường trước khi cắt.
+**Góc máy:** Toàn cảnh ngang
+**Chữ trên hình:** Gần 1 m/s · Khoảng 6 m/s
+**Công thức:** —
+**Âm thanh:** tick nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer + Mesh3D
+
+### Khung 06 — Cú vỗ dễ hụt   `[59 tiếng · 1:27–1:44]`
+
+**Voice:** Mình dừng hình ở đây. Mũi đã lên, thân cũng sắp ra khỏi nước. Còn chấm vàng thì sao? Nếu con robot lao lên thoai thoải, lúc cánh vỗ xuống, đầu cánh vẫn có thể đập trở lại mặt hồ. Bạn thử ngẩng mũi nó cao thêm chút nữa xem. Lần này đầu cánh đã có chỗ để quét.
+
+**Kiến thức:** Đủ độ dốc giúp đầu cánh thoát mặt nước trong khi vỗ [1].
+
+**Hình ảnh & chuyển động:** Dừng lúc mũi đã vượt đường nước. Vẽ tiếp quỹ đạo chấm vàng khi thân quá thoải rồi nâng hướng thân và so khoảng hở đầu cánh.
+**Góc máy:** Cận bên, giữ đường hồ ngang
+**Chữ trên hình:** Đầu cánh còn chạm nước?
+**Công thức:** —
+**Âm thanh:** riser nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer + Mesh3D
+
+### Khung 07 — Quá cả góc cần thiết   `[58 tiếng · 1:44–2:02]`
+
+**Voice:** Thế thì cứ dựng thẳng đứng cho chắc, được không? Nhóm nghiên cứu đã thử thay đổi cả góc đuôi lẫn nhịp vỗ. Với mẫu này, thân nghiêng khoảng bảy mươi độ so với mặt nước thì cú thoát diễn ra suôn sẻ. Dốc hơn nữa, nó lại có thể ngửa ra sau rồi rơi tõm xuống hồ.
+
+**Kiến thức:** Góc thoát thuộc mẫu đã thử. Tách góc thân với góc đuôi [1, 2].
+
+**Hình ảnh & chuyển động:** Đặt thước góc tại trục thân. Nâng mũi đến khoảng bảy mươi độ, giữ một nhịp. Cho thử dốc hơn và thấy thân ngửa ra sau.
+**Góc máy:** Ngang tầm hồ
+**Chữ trên hình:** Góc thân khoảng 70°
+**Công thức:** —
+**Âm thanh:** pop nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer + Mesh3D
+
+### Khung 08 — Bay luôn   `[61 tiếng · 2:02–2:19]`
+
+**Voice:** Bây giờ mình cho chạy lại từ nửa mét dưới nước. Cứ nhìn chấm vàng. Quét ngắn, nhô lên, rồi quét rộng ngay trên mặt hồ. Từ nãy mình cứ rủ bạn tìm chân vịt dưới bụng nó. Trong khi thứ giúp nó bơi lên mặt hồ đang ở hai bên sườn, và vẫn đang vỗ khi nó đã bay xa.
+
+**Kiến thức:** Cùng một đôi cánh hoạt động qua hai môi trường, không cần chân đạp mặt nước [1].
+
+**Hình ảnh & chuyển động:** Toàn bộ hành trình liền mạch từ dưới hồ lên trời. Chấm vàng vẽ quỹ đạo rồi mờ đi. Lặp góc nhìn dưới bụng khi máy bay qua đầu.
+**Góc máy:** Máy bám ngang rồi ngước lên
+**Chữ trên hình:** Nửa mét dưới mặt hồ
+**Công thức:** —
+**Âm thanh:** whoosh nhẹ, theo chuyển động chính.
+**Tham chiếu engine:** vector_layer + Mesh3D
+
+## Số liệu và điều kiện
+
+| Đại lượng | Kết quả | Nguồn | Trạng thái |
+|---|---|---|---|
+| Độ sâu khởi đầu | Khoảng nửa mét | 1 | Đã đối chiếu |
+| Sải cánh đã thử | 60, 80 và 100 cm. Cỡ giữa cho chuyển tiếp ổn định | 1 | Đã đối chiếu |
+| Tốc độ trong từng môi trường | Gần 1 m/s dưới nước, khoảng 6 m/s trên không ở nhịp vỗ gần 5 lần/giây | 1 | Đã đối chiếu |
+| Góc thân lúc rời nước | Khoảng 70 độ so với mặt nước trong thử nghiệm | 1, 2 | Đã đối chiếu |
+
+## Hiểu sai cần tránh
+
+Điều kiện thành công thuộc mẫu robot này. Góc của thân khác góc đuôi và góc cánh. Tách lần đo tốc độ trong từng môi trường khỏi khoảnh khắc rời nước. Không gán kết quả cho mọi loài chim.
+
+## Tư liệu thật dự kiến
+
+Dùng [3] làm ảnh loài chim trên mặt biển, ghi tác giả và phần cắt. Tự dựng đường đi của robot theo [1–2]. Ảnh MIT có điều kiện NC-ND. Chỉ xem làm tham khảo. Không cắt video của nhóm nếu chưa có quyền.
+
+## Căn cứ xếp hạng
+
+Bảng ngày 23/12/2026, đề xuất số 1. Giữ nguyên điểm của đề tài “Một đôi cánh sao vừa bơi vừa bay?”.
+
+- Khoa học 28/30 — Độ mềm của cánh làm thay đổi biên độ vỗ giữa nước và không khí
+- Tò mò 19/20 — Cùng một đôi cánh vừa bơi vừa bay
+- Tin cậy 18/20 — Thử nhiều kích thước cánh, tần số và góc đuôi trong bể và ngoài hồ
+- Hình ảnh 15/15 — Thấy rõ lúc đầu cánh thoát khỏi mặt nước
+- Dễ giải thích 9/10 — Theo một cú chuyển từ bơi sang bay
+- Tính mới 3/5 — Nghiên cứu công bố ngày 9/7/2026, bài tổng kết không bổ sung kết quả mới
+## Bảng nguồn
+
+Đối chiếu ngày 23/12/2026. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | MIT News · New flapping robot swims and flies like a diving bird · 09/07/2026 · Khung 1–8 | https://news.mit.edu/2026/new-flapping-robot-swims-and-flies-like-diving-bird-0709 |
+| 2 | Zufferey và cộng sự · Science, DOI 10.1126/science.aeb6744 · 09/07/2026 · Khung 2–8 | https://pubmed.ncbi.nlm.nih.gov/42424459/ |
+| 3 | Bouke ten Cate · Chim hải âu cổ rụt ngoài khơi Na Uy · CC BY 4.0 · Khung 2 | https://commons.wikimedia.org/wiki/File:Papegaaiduiker_-_Atlantic_puffin_-_Fratercula_arctica_2.jpg |
