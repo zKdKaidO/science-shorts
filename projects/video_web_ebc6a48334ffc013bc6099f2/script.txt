@@ -1,0 +1,167 @@
+# Chỉ bấm một lần, ai gõ tiếng chuông thứ hai? — kịch bản (bản 1, chờ duyệt)
+
+Tuyển chọn #01 · Búa chuông điện dùng lá thép và đầu vít làm tiếp điểm tự ngắt. Quán tính đưa búa qua khe cuối, lực đàn hồi đóng mạch cho cú kế tiếp.
+Giữ nguyên lời và tốc độ tự nhiên. Kiểm theo WAV, mỗi bài trên 2 phút, trung bình cả bộ 2 phút 20 giây.
+
+
+**Build From Scratch · Chuông điện** — Bài số 2 trong danh sách thiết bị. Bối cảnh giả định ở một trường học dùng chuông điện cơ kiểu tự ngắt.
+
+**Thời lượng:** Mục tiêu 2 phút 20 giây · 8 khung · 499 tiếng. Mốc cắt dưới đây là dự kiến theo giọng của kênh, cần đo lại trên bản thu.
+
+**Nhịp đọc:** Rủ người xem bấm thử. Ngắt vừa đủ chờ cú gõ thứ hai. Công thức chuẩn 3,5 tiếng mỗi giây và 0,5 giây nghỉ mỗi khung cho khoảng 2 phút 27 giây. Năm bản gần nhất gợi ý khoảng 2 phút 20 giây với cùng giọng. Không tăng tốc ép lời.
+
+**Ranh giới nội dung:** Chỉ xét chuông dùng pin, cuộn dây và búa tự ngắt. Chọn mẫu có va chạm sau khi tiếp điểm mở. Không khái quát cho chuông điện tử hay chuông hai thanh âm. Câu chuyện lớp học là hư cấu. Không hướng dẫn đấu điện lưới hoặc nối tắt pin.
+
+## Bố cục
+
+Từ một tiếng lẻ đến một hồi chuông bằng cùng một ngón tay. Gợi con vít ngay từ đầu. Lần thử cuối kéo dài qua khung 06–08, với hai khe hở cho khán giả tự khám phá.
+
+**Màu cố định:** Nút đỏ, vít màu đồng, lá thép xanh xám, đầu búa bạc, tô sáng đường kín màu vàng. Giữ nguyên trái và phải. Khoảng lặng và tiếng gõ là một phần của câu chuyện. Không đọc ghi chú hay số nguồn thành tiếng.
+
+---
+
+### Khung 01 — Một tiếng rồi im   `[57 tiếng · 0:00–0:16]`
+
+**Voice:** Đến giờ ra chơi rồi. Hôm nay bạn được bấm chuông. Ấn nút đỏ đi. Giữ nguyên nhé. Ơ, hết rồi à? Mấy bạn ngồi bàn cuối còn tưởng ai đánh rơi cái thìa. Mình cần cả một hồi chuông cơ. Trên bàn lại chỉ còn thừa mỗi con vít này. Bạn đoán nó lắp vào đâu?
+
+**Kiến thức:** Chuông điện kiểu gõ đơn chỉ gõ một lần khi đóng mạch và giữ nút. Chuyện lớp học là tình huống hư cấu. [2]
+
+**Hình ảnh & chuyển động:** Ngón tay ở trái ấn nút đỏ theo chiều ngang. Bên phải búa gõ một lần rồi đứng yên. Chờ hẳn một nhịp để khán giả đợi tiếng thứ hai. Học sinh bàn cuối ngó xuống gầm bàn tìm thìa. Trở về bàn gỗ, vít đồng lăn đến sát ngón tay.
+**Góc máy:** Cận nút và vành chuông, kéo nét sang rãnh vít. Giấu mặt sau chuông.
+**Chữ trên hình:** Một lần bấm • Một tiếng
+**Công thức:** —
+**Âm thanh:** Một tiếng chuông ngay sau “Ấn nút đỏ đi”. Để lặng đủ nghe âm tắt trước câu “Ơ”.
+**Tham chiếu engine:** Vật thể 3D, hai lớp tiền cảnh và hậu cảnh
+
+---
+
+### Khung 02 — Tìm chiếc búa   `[60 tiếng · 0:16–0:33]`
+
+**Voice:** Tua lại từ đầu nhé. Nhìn chiếc chuông thật này. Bạn thấy đầu tròn bé xíu ngay sát vành chuông không? Đấy là đầu búa. Mình gắn một đầu búa như thế vào lá thép mỏng. Kéo lá thép sang phải, búa gõ vào chuông. Buông tay ra, lá thép tự bật về chỗ cũ như một chiếc lò xo.
+
+**Kiến thức:** Búa gắn trên cần có tính đàn hồi. Sau khi bỏ lực kéo, cần đưa búa về vị trí nghỉ. [1, 2]
+
+**Hình ảnh & chuyển động:** Tua ngược về bàn trống. Xen ảnh thật [5] khoảng ba giây, giữ rõ đầu tròn ngay bên trái vành chuông, ghi công Auckland Museum. Nối từ đầu tròn sang búa tự vẽ trên lá thép, cố định chân lá ở dưới. Đầu búa ở trên cùng, chuông ở bên phải. Dùng tay kéo và thả. Vít vẫn nằm trên bàn.
+**Góc máy:** Tiến sát đầu búa trên ảnh, nối theo hình tròn sang cùng chi tiết trên bàn.
+**Chữ trên hình:** Đầu búa • Lá thép
+**Công thức:** —
+**Âm thanh:** Một tiếng gõ tay khi chạm, để im ở chiều về.
+**Tham chiếu engine:** core.tu_lieu cho ảnh, hình học biến dạng cho lá thép
+
+---
+
+### Khung 03 — Một bàn tay ở xa   `[67 tiếng · 0:33–0:52]`
+
+**Voice:** Giờ làm sao để bạn đứng tận ngoài hành lang mà vẫn kéo được lá thép này? Mình quấn dây đồng có bọc cách điện quanh một lõi sắt, đặt sát bên phải lá thép. Mình nối cuộn dây với pin qua cái nút đỏ. Bạn ấn thử xem. Dòng điện chạy qua cuộn dây, biến lõi sắt thành nam châm. Lá thép bị hút sang phải.
+
+**Kiến thức:** Dòng điện trong cuộn dây tạo từ trường. Lõi sắt tăng lực hút lên lá thép. Chỉ dùng ký hiệu nguồn pin và cuộn dây phù hợp. [1, 3]
+
+**Hình ảnh & chuyển động:** Đặt cụm cuộn dây bên phải phần giữa lá thép, thấp hơn vành để chừa đường gõ. Giữ đầu búa ở cao. Theo dây đến nút đỏ ngoài hành lang, về pin. Khi nút đóng, tô sáng cả mạch kín, lá thép cong về cực từ, búa gõ một lần.
+**Góc máy:** Lia dọc dây, thu lại để thấy vị trí tương đối của ba bộ phận.
+**Chữ trên hình:** Nam châm điện
+**Công thức:** —
+**Âm thanh:** Một tiếng gõ ở cuối động tác, nối đuôi âm sang khung 04.
+**Tham chiếu engine:** Lớp đường mạch vector kết hợp vật thể 3D
+
+---
+
+### Khung 04 — Bấm đến mỏi tay   `[58 tiếng · 0:52–1:08]`
+
+**Voice:** Vẫn chỉ một tiếng. Bạn thử ấn mạnh hơn xem. Búa vẫn đứng im. Tay bạn còn giữ nút thì nam châm còn hút. Lá thép muốn bật về cũng chịu. Nhả tay thử xem. Búa về rồi. Ấn lần nữa. Thêm một tiếng. Nhanh lên chút nữa nào. Đấy, nghe ra hồi chuông rồi. Mỏi tay chưa?
+
+**Kiến thức:** Khi chưa có tiếp điểm tự ngắt, giữ nút duy trì lực hút. Nhả nút làm dòng điện và lực hút giảm, lá thép hồi lại. [1, 2]
+
+**Hình ảnh & chuyển động:** Giữ nguyên cú gõ cuối khung trước. Ngón tay ấn mạnh hơn sau khi nút đã đóng, không có cú mới. Nhả nút, lá thép hồi lại. Bấm thêm rồi gõ nhịp nhanh bằng tay. Chia đôi hình theo chiều dọc để so ngón tay và búa.
+**Góc máy:** Cùng hướng dịch chuyển trái sang phải. Cố định góc máy để dùng lại ở cuối.
+**Chữ trên hình:** Giữ • Nhả
+**Công thức:** —
+**Âm thanh:** Im khi nhấn mạnh. Sau đó đúng một cú mỗi lần đóng, không thêm tiếng gõ lúc nhả.
+**Tham chiếu engine:** Hai vùng nhìn cùng trục thời gian
+
+---
+
+### Khung 05 — Ngón tay thứ hai   `[58 tiếng · 1:08–1:24]`
+
+**Voice:** Cho hai bên chạy chậm lại nhé. Bên trái là ngón tay bạn. Bên phải là cái búa. Ngón tay tiến, búa tiến. Ngón tay lùi, búa lùi. Khoan đã. Hóa ra mình có sẵn một ngón tay thứ hai ở ngay trong chuông. Thử biến chính lá thép gắn búa thành một cái công tắc xem sao.
+
+**Kiến thức:** Cần búa vừa có thể chuyển động vừa có thể dẫn điện, nên nó có thể làm phần di động của một công tắc. [1]
+
+**Hình ảnh & chuyển động:** Phát chậm nhịp vừa thấy. Dấu chấm trắng trên móng tay và trên búa dịch chuyển cùng hướng, búa theo sau một nhịp rất ngắn. Dừng lúc cả hai đã về. Lần theo lá thép đến mặt sau. Vít đồng còn nằm đúng nơi cũ.
+**Góc máy:** Ghép hai cận cảnh, trượt sang mặt sau lá thép.
+**Chữ trên hình:** Ngón tay thứ hai
+**Công thức:** —
+**Âm thanh:** Hạ tiếng gõ khi chiếu lại. Giữ lời đoán ở tiền cảnh.
+**Tham chiếu engine:** Đánh dấu điểm neo và thay đổi tốc độ phát
+
+---
+
+### Khung 06 — Con vít còn thừa   `[67 tiếng · 1:24–1:43]`
+
+**Voice:** Mình tách đoạn dây về pin làm hai. Một đầu nối với lá thép. Đầu kia nối vào con vít lúc nãy. Vặn vít vào cho vừa chạm lưng lá thép. Giờ đường về pin đi qua đúng chỗ hai miếng kim loại chạm nhau. Bạn ấn nút đỏ nhé. Nam châm hút lá thép. Lá thép rời đầu vít, mạch điện bị ngắt. Khoan, dừng hình!
+
+**Kiến thức:** Tiếp điểm thường đóng mắc nối tiếp nút bấm. Khi cần tách khỏi tiếp điểm, dòng qua cuộn giảm nhanh. Ở mẫu chọn, đường điện mở trước khi búa chạm vành. [1, 2]
+
+**Hình ảnh & chuyển động:** Lúc đã nhả nút, tách đường về pin, đưa một đầu tới chân lá thép và đầu kia tới giá dẫn điện giữ vít bên trái. Không để dây cũ nối tắt. Đầu vít chạm lưng lá khi nghỉ. Theo vòng pin, nút, cuộn, lá, vít, pin. Giữ một lần bấm mới liên tục tới cuối. Chiếu cực chậm khi lá đã lấy đà và rời vít. Dừng ngay trước va chạm.
+**Góc máy:** Cận bên hông thấy đồng thời khe tiếp điểm trái và khe đầu búa bên phải.
+**Chữ trên hình:** Tiếp điểm • Mạch hở
+**Công thức:** —
+**Âm thanh:** Tiếng vặn vít nhỏ. Chưa gõ chuông. Ngắt nền tại câu dừng hình.
+**Tham chiếu engine:** Cắt lớp cơ cấu, đóng băng đúng thời điểm
+
+---
+
+### Khung 07 — Điện ngắt trước tiếng chuông   `[63 tiếng · 1:43–2:01]`
+
+**Voice:** Nhìn kỹ này. Giữa búa và vành chuông vẫn còn một khe nhỏ. Đã ngắt điện rồi thì ai đẩy búa đi nốt đoạn ấy? Bạn thử đẩy một viên bi rồi nhấc ngón tay lên. Viên bi vẫn lăn, đúng không? Đầu búa cũng vậy. Nó đã có đà để đi nốt đoạn cuối. Mình cho chạy tiếp nhé. Nghe thấy chưa?
+
+**Kiến thức:** Quán tính giúp đầu búa tiếp tục đi tới khi lực hút suy giảm. Khe gõ đủ nhỏ ở mẫu này. Viên bi là phép so sánh, búa vẫn chịu lực đàn hồi. [1, 4]
+
+**Hình ảnh & chuyển động:** Giữ nguyên trạng thái khung 06. Ánh sáng lọt giữa đầu búa và vành. Viên bi lăn trên bàn sau khi ngón tay rời ra. Nối bi tròn vào đầu búa, giữ đúng vị trí cũ. Chạy tiếp cho búa chạm vành lúc vít vẫn hở. Nút ngoài hành lang luôn được giữ.
+**Góc máy:** Phóng vào khe phải, lùi đúng góc vừa dừng.
+**Chữ trên hình:** Vẫn còn một khe • Quán tính
+**Công thức:** —
+**Âm thanh:** Cú thứ nhất của lần thử cuối chỉ vang sau “Mình cho chạy tiếp nhé”, trước “Nghe thấy chưa”.
+**Tham chiếu engine:** Đổi cỡ cảnh, ghép theo hình tròn
+
+---
+
+### Khung 08 — Ai bấm lần thứ hai?   `[69 tiếng · 2:01–2:20]`
+
+**Voice:** Lực hút yếu đi, lá thép bật về. Và nó chạm đúng vào đâu? Đầu vít. Mạch lại kín, nam châm lại hút. Đây rồi, tiếng thứ hai. Cứ thế, lá thép tự ngắt rồi lại nối mạch. Bên phải, cái búa gõ liên hồi. Còn bên trái, ngón tay bạn mới bấm đúng một lần. Này, cả lớp ra sân hết rồi. Bạn nhả tay được rồi đấy!
+
+**Kiến thức:** Lá thép hồi về khép tiếp điểm. Nếu nút ngoài còn đóng, pin tiếp tục cấp năng lượng cho chu kỳ mới. Nhả nút ngoài cắt chuỗi tự ngắt. [1, 2]
+
+**Hình ảnh & chuyển động:** Cần bật về chạm đầu vít. Tô sáng lại cả mạch rồi cho búa gõ lần thứ hai. Tăng về tốc độ thật. Trái là một ngón tay giữ yên, phải là búa gõ liên tiếp. Cho thấy cả lớp chạy ra sân. Nhả nút, mạch tắt, búa về nghỉ. Kết cận con vít đã ở đúng chỗ.
+**Góc máy:** Trở lại bố cục 04 rồi 01, giữ nét ở đầu vít thay vì bàn tay.
+**Chữ trên hình:** Một lần bấm • Cả hồi chuông
+**Công thức:** —
+**Âm thanh:** Phân biệt cú thứ hai, sau đó cho cả hồi hạ dưới giọng. Nhả nút thì ngừng gõ mới và để đuôi âm tắt tự nhiên.
+**Tham chiếu engine:** Một chu trình cơ điện đồng bộ, tách hai vùng nhìn
+
+---
+
+## Số liệu dùng trong kịch bản
+
+| Điều đối chiếu | Điều kiện | Nguồn | Trạng thái |
+| --- | --- | --- | --- |
+| Một cú gõ mỗi lần đóng mạch | Mẫu gõ đơn ở đầu phim | [2] | Đã kiểm |
+| Gõ lặp khi giữ nút | Mẫu tự ngắt, khe và lực hồi phù hợp, nguồn còn cấp điện | [1], [2] | Đã kiểm |
+
+## Hiểu sai phổ biến đã tránh
+
+- Nút ngoài vẫn đóng trong lúc tiếp điểm trong chuông mở. Không làm cho từ trường biến mất tức thời.
+- Viên bi chỉ minh họa việc tiếp tục chuyển động. Búa vẫn bị lá thép kéo về.
+- Pin cấp năng lượng từng lần. Siết nút mạnh hơn sau khi đã đóng không tạo lần đóng mới.
+- Ảnh thật cho thấy hình dạng đầu búa, không chứng minh hoạt động hay cấu tạo bên trong đúng mẫu đó.
+## Bảng nguồn
+
+Đối chiếu ngày 2026-12-24. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | J. P. Straley và S. A. Shafer, University of Kentucky, 2004 · Electric bell · Đà của búa và tiếp điểm · Khung 02–08 | https://www.pa.uky.edu/sciworks/emmod/em/elemy.htm |
+| 2 | Bharat Skills, Electrician · Electric Bell and Buzzer · Chuông gõ đơn và chuông tự ngắt · Khung 01, 02, 04, 06, 08 | https://bharatskills.gov.in/pdf/E_Books/Electrician_1st_Year_%28Volume_II_of_II%29_TT.pdf#page=246 |
+| 3 | University of Wisconsin–Madison, The Wonders of Physics · Build an Electromagnet · Khung 03 | https://wonders.physics.wisc.edu/build-an-electromagnet/ |
+| 4 | NASA Glenn Research Center · Newton’s Laws of Motion · Quán tính, khung 07 | https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/ |
+| 5 | Auckland Museum · Bell (AM 610819-1), ảnh hiện vật · CC BY 4.0 · Khung 02, dự kiến cắt và phóng phần đầu búa, ghi công và nêu thay đổi khi sử dụng | https://commons.wikimedia.org/wiki/File:Bell_(AM_610819-1).jpg |
+| 6 | Creative Commons · Điều kiện ghi công ảnh [5] | https://creativecommons.org/licenses/by/4.0/ |

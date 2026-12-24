@@ -4,6 +4,8 @@
 
 ## Trộn
 
+- Nếu dự án V2 cần nghe rõ tiếng của chính vật thí nghiệm, có thể đặt bảng âm riêng ở `assets/foley.json`. Khi nạp bằng `core.projects.load_video`, bảng này giữ giọng, tắt nhạc và nền, thay các hiệu ứng bằng mẫu ghi công trong dự án. Trường `script` là SHA-256 của byte gốc trong `script.txt`. Trường `cue` là danh sách các mục có `khung`, `t` (giây thực trong cảnh), `am` (dạng `mau:gong.wav`), `muc` (−40 đến −20) và `ly_do`. Bỏ tệp này nếu muốn sử dụng bản phối trong `video.py`.
+
 - `core.pipeline.configure(config, directory)` rồi `prepare_audio(rows, out, use_sfx=True)` là đường chính. Gọi `plan()` để lấy rows, mỗi row được gắn `audio`.
 - `audio.design.tron.dung_timeline(rows, voices_dir, cfg, video_name, sfx_cu_dict=None, auto_events=None, real_time=None, dung_sfx=True, level=None, lead=0.04, sfx_gain=0.55, fps=60)` trả tuple mix, dict lớp và báo cáo. Với `t_hh` phải truyền `core.timeline.real_time`.
 - `moc.BoMoc(rows, voice_dir=None, real_time=None)` có `giay(m)`, `tim_tu(k, chu, lan=1, cuoi=False)`. Mốc giây video `{"t":3.2}`, giây thực cục bộ `{"khung":1,"t":2}`, giây hoạt hình `{"khung":1,"t_hh":1}`, lời `{"khung":1,"tu":"James Webb","lan":1}`, `{"ranh_gioi":2}` hoặc `{"cuoi_video":true}`. Cộng `lech` tính bằng giây.

@@ -1,0 +1,23 @@
+Chỉ bấm một lần, ai gõ tiếng chuông thứ hai?
+
+Một cái nút đỏ, một cái búa và một con vít còn thừa. Cùng lắp một chiếc chuông điện cho giờ ra chơi và dừng lại đúng lúc điện vừa ngắt.
+
+Nguồn khoa học
+
+
+Đối chiếu ngày 2026-12-24. Điều kiện và giới hạn ghi ở trên.
+
+| STT | Căn cứ | URL |
+| --- | --- | --- |
+| 1 | J. P. Straley và S. A. Shafer, University of Kentucky, 2004 · Electric bell · Đà của búa và tiếp điểm · Khung 02–08 | https://www.pa.uky.edu/sciworks/emmod/em/elemy.htm |
+| 2 | Bharat Skills, Electrician · Electric Bell and Buzzer · Chuông gõ đơn và chuông tự ngắt · Khung 01, 02, 04, 06, 08 | https://bharatskills.gov.in/pdf/E_Books/Electrician_1st_Year_%28Volume_II_of_II%29_TT.pdf#page=246 |
+| 3 | University of Wisconsin–Madison, The Wonders of Physics · Build an Electromagnet · Khung 03 | https://wonders.physics.wisc.edu/build-an-electromagnet/ |
+| 4 | NASA Glenn Research Center · Newton’s Laws of Motion · Quán tính, khung 07 | https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/ |
+| 5 | Auckland Museum · Bell (AM 610819-1), ảnh hiện vật · CC BY 4.0 · Khung 02, dự kiến cắt và phóng phần đầu búa, ghi công và nêu thay đổi khi sử dụng | https://commons.wikimedia.org/wiki/File:Bell_(AM_610819-1).jpg |
+| 6 | Creative Commons · Điều kiện ghi công ảnh [5] | https://creativecommons.org/licenses/by/4.0/ |
+
+
+Tư liệu
+Khung 2, 1.25–6.05 s. Old electric bell 3. Xoay nửa vòng, cắt dọc, chỉnh sáng và phóng dần vào đầu búa. Âm chuông toàn bài trong các tệp gong.wav taps.wav ring.wav do OpenAI Sound tạo riêng cho dự án, được dùng và phối lại trong video. Nguồn ảnh bên dưới. Les Chatfield — 17 May 2013 — https://commons.wikimedia.org/wiki/File:Old_electric_bell_3_(13251119833).jpg — https://creativecommons.org/licenses/by/2.0/ — https://upload.wikimedia.org/wikipedia/commons/2/2b/Old_electric_bell_3_(13251119833).jpg
+
+Khung 2 — bỏ ứng viên không xác minh được nguồn, chất lượng hoặc quyền.

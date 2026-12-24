@@ -1,0 +1,68 @@
+{
+  "script": "40ebc8b74a6939fa2f2430c1e1c170a97d184bbaf026f65ed9495ca1b0687166",
+  "cue": [
+    {
+      "khung": 1,
+      "t": 4.18,
+      "am": "mau:gong.wav",
+      "muc": -23,
+      "ly_do": "Cú gõ duy nhất khi bấm nút"
+    },
+    {
+      "khung": 2,
+      "t": 11.92,
+      "am": "mau:gong.wav",
+      "muc": -25,
+      "ly_do": "Kéo lá thép cho búa chạm vành"
+    },
+    {
+      "khung": 3,
+      "t": 18.46,
+      "am": "mau:gong.wav",
+      "muc": -24,
+      "ly_do": "Nam châm vừa hút búa sang phải"
+    },
+    {
+      "khung": 4,
+      "t": 10.97,
+      "am": "mau:gong.wav",
+      "muc": -24,
+      "ly_do": "Nhả và ấn thêm lần nữa"
+    },
+    {
+      "khung": 4,
+      "t": 12.78,
+      "am": "mau:taps.wav",
+      "muc": -27,
+      "ly_do": "Bảy nhịp bấm tay nhanh dần"
+    },
+    {
+      "khung": 5,
+      "t": 6.52,
+      "am": "mau:gong.wav",
+      "muc": -30,
+      "ly_do": "Xem chậm chuyển động đồng thời"
+    },
+    {
+      "khung": 7,
+      "t": 16.0,
+      "am": "mau:gong.wav",
+      "muc": -23,
+      "ly_do": "Búa đi nốt nhờ đà"
+    },
+    {
+      "khung": 8,
+      "t": 6.38,
+      "am": "mau:gong.wav",
+      "muc": -23,
+      "ly_do": "Cú thứ hai khi giữ nút"
+    },
+    {
+      "khung": 8,
+      "t": 8.96,
+      "am": "mau:ring.wav",
+      "muc": -28,
+      "ly_do": "Tiếp điểm tự đóng ngắt đến khi nhả tay"
+    }
+  ]
+}
