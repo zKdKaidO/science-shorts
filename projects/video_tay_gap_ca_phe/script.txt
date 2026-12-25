@@ -1,0 +1,141 @@
+# Một túi cà phê nhấc nổi quả trứng sống bằng cách nào? — kịch bản (bản 2, sửa lời và cách lắp theo phản hồi của chủ kênh)
+
+**Thời lượng:** 165,60 giây theo lời thu và khoảng nghỉ · 8 khung · 580 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây, điều chỉnh chuyển động theo WAV thực tế.
+**Đọc:** Giọng mẫu chủ kênh, G-OmniVoice bản D trên GPU.
+**Ranh giới nội dung:** Nhóm nghiên cứu đã gắp trứng sống. Lượt hút sớm là phép thử đề xuất. Không cho rằng lực hút giữa túi và vỏ luôn có, hoặc mọi kích thước trứng đều gắp được.
+**Tin gốc (móc):** https://jfi.uchicago.edu/~jaeger/group/JaegerGroupPapers/granular/PNAS_jamming_gripper_2010.pdf
+
+## Bố cục
+- Mở và phép thử cuối — Nếu hút khí cho túi cứng lại trước khi chạm vỏ trứng, mình còn gắp được nó không? Nâng trứng qua vạch giữa khay. Cho khí trở lại để thả nguyên quả vào ô bên phải.
+- Diễn biến — Tháo hai ngón kẹp → Làm chiếc túi mềm → Lắp ống và lưới → Từ bóng bay thành đầu gắp → Thiếu một bước → Ôm trước rồi mới hút → Giữ khuôn → Mở bàn tay bằng van
+- Màu cố định — Bóng cao su cam, cà phê nâu, ống khí xanh, khớp ngọc, trứng đốm nâu, bơm lam
+- Góc máy — Khóa vị trí vật mốc khi so sánh, đi cận lúc cơ chế thay đổi.
+
+---
+
+### Khung 01 — Tháo hai ngón kẹp   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Mình phải chuyển quả trứng sống này sang ô bên kia. Hai ngón tay bằng sắt vừa kẹp vào, đã trượt khỏi vỏ trứng. Bóp mạnh thêm tí nữa, chắc mình được ăn trứng ốp la luôn. Hay là tháo cả hai ngón ra? Mình sẽ thay chúng bằng một quả bóng bay. Còn đây là thứ mình sẽ đổ vào trong bóng. Cà phê xay.
+
+**Kiến thức:** Cần một đầu gắp ôm sát bề mặt cong. [1,2].
+**Hình ảnh & chuyển động:** Trứng đốm ở bên trái. Ngàm thép hụt trên chỏm trứng, rời khỏi khớp tròn. Quả bóng trống và cốc cà phê xay hạ xuống cạnh khớp.
+**Góc máy:** Chính diện, đặt mốc
+**Chữ trên hình:** Theo lời, nhấn “Tháo hai ngón kẹp” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 02 — Làm chiếc túi mềm   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Mình luồn cái phễu vào miệng bóng. Giờ nhìn xuyên qua lớp cao su nhé. Mình đổ cà phê vào, đến đây thì dừng. Sao lại chừa một khoảng trống thế này? Thử nghiêng sang trái xem. Cà phê dồn hết về bên trái. Nghiêng sang phải, nó lại chảy về bên phải. Lát nữa mình cần đám hạt này nhường chỗ cho quả trứng.
+
+**Kiến thức:** Cà phê xay còn rời nên có thể đổi chỗ trong màng mềm. [1,2].
+**Hình ảnh & chuyển động:** Cận miệng bóng cam đang mở. Phễu đi vào cổ bóng, hạt nâu chảy xuống thành đống. Rút phễu, nghiêng bóng cho lớp hạt trượt sang trái rồi sang phải.
+**Góc máy:** Cận cảnh theo chuyển động
+**Chữ trên hình:** Theo lời, nhấn “Làm chiếc túi mềm” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 03 — Lắp ống và lưới   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Mình cần rút được không khí ra khỏi quả bóng. Vậy thì cắm một cái ống vào đây. Khoan, thế cà phê cũng bị hút lên mất! Mình bịt đầu dưới của ống bằng một miếng lưới mịn. Không khí đi qua được, còn cà phê mắc lại. Giờ luồn đầu có lưới vào miệng bóng. Siết một cái đai ở ngoài cho thật kín.
+
+**Kiến thức:** Lưới đủ mịn cho khí qua nhưng giữ bột, vòng siết bịt khe quanh cổ bóng. [1,2].
+**Hình ảnh & chuyển động:** Ống rỗng hạ tới sát cổ bóng. Lưới chắn trượt ngang rồi áp vào đầu dưới. Cổ bóng bọc quanh ống, vòng siết khép lại. Đường chỉ cam theo mép kín.
+**Góc máy:** Ngang tầm điểm tiếp xúc
+**Chữ trên hình:** Theo lời, nhấn “Lắp ống và lưới” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 04 — Từ bóng bay thành đầu gắp   `[81 tiếng · ~23.6 s]`
+
+**Voice:** Đây là chỗ lúc nãy mình tháo hai ngón tay ra. Mình bắt cái cổ ống vào đây. Thế là tay máy đi đâu, quả bóng đi theo đấy. Đầu kia của ống nối qua một cái van, rồi tới máy bơm hút khí. Gạt sang bên này, cái van nối túi với không khí ngoài trời. Nhìn kỹ dưới đáy bóng nhé. Lớp cao su vẫn kín nguyên. Từ máy bơm xuống quả trứng, chẳng có đường nào thông cả.
+
+**Kiến thức:** Cánh tay nâng hạ, bơm chỉ rút khí trong túi qua ống, van chuyển đường khí. [1,2].
+**Hình ảnh & chuyển động:** Trục máy hạ xuống bắt lấy cổ ống. Ống xanh nối liền từ đầu gắp tới van và bơm. Tô đường khí ở nhánh thông, thử nâng hạ và chỉ màng ngăn phía trứng.
+**Góc máy:** Cắt lớp cơ cấu
+**Chữ trên hình:** Theo lời, nhấn “Từ bóng bay thành đầu gắp” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 05 — Thiếu một bước   `[71 tiếng · ~20.8 s]`
+
+**Voice:** Thử gắp nào. Mình hạ tay máy xuống. Đỉnh quả trứng đẩy cà phê sang hai bên, tạo ra một cái hõm vừa khít. Nhấc lên thì sao? Cái hõm biến mất. Trứng vẫn nằm dưới khay. À, mình quên bật bơm. Lần này mình hút khí trước. Túi cà phê cứng ngắc, y như gói cà phê hút chân không. Hạ xuống, nó chỉ chạm được mỗi đỉnh quả trứng.
+
+**Kiến thức:** Bóng mềm nhận hình, bóng cứng quá sớm khó nhận hình. [1,2].
+**Hình ảnh & chuyển động:** Hạ túi đến khi hai mép ôm vỏ. Nhấc túi mềm lên, trứng ở lại. Chuyển van rồi rút khí khi túi còn ở trên cao. Túi cứng chạm đỉnh rồi nhấc hụt lần hai.
+**Góc máy:** Cận chi tiết tác động
+**Chữ trên hình:** Theo lời, nhấn “Thiếu một bước” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 06 — Ôm trước rồi mới hút   `[71 tiếng · ~20.8 s]`
+
+**Voice:** Mình làm ngược lại nhé. Mở van cho không khí vào, túi lại mềm. Hạ xuống cho túi ôm quả trứng trước. Giữ nguyên ở đây. Bây giờ mới hút. Những chấm xanh là không khí đang đi qua lưới, chạy lên ống. Áp suất trong túi giảm. Không khí bên ngoài ép lớp cao su vào đám hạt. Chúng bị ép sát nhau, khó mà trượt qua nhau được nữa.
+
+**Kiến thức:** Chênh lệch áp suất ép màng vào hạt, khiến chúng khó trượt qua nhau. [1,2].
+**Hình ảnh & chuyển động:** Thông khí để túi mềm lại. Hạ tới lúc viền chạm hai bên, dừng trục rồi mới nối bơm. Vệt khí đi từ trong túi qua lưới lên ống. Mũi tên ngoài ép vào, hạt có viền sáng kẹt lại giữa các hạt bên cạnh.
+**Góc máy:** Theo đường truyền
+**Chữ trên hình:** Theo lời, nhấn “Ôm trước rồi mới hút” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 07 — Giữ khuôn   `[87 tiếng · ~25.4 s]`
+
+**Voice:** Lúc nãy mình làm cứng một cái túi tròn. Còn lần này, mình làm cứng cái khuôn vừa đúc theo quả trứng. Nhìn hai mép màu cam này. Chúng ép sát vào vỏ. Khi trứng có xu hướng trượt xuống, ma sát ở hai bên giúp giữ nó lại. Nếu mép túi ôm đủ kín, chênh lệch áp suất ở chỗ tiếp xúc còn giúp giữ trứng nữa. Thử nhấc lên nào. Thấy khoảng sáng dưới đáy quả trứng chưa? Rồi, đưa nó sang ô bên kia.
+
+**Kiến thức:** Vị trí kẹt của hạt giữ hình lõm. Ma sát giúp giữ vỏ, vùng kín có thể góp thêm lực. [1,2].
+**Hình ảnh & chuyển động:** Vạch sáng bám đúng đường cong lõm. Hai vùng tiếp xúc hiện rõ và mũi tên dọc tiếp tuyến hướng lên. Quả trứng có đốm nâu nhấc khỏi ổ, cả đầu gắp dịch sang bên phải.
+**Góc máy:** Lùi ra thử lại
+**Chữ trên hình:** Theo lời, nhấn “Giữ khuôn” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 08 — Mở bàn tay bằng van   `[74 tiếng · ~21.6 s]`
+
+**Voice:** Đặt trứng xuống đã. Giờ muốn mở bàn tay này thì mở cái gì? Mở van. Mình ngắt đường tới máy bơm, cho không khí bên ngoài trở vào túi. Cà phê lại xê dịch được. Nhấc tay lên, quả trứng nằm yên trong ô mới. Các nhà nghiên cứu đã gắp được cả trứng sống bằng cách này. Bí quyết là để túi mềm lúc ôm, rồi mới làm nó cứng lúc nhấc.
+
+**Kiến thức:** Cân bằng áp suất làm hạt dễ xê dịch, giải phóng trứng. [1,2].
+**Hình ảnh & chuyển động:** Hạ trứng về đáy ô phải. Van đổi từ nhánh bơm sang nhánh ngoài, đường khí đổi chiều. Nhấc tay lên, trứng ở nguyên. Đối chiếu hai trạng thái ôm và giữ ở cuối.
+**Góc máy:** Quay về góc mở
+**Chữ trên hình:** Theo lời, nhấn “Mở bàn tay bằng van” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+## Số liệu dùng trong kịch bản
+| Cơ sở của phép thử | Nguồn | Trạng thái |
+|---|---|---|
+| Rút khí khỏi túi kín làm áp suất bên ngoài ép các hạt kẹt vào nhau. Túi giữ khuôn vừa ôm được. Ma sát, hình dạng ôm khớp và lực hút khi có vùng kín có thể cùng giữ vật. | Xem bảng nguồn | chắc trong phạm vi nêu trên |
+
+## Hiểu sai phổ biến đã tránh
+Nhóm nghiên cứu đã gắp trứng sống. Lượt hút sớm là phép thử đề xuất. Không cho rằng lực hút giữa túi và vỏ luôn có, hoặc mọi kích thước trứng đều gắp được.
+
+## Bảng nguồn
+| # | Tài liệu và đơn vị phát hành | Link | Khung |
+|---|---|---|---|
+| 1 | Brown và cộng sự, PNAS (2010), hình 1 và 3 | https://jfi.uchicago.edu/~jaeger/group/JaegerGroupPapers/granular/PNAS_jamming_gripper_2010.pdf | 1–8 |
+| 2 | Đại học Chicago, cách gắp và nhả vật | https://news.uchicago.edu/story/balloon-filled-ground-coffee-makes-ideal-robotic-gripper-research-shows | 1–8 |
