@@ -1,0 +1,3 @@
+tach.wav — Hiệu ứng tự tổng hợp bằng mã cho video này. Khung 3 và 7.
+soi.wav — Hiệu ứng tự tổng hợp bằng mã cho video này. Khung 4, giảm mức dưới lời.
+Hình nồi cơm, hạt gạo và cơ cấu từ tự dựng bằng mã. Không dùng ảnh hoặc clip của bên thứ ba.

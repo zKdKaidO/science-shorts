@@ -1,0 +1,142 @@
+# Cứ đầy là tự đổ, làm sao máy vẫn đo được cả trận mưa? — kịch bản (bản 1, đã duyệt trước trong cuộc trò chuyện)
+
+**Thời lượng:** khoảng 146 giây · 8 khung · 498 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây, điều chỉnh chuyển động theo WAV thực tế.
+**Đọc:** Giọng mẫu chủ kênh, G-OmniVoice bản D trên GPU.
+**Ranh giới nội dung:** 0,2 mm là độ phân giải của mẫu được dẫn. Mưa lớn, sai số lúc lật và phần lẻ có thể gây chênh lệch với ống đo.
+**Tin gốc (móc):** https://s.campbellsci.com/documents/eu/manuals/arg314%20-%20eml.pdf
+
+## Bố cục
+- Mở và phép thử cuối — Mưa vừa tạnh. Dưới phễu gần như chẳng còn giọt nào. Con số trên màn hình ở đâu ra? Chọn loại ghi 0,2 mm mỗi lần lật. Đếm năm lần lật và đối chiếu với ống đo mưa đặt cạnh bên. Cho thêm vài giọt và chỉ ra phần lẻ còn nằm trong gàu.
+- Diễn biến — Cơn mưa đi đâu → Miệng phễu → Cốc tràn → Chiếc bập bênh → Hai bên đổi việc → Ai đếm hộ → Đếm cùng nhau → Dấu vết còn lại
+- Màu cố định — Gàu vàng và xanh, giọt nước trong, khung xám than, đèn báo màu hổ phách
+- Góc máy — Khóa vị trí vật mốc khi so sánh, đi cận lúc cơ chế thay đổi.
+
+---
+
+### Khung 01 — Cơn mưa đi đâu   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Mưa cả đêm. Sáng ra, mình chạy tới cái máy đo mưa, mở nắp xem hứng được bao nhiêu nước. Ủa, nước chảy hết xuống đất rồi. Thế mà máy vẫn ghi được đêm qua mưa bao nhiêu. Thử làm lại cái máy này nhé. Bắt đầu bằng một cái phễu và một cái cốc thật nhỏ.
+
+**Kiến thức:** Nước hứng được có thể chuyển thành số đếm rồi xả đi. [1,2].
+**Hình ảnh & chuyển động:** Cho nước mưa xuyên qua phễu xuống đất, số đo đổi. Bên dưới hầu như trống, chuyển sang một cốc trong.
+**Góc máy:** Chính diện, đặt mốc
+**Chữ trên hình:** Theo lời, nhấn “Cơn mưa đi đâu” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 02 — Miệng phễu   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Đầu tiên, tại sao người ta lại đo mưa bằng mi li mét? Mình đặt hai cái phễu cạnh nhau. Phễu có miệng rộng gấp đôi về diện tích thì hứng được khoảng gấp đôi nước. Bây giờ đổ nước của mỗi phễu ra một cái khay phẳng, rộng đúng bằng miệng phễu đó. Nhìn ngang xem. Hai lớp nước cao gần như nhau.
+
+**Kiến thức:** Cùng trận mưa, lượng nước hứng được tỉ lệ với diện tích hứng ngang. [1,2].
+**Hình ảnh & chuyển động:** Đặt hai phễu khác diện tích dưới cùng một màn mưa. Đổ lại vào hai khay đúng bằng miệng phễu.
+**Góc máy:** Cận cảnh theo chuyển động
+**Chữ trên hình:** Theo lời, nhấn “Miệng phễu” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 03 — Cốc tràn   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình chọn một cái phễu thôi. Chỉnh sao cho mỗi lần cốc hứng tới vạch, lượng nước đó đủ phủ lên diện tích miệng phễu một lớp dày không phẩy hai mi li mét. Rồi, đến vạch rồi. Ghi một lần. Khoan, mưa vẫn rơi mà cốc bắt đầu tràn. Ai sẽ đứng đây suốt đêm để đổ nước đi?
+
+**Kiến thức:** Thể tích gàu và diện tích hứng quy định lượng mưa tương ứng một lần lật. [1,2].
+**Hình ảnh & chuyển động:** Chọn phễu trái, chỉnh vạch hiệu chuẩn. Nước vượt vành cốc, giọt bị mất đếm rơi ngoài cốc.
+**Góc máy:** Ngang tầm điểm tiếp xúc
+**Chữ trên hình:** Theo lời, nhấn “Cốc tràn” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 04 — Chiếc bập bênh   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Mình gắn cốc lên một cái trục, lệch sang một bên, rồi biến nó thành cái gàu nhỏ. Khi đủ nước, sức nặng bên này làm cả gàu lật xuống. Nước đổ ra ngoài. Được rồi, chẳng cần ai đổ hộ nữa. Nhưng bạn nhìn cái giọt đang lơ lửng ngay trên miệng phễu ấy. Bây giờ nó rơi vào đâu?
+
+**Kiến thức:** Nước tích dần làm thay đổi mô men quanh trục. [1,2].
+**Hình ảnh & chuyển động:** Đổi cốc thành gàu vàng có trục bên cạnh, nghiêng khi đủ nước. Dừng hình ở giọt kế tiếp.
+**Góc máy:** Cắt lớp cơ cấu
+**Chữ trên hình:** Theo lời, nhấn “Chiếc bập bênh” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 05 — Hai bên đổi việc   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình nối thêm một cái gàu giống hệt vào phía bên kia. Thế là có một chiếc bập bênh. Gàu vàng vừa cúi xuống đổ nước thì gàu xanh đã ngẩng lên, nằm ngay dưới vòi. Giọt ban nãy lọt vào gàu xanh. Đến lượt bên xanh đầy, bên vàng lại trở về. Cứ thế, hai đứa thay phiên nhau trực đêm.
+
+**Kiến thức:** Hai gàu gắn cùng đòn quay luân phiên vào vị trí hứng. [1,2].
+**Hình ảnh & chuyển động:** Gắn gàu xanh đối diện gàu vàng. Thả tiếp đúng giọt vừa dừng và cho hai bên lật liên tiếp.
+**Góc máy:** Cận chi tiết tác động
+**Chữ trên hình:** Theo lời, nhấn “Hai bên đổi việc” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 06 — Ai đếm hộ   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Sáng ra, cả hai bên đều gần trống. Mình vẫn chưa biết chúng vừa đổi chỗ bao nhiêu lần. Thêm một viên nam châm nhỏ vào tay đòn. Ngay giữa đường nó đi qua, đặt một công tắc có hai lá kim loại mảnh. Mỗi lượt nam châm lướt qua, hai lá chạm nhau trong chốc lát. Mình nối công tắc với bộ đếm.
+
+**Kiến thức:** Nam châm qua công tắc lưỡi gà tạo một xung điện mỗi lượt. [1,2].
+**Hình ảnh & chuyển động:** Phóng gần nam châm ở tay đòn, hai lá kim loại tiếp xúc rồi nhả. Một ô đếm sáng lên cho mỗi lượt.
+**Góc máy:** Theo đường truyền
+**Chữ trên hình:** Theo lời, nhấn “Ai đếm hộ” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 07 — Đếm cùng nhau   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đếm cùng mình thử nhé. Một, hai, ba, bốn, năm. Mỗi lần là không phẩy hai mi li mét. Năm lần vừa tròn một mi li mét mưa. Giờ cho thêm ba giọt nữa. Con số chẳng nhúc nhích. Ba giọt ấy có bị mất không? Nhìn vào lòng gàu vàng kìa. Chúng vẫn ở đó, chỉ chưa đủ làm gàu lật.
+
+**Kiến thức:** Năm lần lật ở độ phân giải 0,2 mm ứng với 1 mm đã ghi. [1,2].
+**Hình ảnh & chuyển động:** Đặt lại bộ đếm. Năm nhịp gàu lật ứng với năm phần bằng nhau trên thước một milimét. Sau đó thêm ba giọt.
+**Góc máy:** Lùi ra thử lại
+**Chữ trên hình:** Theo lời, nhấn “Đếm cùng nhau” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 08 — Dấu vết còn lại   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Nếu mưa quá to, lúc hai gàu đổi chỗ vẫn có thể hụt nước. Còn có một chuyện cái máy này kể được rất hay. Cùng năm lần lật, dồn trong một phút hay rải suốt cả giờ, bạn thấy trận nào mưa gấp hơn? Hóa ra nước đã chảy đi hết, mà nhìn khoảng cách giữa những lần lật, mình vẫn nghe được nhịp mưa đêm qua.
+
+**Kiến thức:** Thiết bị có giới hạn độ phân giải và có thể sai số lúc chuyển gàu trong mưa lớn. [1,2].
+**Hình ảnh & chuyển động:** Khép nắp, trở lại góc mưa đầu. So hai chuỗi năm lần lật với khoảng thời gian khác nhau, chốt ở hàng dấu đếm.
+**Góc máy:** Quay về góc mở
+**Chữ trên hình:** Theo lời, nhấn “Dấu vết còn lại” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+## Số liệu dùng trong kịch bản
+| Cơ sở của phép thử | Nguồn | Trạng thái |
+|---|---|---|
+| Mỗi lần lật ứng với một thể tích đã hiệu chuẩn. Chia thể tích cho diện tích miệng hứng được chiều cao mưa tương ứng. Bộ đếm cộng những phần ấy. | Xem bảng nguồn | chắc trong phạm vi nêu trên |
+
+## Hiểu sai phổ biến đã tránh
+0,2 mm là độ phân giải của mẫu được dẫn. Mưa lớn, sai số lúc lật và phần lẻ có thể gây chênh lệch với ống đo.
+
+## Bảng nguồn
+| # | Tài liệu và đơn vị phát hành | Link | Khung |
+|---|---|---|---|
+| 1 | EML, hướng dẫn ARG314 (2019), phần Operation of the gauge | https://s.campbellsci.com/documents/eu/manuals/arg314%20-%20eml.pdf | 1–8 |
+| 2 | Met Office, mẫu 0,2 mm mỗi lần lật | https://weather.metoffice.gov.uk/guides/observations/how-we-measure-rainfall | 1–8 |
+| 3 | US EPA, quy trình đo bằng gàu lật | https://www.epa.gov/system/files/documents/2024-06/qapp_v10-1_app_01_field_sop_0.pdf | 1–8 |

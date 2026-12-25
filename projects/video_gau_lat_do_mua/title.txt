@@ -1,0 +1,13 @@
+Cứ đầy là tự đổ, làm sao máy vẫn đo được cả trận mưa?
+
+Mưa vừa tạnh. Dưới phễu gần như chẳng còn giọt nào. Con số trên màn hình ở đâu ra?
+
+Tìm hiểu thêm
+EML, hướng dẫn ARG314 (2019), phần Operation of the gauge — https://s.campbellsci.com/documents/eu/manuals/arg314%20-%20eml.pdf
+Met Office, mẫu 0,2 mm mỗi lần lật — https://weather.metoffice.gov.uk/guides/observations/how-we-measure-rainfall
+US EPA, quy trình đo bằng gàu lật — https://www.epa.gov/system/files/documents/2024-06/qapp_v10-1_app_01_field_sop_0.pdf
+
+#VatLy #KhoaHoc #Shorts
+
+Ghi công
+mua.wav, lat.wav — Hiệu ứng tự tổng hợp cho video này. Đặt theo chuyển động, giảm mức dưới lời.

@@ -1,0 +1,142 @@
+# Treo một quả nặng cho nó lắc, sao cả tòa nhà lại bớt lắc? — kịch bản (bản 1, đã duyệt trước trong cuộc trò chuyện)
+
+**Thời lượng:** khoảng 152 giây · 8 khung · 517 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây, điều chỉnh chuyển động theo WAV thực tế.
+**Đọc:** Giọng mẫu chủ kênh, G-OmniVoice bản D trên GPU.
+**Ranh giới nội dung:** Chọn điều kiện thử và đối chiếu đáp ứng thực tế trước khi kết luận. Gắn cứng cũng làm đổi nhịp riêng. Không hứa bớt rung ở mọi tần số hay dùng số đo mô hình thay cho số đo của Taipei 101.
+**Tin gốc (móc):** https://www.taipei-101.com.tw/tw/observatory/feature/damper
+
+## Bố cục
+- Mở và phép thử cuối — Nếu được đặt một quả nặng trên đỉnh tháp, bạn sẽ bắt vít thật chặt hay để nó đu qua đu lại? Đặt ba vệt cạnh nhau ở cùng nhịp và biên độ rung của đế sau khi ổn định. Đổi nhịp một lần để lộ giới hạn. Đối chiếu quả cầu 660 tấn ở Taipei 101.
+- Diễn biến — Chấm son trên mái → Nhịp của tháp → Bắt vít → Treo cùng quả nặng → Kéo đúng lúc → Năng lượng đi đâu → Cùng một phép thử → Quả cầu vàng
+- Màu cố định — Nhà thép xanh, điểm son đỉnh tháp, khối vàng, dây thép bạc, nền đêm
+- Góc máy — Khóa vị trí vật mốc khi so sánh, đi cận lúc cơ chế thay đổi.
+
+---
+
+### Khung 01 — Chấm son trên mái   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Mình đặt một chấm đèn đỏ lên nóc tòa tháp này. Bên dưới, mình chỉ đẩy cái đế qua lại một chút thôi. Nhìn lên mái kìa. Chấm đỏ cứ quét từ bên này sang bên kia. Bây giờ mình có một quả nặng. Muốn mái bớt lắc, bạn sẽ bắt vít nó thật chặt, hay treo cho nó đung đưa?
+
+**Kiến thức:** Chuyển động đỉnh so với một mốc cố định cho biết độ lắc. [1,2].
+**Hình ảnh & chuyển động:** Gắn đèn đỏ lên mái tháp có chân chuyển động. Phông chia vạch đứng yên, hai vạch sáng ghi hai biên.
+**Góc máy:** Chính diện, đặt mốc
+**Chữ trên hình:** Theo lời, nhấn “Chấm son trên mái” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 02 — Nhịp của tháp   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Trước khi lắp, mình kéo nhẹ ngọn tháp sang bên rồi buông tay. Đếm xem bao lâu nó lại quay về phía này. Đấy là nhịp lắc tự nhiên của nó. Bây giờ đẩy cái đế cho khớp với nhịp ấy. Giống như đẩy xích đu, mỗi lần chỉ thêm một chút thôi, vậy mà sau vài lượt, chấm đỏ đi xa hẳn.
+
+**Kiến thức:** Lực kích thích lặp gần nhịp riêng làm biên độ tăng. [1,2].
+**Hình ảnh & chuyển động:** Kéo nhẹ đầu tháp, buông, đo khoảng giữa hai lần qua vạch. Thử kích lệch nhịp rồi gần nhịp.
+**Góc máy:** Cận cảnh theo chuyển động
+**Chữ trên hình:** Theo lời, nhấn “Nhịp của tháp” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 03 — Bắt vít   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Mình bắt chặt quả nặng vào sàn trên cùng. Đẩy lại như cũ. À, có vẻ khá hơn rồi. Nhưng thử đổi nhịp chậm đi một chút xem. Chấm đỏ lại có thể quét một đoạn dài. Thêm cân nặng làm cái tháp đổi nhịp riêng. Mình vừa dời cái nhịp gây rắc rối sang chỗ khác. Thử tháo mấy con vít ra nào.
+
+**Kiến thức:** Khối lượng gắn cứng làm thay đổi tần số riêng của hệ. [1,2].
+**Hình ảnh & chuyển động:** Bắt quả cầu vào sàn cao, thử các nhịp lân cận. Giữ đường bao dao động cũ, đánh dấu chỗ lớn nhất mới.
+**Góc máy:** Ngang tầm điểm tiếp xúc
+**Chữ trên hình:** Theo lời, nhấn “Bắt vít” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 04 — Treo cùng quả nặng   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Vẫn quả nặng đó, mình treo lên bằng dây. Khi mái tháp bất ngờ chạy sang phải, quả nặng chưa kịp chạy theo. Dây treo nghiêng đi. Bây giờ bạn nhìn vào đầu trên của sợi dây, ngay chỗ buộc vào tháp ấy. Quả nặng đang kéo chỗ đó về bên trái. Mình vừa có thêm một lực kéo ngược lại.
+
+**Kiến thức:** Quán tính dẫn đến dịch chuyển tương đối giữa khối treo và khung đỡ. [1,2].
+**Hình ảnh & chuyển động:** Treo lại quả cầu trên cáp. Đánh dấu tâm cầu, khi đỉnh tháp chuyển sang phải thì cáp nghiêng.
+**Góc máy:** Cắt lớp cơ cấu
+**Chữ trên hình:** Theo lời, nhấn “Treo cùng quả nặng” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 05 — Kéo đúng lúc   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Nhưng lát nữa quả nặng cũng đu sang phải. Nếu nó kéo sai lúc thì sao? Mình thử thay chiều dài dây. Dây ngắn, quả nặng đu nhanh. Thả dây dài hơn, nó đu chậm lại. Mình chỉnh cho nhịp riêng của quả nặng gần với nhịp lắc đang làm khổ cái tháp. Bây giờ hãy theo dõi cùng lúc hai chấm này.
+
+**Kiến thức:** Điều chỉnh độ dài dây để khối phụ đáp ứng trong vùng tần số cần giảm rung. [1,2].
+**Hình ảnh & chuyển động:** So hai chiều dài dây với cùng nhịp rung đế. Vẽ hai dấu riêng ở đỉnh tháp và tâm khối vàng.
+**Góc máy:** Cận chi tiết tác động
+**Chữ trên hình:** Theo lời, nhấn “Kéo đúng lúc” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 06 — Năng lượng đi đâu   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Chấm đỏ trên mái bớt đi xa, còn quả nặng lại đu rất rõ so với sàn. Mình tận dụng chính khoảng di chuyển ấy. Nối giữa quả nặng và sàn một ống có dầu. Mỗi lần hai bên xê dịch so với nhau, một cái pít tông ép dầu đi qua khe hẹp. Dầu cản chuyển động, biến một phần năng lượng dao động thành nhiệt.
+
+**Kiến thức:** Bộ cản thủy lực tiêu tán năng lượng khi hai đầu chuyển động tương đối. [1,2].
+**Hình ảnh & chuyển động:** Phóng mặt cắt ống dầu có pít tông, dầu đi qua khe. Gắn hai đầu giữa khối treo và sàn.
+**Góc máy:** Theo đường truyền
+**Chữ trên hình:** Theo lời, nhấn “Năng lượng đi đâu” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 07 — Cùng một phép thử   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Đặt ba lần thử cạnh nhau nhé. Cùng một nhịp đẩy, đế đi xa như nhau, chờ cho chuyển động ổn định rồi mới so hai đầu vệt đỏ. Ở nhịp mình vừa chỉnh, quả nặng được phép đung đưa lại giúp mái lắc ít hơn. Đổi sang nhịp khác, mức chênh có thể nhỏ đi. Thế ngoài đời, quả nặng này to cỡ nào?
+
+**Kiến thức:** So đáp ứng ổn định tại cùng tần số và biên độ kích thích. [1,2].
+**Hình ảnh & chuyển động:** Căn các đế trùng nhịp, chờ ổn định rồi so ba vệt đèn. Đổi tần số để thấy hiệu quả tùy điều kiện.
+**Góc máy:** Lùi ra thử lại
+**Chữ trên hình:** Theo lời, nhấn “Cùng một phép thử” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 08 — Quả cầu vàng   `[73 tiếng · ~21.4 s]`
+
+**Voice:** Trong tòa tháp một trăm lẻ một tầng ở Đài Bắc, người ta treo hẳn một quả cầu thép màu vàng, nặng sáu trăm sáu mươi tấn. Bên dưới là những bộ cản dùng dầu. Hôm nào gió lớn, khách tham quan có thể thấy quả cầu đang đu. Điều thú vị là người ta cho nó lắc nhiều như thế, để những người đứng quanh nó đỡ cảm thấy mình đang lắc.
+
+**Kiến thức:** Taipei 101 dùng khối lượng 660 tấn treo bằng cáp và các bộ cản nhớt để hạn chế rung do gió. [1,2].
+**Hình ảnh & chuyển động:** Chuyển từ khối treo mẫu sang quả cầu vàng nhiều lớp ở Taipei 101. Chốt ở vị trí đầu dây, xa dần ra tháp.
+**Góc máy:** Quay về góc mở
+**Chữ trên hình:** Theo lời, nhấn “Quả cầu vàng” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+## Số liệu dùng trong kịch bản
+| Cơ sở của phép thử | Nguồn | Trạng thái |
+|---|---|---|
+| Chỉnh nhịp dao động riêng của khối treo gần nhịp rung cần giảm để lực do nó truyền lại giúp giảm biên độ lắc của tháp trong dải đó. Chuyển động tương đối qua bộ cản giúp tiêu tán năng lượng. | Xem bảng nguồn | chắc trong phạm vi nêu trên |
+
+## Hiểu sai phổ biến đã tránh
+Chọn điều kiện thử và đối chiếu đáp ứng thực tế trước khi kết luận. Gắn cứng cũng làm đổi nhịp riêng. Không hứa bớt rung ở mọi tần số hay dùng số đo mô hình thay cho số đo của Taipei 101.
+
+## Bảng nguồn
+| # | Tài liệu và đơn vị phát hành | Link | Khung |
+|---|---|---|---|
+| 1 | Taipei 101, khối cầu và bộ cản thủy lực | https://www.taipei-101.com.tw/tw/observatory/feature/damper | 1–8 |
+| 2 | MIT, thiết kế bộ giảm rung theo tần số | https://www.mit.edu/course/2/2.70/Lecture%20Materials/Documents/Week%2003/PMD%20Topic%2011%20Damping.pdf | 1–8 |
+| 3 | Yuxuan Huang, College of Wooster (2018), thí nghiệm mô hình | https://physics.wooster.edu/wp-content/uploads/2021/08/Junior-IS-Thesis-Web_2018_Huang.pdf | 1–8 |

@@ -1,0 +1,13 @@
+Vì sao máy chiếu phải che đèn đúng lúc phim chạy?
+
+Vẽ một quả bóng nảy qua một dải phim. Ta cứ kéo cuộn phim trước bóng đèn là xem được chứ?
+
+Tìm hiểu thêm
+Dominic Simmons, An Introductory Guide to Film Projection, mục How Projectors Work — https://www.theppt.org/Restricted/Main%20links/ICO_Online-Guide_Film-Projection_FINAL.pdf
+Science Museum Group, máy chiếu 35 mm — https://collection.sciencemuseumgroup.org.uk/objects/co8206892/35mm-projector-mechanism
+Sprocket School, lỗi vệt kéo khi lệch nhịp — https://www.sprocketschool.org/wiki/Shutters
+
+#VatLy #KhoaHoc #Shorts
+
+Ghi công
+may_phim.wav, chot.wav — Hiệu ứng tự tổng hợp cho video này. Đặt theo chuyển động, giảm mức dưới lời.

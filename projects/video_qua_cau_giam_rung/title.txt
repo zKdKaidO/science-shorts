@@ -1,0 +1,14 @@
+Treo một quả nặng cho nó lắc, sao cả tòa nhà lại bớt lắc?
+
+Nếu được đặt một quả nặng trên đỉnh tháp, bạn sẽ bắt vít thật chặt hay để nó đu qua đu lại?
+
+Tìm hiểu thêm
+Taipei 101, khối cầu và bộ cản thủy lực — https://www.taipei-101.com.tw/tw/observatory/feature/damper
+MIT, thiết kế bộ giảm rung theo tần số — https://www.mit.edu/course/2/2.70/Lecture%20Materials/Documents/Week%2003/PMD%20Topic%2011%20Damping.pdf
+Yuxuan Huang, College of Wooster (2018), thí nghiệm mô hình — https://physics.wooster.edu/wp-content/uploads/2021/08/Junior-IS-Thesis-Web_2018_Huang.pdf
+
+#VatLy #KhoaHoc #Shorts
+
+Ghi công
+Ảnh quả cầu Taipei 101: Armand du Plessis, Wikimedia Commons, 02/06/2010, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) — https://commons.wikimedia.org/wiki/File:Taipei_101_Tuned_Mass_Damper_2010.jpg (cắt khung dọc, phóng nhẹ, làm tối phần sau chữ)
+oc.wav, gio.wav — Hiệu ứng tự tổng hợp cho video này. Đặt theo chuyển động, giảm mức dưới lời.

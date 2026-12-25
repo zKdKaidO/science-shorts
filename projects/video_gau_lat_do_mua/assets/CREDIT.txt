@@ -1,0 +1,3 @@
+mua.wav — Hiệu ứng tự tổng hợp bằng mã cho video này. Khung 1 và 8, giảm mức dưới lời.
+lat.wav — Hiệu ứng tự tổng hợp bằng mã cho video này. Khung 4.
+Hình máy đo mưa, phễu, gàu và bộ đếm tự dựng bằng mã. Không dùng ảnh hoặc clip của bên thứ ba.

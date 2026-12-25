@@ -1,0 +1,3 @@
+may_phim.wav — Hiệu ứng tự tổng hợp bằng mã cho video này. Khung 5 và 8, giảm mức dưới lời.
+chot.wav — Hiệu ứng tự tổng hợp bằng mã cho video này. Khung 3.
+Hình vẽ quả bóng, phim và máy chiếu tự dựng bằng mã. Không dùng ảnh hoặc clip của bên thứ ba.

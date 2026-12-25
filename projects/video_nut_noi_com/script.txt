@@ -1,0 +1,141 @@
+# Nồi cơm sôi từ lâu, sao bây giờ mới nhảy nút? — kịch bản (bản 1, đã duyệt trước trong cuộc trò chuyện)
+
+**Thời lượng:** khoảng 145 giây · 8 khung · 495 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây, điều chỉnh chuyển động theo WAV thực tế.
+**Đọc:** Giọng mẫu chủ kênh, G-OmniVoice bản D trên GPU.
+**Ranh giới nội dung:** Chỉ xét nồi cơ dùng chốt từ. Không coi nút bật là bằng chứng mọi hạt gạo đã chín đều. Dựng mặt cắt, không thao tác bên trong nồi đang cấp điện.
+**Tin gốc (móc):** https://patents.google.com/patent/CN1899171A/en
+
+## Bố cục
+- Mở và phép thử cuối — Nếu cứ thấy sôi là ngắt, lúc mở nắp mình sẽ có cơm hay vẫn còn gạo ngập nước? Phóng to chốt từ dưới đáy. Lúc còn mát nó giữ được lò xo, khi đủ nóng nó nhả. Đặt cạnh nhau hai mẻ khác lượng nước và đối chiếu lúc chốt bật.
+- Diễn biến — Nồi cơm biết đếm → Báo thức quá sớm → Vừa thấy sôi → Nước đi đâu → Khúc ngoặt ở đáy → Trò kéo co → Ai nhả tay → Hai bữa cơm
+- Màu cố định — Nồi nhôm ngà, cần cam, gạo trắng, nước lam và lò xo thép
+- Góc máy — Khóa vị trí vật mốc khi so sánh, đi cận lúc cơ chế thay đổi.
+
+---
+
+### Khung 01 — Nồi cơm biết đếm   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Sáng nay nhà có một người ăn. Chiều nay có thêm năm người. Mình vẫn dùng cái nồi này, vẫn gạt đúng một cái nút xuống. Chẳng ai nói với nồi là hôm nay nấu mấy bát gạo. Vậy mà lát nữa, nó sẽ tự bật lên. Thử làm cho mình một cái nút biết chọn đúng lúc như thế nhé.
+
+**Kiến thức:** Điều kiện ban đầu ảnh hưởng đến thời gian nấu. [1,2].
+**Hình ảnh & chuyển động:** Hai nồi cắt dọc, lượng gạo khác nhau. Đặt cạnh hai chiếc đồng hồ giống nhau rồi nhấn cần.
+**Góc máy:** Chính diện, đặt mốc
+**Chữ trên hình:** Theo lời, nhấn “Nồi cơm biết đếm” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 02 — Báo thức quá sớm   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Cách dễ nhất là gắn một cái đồng hồ. Nấu thử một mẻ, thấy ngon thì ghi lại số phút. Lần sau cứ thế mà ngắt. Nhưng lần sau mình đổ nhiều nước hơn, nước lại lạnh hơn. Vẫn cái mâm nhiệt ấy, riêng chuyện đun cho nước sôi đã mất thêm một lúc. Đồng hồ vẫn cứ đếm như cũ.
+
+**Kiến thức:** Cùng công suất, lượng nước và nhiệt độ đầu làm thay đổi thời gian gia nhiệt. [1,2].
+**Hình ảnh & chuyển động:** Hai đáy nồi phát nhiệt như nhau. Mốc hẹn giờ rơi vào hai giai đoạn khác nhau.
+**Góc máy:** Cận cảnh theo chuyển động
+**Chữ trên hình:** Theo lời, nhấn “Báo thức quá sớm” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 03 — Vừa thấy sôi   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bỏ đồng hồ đi. Mình áp một đầu đo nhiệt độ vào đáy nồi. Khi nước vừa sôi, cho nút nhảy lên. Thử mở nắp xem nào. Ơ, gạo vẫn còn ngập nước. Nếu phải đợi thêm, thì thêm bao lâu? Nhìn cái đầu đo này nhé. Có một đoạn nó gần như đứng im, dù mâm nhiệt vẫn đang nóng.
+
+**Kiến thức:** Sự sôi bắt đầu khi trong nồi còn nước tự do. [1,2].
+**Hình ảnh & chuyển động:** Bỏ đồng hồ. Bọt hơi đầu tiên tách khỏi đáy, chốt bật thử, phóng gần mặt gạo còn ngập.
+**Góc máy:** Ngang tầm điểm tiếp xúc
+**Chữ trên hình:** Theo lời, nhấn “Vừa thấy sôi” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 04 — Nước đi đâu   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Trong lúc sôi, một phần nước chui vào hạt gạo, làm hạt gạo nở ra. Một phần khác đi lên thành hơi. Để biến nước thành hơi cũng cần rất nhiều năng lượng. Chừng nào quanh đáy vẫn còn nước lỏng đang sôi, nhiệt độ ở đó khó tăng nhanh. Giờ nhìn xuống khe giữa mấy hạt gạo dưới cùng.
+
+**Kiến thức:** Hóa hơi cần năng lượng và gạo hút nước khi nấu. [1,2].
+**Hình ảnh & chuyển động:** Kẻ vạch nước, cắt qua hạt gạo trương lên. Đường nhiệt đi gần ngang rồi cong lên ở đoạn cuối.
+**Góc máy:** Cắt lớp cơ cấu
+**Chữ trên hình:** Theo lời, nhấn “Nước đi đâu” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 05 — Khúc ngoặt ở đáy   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Nước tự do ở đây đã gần cạn. Mâm nhiệt vẫn truyền nhiệt, nhưng giờ đáy nồi nóng lên nhanh hơn hẳn. Đúng cái khúc ngoặt này là dấu hiệu mình cần. Chỉ còn một việc. Làm thế nào để một miếng kim loại nóng lên ở dưới đáy có thể đẩy được cái nút tận phía ngoài kia?
+
+**Kiến thức:** Sau khi nước tự do sát đáy giảm đủ, nhiệt độ đáy tăng nhanh. [1,2].
+**Hình ảnh & chuyển động:** Thu vệt lam ở khe đáy. Đường nhiệt vượt đoạn bằng. Dừng đúng mốc cơ cấu từ sắp nhả.
+**Góc máy:** Cận chi tiết tác động
+**Chữ trên hình:** Theo lời, nhấn “Khúc ngoặt ở đáy” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 06 — Trò kéo co   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Mình nối nút với một cái cần. Gắn lò xo để cứ thả tay là nút bật lên. Muốn giữ nút ở dưới, mình dùng một viên nam châm. Khi bạn ấn nút, nam châm áp sát vào một miếng vật liệu đặc biệt tì ngay dưới đáy nồi. Lúc còn nguội, hai bên hút nhau đủ mạnh để giữ được lò xo.
+
+**Kiến thức:** Lực hút từ giữ chốt thắng lực lò xo lúc bộ cảm còn nguội. [1,2].
+**Hình ảnh & chuyển động:** Tách vỏ để thấy nam châm, miếng cảm nhiệt, lò xo kéo và đòn bẩy. Gạt nút xuống để hai mặt áp nhau.
+**Góc máy:** Theo đường truyền
+**Chữ trên hình:** Theo lời, nhấn “Trò kéo co” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 07 — Ai nhả tay   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Cho nồi nóng dần lên. Nước sôi rồi, nam châm vẫn giữ. Đợi đến khi nước tự do sát đáy gần cạn, nhiệt độ đáy vượt qua một ngưỡng đã chọn. Lúc này, chính miếng vật liệu kia bị nam châm hút yếu hẳn đi. Lò xo thắng. Tạch! Cần bật về, ngắt đường cấp điện cho chế độ nấu mạnh.
+
+**Kiến thức:** Vật liệu nhạy nhiệt suy giảm tính sắt từ gần ngưỡng thiết kế. [1,2].
+**Hình ảnh & chuyển động:** Nhiệt truyền xuống phần cảm, lực giữ giảm, lò xo tách hai mặt. Cần nhả tiếp điểm nấu rồi góc máy lùi ra.
+**Góc máy:** Lùi ra thử lại
+**Chữ trên hình:** Theo lời, nhấn “Ai nhả tay” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 08 — Hai bữa cơm   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Quay lại hai bữa cơm nhé. Nồi ít và nồi nhiều có thể bật nút ở hai thời điểm khác nhau. Giờ bạn cũng đoán được vì sao lỡ cho quá ít nước, nồi vẫn nhảy dù cơm còn sượng. Cái nồi cơ này có một cách rất khéo để biết chuyện gì đang xảy ra ở đáy. Còn cho bao nhiêu nước thì nó vẫn trông vào mình.
+
+**Kiến thức:** Nồi cơ dùng nhiệt độ đáy suy ra thời điểm chuyển chế độ, không trực tiếp đo độ chín. [1,2].
+**Hình ảnh & chuyển động:** Trở lại hai nồi ở đầu bài. Đồng hồ mờ, hai chốt bật cách nhau. Chốt lại ở lớp nước mỏng dưới hạt gạo.
+**Góc máy:** Quay về góc mở
+**Chữ trên hình:** Theo lời, nhấn “Hai bữa cơm” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+## Số liệu dùng trong kịch bản
+| Cơ sở của phép thử | Nguồn | Trạng thái |
+|---|---|---|
+| Bộ cảm nhiệt từ tì sát đáy nồi. Qua ngưỡng nhiệt thiết kế, phần vật liệu nhạy nhiệt bị hút yếu đi đến mức lò xo thắng lực giữ và nhả công tắc nấu. | Xem bảng nguồn | chắc trong phạm vi nêu trên |
+
+## Hiểu sai phổ biến đã tránh
+Chỉ xét nồi cơ dùng chốt từ. Không coi nút bật là bằng chứng mọi hạt gạo đã chín đều. Dựng mặt cắt, không thao tác bên trong nồi đang cấp điện.
+
+## Bảng nguồn
+| # | Tài liệu và đơn vị phát hành | Link | Khung |
+|---|---|---|---|
+| 1 | CN1899171A (2007), bộ giới hạn nhiệt từ | https://patents.google.com/patent/CN1899171A/en | 1–8 |
+| 2 | US4431906A (1984), phần mô tả nồi cơ truyền thống | https://patents.google.com/patent/US4431906A | 1–8 |

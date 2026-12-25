@@ -1,0 +1,141 @@
+# Đục một lỗ trên bìa, sao hoa văn trên vải lại đổi? — kịch bản (bản 1, đã duyệt trước trong cuộc trò chuyện)
+
+**Thời lượng:** khoảng 148 giây · 8 khung · 503 tiếng
+**Nhịp đọc:** 3,5 tiếng/giây, điều chỉnh chuyển động theo WAV thực tế.
+**Đọc:** Giọng mẫu chủ kênh, G-OmniVoice bản D trên GPU.
+**Ranh giới nội dung:** Dùng mô hình dệt giản lược và chọn trước cách luồn sợi, màu chỉ, mối liên hệ giữa móc và nhóm sợi. Một lỗ không mặc định ứng với đúng một điểm màu trên mọi máy.
+**Tin gốc (móc):** https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/
+
+## Bố cục
+- Mở và phép thử cuối — Mình dệt được một trái tim rồi. Giờ làm thế nào để dệt trái thứ hai mà không cần nhớ vừa nhấc những sợi nào? Chọn một vị trí đang kín trên thẻ, đục thêm một lỗ rồi dệt thêm một lượt. Đặt hai trái tim cạnh nhau, lần ngược phần màu đổi về đúng móc vừa được chọn.
+- Diễn biến — Trái tim thứ hai → Ai nằm trên → Một hàng trên giấy → Chiếc kim dò → Thanh nâng → Khép vòng → Thử sửa một lỗ → Bộ nhớ treo bên cạnh
+- Màu cố định — Khung gỗ sẫm, sợi dọc đỏ, sợi ngang ngà, móc đồng và thẻ giấy vàng
+- Góc máy — Khóa vị trí vật mốc khi so sánh, đi cận lúc cơ chế thay đổi.
+
+---
+
+### Khung 01 — Trái tim thứ hai   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình vừa mất cả buổi để dệt một trái tim bé bằng hai ngón tay. Đẹp đấy. Giờ khách muốn có thêm một trăm trái giống hệt, chạy vòng quanh mép khăn. Mà mình lại quên mất ở hàng đầu tiên, mình đã nhấc những sợi nào lên. Thử làm cho cái khung dệt này nhớ hộ mình nhé.
+
+**Kiến thức:** Mẫu dệt được xác định bởi thứ tự đan của các sợi. [1,2].
+**Hình ảnh & chuyển động:** Căng khung dọc màu đỏ trên nền gỗ. Đặt mẫu tim bằng ô vuông cạnh khung và một mẫu tim dệt nhỏ.
+**Góc máy:** Chính diện, đặt mốc
+**Chữ trên hình:** Theo lời, nhấn “Trái tim thứ hai” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 02 — Ai nằm trên   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Đây là mấy sợi đỏ căng dọc. Mình nhấc sợi ở giữa lên, luồn sợi màu kem chạy ngang qua khe vừa mở rồi hạ xuống. Nhìn từ trên, ngay chỗ hai sợi gặp nhau, sợi đỏ nằm trên nên bạn thấy màu đỏ. Thử để sợi đỏ nằm dưới xem. Chỗ ấy lại thành màu kem. Thế là mình vẽ được bằng chỉ.
+
+**Kiến thức:** Sợi nằm trên tại điểm giao sẽ che sợi phía dưới ở mặt quan sát. [1,2].
+**Hình ảnh & chuyển động:** Cận ba sợi đỏ. Thoi đưa chỉ ngà qua, nhìn ngang rồi từ trên xuống để thấy điểm giao thay màu.
+**Góc máy:** Cận cảnh theo chuyển động
+**Chữ trên hình:** Theo lời, nhấn “Ai nằm trên” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 03 — Một hàng trên giấy   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình kẻ trái tim ra giấy ô vuông. Cứ một hàng trên giấy, mình lấy một miếng bìa. Ở cái khung nhỏ này, muốn sợi đỏ nào được nhấc lên thì mình đục một lỗ ở chỗ tương ứng. Cầm tấm bìa là mình nhớ rồi. Nhưng nếu vẫn phải nhìn từng lỗ để nhấc từng sợi, chắc đến Tết mới xong.
+
+**Kiến thức:** Một lượt chọn sợi có thể ghi bằng các vị trí có lỗ và không lỗ. [1,2].
+**Hình ảnh & chuyển động:** Chia mẫu tim thành hàng. Gióng các ô của hàng chọn xuống thẻ bìa bằng đường mảnh, bấm lỗ ở vị trí quy ước.
+**Góc máy:** Ngang tầm điểm tiếp xúc
+**Chữ trên hình:** Theo lời, nhấn “Một hàng trên giấy” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 04 — Chiếc kim dò   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Để cái máy tự sờ thử tấm bìa nhé. Mỗi vị trí đặt một chiếc kim nằm ngang. Đẩy bìa tới. Nơi nào có lỗ, kim lọt qua, vẫn đứng nguyên. Nơi nào bìa còn kín, kim bị đẩy lùi. Bây giờ nối mỗi kim với một cái móc. Và đây mới là chỗ thú vị. Mình chỉ cần nâng một thanh ngang thôi.
+
+**Kiến thức:** Lỗ cho kim dò đi xuyên, mặt kín đẩy kim lùi. [1,2].
+**Hình ảnh & chuyển động:** Đưa hai kim dò tới hai vị trí cạnh nhau. Kim thứ nhất lọt lỗ, kim thứ hai bị đẩy. Gắn đầu sau của mỗi kim vào móc.
+**Góc máy:** Cắt lớp cơ cấu
+**Chữ trên hình:** Theo lời, nhấn “Chiếc kim dò” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 05 — Thanh nâng   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Cái móc nào bị kim đẩy lệch sang bên thì thanh ngang đi qua mà chẳng chạm vào. Những móc còn đứng thẳng được thanh ngang nhấc lên cùng một lúc. Mỗi móc kéo theo sợi đỏ của nó. Đúng cái khe mình cần đây rồi. Cho con thoi mang chỉ màu kem chạy ngang. Dập sợi vừa luồn vào sát hàng trước.
+
+**Kiến thức:** Chỉ móc còn thẳng hàng với thanh nâng mới kéo sợi dọc lên. [1,2].
+**Hình ảnh & chuyển động:** Thanh ngang nâng những móc ở hàng thẳng. So móc trượt ra bên cạnh rồi theo dây xuống rãnh thoi.
+**Góc máy:** Cận chi tiết tác động
+**Chữ trên hình:** Theo lời, nhấn “Thanh nâng” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 06 — Khép vòng   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Hạ thanh xuống, rút tấm bìa ra. Đến hàng tiếp theo thì thay một tấm khác. Mình xâu các tấm theo đúng thứ tự, nối tấm cuối với tấm đầu rồi buộc một sợi dây xanh làm dấu. Mỗi lần con thoi đi qua, bộ thẻ lại tiến một bước. Khi sợi dây xanh quay về, nhìn xuống mép khăn xem.
+
+**Kiến thức:** Chuỗi thẻ đưa các lệnh chọn lần lượt vào đầu đọc. [1,2].
+**Hình ảnh & chuyển động:** Đẩy hàng thứ hai bằng thẻ kế tiếp. Nối mép các thẻ theo chuỗi và đánh dấu thẻ đầu bằng nơ xanh.
+**Góc máy:** Theo đường truyền
+**Chữ trên hình:** Theo lời, nhấn “Khép vòng” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 07 — Thử sửa một lỗ   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Một trái tim vừa hiện ra. Mình không thay sợi, cũng chẳng động vào cái móc nào cả. Chỉ lấy tấm bìa ứng với hàng có cái hõm ở giữa hai nửa trái tim. Ngay chỗ lẽ ra để kín, mình đục thêm một lỗ. Bạn thử đoán xem trái tim tiếp theo sẽ khác ở đâu. Cho máy chạy thêm một vòng nhé.
+
+**Kiến thức:** Thay đổi một vị trí điều khiển làm thay đổi điểm đan tương ứng trong mô hình. [1,2].
+**Hình ảnh & chuyển động:** Để tim thứ nhất sang trái. Chọn thẻ ở hàng lõm, đục một lỗ đã khoanh rồi chạy lại. Dừng trước khi thấy kết quả.
+**Góc máy:** Lùi ra thử lại
+**Chữ trên hình:** Theo lời, nhấn “Thử sửa một lỗ” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+### Khung 08 — Bộ nhớ treo bên cạnh   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Thấy cái chấm đỏ trong hõm trái tim thứ hai chưa? Lần theo sợi đỏ ấy lên trên, gặp đúng cái móc mà lần trước bị đẩy ra ngoài. Chỉ một lỗ nhỏ đã đổi được cách đan. Với chiếc máy dệt dùng thẻ đục lỗ này, muốn cất mẫu khăn lại cho năm sau, mình chỉ cần tháo cả dây thẻ xuống, treo lên tường.
+
+**Kiến thức:** Thông tin điều khiển được lưu tách khỏi phần thực hiện thao tác. [1,2].
+**Hình ảnh & chuyển động:** Dò điểm đỏ mới từ vải lên đúng sợi, móc, kim và lỗ vừa đục. Kết ở chuỗi thẻ treo cạnh khăn.
+**Góc máy:** Quay về góc mở
+**Chữ trên hình:** Theo lời, nhấn “Bộ nhớ treo bên cạnh” qua cụm tương ứng.
+**Công thức:** —
+**Âm thanh:** Ưu tiên lời đọc và nhịp ngừng tại phép thử.
+**Tham chiếu engine:** core.visual, core.chu_dong
+
+---
+
+## Số liệu dùng trong kịch bản
+| Cơ sở của phép thử | Nguồn | Trạng thái |
+|---|---|---|
+| Mặt thẻ điều khiển kim và móc, quyết định nhóm sợi dọc nào được nâng mỗi lượt thoi. Thứ tự các thẻ lưu chuỗi lựa chọn để có thể dệt lại. | Xem bảng nguồn | chắc trong phạm vi nêu trên |
+
+## Hiểu sai phổ biến đã tránh
+Dùng mô hình dệt giản lược và chọn trước cách luồn sợi, màu chỉ, mối liên hệ giữa móc và nhóm sợi. Một lỗ không mặc định ứng với đúng một điểm màu trên mọi máy.
+
+## Bảng nguồn
+| # | Tài liệu và đơn vị phát hành | Link | Khung |
+|---|---|---|---|
+| 1 | Computer History Museum, chuỗi thẻ Jacquard | https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/ | 1–8 |
+| 2 | Engineering (1874), hình 128, bản lưu tại Đại học Arizona | https://www2.cs.arizona.edu/patterns/weaving/articles/unk_wv15.pdf | 1–8 |

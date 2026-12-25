@@ -23,7 +23,7 @@ def kiem(cfg, rows, durs, directory):
     plan = []
     for r in rows:
         k = r["k"]
-        d = durs[k]+PAD if k in durs else r["reference"]
+        d = durs[k] + getattr(r.get("fn"), "hold_after", PAD) if k in durs else r["reference"]
         plan.append(dict(r, D=math.ceil(d*FPS-1e-9)/FPS))
     bo = BoMoc(plan, directory / "voice", lambda row, t: t)
     notes = []
@@ -46,7 +46,9 @@ def kiem(cfg, rows, durs, directory):
     if fx:
         for _, cue in sfx.danh_sach_cue(fx, bo):
             name = cue["am"]
-            if tv.la_ten_lib(name):
+            if name.startswith("mau:"):
+                sfx.mau_du_an(directory, name)
+            elif tv.la_ten_lib(name):
                 lib(name)
             else:
                 name = name.removeprefix("tong_hop:")
