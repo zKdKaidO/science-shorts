@@ -1,0 +1,158 @@
+# Bóng đã rời chân, ai còn đẩy nó vòng qua hàng rào? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 139 giây · 8 khung · 472 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Xét đường bóng xoáy bên trong điều kiện phù hợp, không suy mọi cú sút cong đều cùng cơ chế.  
+**Tin gốc (móc):** https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bending-a-soccer-ball/
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/K24.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- K24 · Khoa học · Khí động học · 92/100 V2
+- Mở bằng hành động — Kẻ thẳng hướng xuất phát qua cột cờ.
+- Cơ chế — Độ xoáy ảnh hưởng lớp khí sát bóng và vị trí tách dòng, dòng khí lệch gây lực ngang làm cong quỹ đạo.
+- Kết — Đảo xoáy, vẽ hai đường qua hai phía cờ.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay bóng có vạch trên sân trống. Vẽ từ trên xuống và đặt đuôi khí bên phải khi bóng lệch trái. Không ghép vào trận thật. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Kẻ thẳng hướng xuất phát qua cột cờ   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Thủ môn ơi, đừng bước sang trái vội. Nếu quả bóng cứ đi theo đường thẳng mình vừa kẻ, nó sẽ bay ra ngoài cột dọc. Đấy, chân cầu thủ rời bóng rồi. Thế mà ngay trước khung thành, bóng ngoặt vào trong. Ai còn chạm được vào bóng giữa chừng mà trọng tài chẳng thổi còi?
+
+**Kiến thức:** Lực sau khi rời chân. [1, 2]  
+**Hình ảnh & chuyển động:** Kẻ thẳng hướng xuất phát qua cột cờ. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–17 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Dựng góc nhìn từ trên đỉnh sân   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Đứng sau cầu thủ dễ nhìn lẫn cú rơi với cú rẽ. Mình đưa máy lên thẳng trên cao, nhìn xuống mặt sân. Bỏ chiều cao ra khỏi hình, vệt bóng vẫn cong. Trọng lực kéo bóng về phía mặt sân, nên riêng cú rẽ ngang này cần tìm thêm một lực khác.
+
+**Kiến thức:** Tách độ rơi khỏi độ cong ngang. [1, 2]  
+**Hình ảnh & chuyển động:** Dựng góc nhìn từ trên đỉnh sân. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Cận chi tiết · 17–32 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Dán vạch trắng, so cú sút tâm và lệch   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Ta dán một vạch trắng quanh bóng. Cú đầu đẩy gần qua tâm. Cú sau miết lệch sang bên. Bạn để ý vạch trắng sau lúc rời chân nhé. Ngoài chuyển động lao về phía trước, quả thứ hai còn xoay tít quanh một trục gần thẳng đứng. Nếu chỉ có xoay thôi, đường bay có tự cong được không?
+
+**Kiến thức:** Tạo xoáy bên. [1, 2]  
+**Hình ảnh & chuyển động:** Dán vạch trắng, so cú sút tâm và lệch. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám theo chuyển động · 32–50 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Giữ bóng giữa hình, kéo luồng khí về sau   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Thử tưởng tượng đưa cú sút ấy vào một nơi không có không khí. Quả bóng vẫn có thể xoáy, nhưng chẳng còn luồng khí nào để tạo ra cú rẽ kiểu này. Vậy mình mang không khí trở lại rồi đặt máy chạy cùng tốc độ với bóng. Bây giờ trông như có gió đang thổi thẳng vào mặt bóng.
+
+**Kiến thức:** Vai trò môi trường khí. [1, 2]  
+**Hình ảnh & chuyển động:** Giữ bóng giữa hình, kéo luồng khí về sau. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đặc tả · 50–68 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Phóng lớp khí sát đường khâu   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Ở rất gần bề mặt, một lớp khí mỏng chịu ảnh hưởng của lớp vỏ đang chuyển động. Một bên quả bóng, vỏ đi xuôi theo luồng khí. Bên kia, vỏ đi ngược. Lần theo dòng khí ôm quanh hai bên, ta thấy tới một lúc nó sẽ rời bề mặt để nhập vào vùng xoáy phía sau.
+
+**Kiến thức:** Lớp khí sát bề mặt. [1, 2]  
+**Hình ảnh & chuyển động:** Phóng lớp khí sát đường khâu. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đổi góc để lộ cơ chế · 68–85 s  
+**Chữ trên hình:** Lớp khí sát bóng  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Dời hai điểm tách dòng lệch nhau   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Khi bóng xoáy, vị trí dòng khí rời khỏi hai phía có thể lệch nhau. Một bên còn ôm theo mặt cong thêm một đoạn, bên kia đã tách ra. Nhìn đuôi dòng khí bây giờ nhé. Thay vì đi thẳng ra phía sau, luồng khí trong ví dụ này bị quả bóng làm lệch sang phải.
+
+**Kiến thức:** Tách dòng bất đối xứng. [1, 2]  
+**Hình ảnh & chuyển động:** Dời hai điểm tách dòng lệch nhau. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám điểm đánh dấu · 85–102 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Vẽ lực lên bóng ngược đuôi khí   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Quả bóng đẩy không khí sang phải thì không khí cũng đẩy quả bóng sang trái. Lực ngang do bóng xoáy trong dòng khí này thường được gọi là lực Magnus. Nó có thể tác dụng suốt một quãng bay. Mỗi khoảnh khắc chỉ cần đổi hướng đi một chút, cộng lại đã đủ làm vệt bóng cong rõ rệt.
+
+**Kiến thức:** Hướng lực phản hồi. [1, 2]  
+**Hình ảnh & chuyển động:** Vẽ lực lên bóng ngược đuôi khí. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** So cạnh nhau · 102–120 s  
+**Chữ trên hình:** Lực Magnus  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Đảo xoáy, vẽ hai đường qua hai phía cờ   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Cho đá lại từ đúng chỗ cũ, giữ hướng xuất phát và đảo chiều xoáy với các điều kiện còn lại tương tự. Đuôi khí lệch sang bên kia, bóng cũng có thể rẽ ngược lại. Thế là mình tìm ra người chạm bóng sau cùng rồi. Trên đường từ chân cầu thủ đến lưới, bóng liên tục trao đổi những cú đẩy với không khí.
+
+**Kiến thức:** Dự đoán khi đảo xoáy. [1, 2]  
+**Hình ảnh & chuyển động:** Đảo xoáy, vẽ hai đường qua hai phía cờ. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 120–139 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai cú sút so sánh là ví dụ, không nêu vận tốc hay độ lệch định lượng. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 92/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Độ xoáy ảnh hưởng lớp khí sát bóng và vị trí tách dòng, dòng khí lệch gây lực ngang làm cong quỹ đạo. |
+| Tò mò | 19/20 | Đổi chiều xoáy để dự đoán bóng rẽ về đâu sau khi chân đã rời bóng. |
+| Tin cậy | 19/20 | NASA và Smithsonian giải thích hai phần của lực khí động. |
+| Hình ảnh | 15/15 | Kẻ thẳng hướng xuất phát qua cột cờ → Phóng lớp khí sát đường khâu → Đảo xoáy, vẽ hai đường qua hai phía cờ. |
+| Dễ giải thích | 7/10 | Khái niệm tách dòng cần phóng sát vỏ bóng. |
+| Mới với kênh | 3/5 | Khí động học · Dán vạch trắng, so cú sút tâm và lệch. Vẽ lực lên bóng ngược đuôi khí. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | "Bending" a Soccer Ball · Glenn Research Center · NASA | www1.grc.nasa.gov | 26/12/2026 | [Tra cứu](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bending-a-soccer-ball/) | 01–08 |
+| 2 | Smithsonian · Asymmetric separation on a rotating ball | howthingsfly.si.edu | 26/12/2026 | [Tra cứu](https://howthingsfly.si.edu/ask-an-explainer/how-do-you-explain-boundary-layer-asymmetric-separation-rotating-ball) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Xét đường bóng xoáy bên trong điều kiện phù hợp, không suy mọi cú sút cong đều cùng cơ chế.

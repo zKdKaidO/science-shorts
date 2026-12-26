@@ -1,0 +1,157 @@
+# Ai đẩy đá đi giữa lòng hồ cạn mà chẳng để lại dấu chân? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 138 giây · 8 khung · 468 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Giải thích các lần dịch chuyển được ghi nhận, không gán một nguyên nhân cho mọi vệt cổ.  
+**Tin gốc (móc):** https://www.nps.gov/deva/learn/news/racetrack.htm
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/K04.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- K04 · Khoa học · Địa chất · 96/100 V2
+- Mở bằng hành động — Lần ngược dấu rãnh từ hòn đá.
+- Cơ chế — Băng mỏng vỡ thành mảng, gió đẩy mảng băng tì vào đá trên bùn ướt ở Racetrack Playa.
+- Kết — Làm tan lớp băng, trả về hai đường cày.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay khay bùn. Dựng đường đi minh họa theo mô tả của nhóm nghiên cứu, tránh gắn tọa độ hay vận tốc giả. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Lần ngược dấu rãnh từ hòn đá   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Có ai vừa kéo hòn đá này đi qua bùn rồi cẩn thận xóa sạch dấu chân của mình không? Nhìn sang bên cạnh kìa. Thêm một hòn nữa, cũng để lại đường cày dài ngoằng. Hai vệt cùng đi thẳng, rồi cùng ngoặt sang một bên, cứ như cả hai cùng nghe một hiệu lệnh.
+
+**Kiến thức:** Dấu trượt trên bùn. [1]  
+**Hình ảnh & chuyển động:** Lần ngược dấu rãnh từ hòn đá. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–17 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Đánh dấu nhóm đá có đường song song   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Ở Thung lũng Chết bên Mỹ, người ta có thể tới đúng chỗ này, ngồi cạnh hòn đá cả ngày mà chẳng thấy nó nhúc nhích. Khó nhất là biết hôm nào nên mang máy tới quay. Một nhóm nghiên cứu bèn gửi lại đây những người canh gác đủ kiên nhẫn để đợi qua nhiều mùa.
+
+**Kiến thức:** Hướng đi đồng thời. [1]  
+**Hình ảnh & chuyển động:** Đánh dấu nhóm đá có đường song song. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Cận chi tiết · 17–33 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Đồ họa máy định vị trong đá thử   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Họ mang vào những hòn đá có gắn thiết bị định vị, đặt trạm đo gió và chờ. Nếu phải có gió thật dữ mới thổi nổi cả đá, lúc đường đi của viên đá bắt đầu kéo dài, kim đo gió chắc phải vọt lên. Hôm bắt gặp đá chạy, thời tiết lại chẳng chiều lòng dự đoán ấy.
+
+**Kiến thức:** Ghép dữ liệu gió và vị trí. [1]  
+**Hình ảnh & chuyển động:** Đồ họa máy định vị trong đá thử. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám theo chuyển động · 33–51 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Hạ máy sát lớp nước mỏng   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Lòng hồ khô quen thuộc bỗng có một lớp nước nông. Nông đến mức nhiều hòn đá vẫn thò đầu lên. Đêm xuống, mặt nước lạnh đi rồi đóng thành một tấm băng mỏng. Sáng ra nắng lên. Đây mới là lúc cần để mắt tới tấm băng. Nó bắt đầu nứt ra thành từng mảng rộng.
+
+**Kiến thức:** Điều kiện tạo băng mỏng. [1]  
+**Hình ảnh & chuyển động:** Hạ máy sát lớp nước mỏng. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đặc tả · 51–68 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Trượt tấm nhựa trong trên khay bùn thật   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Mình đặt một tấm nhựa trong lên khay để bạn thấy mép băng ở đâu. Thử đẩy tấm này một chút. Mép bên kia chạm ngay vào mấy viên sỏi. Thay vì phải thổi riêng từng hòn, gió có cả một mặt băng rộng để tác dụng lực. Mảng băng trôi, tì vào phần đá nhô lên.
+
+**Kiến thức:** Lực từ mảng băng trôi. [1]  
+**Hình ảnh & chuyển động:** Trượt tấm nhựa trong trên khay bùn thật. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đổi góc để lộ cơ chế · 68–85 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Nhìn mặt cắt đá vẫn chạm bùn   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Khoan, nếu băng nhấc bổng đá cho nổi lên thì ai cày cái rãnh dưới đáy? Trong những lần quan sát ấy, băng chỉ dày vài milimét. Đá vẫn chạm nền bùn ướt và bị đẩy trượt ngang. Những hòn nằm dọc cùng một mép băng có thể cùng đổi hướng khi mảng băng xoay. Hòn nằm ngoài đường đi của băng có thể chẳng nhúc nhích.
+
+**Kiến thức:** Tiếp xúc với nền bùn. [1]  
+**Hình ảnh & chuyển động:** Nhìn mặt cắt đá vẫn chạm bùn. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám điểm đánh dấu · 85–105 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Trả tốc độ thật rồi tăng tốc đường đi   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Nhìn đồng hồ mới thấy cảnh này dễ bỏ lỡ thế nào. Trong một phút đá chỉ đi được vài mét. Đứng xa, giữa một khoảng đất mênh mông chẳng có cột mốc bên cạnh, bạn khó nhận ra cả nhóm đang nhích. Đến lúc xem lại đường định vị, từng chỗ đổi hướng mới lộ rõ.
+
+**Kiến thức:** Tốc độ trượt quan sát được. [1]  
+**Hình ảnh & chuyển động:** Trả tốc độ thật rồi tăng tốc đường đi. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** So cạnh nhau · 105–122 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Làm tan lớp băng, trả về hai đường cày   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Giờ thử đến muộn một chút. Nắng làm tan hết băng. Nước rút dần, nền bùn khô lại, hai rãnh dài còn nguyên. Hóa ra thứ đủ rộng để đẩy cả nhóm đá cùng rẽ cũng là thứ có thể biến mất sạch trước lúc người tiếp theo bước xuống lòng hồ tìm dấu chân.
+
+**Kiến thức:** Băng tan sau sự kiện. [1]  
+**Hình ảnh & chuyển động:** Làm tan lớp băng, trả về hai đường cày. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 122–138 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| NPS ghi băng dưới 5 mm và vận tốc đá 2–6 m/phút trong các lượt quan sát. | [1] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 96/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Băng mỏng vỡ thành mảng, gió đẩy mảng băng tì vào đá trên bùn ướt ở Racetrack Playa. |
+| Tò mò | 20/20 | Cùng một mảng băng giải thích cả ngã rẽ đồng loạt lẫn việc thủ phạm biến mất. |
+| Tin cậy | 19/20 | Nhóm nghiên cứu có định vị, số liệu gió và quan sát trực tiếp. |
+| Hình ảnh | 15/15 | Lần ngược dấu rãnh từ hòn đá → Trượt tấm nhựa trong trên khay bùn thật → Làm tan lớp băng, trả về hai đường cày. |
+| Dễ giải thích | 9/10 | Một tấm trong đẩy sỏi giúp đọc chuyển động ngoài thực địa. |
+| Mới với kênh | 4/5 | Địa chất · Đồ họa máy định vị trong đá thử. Trả tốc độ thật rồi tăng tốc đường đi. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Moving rocks at Racetrack Playa | nps.gov | 26/12/2026 | [Tra cứu](https://www.nps.gov/deva/learn/news/racetrack.htm) | 01–08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Giải thích các lần dịch chuyển được ghi nhận, không gán một nguyên nhân cho mọi vệt cổ.

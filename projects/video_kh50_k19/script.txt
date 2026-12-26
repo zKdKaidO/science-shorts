@@ -1,0 +1,157 @@
+# Đầu chim gõ kiến có thật sự là một bộ giảm xóc? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 142 giây · 8 khung · 484 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Kết luận giới hạn ở cú mổ và ba loài đã đo. Tách kết quả đo chuyển động khỏi tính toán về não.  
+**Tin gốc (móc):** https://pubmed.ncbi.nlm.nih.gov/35839762/
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/K19.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- K19 · Khoa học · Cơ sinh học · 93/100 V2
+- Mở bằng hành động — Kẹp miếng mút vào đầu búa đồ chơi.
+- Cơ chế — Đo giảm tốc ở mỏ và hộp sọ trong cú mổ cho thấy đầu hoạt động như búa cứng ở ba loài nghiên cứu.
+- Kết — Trả hai búa về cạnh bóng chim.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay hai búa đồ chơi với đất nặn. Vẽ hai mốc trên đầu chim, đối chiếu kết quả bài báo. Đường dự đoán chỉ biểu thị xu hướng, không dựng số liệu. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Kẹp miếng mút vào đầu búa đồ chơi   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Muốn đóng một cái chốt vào miếng gỗ, bạn chọn cây búa nào? Một cây đầu cứng, cây kia mình lót thêm một lớp mút dày. Chắc bạn vừa chọn cây đầu cứng. Vậy tại sao khi thấy chim gõ kiến bổ mỏ vào thân cây, ta lại thích nghĩ ngay trong đầu nó có một bộ giảm xóc thật tốt?
+
+**Kiến thức:** Mục tiêu truyền năng lượng. [1]  
+**Hình ảnh & chuyển động:** Kẹp miếng mút vào đầu búa đồ chơi. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–18 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Ấn hai ngón vào hai mặt miếng mút   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Ý tưởng ấy nghe hợp lý lắm. Cái mỏ đập vào gỗ, lớp đệm ở phía sau mỏ xẹp xuống, phần đầu còn lại có thêm chút thời gian để dừng. Hệt như lúc bạn bắt quả bóng, hai tay lùi theo bóng một đoạn. Cú hãm nhờ vậy có thể bớt đột ngột. Đổi lại, miếng đệm có một nhược điểm.
+
+**Kiến thức:** Giả thuyết giảm xóc. [1]  
+**Hình ảnh & chuyển động:** Ấn hai ngón vào hai mặt miếng mút. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Cận chi tiết · 18–36 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Đặt cùng một chốt vào đất nặn   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Thử cho hai cây búa của mình đi từ cùng một độ cao xuống cái chốt cắm trong đất nặn. Một phần năng lượng của cây búa bọc mút dùng để làm miếng mút biến dạng. Nếu mục tiêu là khoét gỗ thật hiệu quả, dành bớt năng lượng cho một lớp đệm ngay trong đầu nghe hơi phí.
+
+**Kiến thức:** Công biến dạng. [1]  
+**Hình ảnh & chuyển động:** Đặt cùng một chốt vào đất nặn. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám theo chuyển động · 36–54 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Chấm hai mốc trên mỏ và phần hộp sọ   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Khỏi đoán nữa, ta thử tìm dấu hiệu của lớp đệm ấy. Mình đặt một chấm ở mỏ, một chấm theo phần hộp sọ phía sau. Nếu ở giữa thật sự có bộ phận giảm xóc hiệu quả, khi mỏ đột ngột dừng lại, chấm phía sau phải hãm nhẹ hơn. Quay tốc độ cao rồi phát chậm để so nhé.
+
+**Kiến thức:** Theo dõi chuyển động tương đối. [1]  
+**Hình ảnh & chuyển động:** Chấm hai mốc trên mỏ và phần hộp sọ. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đặc tả · 54–71 s  
+**Chữ trên hình:** Mỏ · Hộp sọ  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Kéo hai đồ thị dự đoán qua cùng mốc chạm   `[54 tiếng · ~15.9 s]`
+
+**Voice:** Nếu có đệm, hãy nhìn hàng trên. Đường của cái mỏ đổi rất gắt, đường phía sau thoải hơn. Còn nếu cả đầu là một khối rất cứng, hai chấm cùng khựng lại gần như một lượt. Bây giờ cho chạy kết quả từ những cú mổ thật của ba loài chim gõ kiến.
+
+**Kiến thức:** Dự đoán trước phép đo. [1]  
+**Hình ảnh & chuyển động:** Kéo hai đồ thị dự đoán qua cùng mốc chạm. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đổi góc để lộ cơ chế · 71–87 s  
+**Chữ trên hình:** Dự đoán  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Thay đường dự đoán bằng kết luận đo   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Nhóm nghiên cứu dùng phim tốc độ cao để theo dõi. Họ không tìm thấy mức giảm chấn đáng kể ở hộp sọ so với mỏ như dự đoán ban đầu. Trong khoảnh khắc đập vào cây, cả cái đầu cư xử gần với cây búa cứng mình vừa chọn hơn. Thế còn bộ não ở bên trong thì sao?
+
+**Kiến thức:** Giảm tốc quan sát ở ba loài. [1]  
+**Hình ảnh & chuyển động:** Thay đường dự đoán bằng kết luận đo. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám điểm đánh dấu · 87–105 s  
+**Chữ trên hình:** Kết quả quan sát  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Đặt hai khoang chất lỏng khác chiều dài cạnh nhau   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Hãy hình dung lúc hãm một hàng dài các phần tử cùng chuyển động. Phía trước phải giữ cả phần ở sau. Với cùng mức giảm tốc, kích thước của khối vật chất ảnh hưởng đến chênh lệch áp suất bên trong. Bộ não nhỏ của chim là một chi tiết quan trọng mà việc chỉ nhìn cú đập bên ngoài đã bỏ sót.
+
+**Kiến thức:** Kích thước khoang não. [1]  
+**Hình ảnh & chuyển động:** Đặt hai khoang chất lỏng khác chiều dài cạnh nhau. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** So cạnh nhau · 105–124 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Trả hai búa về cạnh bóng chim   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Nhóm nghiên cứu còn tính đến kích thước và hình dạng khoang não khi đánh giá cú mổ. Đó là phần tính toán, tách riêng với điều máy quay đo được. Còn đáp án cho câu hỏi ban đầu nằm ở hai chấm màu. Cái mỏ dừng, phần đầu phía sau cũng dừng gắt theo. Con chim đã chọn cây búa giống bạn.
+
+**Kiến thức:** Đo chuyển động và tính áp suất. [1]  
+**Hình ảnh & chuyển động:** Trả hai búa về cạnh bóng chim. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 124–142 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Ba loài trong công bố Van Wassenbergh và cộng sự [1]. Hai búa là ví dụ giải thích. | [1] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 93/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Đo giảm tốc ở mỏ và hộp sọ trong cú mổ cho thấy đầu hoạt động như búa cứng ở ba loài nghiên cứu. |
+| Tò mò | 20/20 | Người xem chọn búa trước khi gặp giả thuyết về đầu chim. |
+| Tin cậy | 19/20 | Bài nghiên cứu ba loài là nguồn trực tiếp, không suy sang người. |
+| Hình ảnh | 14/15 | Kẹp miếng mút vào đầu búa đồ chơi → Kéo hai đồ thị dự đoán qua cùng mốc chạm → Trả hai búa về cạnh bóng chim. |
+| Dễ giải thích | 7/10 | Cần phân biệt phép đo sọ với tính toán áp suất. |
+| Mới với kênh | 4/5 | Cơ sinh học · Đặt cùng một chốt vào đất nặn. Đặt hai khoang chất lỏng khác chiều dài cạnh nhau. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Woodpeckers minimize cranial absorption of shocks. | pubmed.ncbi.nlm.nih.gov | 26/12/2026 | [Tra cứu](https://pubmed.ncbi.nlm.nih.gov/35839762/) | 01–08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Kết luận giới hạn ở cú mổ và ba loài đã đo. Tách kết quả đo chuyển động khỏi tính toán về não.

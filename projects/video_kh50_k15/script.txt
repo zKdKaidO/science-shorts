@@ -1,0 +1,157 @@
+# Vì sao bẻ một sợi mì khô lại nhặt được ba mảnh? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 139 giây · 8 khung · 472 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Kết quả trên một số loại spaghetti trong thiết bị có kiểm soát. Không bảo đảm mọi lần đều gãy đôi.  
+**Tin gốc (móc):** https://news.mit.edu/2018/mit-mathematicians-solve-age-old-spaghetti-mystery-0813
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/K15.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- K15 · Khoa học · Cơ học phá hủy · 94/100 V2
+- Mở bằng hành động — Đếm ba mảnh trên khay đen.
+- Cơ chế — Sau vết gãy đầu, sóng uốn do đầu tự do bật lại có thể gây thêm vết gãy. Xoắn trước làm đổi diễn biến.
+- Kết — Trượt hai mảnh vào đúng đường bao ban đầu.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Quay mới khay đen có nắp trong chắn mảnh mì. Dùng đồ họa cho sóng uốn và thiết bị xoắn theo MIT, không yêu cầu bẻ trước mặt. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Đếm ba mảnh trên khay đen   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Luật chơi nghe dễ lắm. Cầm hai đầu một sợi mì Ý khô, uốn từ từ cho tới lúc nó gãy. Chỉ cần đưa lại cho mình đúng hai mảnh là thắng. Đây, một đầu nằm bên trái, một đầu bên phải. Khoan đã. Thế cái mẩu ngắn vừa bắn xuống khay từ đâu ra?
+
+**Kiến thức:** Số mảnh sau một lần bẻ. [1]  
+**Hình ảnh & chuyển động:** Đếm ba mảnh trên khay đen. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–16 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Kẻ vạch qua sợi khác và đậy hộp trong   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Có thể hai tay mình mạnh yếu khác nhau nên làm gãy thêm một lần. Ta đổi sang hai cái kẹp, giữ mỗi đầu một bên rồi đưa chúng lại gần nhau thật chậm. Mình đặt khay tối màu phía dưới để nhặt đủ cả những mảnh bé nhất. Điều cần xem là lúc miếng đầu tiên vừa tách ra.
+
+**Kiến thức:** Giữ điều kiện hai đầu. [1]  
+**Hình ảnh & chuyển động:** Kẻ vạch qua sợi khác và đậy hộp trong. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Cận chi tiết · 16–34 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Dừng ở chỗ cong mạnh nhất   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Khi hai đầu tiến lại gần, thân mì cong lên. Phía ngoài của khúc cong bị kéo dài, phía trong bị ép ngắn. Ở nơi độ cong đủ lớn, sợi mì không chịu nổi rồi nứt ngang. Dừng hình ngay lúc này thì bạn thắng thật. Trên khay lúc ấy chính xác chỉ có hai phần.
+
+**Kiến thức:** Vết gãy đầu tiên. [1]  
+**Hình ảnh & chuyển động:** Dừng ở chỗ cong mạnh nhất. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám theo chuyển động · 34–50 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Tô đỏ hai đầu vừa được thả tự do   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Giờ cho thời gian chạy tiếp một chút. Trước khi gãy, nửa bên trái còn bị nửa bên phải níu cho cong. Vừa đứt, đầu mới sinh ra được thả tự do. Nó bật mạnh về phía thẳng. Cả nửa sợi mì có duỗi thẳng cùng một lúc được không? Nhìn cái vạch mình vừa kẻ nhé.
+
+**Kiến thức:** Giải phóng đầu bị giữ. [1]  
+**Hình ảnh & chuyển động:** Tô đỏ hai đầu vừa được thả tự do. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đặc tả · 50–67 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Theo đỉnh sóng uốn chạy dọc thân   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Đoạn ngay sát vết gãy đã bật đi, đoạn xa hơn vẫn còn cong. Sự thay đổi ấy lan dọc sợi thành một đợt sóng uốn. Có nơi đang yên bỗng cong gắt thêm trong khoảnh khắc. Nếu vượt ngưỡng chịu đựng ở đó, một tiếng tách nữa xuất hiện dù hai bàn tay chưa kịp làm gì thêm.
+
+**Kiến thức:** Sóng uốn lan truyền. [1]  
+**Hình ảnh & chuyển động:** Theo đỉnh sóng uốn chạy dọc thân. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đổi góc để lộ cơ chế · 67–85 s  
+**Chữ trên hình:** Sóng uốn  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Tua chậm vị trí mảnh ngắn tách ra   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Thế là mẩu ngắn đã có lai lịch. Nó nằm giữa chỗ sợi mì gãy lần đầu và chỗ bị đợt sóng tiếp theo bẻ gãy. Muốn lấy đúng hai mảnh, có lẽ mình phải tìm cách làm cho cú bật lại ấy bớt dữ. Ở Viện Công nghệ Massachusetts, người ta thử thêm một động tác khá ngược đời.
+
+**Kiến thức:** Vết gãy thứ cấp. [1]  
+**Hình ảnh & chuyển động:** Tua chậm vị trí mảnh ngắn tách ra. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám điểm đánh dấu · 85–102 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Vẽ sọc xoắn dọc mẫu trong máy kẹp   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Họ xoắn sợi mì quanh trục của nó trước, sau đó mới từ từ uốn cong. Lúc gãy, hai phần vừa bật thẳng vừa tháo xoắn rất nhanh. Năng lượng được giải phóng thêm theo chuyển động xoắn ấy. Với độ xoắn và tốc độ uốn thích hợp, đợt uốn sau cú gãy đầu có thể không còn đủ sức bẻ thêm.
+
+**Kiến thức:** Giải phóng xoắn. [1]  
+**Hình ảnh & chuyển động:** Vẽ sọc xoắn dọc mẫu trong máy kẹp. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** So cạnh nhau · 102–120 s  
+**Chữ trên hình:** Xoắn trước khi uốn  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Trượt hai mảnh vào đúng đường bao ban đầu   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Trong thí nghiệm, họ đã lấy được đúng hai mảnh với những loại mì được thử. Chưa chắc đổi sang một sợi mì dẹt là bạn thắng ngay đâu. Giờ nghe lại tiếng tách ban đầu nhé. Tai mình tưởng tất cả xảy ra cùng lúc, nhưng cái mẩu rơi xuống cuối cùng có thể do chính vết gãy đầu tiên tạo ra.
+
+**Kiến thức:** Phạm vi thử nghiệm. [1]  
+**Hình ảnh & chuyển động:** Trượt hai mảnh vào đúng đường bao ban đầu. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 120–139 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai và ba mảnh là kết quả có thể gặp. Thí nghiệm xoắn có kiểm soát [1]. | [1] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 94/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Sau vết gãy đầu, sóng uốn do đầu tự do bật lại có thể gây thêm vết gãy. Xoắn trước làm đổi diễn biến. |
+| Tò mò | 20/20 | Mảnh mì thứ ba là manh mối của biến cố sau cú gãy đầu. |
+| Tin cậy | 19/20 | MIT công bố kết quả và thiết bị kiểm soát, giới hạn theo mẫu. |
+| Hình ảnh | 14/15 | Đếm ba mảnh trên khay đen → Theo đỉnh sóng uốn chạy dọc thân → Trượt hai mảnh vào đúng đường bao ban đầu. |
+| Dễ giải thích | 8/10 | Cần tách sóng uốn và chuyển động tháo xoắn. |
+| Mới với kênh | 4/5 | Cơ học phá hủy · Dừng ở chỗ cong mạnh nhất. Vẽ sọc xoắn dọc mẫu trong máy kẹp. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | MIT mathematicians solve age-old spaghetti mystery · MIT News · Massachusetts Institute of Technology | news.mit.edu | 26/12/2026 | [Tra cứu](https://news.mit.edu/2018/mit-mathematicians-solve-age-old-spaghetti-mystery-0813) | 01–08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Kết quả trên một số loại spaghetti trong thiết bị có kiểm soát. Không bảo đảm mọi lần đều gãy đôi.

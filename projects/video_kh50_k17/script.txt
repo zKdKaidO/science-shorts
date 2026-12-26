@@ -1,0 +1,158 @@
+# Vì sao xoay kính râm một góc lại tắt được màn hình? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 140 giây · 8 khung · 475 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Cần kính phân cực và màn hình phù hợp. Có lớp phủ làm màu đổi hoặc không tắt hẳn.  
+**Tin gốc (móc):** https://www.lsop.colostate.edu/2016/09/23/get-your-science-on-polarized-privacy/
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/K17.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- K17 · Khoa học · Quang học · 94/100 V2
+- Mở bằng hành động — Quay kính trước đồng hồ đang đếm.
+- Cơ chế — Ánh sáng phân cực thẳng từ màn hình bị bộ lọc thứ hai chặn khi hai trục truyền vuông góc.
+- Kết — Đổi kính thường và khép lại đồng hồ.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Quay thật đồng hồ tự tạo, trục kính và tờ giấy. Chọn trước cặp màn hình và kính có hiệu ứng rõ. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Quay kính trước đồng hồ đang đếm   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Mình đếm ngược trên màn hình máy tính. Đến số tám, mình xoay chiếc kính râm này một chút. Đồng hồ biến mất. Đến lúc xoay ngược lại, nó đã chạy tới số ba. Vậy suốt mấy giây vừa rồi, những con số vẫn sáng ngay trước mắt mình. Cái kính đã làm gì với chúng?
+
+**Kiến thức:** Hướng kính và ánh sáng qua. [1, 2]  
+**Hình ảnh & chuyển động:** Quay kính trước đồng hồ đang đếm. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–17 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Để gọng kính che nửa màn hình   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Mình cố tình chỉ che nửa màn hình thôi nhé. Càng nghiêng kính, nửa bị che càng tối. Đổi sang tờ giấy trắng đặt ngay cạnh, kính cũng làm tờ giấy sẫm đi, nhưng có xoay cả vòng thì giấy vẫn còn đó. Hai nguồn sáng tới mắt mình khác nhau ở đâu?
+
+**Kiến thức:** Tờ giấy làm mốc. [1, 2]  
+**Hình ảnh & chuyển động:** Để gọng kính che nửa màn hình. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Cận chi tiết · 17–32 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Lắc sợi dây thẳng đứng và ngang   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bạn giữ đầu dây bên kia giúp mình. Mình vẩy tay lên xuống. Có một đợt sóng chạy dọc sợi dây, còn từng chấm trên dây dao động theo phương thẳng đứng. Vẩy tay từ trái qua phải, sóng vẫn đến chỗ bạn, lần này các chấm đi ngang. Cùng một đường đi, hướng dao động lại có thể khác nhau.
+
+**Kiến thức:** Phương dao động ngang. [1, 2]  
+**Hình ảnh & chuyển động:** Lắc sợi dây thẳng đứng và ngang. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám theo chuyển động · 32–50 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Tách hướng dao động của điện trường   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Với ánh sáng, thứ đang dao động mà ta quan tâm là điện trường. Ánh sáng bình thường hắt từ tờ giấy về có nhiều hướng dao động trộn lẫn. Trong mắt kính phân cực có một lớp lọc đặc biệt. Nó ưu tiên cho thành phần dao động dọc theo một hướng nhất định đi qua. Mình đánh dấu hướng ấy bằng vạch vàng.
+
+**Kiến thức:** Trục truyền phân cực. [1, 2]  
+**Hình ảnh & chuyển động:** Tách hướng dao động của điện trường. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đặc tả · 50–69 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Xoay vạch vàng trên nền giấy   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Hướng dọc thì lấy phần dọc. Xoay sang ngang thì lấy phần ngang. Tờ giấy gửi về đủ kiểu nên xoay kính sang đâu vẫn còn ánh sáng tới mắt mình. Giờ nhìn màn hình tinh thể lỏng bên cạnh nhé. Ngay trước khi rời màn hình, ánh sáng đã phải đi qua một lớp lọc tương tự từ trước rồi.
+
+**Kiến thức:** Ánh sáng qua nhiều hướng. [1, 2]  
+**Hình ảnh & chuyển động:** Xoay vạch vàng trên nền giấy. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đổi góc để lộ cơ chế · 69–87 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Đặt hai vạch trục trùng nhau   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Thành ra phần ánh sáng đi về phía mình đã có hướng dao động rất rõ. Mình vẽ một vạch xanh cố định trên màn hình. Khi để vạch vàng của kính song song với vạch xanh, phần lớn ánh sáng ấy lọt qua. Bây giờ chỉ xoay cái kính, còn vạch xanh thì cứ để yên.
+
+**Kiến thức:** Phân cực từ màn hình. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt hai vạch trục trùng nhau. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám điểm đánh dấu · 87–104 s  
+**Chữ trên hình:** Song song  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Xoay qua góc vuông rồi tiếp tục   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Đến khi hai vạch vuông góc, ánh sáng tới gần như chẳng còn thành phần dao động nào theo hướng chiếc kính chịu cho qua. Màn hình tối sầm. Thú vị là cứ xoay tiếp theo đúng chiều ấy, hình ảnh lại sáng dần. Tới nửa vòng, hai vạch song song trở lại dù gọng kính đang lộn ngược.
+
+**Kiến thức:** Hai trục vuông góc. [1, 2]  
+**Hình ảnh & chuyển động:** Xoay qua góc vuông rồi tiếp tục. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** So cạnh nhau · 104–121 s  
+**Chữ trên hình:** Vuông góc  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Đổi kính thường và khép lại đồng hồ   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Mình thử chiếc kính màu sẫm khác, chẳng tắt được gì cả. Kính đó chỉ giảm ánh sáng thông thường. Cũng có màn hình đổi màu chứ không tối hẳn vì còn các lớp quang học khác. Riêng với cặp này, cái nút tắt đồng hồ nằm ở đúng góc xoay giữa hai lớp lọc, mỗi lớp ở một phía của khoảng không.
+
+**Kiến thức:** Chọn đúng cặp kính và màn. [1, 2]  
+**Hình ảnh & chuyển động:** Đổi kính thường và khép lại đồng hồ. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 121–140 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Đếm từ 8 tới 3 là dàn cảnh. Góc 90° và 180° giữa trục hai lớp lọc lý tưởng. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 94/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Ánh sáng phân cực thẳng từ màn hình bị bộ lọc thứ hai chặn khi hai trục truyền vuông góc. |
+| Tò mò | 19/20 | Nửa đồng hồ biến mất trong khi nửa kia tiếp tục đếm. |
+| Tin cậy | 19/20 | Hai phòng thực hành giải thích màn tinh thể lỏng. |
+| Hình ảnh | 15/15 | Quay kính trước đồng hồ đang đếm → Xoay vạch vàng trên nền giấy → Đổi kính thường và khép lại đồng hồ. |
+| Dễ giải thích | 9/10 | Vạch trục kính giải nghĩa được phân cực mà không cần lượng giác. |
+| Mới với kênh | 2/5 | Quang học · Lắc sợi dây thẳng đứng và ngang. Xoay qua góc vuông rồi tiếp tục. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Get Your Science On: Polarized Privacy – Little Shop of Physics · CSU | lsop.colostate.edu | 26/12/2026 | [Tra cứu](https://www.lsop.colostate.edu/2016/09/23/get-your-science-on-polarized-privacy/) | 01–08 |
+| 2 | Magic Glasses - Department of Physics and Materials Science | memphis.edu | 26/12/2026 | [Tra cứu](https://www.memphis.edu/physics/demonstrations/magic_glasses.php) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Cần kính phân cực và màn hình phù hợp. Có lớp phủ làm màu đổi hoặc không tắt hẳn.

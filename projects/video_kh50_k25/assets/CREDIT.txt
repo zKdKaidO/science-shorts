@@ -1,0 +1,5 @@
+snow.jpg · Snow crystals · USDA Agricultural Research Service, public domain
+https://commons.wikimedia.org/wiki/File:Snow_crystals.jpg
+Ảnh hiển vi điện tử quét nhiệt độ thấp, màu do tác giả bổ sung. Khung 04 từ giây 9,18 đến hết. Không gán màu này cho tuyết ngoài trời.
+cup_long.wav cup_short.wav gate_long.wav gate_short.wav
+Âm minh họa tự tạo bằng make_impulses.py trong dự án. Mỗi cặp dùng cùng âm trực tiếp, chỉ thay đổi biên độ và thời gian của thành phần dội. Đây không phải bản thu hay số đo tại hiện trường. Không nhạc, không dùng âm thanh của bên thứ ba.

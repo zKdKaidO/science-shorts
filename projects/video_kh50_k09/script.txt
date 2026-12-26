@@ -1,0 +1,158 @@
+# Vì sao một nhát dao lại bật màu nâu trong quả táo? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 139 giây · 8 khung · 471 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Nước chanh làm chậm quá trình. Thí nghiệm nhà bếp không tách riêng tác dụng của axit và vitamin C.  
+**Tin gốc (móc):** https://food.unl.edu/article/how-prevent-cut-fruit-turning-brown/
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/K09.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- K09 · Khoa học · Hóa học thực phẩm · 93/100 V2
+- Mở bằng hành động — Bóc băng che hai hình trái tim trên táo.
+- Cơ chế — Tổn thương mô đưa enzym và hợp chất phenol tiếp xúc với nhau, oxy tham gia quá trình tạo màu.
+- Kết — Tua nhanh cả hai vệt và giữ đồng hồ.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay tua nhanh nguyên lát táo trên giá cố định, cùng ánh sáng và độ ẩm. Dựng mặt cắt tế bào tại vị trí nét vẽ. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Bóc băng che hai hình trái tim trên táo   `[54 tiếng · ~15.9 s]`
+
+**Voice:** Mình vừa vẽ hai trái tim lên lát táo này bằng một chiếc tăm bông. Lúc vẽ xong, bạn chẳng thấy gì cả. Để một lúc, một trái tim màu trắng dần hiện lên trên nền nâu. Trái còn lại biến đâu mất. Mình cho bạn nhìn lại hai thứ mực vừa dùng nhé.
+
+**Kiến thức:** Tương phản màu theo thời gian. [1, 2]  
+**Hình ảnh & chuyển động:** Bóc băng che hai hình trái tim trên táo. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–16 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Quét nước và nước chanh trên cùng mặt cắt   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Một bên là nước lọc. Một bên là nước chanh. Mình chấm một lớp mỏng, cùng lúc, trên cùng một mặt cắt. Nếu là do cái tăm bông cọ vào táo khiến nó đổi màu thì đáng lẽ cả hai hình phải cùng hiện lên. Còn ở đây, chỗ hút mắt nhất lại là chỗ gần như giữ nguyên màu cũ.
+
+**Kiến thức:** Mẫu đối chứng nước lọc. [1, 2]  
+**Hình ảnh & chuyển động:** Quét nước và nước chanh trên cùng mặt cắt. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Cận chi tiết · 16–34 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Cắt tiếp lát mới để lộ ruột trắng   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Thử lạng đi một lát thật mỏng. Bên dưới vẫn sáng màu. Vậy cái gì vừa xảy ra trên bề mặt? Trước khi dao đi qua, bên trong miếng táo đã có gần đủ thứ để tạo màu nâu. Chỉ có điều chúng nằm trong những ngăn riêng của tế bào, khó gặp được nhau.
+
+**Kiến thức:** Tế bào còn nguyên. [1, 2]  
+**Hình ảnh & chuyển động:** Cắt tiếp lát mới để lộ ruột trắng. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám theo chuyển động · 34–50 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Mở vách ngăn giữa hai khoang tế bào   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Ở một bên là những hợp chất tự nhiên thuộc nhóm phenol. Bên kia có một loại enzym giúp phản ứng diễn ra nhanh hơn. Nhát dao làm rách hàng loạt tế bào, phá vỡ những ngăn cách ấy. Bây giờ hai bên gặp nhau. Ngay ngoài không khí còn có sẵn một thành phần quan trọng nữa. Oxy.
+
+**Kiến thức:** Phá ngăn tế bào. [1, 2]  
+**Hình ảnh & chuyển động:** Mở vách ngăn giữa hai khoang tế bào. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đặc tả · 50–67 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Theo các chấm đổi màu rồi tụ nhóm   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Có oxy và enzym hỗ trợ, các chất ban đầu biến đổi thành những chất rất dễ phản ứng tiếp. Chúng kết hợp với nhau tạo nên các chất có màu sẫm. Mỗi tế bào chỉ góp một chút. Hàng loạt tế bào ngay mặt cắt cùng làm việc ấy thì mắt mình nhìn ra cả một mảng nâu.
+
+**Kiến thức:** Phản ứng oxy hóa. [1, 2]  
+**Hình ảnh & chuyển động:** Theo các chấm đổi màu rồi tụ nhóm. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đổi góc để lộ cơ chế · 67–85 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Chạm nhẹ làm dập vỏ rồi bổ qua chỗ dập   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đến đây mình có một dự đoán. Cứ phá vỡ các ngăn là được, đâu nhất thiết phải dùng dao. Lấy một quả táo bị va đập, nhìn bên ngoài có khi vỏ vẫn lành. Bổ ngang qua đúng chỗ dập, bạn có thể gặp một vùng thịt đã thâm từ trước. Vậy trái tim trắng được bảo vệ bằng cách nào?
+
+**Kiến thức:** Mô bị dập. [1, 2]  
+**Hình ảnh & chuyển động:** Chạm nhẹ làm dập vỏ rồi bổ qua chỗ dập. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám điểm đánh dấu · 85–103 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Đặt giọt chanh vào giữa hai sơ đồ phản ứng   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Nước chanh làm vùng ấy chua hơn, khiến enzym hoạt động kém thuận lợi. Vitamin C trong nước chanh còn có thể đưa một số sản phẩm vừa hình thành trở về dạng ban đầu, trước khi chúng kịp đi tiếp thành màu nâu. Chỉ nhìn một lát táo, mình chưa tách được phần công của từng yếu tố.
+
+**Kiến thức:** Độ chua và vitamin C. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt giọt chanh vào giữa hai sơ đồ phản ứng. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** So cạnh nhau · 103–120 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Tua nhanh cả hai vệt và giữ đồng hồ   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đợi lâu thêm, đường viền trái tim cũng có thể mờ dần vì tác dụng bảo vệ có hạn. Còn hình vẽ bằng nước lọc? Nó nằm ngay cạnh từ đầu đến giờ. Nét vẽ và nền cùng chuyển nâu nên bạn chẳng phân biệt nổi. Để viết được lên táo, mình chỉ cần làm cho một vùng đổi màu chậm hơn.
+
+**Kiến thức:** Làm chậm quá trình nâu hóa. [1, 2]  
+**Hình ảnh & chuyển động:** Tua nhanh cả hai vệt và giữ đồng hồ. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 120–139 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai nét vẽ trên cùng lát táo, so định tính. Không gán số phút chung cho các giống táo. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 93/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Tổn thương mô đưa enzym và hợp chất phenol tiếp xúc với nhau, oxy tham gia quá trình tạo màu. |
+| Tò mò | 18/20 | Nét vẽ hiện lên vì nền đổi màu trước, có thể quay bằng một lát táo. |
+| Tin cậy | 19/20 | Tài liệu khuyến nông và nghiên cứu thịt táo hỗ trợ hai cấp giải thích. |
+| Hình ảnh | 15/15 | Bóc băng che hai hình trái tim trên táo → Theo các chấm đổi màu rồi tụ nhóm → Tua nhanh cả hai vệt và giữ đồng hồ. |
+| Dễ giải thích | 9/10 | Hai tác dụng của chanh cần phân biệt. |
+| Mới với kênh | 3/5 | Hóa học thực phẩm · Cắt tiếp lát mới để lộ ruột trắng. Đặt giọt chanh vào giữa hai sơ đồ phản ứng. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | How to Prevent Cut Fruit from Turning Brown · UNL Food · Nebraska | food.unl.edu | 26/12/2026 | [Tra cứu](https://food.unl.edu/article/how-prevent-cut-fruit-turning-brown/) | 01–08 |
+| 2 | Quantifying Flesh Browning, Polyphenoloxidase, Total Phenolic Content and | ecommons.cornell.edu | 26/12/2026 | [Tra cứu](https://ecommons.cornell.edu/bitstream/1813/17728/1/Burke%2C%20Andrea.pdf#page=74) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Nước chanh làm chậm quá trình. Thí nghiệm nhà bếp không tách riêng tác dụng của axit và vitamin C.

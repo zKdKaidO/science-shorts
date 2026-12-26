@@ -149,4 +149,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if Path(sys.executable).resolve() != VENV_PY.resolve() and VENV_PY.exists():
+        main()  # Only the child in the TTS environment takes the lock.
+    else:
+        if __package__:
+            from .gpu_lock import exclusive
+        else:
+            from gpu_lock import exclusive
+        with exclusive():
+            main()

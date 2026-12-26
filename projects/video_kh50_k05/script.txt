@@ -1,0 +1,159 @@
+# Vì sao không khí trong một bọt băng lại trẻ hơn lớp băng nhốt nó? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 139 giây · 8 khung · 474 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Hai thang tuổi trong lõi băng lục địa. Khí trong một lớp có dải tuổi, không chỉ một ngày lấy mẫu.  
+**Tin gốc (móc):** https://ocw.mit.edu/courses/12-842-climate-physics-and-chemistry-fall-2008/c3adceaa50dba097643ed9fb9982c24e_part4_lec3.pdf#page=3
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/K05.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- K05 · Khoa học · Khoa học khí hậu · 94/100 V2
+- Mở bằng hành động — Khoanh một bọt nhỏ giữa lõi băng.
+- Cơ chế — Tuyết xốp vẫn trao đổi khí sau khi rơi. Lỗ rỗng đóng muộn khiến tuổi trung bình của khí nhỏ hơn tuổi lớp băng.
+- Kết — Dán lại hai tờ tuổi trên cùng lõi.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay hộp hạt và hai thẻ. Vẽ mặt cắt lõi băng cùng đường thông, không gán niên đại số cho mẫu tự dựng. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Khoanh một bọt nhỏ giữa lõi băng   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Trong ống băng vừa kéo từ dưới lớp tuyết ở Nam Cực lên có một bọt khí bé xíu. Mình dán lên đó hai mảnh giấy ghi tuổi. Một mảnh cho lớp băng, một mảnh cho không khí bị nhốt bên trong. Lạ ở chỗ mảnh giấy thứ hai lại ghi một tuổi trẻ hơn. Chẳng lẽ sau khi đông cứng, băng còn mở cửa đón khách?
+
+**Kiến thức:** Tuổi khí và tuổi băng. [1, 2, 3]  
+**Hình ảnh & chuyển động:** Khoanh một bọt nhỏ giữa lõi băng. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–20 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Nén tuyết giả bằng lớp hạt trắng   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Ta quay về hôm lớp tuyết ấy vừa rơi xuống. Mình thay tinh thể tuyết bằng những hạt trắng trong chiếc hộp trong suốt để bạn nhìn rõ khoảng trống ở giữa. Lúc này có cả đống không khí nằm xen giữa các hạt. Nếu mỗi khoảng trống đều đóng kín ngay hôm ấy, hai mảnh giấy ghi tuổi có thể đã giống nhau.
+
+**Kiến thức:** Không khí giữa hạt tuyết. [1, 2, 3]  
+**Hình ảnh & chuyển động:** Nén tuyết giả bằng lớp hạt trắng. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Cận chi tiết · 20–38 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Bám đường thông từ dưới lên mặt tuyết   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Nhưng thử lần theo một khe nhỏ từ trong đám hạt lên trên xem. Nó thông sang khe bên cạnh, rồi vòng qua đây, cuối cùng thông ra ngoài trời. Không khí dưới lớp tuyết vẫn còn đường trao đổi với không khí phía trên. Những phân tử khí có mặt vào sáng tuyết rơi chưa chắc còn ở lại đó.
+
+**Kiến thức:** Đường trao đổi khí. [1, 2, 3]  
+**Hình ảnh & chuyển động:** Bám đường thông từ dưới lên mặt tuyết. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám theo chuyển động · 38–56 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Đắp thêm các lớp mới, giữ chấm đỏ ở lớp cũ   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Qua từng mùa, tuyết mới cứ phủ lên trên. Mình đánh dấu đỏ vào lớp đầu tiên để khỏi lạc mất nó. Sức nặng bên trên ép lớp ấy đặc dần, các hạt băng cũng thay đổi hình dạng và gắn với nhau. Nhiều đường thông hẹp lại. Nhưng còn đường thông thì khí phía dưới vẫn có thể đổi mới.
+
+**Kiến thức:** Nén chặt khi bị chôn. [1, 2, 3]  
+**Hình ảnh & chuyển động:** Đắp thêm các lớp mới, giữ chấm đỏ ở lớp cũ. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đặc tả · 56–74 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Khóa đường thông cuối cùng ở từng túi khí   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Đến lúc những lối ra bị bít dần, từng túi khí mới thật sự tách khỏi không khí bên ngoài. Nhìn cái chấm đỏ nhé. Nó đã bị chôn dưới tuyết từ lâu trước khi bọt khí bên cạnh đóng cửa. Mình vừa tìm ra hai thời điểm khác nhau trên cùng một lát băng.
+
+**Kiến thức:** Lỗ rỗng đóng dần. [1, 2, 3]  
+**Hình ảnh & chuyển động:** Khóa đường thông cuối cùng ở từng túi khí. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Đổi góc để lộ cơ chế · 74–91 s  
+**Chữ trên hình:** Lỗ rỗng khép kín  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Cắt từ nhiều bọt sang buồng chân không   `[54 tiếng · ~15.9 s]`
+
+**Voice:** Người ta có thể nghiền một mẫu băng trong buồng đã hút không khí ra ngoài, cho khí trong những chiếc bọt thoát ra rồi đo thành phần. Trong đó có cả khí cacbonic của bầu khí quyển xưa. Thứ đi vào máy đo là phần không khí thật từng mắc lại trong băng.
+
+**Kiến thức:** Đo khí thoát khỏi bọt. [1, 2, 3]  
+**Hình ảnh & chuyển động:** Cắt từ nhiều bọt sang buồng chân không. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** Bám điểm đánh dấu · 91–106 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Đặt hai thước thời gian lệch nhau   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Nếu muốn so lượng khí ấy với dấu vết khí hậu trong chính lớp tuyết, ta phải căn lại hai chiếc đồng hồ. Cũng chẳng có một giờ khóa cửa duy nhất cho tất cả các bọt. Khí đã trộn lẫn, các lỗ khép dần, nên người ta còn xét cả tuổi trung bình của phần khí lấy ra.
+
+**Kiến thức:** Phân bố tuổi khí. [1, 2, 3]  
+**Hình ảnh & chuyển động:** Đặt hai thước thời gian lệch nhau. Đồng bộ thay đổi với từ khóa trong lời đọc.  
+**Góc máy:** So cạnh nhau · 106–124 s  
+**Chữ trên hình:** Tuổi băng · Tuổi khí  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Dán lại hai tờ tuổi trên cùng lõi   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Giờ trở lại cái bọt nhỏ trong ống băng. Một mảnh giấy kể lúc tuyết rơi. Mảnh kia kể về không khí được giữ lại muộn hơn. Chẳng cần mở lớp băng cứng ra lần nào cả. Cái chai đặc biệt này đã nằm ngoài trời rất lâu rồi mới tự đóng nắp.
+
+**Kiến thức:** Độ trễ giữa hai thang tuổi. [1, 2, 3]  
+**Hình ảnh & chuyển động:** Dán lại hai tờ tuổi trên cùng lõi. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 124–139 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai thang tuổi cho cùng độ sâu. Không giả định mức chênh cố định. Phép nghiền chân không theo NOAA [2]. | [1] [2] [3] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 94/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Tuyết xốp vẫn trao đổi khí sau khi rơi. Lỗ rỗng đóng muộn khiến tuổi trung bình của khí nhỏ hơn tuổi lớp băng. |
+| Tò mò | 19/20 | Hai mảnh giấy ghi hai tuổi khác nhau trên cùng một mẫu băng. |
+| Tin cậy | 19/20 | Bài giảng MIT về tuổi khí và quy trình lấy mẫu của NOAA bổ trợ nhau. |
+| Hình ảnh | 14/15 | Khoanh một bọt nhỏ giữa lõi băng → Khóa đường thông cuối cùng ở từng túi khí → Dán lại hai tờ tuổi trên cùng lõi. |
+| Dễ giải thích | 8/10 | Phải tách thời điểm tuyết rơi với thời điểm hết trao đổi khí. |
+| Mới với kênh | 4/5 | Khoa học khí hậu · Bám đường thông từ dưới lên mặt tuyết. Đặt hai thước thời gian lệch nhau. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | MIT · Ice cores and gas age | ocw.mit.edu | 26/12/2026 | [Tra cứu](https://ocw.mit.edu/courses/12-842-climate-physics-and-chemistry-fall-2008/c3adceaa50dba097643ed9fb9982c24e_part4_lec3.pdf#page=3) | 01–08 |
+| 2 | How Can Ice Teach Us About Climate? · News · National Centers for Environmental Information (NCEI) | ncei.noaa.gov | 26/12/2026 | [Tra cứu](https://www.ncei.noaa.gov/news/how-can-ice-teach-us-about-climate) | Đối chiếu cơ chế |
+| 3 | Ice cores · University of Washington | courses.washington.edu | 26/12/2026 | [Tra cứu](https://courses.washington.edu/ess431/LECTURES/LECTURE_2016/Lect_15_Ice_cores_2016.pdf#page=75) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Hai thang tuổi trong lõi băng lục địa. Khí trong một lớp có dải tuổi, không chỉ một ngày lấy mẫu.
