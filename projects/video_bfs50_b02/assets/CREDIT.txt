@@ -1,0 +1,1 @@
+Đồ họa do kênh tự dựng bằng mã trong art.py. Không dùng ảnh, clip hay âm thanh bên ngoài. Đối chiếu cơ cấu cam quay với tài liệu Universidad Pontificia Comillas và bằng sáng chế US3334615A.

@@ -1,0 +1,157 @@
+# Làm sao những viên bi rơi ngẫu nhiên lại tự xếp thành ngọn đồi? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 141 giây · 8 khung · 480 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Ví dụ bốn hàng, hai hướng độc lập và đồng xác suất. Bảng thật có sai lệch, tần số không buộc bằng lý thuyết.  
+**Tin gốc (móc):** https://pirt.asu.edu/node/5941
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/B24.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- B24 · Build From Scratch · Xác suất thực nghiệm · 96/100 V2
+- Mở bằng hành động — Thả bi vào khay năm ngăn.
+- Cơ chế — Ở bảng Galton lý tưởng, nhiều chuỗi rẽ cùng kết thúc ở giữa hơn ở rìa nên xác suất dồn vào giữa.
+- Kết — Phủ đường bao lên đỉnh năm cột.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Quay thẻ trái phải và bảng chốt có chắn trong. Vẽ 16 đường riêng, tách cột dự đoán khỏi số đếm thực. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Thả bi vào khay năm ngăn   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Mình gắn năm cái hộp nhỏ dưới đáy tấm bảng này rồi thả bi từ chính giữa. Viên đầu vào hộp giữa. Viên thứ hai cũng vào giữa. Chơi thế này thì đoán trúng cả ngày. Mình muốn bi có thể rẽ trái hoặc phải và mình đếm được mọi đường nó đi.
+
+**Kiến thức:** Phễu và vị trí rơi. [1]  
+**Hình ảnh & chuyển động:** Thả bi vào khay năm ngăn. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–16 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Đặt chốt tròn ngay dưới phễu   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình đặt một chốt tròn ngay dưới miệng thả. Viên bi đụng vào đỉnh chốt, có thể lệch về một trong hai bên. Mình lắp mặt trong suốt phía trước để nó khỏi bật khỏi bảng. Giờ có hai hướng rồi, vẫn chưa tới được hết năm hộp. Thêm một hàng chốt ngay dưới hai đường bi vừa đi xem.
+
+**Kiến thức:** Hai hướng tại mỗi chốt. [1]  
+**Hình ảnh & chuyển động:** Đặt chốt tròn ngay dưới phễu. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 16–33 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Vẽ bốn đường sau hai tầng   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Từ nhánh trái, viên bi có thể rẽ trái thêm lần nữa hoặc rẽ phải. Từ nhánh phải cũng thế. Bạn nhìn giữa bảng kìa. Đi trái rồi phải với đi phải rồi trái hóa ra lại gặp nhau ở cùng một chỗ. Mình mới đặt hai hàng chốt mà ở giữa đã có hai đường tới, còn hai bên mỗi nơi chỉ có một.
+
+**Kiến thức:** Hai đường chung đích. [1]  
+**Hình ảnh & chuyển động:** Vẽ bốn đường sau hai tầng. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 33–52 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Mở rộng tới bốn hàng chốt so le   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình nối thêm hai hàng như vậy, chỉnh miệng năm hộp hứng đúng năm lối ra. Bây giờ một viên bi phải rẽ tổng cộng bốn lần. Để tới chiếc hộp ngoài cùng bên trái, nó được phép rẽ phải mấy lần? Chẳng lần nào. Chỉ cần một lần sang phải, quãng đường còn lại không đủ để quay lại mép trái.
+
+**Kiến thức:** Chỉ một đường tới mép. [1]  
+**Hình ảnh & chuyển động:** Mở rộng tới bốn hàng chốt so le. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 52–71 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Đặt hai thẻ trái và hai thẻ phải   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Còn muốn về chính giữa, chỉ cần hai lần trái, hai lần phải, theo thứ tự nào cũng được. Mình dùng bốn tấm thẻ thay cho bốn lần va chạm. Hai thẻ trái đứng đầu được một cách. Đẩy tấm thứ hai sang vị trí thứ ba, rồi thứ tư. Tiếp tục đổi, mình có cả thảy sáu cách về giữa.
+
+**Kiến thức:** Đếm cách sắp xếp. [1]  
+**Hình ảnh & chuyển động:** Đặt hai thẻ trái và hai thẻ phải. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 71–89 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Bật lần lượt mười sáu đường lý tưởng   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Mỗi lần có hai lựa chọn. Sau bốn lần, mình liệt kê được mười sáu đường. Nếu mỗi lần rẽ trái hay phải đều ngang cơ và độc lập với lần trước, từng đường có cơ hội như nhau. Vậy hộp giữa nhận sáu phần trong mười sáu, còn mỗi hộp ngoài cùng chỉ nhận một phần trong mười sáu thôi.
+
+**Kiến thức:** Các đường đồng xác suất. [1]  
+**Hình ảnh & chuyển động:** Bật lần lượt mười sáu đường lý tưởng. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 89–106 s  
+**Chữ trên hình:** Giữa 6/16 · Mỗi rìa 1/16  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Thả từng viên qua phễu và đếm thật   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Giờ mới đến lượt bảng thật. Dựng bảng thẳng, thả từng viên để tránh va nhau. Mấy viên đầu có thể dồn hết về một phía. Thả thêm nhiều lượt, so tỉ lệ ở mỗi hộp với dự đoán. Nếu cứ lệch hẳn một bên, phải kiểm tra lại cả miệng thả và vị trí những cái chốt.
+
+**Kiến thức:** Kiểm tra sai lệch cơ học. [1]  
+**Hình ảnh & chuyển động:** Thả từng viên qua phễu và đếm thật. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 106–124 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Phủ đường bao lên đỉnh năm cột   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Nhìn dãy hộp một, bốn, sáu, bốn, một trên bản dự đoán, bạn thấy hình ngọn đồi rồi chứ? Viên bi chẳng cần biết ở giữa có gì, cũng chẳng cần nhớ những lần mình vừa ngoặt. Chiếc hộp giữa được ưu ái ngay từ lúc mình lắp các hàng chốt, vì có nhiều đường cùng dẫn tới nó hơn.
+
+**Kiến thức:** Tần số thực và phân bố kỳ vọng. [1]  
+**Hình ảnh & chuyển động:** Phủ đường bao lên đỉnh năm cột. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 124–141 s  
+**Chữ trên hình:** Dự đoán 1 · 4 · 6 · 4 · 1  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Bốn lần rẽ độc lập, mỗi bên 1/2. Có 16 đường chia thành 1, 4, 6, 4, 1. Giữa 6/16 và mỗi rìa 1/16. | [1] | Ví dụ giả định, không ghi như số đo |
+
+## Căn cứ chấm V2 · 96/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Ở bảng Galton lý tưởng, nhiều chuỗi rẽ cùng kết thúc ở giữa hơn ở rìa nên xác suất dồn vào giữa. |
+| Tò mò | 20/20 | Bi không biết đích đến, người xem vẫn đếm trước được hình ngọn đồi. |
+| Tin cậy | 19/20 | Bảng Galton và phép đếm tổ hợp kiểm tra chéo được từng ô. |
+| Hình ảnh | 15/15 | Thả bi vào khay năm ngăn → Đặt hai thẻ trái và hai thẻ phải → Phủ đường bao lên đỉnh năm cột. |
+| Dễ giải thích | 9/10 | Liệt kê được hết bằng bốn thẻ, vẫn cần điều kiện độc lập. |
+| Mới với kênh | 3/5 | Xác suất thực nghiệm · Vẽ bốn đường sau hai tầng. Thả từng viên qua phễu và đếm thật. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Galton Board · Physics Instructional Resource Team | pirt.asu.edu | 26/12/2026 | [Tra cứu](https://pirt.asu.edu/node/5941) | 01–08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Ví dụ bốn hàng, hai hướng độc lập và đồng xác suất. Bảng thật có sai lệch, tần số không buộc bằng lý thuyết.

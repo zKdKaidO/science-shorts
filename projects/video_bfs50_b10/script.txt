@@ -1,0 +1,158 @@
+# Làm sao vẽ được một cú rung khi cả bàn lẫn bút đều rung? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 141 giây · 8 khung · 480 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Máy ghi một phương trên bàn. Tín hiệu còn phụ thuộc dao động riêng và ma sát. Không suy độ lớn động đất.  
+**Tin gốc (móc):** https://www.iris.edu/hq/inclass/fact-sheet/how_does_a_seismometer_work?zoombox=0
+
+[Bảng xếp hạng](README.md) · [Đọc liền lời của nhóm](02_Build_From_Scratch.md)
+
+## Bố cục
+
+- B10 · Build From Scratch · Đo lường địa chấn · 92/100 V2
+- Mở bằng hành động — Gắn bút vào hộp rồi lắc cả bàn.
+- Cơ chế — Quán tính tạo chuyển động tương đối giữa khối treo và khung gắn nền, giấy chạy đều biến thời gian thành khoảng cách.
+- Kết — Đưa bản ghi bên cạnh chấm mực đầu.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay khay treo túi, con lăn giấy và một cú lắc ngang. Quay cố định ngoài khay. So bản ghi trước và sau khi thêm cản. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Gắn bút vào hộp rồi lắc cả bàn   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Mình dán tờ giấy lên cái khay này, kẹp đầu bút vừa chạm giấy. Bạn lắc khay thật mạnh sang bên nhé. Xong rồi, nhấc bút lên. Trên giấy còn đúng một chấm mực. Thế bằng chứng cả cái khay vừa bị rung nằm ở đâu? Mình muốn làm một chiếc máy kể lại được cú rung ngay cả lúc chẳng có ai đứng nhìn.
+
+**Kiến thức:** Bút và giấy đi cùng nhau. [1, 2]  
+**Hình ảnh & chuyển động:** Gắn bút vào hộp rồi lắc cả bàn. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–19 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Chiếu lại dấu chấm từ bên ngoài   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Máy quay đứng ngoài thấy cả bút và giấy đều chạy tới chạy lui. Nhưng đứng ở chỗ tờ giấy mà nhìn, đầu bút lúc nào cũng ở ngay trên một điểm. Mình thử giữ bút bằng tay ngoài khay. Lắc lại nào. Có nét rồi. Giờ tìm trong chính cái khay một thứ có thể thay bàn tay đang đứng yên này.
+
+**Kiến thức:** Chênh lệch vị trí. [1, 2]  
+**Hình ảnh & chuyển động:** Chiếu lại dấu chấm từ bên ngoài. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 19–38 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Treo túi nặng từ thanh ngang   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình dựng một cái giá bắt chặt vào khay. Từ thanh ngang trên đỉnh, thả hai sợi dây treo một túi nặng. Gắn cây bút vào túi, chỉnh ngòi chỉ vừa lướt qua giấy. Khi bạn kéo khay bất ngờ sang phải, chân giá và tờ giấy đi sang phải ngay. Nhìn túi nặng xem. Nó chưa theo kịp.
+
+**Kiến thức:** Khối treo có quán tính. [1, 2]  
+**Hình ảnh & chuyển động:** Treo túi nặng từ thanh ngang. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 38–55 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Vẽ mũi tên giấy sang phải, nét sang trái   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Do quán tính, túi có xu hướng giữ chuyển động ban đầu. Trong khoảnh khắc ngắn, giấy đã trượt sang phải bên dưới ngòi bút. Nên trên chính tờ giấy, nét mực lại chạy về bên trái. Thử lắc qua lắc lại vài lượt đi. Được hẳn một vệt đen dài, nhưng mình vừa lắc mấy lần nhỉ?
+
+**Kiến thức:** Hướng nét so với nền. [1, 2]  
+**Hình ảnh & chuyển động:** Vẽ mũi tên giấy sang phải, nét sang trái. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 55–72 s  
+**Chữ trên hình:** Giấy sang phải · Nét sang trái  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Đặt cuộn giấy vuông góc hướng lắc   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Các lượt cứ vẽ đè lên nhau. Mình thay tờ giấy cố định bằng một dải dài chạy từ cuộn sau sang cuộn trước. Cả hai cuộn đều gắn trên khay. Một tay kéo giấy đều về phía mình, tay kia lắc khay trái phải. Từng lần bút đi ngang giờ rơi vào một đoạn giấy mới.
+
+**Kiến thức:** Giấy làm trục thời gian. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt cuộn giấy vuông góc hướng lắc. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 72–89 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Gõ hai đợt cách nhau bằng khoảng chờ   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Thử một bài có đáp án nhé. Bạn lắc một đợt, nghỉ, rồi lắc thêm một đợt ngắn nữa. Trên giấy, mình tìm được hai cụm ngoằn ngoèo cách nhau bằng một đoạn gần thẳng. Nếu biết giấy chạy được bao xa mỗi giây thì lấy thước đo khoảng trống là tính được thời gian giữa hai đợt.
+
+**Kiến thức:** Khoảng thời gian giữa hai đợt. [1, 2]  
+**Hình ảnh & chuyển động:** Gõ hai đợt cách nhau bằng khoảng chờ. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 89–106 s  
+**Chữ trên hình:** Thời gian  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Thêm cánh cản nhỏ dưới túi   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Khoan, bạn đã dừng tay mà nét vẫn còn lượn sóng. Chính cái túi đang đu đưa như con lắc. Mình gắn thêm một lá cản nhúng vào cốc nước đặt trên khay để nó bớt đu dai. Phải chỉnh cả độ cản nữa, vì cản quá mạnh thì túi lại bị kéo chạy theo khay quá nhiều.
+
+**Kiến thức:** Cản dao động dư. [1, 2]  
+**Hình ảnh & chuyển động:** Thêm cánh cản nhỏ dưới túi. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 106–123 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Đưa bản ghi bên cạnh chấm mực đầu   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Giờ che khay đi, bạn lắc theo một nhịp bí mật rồi đưa mình dải giấy. Mình chưa thể đọc từ đấy ra độ lớn một trận động đất, nhưng đã lần lại được lúc nào khay rung. Bí quyết của chiếc máy ghi địa chấn bé này là cho một phần trong nó chậm đi một nhịp so với mặt đất.
+
+**Kiến thức:** Giới hạn của bản ghi một phương. [1, 2]  
+**Hình ảnh & chuyển động:** Đưa bản ghi bên cạnh chấm mực đầu. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 123–141 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai đợt lắc là tín hiệu thử đặt trước. Độ dài chia tốc độ giấy đều cho khoảng thời gian. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 92/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Quán tính tạo chuyển động tương đối giữa khối treo và khung gắn nền, giấy chạy đều biến thời gian thành khoảng cách. |
+| Tò mò | 19/20 | Từ một chấm mực, tìm cách tách hai đợt rung trên giấy. |
+| Tin cậy | 19/20 | Tài liệu địa chấn và bài thực hành bổ sung nhau. |
+| Hình ảnh | 15/15 | Gắn bút vào hộp rồi lắc cả bàn → Đặt cuộn giấy vuông góc hướng lắc → Đưa bản ghi bên cạnh chấm mực đầu. |
+| Dễ giải thích | 7/10 | Phải tách chuyển động tương đối, trục thời gian và đuôi dao động. |
+| Mới với kênh | 3/5 | Đo lường địa chấn · Treo túi nặng từ thanh ngang. Thêm cánh cản nhỏ dưới túi. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | How Does a Seismometer Work?- Incorporated Research Institutions for Seismology | iris.edu | 26/12/2026 | [Tra cứu](https://www.iris.edu/hq/inclass/fact-sheet/how_does_a_seismometer_work?zoombox=0) | 01–08 |
+| 2 | Build Your Own Seismograph | cse.ssl.berkeley.edu | 26/12/2026 | [Tra cứu](https://cse.ssl.berkeley.edu/lessons/indiv/davis/hs/Seismograph.html) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Máy ghi một phương trên bàn. Tín hiệu còn phụ thuộc dao động riêng và ma sát. Không suy độ lớn động đất.

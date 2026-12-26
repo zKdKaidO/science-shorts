@@ -1,0 +1,158 @@
+# Làm sao mấy cái cốc đếm được tốc độ gió? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 143 giây · 8 khung · 485 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Ước lượng trong dải đã so với thiết bị chuẩn. Không lấy vận tốc đầu cốc bằng vận tốc gió.  
+**Tin gốc (móc):** https://wxguys.ssec.wisc.edu/2014/03/05/how-is-the-wind-measured/
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/B14.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- B14 · Build From Scratch · Đo lường khí tượng · 92/100 V2
+- Mở bằng hành động — Đưa cốc giấy ra trước quạt.
+- Cơ chế — Lực cản khác nhau giữa mặt lõm và mặt lồi tạo mômen quay. Cần hiệu chuẩn để đổi tốc độ quay ra tốc độ gió.
+- Kết — Che số chuẩn, thử lại nấc đầu.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay cặp cốc treo, vòng cốc và máy đo đối chiếu nếu có. Khi thiếu máy chuẩn, chỉ nêu cách lập bảng và không dựng số đo. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Đưa cốc giấy ra trước quạt   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình bật quạt ở nấc đầu tiên rồi thả chiếc cốc giấy này. Lăn mất rồi. Chuyển sang nấc mạnh hơn, chắc nó lăn xa hơn, nhưng lần nào cũng chạy đi nhặt thì mệt quá. Mình muốn cái cốc ở nguyên trên bàn mà vẫn nói cho mình biết gió đang thổi nhanh đến đâu. Cho nó chạy vòng tròn nhé.
+
+**Kiến thức:** Gió thẳng thành chuyển động quay. [1, 2]  
+**Hình ảnh & chuyển động:** Đưa cốc giấy ra trước quạt. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–18 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Gắn hai cốc cùng quay miệng về quạt   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Đặt một thanh ngang trên trục quay đứng. Mỗi đầu thanh là một cái cốc, hai miệng cùng nhìn về chiếc quạt. Bật lên. Cả hai cùng bị đẩy về sau, một bên muốn xoay thanh sang trái, bên kia lại muốn xoay sang phải. Hai bên gần như hòa. Phải làm cho một bên hứng gió giỏi hơn.
+
+**Kiến thức:** Mômen đối kháng. [1, 2]  
+**Hình ảnh & chuyển động:** Gắn hai cốc cùng quay miệng về quạt. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 18–36 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Lật một cốc và đo độ lệch khi treo   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Treo riêng hai cái cốc bằng hai sợi dây giống nhau. Lần này một cái quay miệng về phía quạt, cái kia quay đáy ra. Mở gió cùng lúc, cái hứng bằng miệng bị đẩy lệch nhiều hơn. Với hình cốc này, mặt lõm chịu lực cản lớn hơn mặt lồi. Mình có cách phân thắng bại rồi.
+
+**Kiến thức:** Lực cản hai mặt. [1, 2]  
+**Hình ảnh & chuyển động:** Lật một cốc và đo độ lệch khi treo. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 36–53 s  
+**Chữ trên hình:** Lõm · Lồi  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Đặt bốn cốc theo tiếp tuyến cùng chiều   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Trở lại cái trục. Mình gắn hai thanh vuông góc thành hình chữ thập, mỗi đầu một cốc. Nhìn từ trên xuống, lần theo vòng tròn thì miệng cả bốn cốc đều hướng về phía trước theo cùng một chiều. Thành ra ở hai đầu đối diện, một miệng nhìn về quạt còn chiếc kia chìa đáy ra.
+
+**Kiến thức:** Bố trí tiếp tuyến. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt bốn cốc theo tiếp tuyến cùng chiều. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 53–70 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Cho quạt chuyển từ trái sang phải   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Gió đẩy cặp này quay được một đoạn thì cặp khác lại tới vị trí thuận lợi để nhận cú đẩy tiếp. Mình chuyển quạt sang phía đối diện nhé. Bạn đoán cốc có quay ngược không? Vẫn chiều cũ. Cái cốc đang hứng gió mạnh đã đổi bên, nhưng cách mình xoay các miệng cốc quanh trục vẫn y như trước.
+
+**Kiến thức:** Cùng chiều quay khi đổi hướng gió. [1, 2]  
+**Hình ảnh & chuyển động:** Cho quạt chuyển từ trái sang phải. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 70–88 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Dán vạch vàng lên đúng một cốc   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Quay được rồi, giờ làm sao đọc số? Mình tô vàng một cốc, dựng cái cọc mốc và đếm xem trong mười giây cốc vàng đi qua cọc bao nhiêu lần. Chuyển quạt lên nấc tiếp theo, chờ tốc độ ổn định rồi đếm lại. Nhiều vòng hơn trong cùng khoảng thời gian cho biết bộ cốc đang quay nhanh hơn.
+
+**Kiến thức:** Đếm vòng theo thời gian. [1, 2]  
+**Hình ảnh & chuyển động:** Dán vạch vàng lên đúng một cốc. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 88–106 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Đặt máy đo chuẩn cạnh vòng cốc   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Lấy chu vi vòng tròn nhân số vòng là ra tốc độ gió chưa? Khoan, đấy là quãng đường cốc chạy. Nó còn phải thắng ma sát ở trục và lực cản của những cốc khác. Mình đặt cạnh một máy đo gió đã hiệu chuẩn, so hai máy ở nhiều mức gió đều rồi lập bảng ghép số vòng với tốc độ.
+
+**Kiến thức:** Hiệu chuẩn vận tốc. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt máy đo chuẩn cạnh vòng cốc. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 106–124 s  
+**Chữ trên hình:** Hiệu chuẩn  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Che số chuẩn, thử lại nấc đầu   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Giờ che màn hình máy chuẩn, đưa quạt về một mức đã thử. Bạn đếm cốc vàng, mình tra bảng rồi mở màn hình kiểm tra. Nếu đổi kích thước cốc hay chiều dài thanh thì phải so lại. Bốn cái cốc đã làm được việc khó nhất, biến luồng gió đi ngang qua bàn thành những vòng quay mình đếm được.
+
+**Kiến thức:** Kiểm tra trong vùng đã hiệu chuẩn. [1, 2]  
+**Hình ảnh & chuyển động:** Che số chuẩn, thử lại nấc đầu. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 124–143 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Bốn cốc, hai thanh và cửa đếm 10 giây do người dựng chọn. Đo nhiều điểm trước khi quy đổi. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 92/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Lực cản khác nhau giữa mặt lõm và mặt lồi tạo mômen quay. Cần hiệu chuẩn để đổi tốc độ quay ra tốc độ gió. |
+| Tò mò | 19/20 | Gió đảo chiều mà cốc vẫn quay cùng chiều. |
+| Tin cậy | 18/20 | Hai nguồn mô tả phép đo gió và cấu trúc cốc. |
+| Hình ảnh | 15/15 | Đưa cốc giấy ra trước quạt → Cho quạt chuyển từ trái sang phải → Che số chuẩn, thử lại nấc đầu. |
+| Dễ giải thích | 8/10 | Cần thêm bước hiệu chuẩn để phân biệt tốc độ cốc và gió. |
+| Mới với kênh | 3/5 | Đo lường khí tượng · Lật một cốc và đo độ lệch khi treo. Đặt máy đo chuẩn cạnh vòng cốc. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | How is the wind measured? · The Weather Guys | wxguys.ssec.wisc.edu | 26/12/2026 | [Tra cứu](https://wxguys.ssec.wisc.edu/2014/03/05/how-is-the-wind-measured/) | 01–08 |
+| 2 | Cup anemometers · Wind measurement | upcommons.upc.edu | 26/12/2026 | [Tra cứu](https://upcommons.upc.edu/bitstream/handle/2117/171837/final-master-thesis.pdf#page=43) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Ước lượng trong dải đã so với thiết bị chuẩn. Không lấy vận tốc đầu cốc bằng vận tốc gió.

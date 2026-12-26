@@ -1,0 +1,158 @@
+# Làm sao thu cả cửa sổ vào hộp mà không cần ống kính? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 142 giây · 8 khung · 483 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Hộp chiếu ảnh trên giấy mờ, không tự lưu ảnh. Không hướng về Mặt Trời và không thu lỗ nhỏ vô hạn.  
+**Tin gốc (móc):** https://www.pa.uky.edu/sciworks/pinhole.htm
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/B15.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- B15 · Build From Scratch · Quang hình học · 93/100 V2
+- Mở bằng hành động — Giơ tờ giấy mờ trước chậu cây.
+- Cơ chế — Lỗ nhỏ chọn một bó tia hẹp từ mỗi điểm làm ảnh thật đảo chiều trên màn, đánh đổi độ sáng và độ nét.
+- Kết — Vẫy tay ngoài cửa và giữ ảnh trên màn.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay hai hộp lồng, cửa sổ và chậu đỏ. Khóa nét trên giấy mờ. Chỉ dùng cảnh ban ngày gián tiếp, không nhìn vào Mặt Trời. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Giơ tờ giấy mờ trước chậu cây   `[52 tiếng · ~15.4 s]`
+
+**Voice:** Mình muốn lấy cả cái cửa sổ kia, cả chậu cây đỏ trên bậu nữa, thu nhỏ lại vừa tờ giấy này. Đưa giấy ra trước cửa sổ. Sáng trưng, nhưng chẳng thấy một cái lá nào hiện lên. Thêm cái hộp với lá kim loại mỏng, thử làm máy ảnh nhé.
+
+**Kiến thức:** Tạo ảnh trên giấy. [1, 2]  
+**Hình ảnh & chuyển động:** Giơ tờ giấy mờ trước chậu cây. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–15 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Thay đáy hộp bằng màn giấy   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình cắt một đầu hộp, căng tờ giấy mờ lên làm màn. Bịt kín các khe hở bên hông. Quay đầu hộp còn lại về phía cửa sổ. Bây giờ màn tối thui vì ánh sáng chẳng có lối vào. Mình mở một ô cửa vuông ở mặt trước. Sáng rồi, còn cái cây thì vẫn chỉ là một vệt màu nhòe.
+
+**Kiến thức:** Chắn sáng ngoài ý muốn. [1, 2]  
+**Hình ảnh & chuyển động:** Thay đáy hộp bằng màn giấy. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 15–34 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Tô hai chùm tia xuất phát ở lá và chậu   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Chọn một điểm xanh trên ngọn lá. Ánh sáng từ điểm ấy đi ra nhiều phía, qua được cả khoảng cửa rộng rồi trải thành một mảng lớn trên giấy. Điểm đỏ dưới đáy chậu cũng vẽ một mảng rộng như vậy. Chồng hết những mảng ấy lên nhau, mình được một thứ sáng lờ mờ chẳng biết đâu là lá đâu là chậu.
+
+**Kiến thức:** Vệt nhòe do khẩu độ lớn. [1, 2]  
+**Hình ảnh & chuyển động:** Tô hai chùm tia xuất phát ở lá và chậu. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 34–52 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Dán lá kim loại có lỗ nhỏ qua ô vuông   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Vậy mình che ô cửa lại bằng mẩu lá kim loại, chỉ chừa một lỗ tròn nhỏ xíu ở giữa. Lúc này từ mỗi điểm trên chiếc lá chỉ còn một bó sáng rất hẹp đi qua được. Trên giấy, mảng xanh co lại gần thành một chấm. Các chấm lân cận cũng dần tách ra. Có cái cây rồi kìa.
+
+**Kiến thức:** Chọn bó tia hẹp. [1, 2]  
+**Hình ảnh & chuyển động:** Dán lá kim loại có lỗ nhỏ qua ô vuông. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 52–70 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Đặt ngón tay ở đỉnh cây và tìm bóng dưới màn   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Ơ, sao cái chậu lại nằm trên ngọn cây? Lần theo đường từ chiếc lá cao nhất nhé. Muốn lọt qua lỗ ở giữa hộp, ánh sáng từ lá phải đi chếch xuống. Qua lỗ, nó cứ thẳng đường đi tiếp đến nửa dưới của màn. Từ đáy chậu thì ngược lại, ánh sáng phải chếch lên. Hai đường cắt nhau ngay tại lỗ.
+
+**Kiến thức:** Đảo ảnh qua lỗ. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt ngón tay ở đỉnh cây và tìm bóng dưới màn. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 70–89 s  
+**Chữ trên hình:** Ảnh đảo chiều  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Lồng thêm vỏ hộp để kéo màn ra xa   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình muốn ảnh to thêm chút nữa. Thay thân hộp bằng hai ống bìa lồng vào nhau, kéo màn giấy ra xa lỗ. Hai đường sáng sau khi cắt nhau tiếp tục tách xa nhau. Cây trên giấy lớn lên. Nhưng cùng lượng ánh sáng giờ phải trải trên một diện tích rộng hơn, ảnh cũng tối đi thấy rõ.
+
+**Kiến thức:** Kích thước và khoảng chiếu. [1, 2]  
+**Hình ảnh & chuyển động:** Lồng thêm vỏ hộp để kéo màn ra xa. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 89–107 s  
+**Chữ trên hình:** Xa hơn · Lớn hơn  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Lắp thẻ đổi lỗ và phủ khăn chắn sáng   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Thử mở lỗ lớn lại cho sáng. Ảnh sáng thật, lá lại nhòe vào nhau. Mình chọn lỗ vừa đủ nhỏ rồi trùm khăn tối quanh phía mình đứng để ánh sáng trong phòng bớt rọi lên giấy. Bây giờ nhờ bạn nhấc một chiếc lá thật ngoài cửa sổ lên, nhìn trên màn xem nó đi hướng nào.
+
+**Kiến thức:** Đánh đổi độ sáng và độ rõ. [1, 2]  
+**Hình ảnh & chuyển động:** Lắp thẻ đổi lỗ và phủ khăn chắn sáng. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 107–124 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Vẫy tay ngoài cửa và giữ ảnh trên màn   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Lá đi lên, hình lá đi xuống. Bạn vẫy tay ngoài cửa, trên giấy cũng có một bàn tay lộn ngược đang vẫy lại. Cái hộp chưa lưu được tấm ảnh nào đâu. Nhưng mở nó ra kiểm tra, bạn sẽ chẳng tìm thấy một miếng kính nào giữa cả khung cảnh đang chuyển động ấy và tờ giấy ban đầu.
+
+**Kiến thức:** Ảnh hiện tại trên màn. [1, 2]  
+**Hình ảnh & chuyển động:** Vẫy tay ngoài cửa và giữ ảnh trên màn. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 124–142 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai điểm màu để lần đường tia. Không yêu cầu đường kính lỗ cố định. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 93/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Lỗ nhỏ chọn một bó tia hẹp từ mỗi điểm làm ảnh thật đảo chiều trên màn, đánh đổi độ sáng và độ nét. |
+| Tò mò | 18/20 | Đổi kích thước lỗ để chọn giữa sáng và rõ. |
+| Tin cậy | 19/20 | Hai tài liệu quang học và thị giác máy tính cùng nêu đánh đổi. |
+| Hình ảnh | 15/15 | Giơ tờ giấy mờ trước chậu cây → Đặt ngón tay ở đỉnh cây và tìm bóng dưới màn → Vẫy tay ngoài cửa và giữ ảnh trên màn. |
+| Dễ giải thích | 9/10 | Chỉ cần hai đường tia nhưng có giới hạn độ nét. |
+| Mới với kênh | 2/5 | Quang hình học · Tô hai chùm tia xuất phát ở lá và chậu. Lắp thẻ đổi lỗ và phủ khăn chắn sáng. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Pinhole Cameras | pa.uky.edu | 26/12/2026 | [Tra cứu](https://www.pa.uky.edu/sciworks/pinhole.htm) | 01–08 |
+| 2 | 6  Lenses – Foundations of Computer Vision | visionbook.mit.edu | 26/12/2026 | [Tra cứu](https://visionbook.mit.edu/lenses.html) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Hộp chiếu ảnh trên giấy mờ, không tự lưu ảnh. Không hướng về Mặt Trời và không thu lỗ nhỏ vô hạn.

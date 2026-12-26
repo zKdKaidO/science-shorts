@@ -1,0 +1,158 @@
+# Làm sao xe đạp leo dốc nhẹ hơn chỉ bằng cách đổi bánh răng? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 141 giây · 8 khung · 478 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Xe đạp truyền xích khi đang đạp tới, bánh bám đường. Số răng minh họa, bỏ qua tổn hao.  
+**Tin gốc (móc):** https://dev-annex.exploratorium.edu/cycling/gears2.html
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/B23.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- B23 · Build From Scratch · Cơ học truyền động · 93/100 V2
+- Mở bằng hành động — Quay tay đạp và nhìn dải băng trên lốp.
+- Cơ chế — Số răng đĩa trước so với líp sau quyết định số vòng bánh sau và tỉ lệ mômen lý tưởng.
+- Kết — So hai cờ ở đoạn bằng và đoạn dốc.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Dùng bộ đĩa minh họa có thể thay đường kính và tăng xích. Cắt sang xe thật trên giá, quay từ phía có xích khi đã dừng chỉnh. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Quay tay đạp và nhìn dải băng trên lốp   `[54 tiếng · ~15.9 s]`
+
+**Voice:** Mình gắn một cái cờ vàng lên bánh sau, thêm cái cờ đỏ ở tay đạp. Quay tay một vòng, mình muốn cờ vàng chạy qua hai lần. Yêu cầu thứ hai, gặp con dốc này phải chuyển ngay sang kiểu đạp nhẹ hơn. Cả hai việc chỉ được dùng cùng một vòng xích.
+
+**Kiến thức:** Đo vòng đạp và vòng bánh. [1, 2]  
+**Hình ảnh & chuyển động:** Quay tay đạp và nhìn dải băng trên lốp. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–16 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Lắp hai đĩa hai mươi răng bằng nhau   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Thử làm cho hai cái cờ chạy cùng nhau trước. Mình lắp một bánh có hai mươi răng ở trục bàn đạp, phía sau cũng hai mươi răng, nối bằng xích. Quay chậm một vòng. Đĩa trước kéo qua hai mươi bước xích, vừa đủ cho bánh răng sau đi hết một vòng. Cờ đỏ về nhà, cờ vàng cũng về đúng một lần.
+
+**Kiến thức:** Hai đĩa cùng cỡ. [1, 2]  
+**Hình ảnh & chuyển động:** Lắp hai đĩa hai mươi răng bằng nhau. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 16–35 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Thay đĩa trước bằng bốn mươi răng   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình giữ nguyên phía sau, thay đĩa trước bằng chiếc có bốn mươi răng rồi chỉnh lại độ căng xích. Một vòng đạp bây giờ kéo qua bốn mươi bước. Líp sau mới đi hết hai mươi đã quay trọn một vòng, còn hai mươi bước nữa phải đi tiếp. Bạn đếm cờ vàng nhé. Một, hai. Xong yêu cầu đầu tiên.
+
+**Kiến thức:** Tăng số bước xích. [1, 2]  
+**Hình ảnh & chuyển động:** Thay đĩa trước bằng bốn mươi răng. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 35–53 s  
+**Chữ trên hình:** Đĩa 40 · Líp 20  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Cho bánh tì lên trục cản có tay chỉnh   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Bây giờ mình tăng sức cản vào bánh sau để đóng vai con dốc. Tay quay nặng hẳn. Mình có thể đạp chậm lại, nhưng muốn giảm lực cần đạp ở cùng vị trí bàn chân, phải đổi cái gì đó trong đường truyền. Bạn nhìn chỗ sợi xích đang kéo ở phía trên líp sau này.
+
+**Kiến thức:** Mômen tải. [1, 2]  
+**Hình ảnh & chuyển động:** Cho bánh tì lên trục cản có tay chỉnh. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 53–70 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Đặt thêm líp lớn và chỉ khoảng cách đến trục   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Mình gắn cạnh líp cũ một chiếc lớn hơn, cùng kéo trục bánh sau khi đạp tới. Đưa xích lên líp lớn, chỗ xích kéo xa tâm trục hơn. Giống lúc bạn đẩy cánh cửa ở chỗ tay nắm thay vì sát bản lề, cùng một lực kéo bây giờ tạo được tác dụng làm quay mạnh hơn.
+
+**Kiến thức:** Khoảng cách đến trục sau. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt thêm líp lớn và chỉ khoảng cách đến trục. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 70–87 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Lắp bánh căng xích có lò xo   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Nhưng xích đang vừa cho cái líp nhỏ, làm sao ôm thêm cái lớn? Mình chừa đủ xích cho đường đi dài, cho đoạn dưới vòng qua cụm bánh dẫn có tay lò xo. Sang líp nhỏ, tay ấy thu phần xích thừa. Lên líp lớn, tay nhường bớt xích ra. Nhìn đoạn trên vẫn căng khi mình đạp nhé.
+
+**Kiến thức:** Thu phần xích dư. [1, 2]  
+**Hình ảnh & chuyển động:** Lắp bánh căng xích có lò xo. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 87–104 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Chuyển sang líp bốn mươi và quay lại   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Chọn líp sau bốn mươi răng. Đĩa trước vẫn bốn mươi. Mình quay một vòng, cờ vàng chỉ đi qua đúng một lần. Cái giá của việc đạp nhẹ hơn đây rồi. Để bánh sau lăn được quãng đường bằng lúc nãy, đôi chân phải quay thêm một vòng nữa. Chừng ấy độ cao con dốc vẫn phải vượt đủ.
+
+**Kiến thức:** Đổi lực lấy quãng đường. [1, 2]  
+**Hình ảnh & chuyển động:** Chuyển sang líp bốn mươi và quay lại. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 104–122 s  
+**Chữ trên hình:** Đĩa 40 · Líp 40  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — So hai cờ ở đoạn bằng và đoạn dốc   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Quay lại đường bằng, mình thích cờ vàng chạy hai vòng mỗi lượt chân. Đến con dốc, cho nó về một vòng để đỡ phải đạp nặng. Muốn đoán một chiếc xe đang chọn kiểu nào, bạn thử nhìn xem mỗi vòng chân lấy đi bao nhiêu bước xích, rồi đếm xem cái líp phía sau cần bao nhiêu bước cho một vòng.
+
+**Kiến thức:** Lựa chọn tỉ số truyền. [1, 2]  
+**Hình ảnh & chuyển động:** So hai cờ ở đoạn bằng và đoạn dốc. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 122–141 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| 20/20 = 1, 40/20 = 2, 40/40 = 1 vòng bánh sau mỗi vòng đạp, dùng đĩa và líp giả định. | [1] [2] | Ví dụ giả định, không ghi như số đo |
+
+## Căn cứ chấm V2 · 93/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Số răng đĩa trước so với líp sau quyết định số vòng bánh sau và tỉ lệ mômen lý tưởng. |
+| Tò mò | 18/20 | Hai cờ cho thấy lúc nào chân phải đi thêm một vòng. |
+| Tin cậy | 19/20 | Hai nguồn về truyền động xe đạp nêu tỉ số và tác dụng leo dốc. |
+| Hình ảnh | 15/15 | Quay tay đạp và nhìn dải băng trên lốp → Đặt thêm líp lớn và chỉ khoảng cách đến trục → So hai cờ ở đoạn bằng và đoạn dốc. |
+| Dễ giải thích | 9/10 | Dùng đếm răng và tay nắm cửa để giải nghĩa mômen. |
+| Mới với kênh | 2/5 | Cơ học truyền động · Thay đĩa trước bằng bốn mươi răng. Chuyển sang líp bốn mươi và quay lại. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Exploratorium · Gear ratios | dev-annex.exploratorium.edu | 26/12/2026 | [Tra cứu](https://dev-annex.exploratorium.edu/cycling/gears2.html) | 01–08 |
+| 2 | Drivetrain · Science Behind the Sport · West Virginia University | sciencebehindthesport.wvu.edu | 26/12/2026 | [Tra cứu](https://sciencebehindthesport.wvu.edu/cycling/drivetrain) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Xe đạp truyền xích khi đang đạp tới, bánh bám đường. Số răng minh họa, bỏ qua tổn hao.

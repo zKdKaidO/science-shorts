@@ -1,0 +1,9 @@
+Làm sao mấy cái cốc đếm được tốc độ gió?
+
+Lực cản khác nhau giữa mặt lõm và mặt lồi tạo mômen quay. Cần hiệu chuẩn để đổi tốc độ quay ra tốc độ gió.
+
+Nguồn khoa học
+https://wxguys.ssec.wisc.edu/2014/03/05/how-is-the-wind-measured/
+https://upcommons.upc.edu/bitstream/handle/2117/171837/final-master-thesis.pdf#page=43
+
+#BuildFromScratch #KhoaHoc #NhatNam #Shorts

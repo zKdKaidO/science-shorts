@@ -1,0 +1,157 @@
+# Làm sao con chim bìa đậu bằng mỗi đầu mỏ? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 139 giây · 8 khung · 474 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Mẫu cân đối và có điểm tựa đủ bám. Chỉ xét dao động nhỏ khi mỏ chưa trượt.  
+**Tin gốc (móc):** https://www.physics.colostate.edu/physics-demos/balancing-birds/
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/B13.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- B13 · Build From Scratch · Cân bằng cơ học · 94/100 V2
+- Mở bằng hành động — Đặt mỏ chim giấy lên đầu bút.
+- Cơ chế — Đưa trọng tâm xuống dưới điểm tựa và cùng đường thẳng đứng với mỏ tạo mômen kéo về khi lệch.
+- Kết — Nhấc tay khỏi chim trên đầu ngón tay.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Quay chim bìa, hai đồng xu, bút đầu bằng. Chuyển máy sang ngang ở lần gập cuối và giữ điểm tì khi vẽ trọng tâm. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Đặt mỏ chim giấy lên đầu bút   `[48 tiếng · ~14.2 s]`
+
+**Voice:** Mình cắt một con chim bằng bìa rồi mời nó đậu lên đầu bút chì. Không keo, không đỡ bụng, chỉ mỏ được chạm bút. Thả tay ra nào. Đuôi cắm thẳng xuống bàn. Có lẽ trước hết mình phải tìm xem con chim muốn đậu ở đâu.
+
+**Kiến thức:** Vị trí điểm tì. [1]  
+**Hình ảnh & chuyển động:** Đặt mỏ chim giấy lên đầu bút. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–14 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Dịch đầu bút từ mỏ về bụng   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Mình dịch đầu bút lùi dần về phía đuôi. Đến gần bụng thì hai bên bớt chênh hẳn. Ở đây mình có thể giữ nó thăng bằng một lúc. Tưởng tượng gom sức nặng của cả con chim về một chấm, ta vừa tìm được chỗ gần ngay dưới chấm ấy. Làm sao kéo chấm đó về phía trước mà không cắt mất cái đuôi?
+
+**Kiến thức:** Xác định trọng tâm ban đầu. [1]  
+**Hình ảnh & chuyển động:** Dịch đầu bút từ mỏ về bụng. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 14–33 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Kẹp hai đồng xu gần đầu cánh   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình kẹp thêm hai đồng xu bằng nhau ở hai đầu cánh. Đặt thử lên mỏ. Vẫn chúi đuôi. Nhìn từ trên xuống mới thấy hai đồng xu đẹp thì đẹp thật, nhưng vẫn nằm sau mỏ. Cả hai còn đang giúp cái đuôi kéo xuống. Vậy mình phải sửa hình đôi cánh trước. Giữ nguyên hai đồng xu nhé.
+
+**Kiến thức:** Khối lượng bổ sung. [1]  
+**Hình ảnh & chuyển động:** Kẹp hai đồng xu gần đầu cánh. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 33–51 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Mở đôi cánh cong vượt qua đầu mỏ   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình nối hai đầu cánh vươn về phía trước như hai cánh tay đang ôm lấy cây bút. Đưa hai đồng xu ra quá đầu mỏ. Lần này chim chúi ngược về phía trước luôn. Tốt, vậy ở đâu đó giữa hai vị trí vừa thử có chỗ cân bằng. Dịch cả hai đồng xu lùi từng chút một.
+
+**Kiến thức:** Cân bằng trước sau. [1]  
+**Hình ảnh & chuyển động:** Mở đôi cánh cong vượt qua đầu mỏ. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 51–68 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Đánh dấu điểm cân bằng ngang rồi chạm cánh   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Được rồi, đuôi không rơi, đầu cũng không cắm xuống nữa. Bạn thử chạm nhẹ một cánh xem. Lắc một cái đã muốn tuột khỏi đầu bút. Mình vừa giải quyết được chuyện trước và sau, nhưng còn một hướng nãy giờ chưa nhìn tới. Hạ máy xuống ngang mỏ chim. Hai đồng xu vẫn đang ở cao quá.
+
+**Kiến thức:** Ổn định khi lệch. [1]  
+**Hình ảnh & chuyển động:** Đánh dấu điểm cân bằng ngang rồi chạm cánh. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 68–86 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Bẻ cong cánh xuống thấp hơn đầu bút   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình gập hai phần cánh đối xứng xuống, để đồng xu rủ thấp hơn đầu mỏ, rồi chỉnh lại vị trí dọc cánh cho cân. Bây giờ chấm đại diện cho sức nặng của cả con chim nằm ngay dưới nơi mỏ tì lên đầu bút. Bạn thấy lạ không? Ở đúng chỗ đánh dấu này chẳng có miếng bìa nào cả.
+
+**Kiến thức:** Hạ trọng tâm. [1]  
+**Hình ảnh & chuyển động:** Bẻ cong cánh xuống thấp hơn đầu bút. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 86–104 s  
+**Chữ trên hình:** Trọng tâm  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Cho chim nghiêng rồi vẽ đường trọng lực   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Thử nghiêng một bên cánh. Chấm vàng đi theo con chim, lệch sang bên và nhích lên cao một chút. Trọng lực kéo thẳng xuống tại chấm ấy, tạo ra một cú xoay đưa con chim trở lại. Nghiêng về phía ngược lại, cú xoay cũng đổi chiều. Nó tự tìm đường về chỗ ban đầu như một con lắc nhỏ.
+
+**Kiến thức:** Mômen hồi phục. [1]  
+**Hình ảnh & chuyển động:** Cho chim nghiêng rồi vẽ đường trọng lực. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 104–122 s  
+**Chữ trên hình:** Điểm tựa  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Nhấc tay khỏi chim trên đầu ngón tay   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Giờ đổi cây bút thành đầu ngón tay, vẫn chỉ cho mỏ chạm vào thôi. Chạm nhẹ vào đuôi, chim gật gù mấy cái rồi lại đứng yên. Từ trên nhìn xuống cứ như cả con chim đang đứng chênh vênh trên một điểm. Nhìn ngang mới thấy phần nặng của nó thực ra đang treo bên dưới điểm ấy.
+
+**Kiến thức:** Cân bằng bền. [1]  
+**Hình ảnh & chuyển động:** Nhấc tay khỏi chim trên đầu ngón tay. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 122–139 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai đồng xu bằng nhau là lựa chọn để cân trái phải. Khi cân, trọng tâm thấp và thẳng dưới mỏ. | [1] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 94/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Đưa trọng tâm xuống dưới điểm tựa và cùng đường thẳng đứng với mỏ tạo mômen kéo về khi lệch. |
+| Tò mò | 19/20 | Điểm cân bằng của chim có thể nằm ở chỗ không có bìa. |
+| Tin cậy | 19/20 | Phòng thí nghiệm vật lý chỉ rõ vị trí trọng tâm. |
+| Hình ảnh | 15/15 | Đặt mỏ chim giấy lên đầu bút → Đánh dấu điểm cân bằng ngang rồi chạm cánh → Nhấc tay khỏi chim trên đầu ngón tay. |
+| Dễ giải thích | 9/10 | Dịch đồng xu từng hướng rồi thử độ ổn định. |
+| Mới với kênh | 2/5 | Cân bằng cơ học · Kẹp hai đồng xu gần đầu cánh. Cho chim nghiêng rồi vẽ đường trọng lực. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Balancing Birds – Department of Physics · CSU | physics.colostate.edu | 26/12/2026 | [Tra cứu](https://www.physics.colostate.edu/physics-demos/balancing-birds/) | 01–08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Mẫu cân đối và có điểm tựa đủ bám. Chỉ xét dao động nhỏ khi mỏ chưa trượt.

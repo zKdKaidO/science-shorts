@@ -1,0 +1,158 @@
+# Làm sao một con vít nâng được cả sàn gara đồ chơi? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 141 giây · 8 khung · 480 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Mẫu bàn nâng đồ chơi, vít một đầu mối có trục cố định theo chiều cao. Không dùng cho tải thật.  
+**Tin gốc (móc):** https://boxsand.physics.oregonstate.edu/PH201/Mechanics/Mechanical-Advantage/Content/Mechanical-Advantage-of-Simple-Machines
+
+[Bảng xếp hạng](README.md) · [Đọc liền lời của nhóm](02_Build_From_Scratch.md)
+
+## Bố cục
+
+- B07 · Build From Scratch · Cơ học máy đơn giản · 93/100 V2
+- Mở bằng hành động — Đặt xe đồ chơi dưới bậc gara.
+- Cơ chế — Khi đai ốc bị giữ không cho xoay, ren biến chuyển động quay của vít thành bước tiến dọc trục.
+- Kết — Quay ngược để đón xe thứ hai.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay xe, tam giác giấy và bút. Vẽ mặt cắt trước khi lắp ray, nên giữ cùng chiều ren xuyên suốt. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Đặt xe đồ chơi dưới bậc gara   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình đẩy chiếc xe này vào gara mà sàn gara lại cao hơn mặt bàn một đoạn. Bắc dốc nhé. Dốc ngắn quá, đẩy xe lên khá nặng. Mình nối thêm bìa cho thoải ra. Nhẹ tay rồi, nhưng cái dốc chiếm hết cả bàn. Làm sao nhét được một con dốc dài vào ngay dưới gầm xe nhỉ?
+
+**Kiến thức:** Độ dốc và lực đẩy. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt xe đồ chơi dưới bậc gara. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–17 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Cuốn tam giác giấy quanh bút   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình cắt một tam giác bằng giấy, tô đỏ đúng cạnh dốc rồi quấn quanh thân bút. Bạn giữ mắt ở vạch đỏ. Nó đi quanh thân bút một vòng và kết thúc ở chỗ cao hơn điểm bắt đầu. Quấn tiếp những vòng giống thế, mình vừa xếp cả con dốc dài lên một cái cột bé xíu.
+
+**Kiến thức:** Cuốn đường nghiêng. [1, 2]  
+**Hình ảnh & chuyển động:** Cuốn tam giác giấy quanh bút. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 17–35 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Thay nét đỏ bằng ren nổi   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bây giờ đổi thân bút thành một trục có gờ cứng chạy theo đúng đường xoắn ấy. Cho trục đứng thẳng trong đế, giữ hai đầu để nó chỉ được quay tại chỗ. Mình muốn có một vật bám theo đường dốc mà chẳng trượt ra ngoài. Có sẵn một món khớp vừa đẹp. Cái đai ốc này.
+
+**Kiến thức:** Trục quay cố định độ cao. [1, 2]  
+**Hình ảnh & chuyển động:** Thay nét đỏ bằng ren nổi. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 35–52 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Cắt lớp đai ốc đang quay cùng trục   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Nhìn bên trong đai ốc, có cả một đường rãnh xoắn ôm lấy gờ trên trục. Vặn nó vào vài vòng rồi đặt mặt sàn nhỏ lên trên. Giờ mình quay trục. Ơ, sao cả mặt sàn cứ xoay theo xe như cái đu quay? Nếu hai thứ cùng quay khít với nhau, có ai đi dọc con dốc đâu.
+
+**Kiến thức:** Chuyển động tương đối của ren. [1, 2]  
+**Hình ảnh & chuyển động:** Cắt lớp đai ốc đang quay cùng trục. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 52–69 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Cài tai sàn vào hai ray thẳng   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Mình gắn đai ốc chặt vào dưới sàn. Hai bên sàn thêm hai cái tai trượt trong hai rãnh thẳng đứng của khung gara. Bây giờ sàn còn đường lên xuống, nhưng muốn quay theo trục thì bị thành rãnh chặn lại. Thử xoay cái vít lần nữa. Được rồi, cái xe vừa nhích lên mà đầu xe vẫn hướng về phía cửa.
+
+**Kiến thức:** Ray chống xoay. [1, 2]  
+**Hình ảnh & chuyển động:** Cài tai sàn vào hai ray thẳng. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 69–88 s  
+**Chữ trên hình:** Ray giữ hướng  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Đánh dấu một vòng bằng chấm sơn   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Chấm một giọt sơn lên đầu trục. Quay đúng một vòng, chấm trở về chỗ cũ. Đai ốc lại cao hơn đúng khoảng cách từ một đỉnh ren đến đỉnh kế tiếp trên loại vít một đường xoắn này. Ren càng sít, mỗi vòng mặt sàn đi lên càng ít. Nghe có vẻ chậm, nhưng thử gắn thêm thứ này nhé.
+
+**Kiến thức:** Bước tiến một vòng. [1, 2]  
+**Hình ảnh & chuyển động:** Đánh dấu một vòng bằng chấm sơn. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 88–106 s  
+**Chữ trên hình:** Một vòng · Một bước ren  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Lắp tay quay dài, soi quãng đi của tay   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Mình gắn một tay quay dài vào đầu vít. Bàn tay đi cả một vòng tròn lớn, trong khi cái sàn chỉ phải nâng xe lên một đoạn ngắn. Đổi quãng đường dài của tay lấy lực nâng lớn hơn ở sàn, hệt ý tưởng cái dốc thoải lúc đầu. Ma sát trong ren sẽ lấy mất một phần công mình bỏ ra.
+
+**Kiến thức:** Tăng cánh tay đòn. [1, 2]  
+**Hình ảnh & chuyển động:** Lắp tay quay dài, soi quãng đi của tay. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 106–124 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Quay ngược để đón xe thứ hai   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Cho sàn lên ngang gara rồi đẩy chiếc xe vào. Mình quay tay cầm theo chiều ngược lại, đai ốc dẫn sàn đi xuống đón chiếc tiếp theo. Nhìn lại khoảng trống dưới gara, bạn vẫn tìm được nguyên con dốc dài mà mình đã dọn khỏi mặt bàn. Nó đang quấn từng vòng quanh trục vít.
+
+**Kiến thức:** Đảo chiều chuyển động. [1, 2]  
+**Hình ảnh & chuyển động:** Quay ngược để đón xe thứ hai. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 124–141 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Một vòng dịch một bước ren với vít một đầu mối và đai ốc chống xoay. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 93/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Khi đai ốc bị giữ không cho xoay, ren biến chuyển động quay của vít thành bước tiến dọc trục. |
+| Tò mò | 18/20 | Cuốn con dốc để cất dưới gara rồi tìm nguyên nhân sàn quay theo vít. |
+| Tin cậy | 19/20 | Hai tài liệu cơ học cùng giải thích lợi thế của ren. |
+| Hình ảnh | 15/15 | Đặt xe đồ chơi dưới bậc gara → Cài tai sàn vào hai ray thẳng → Quay ngược để đón xe thứ hai. |
+| Dễ giải thích | 8/10 | Cần phân biệt bước ren với tác dụng của tay quay. |
+| Mới với kênh | 3/5 | Cơ học máy đơn giản · Thay nét đỏ bằng ren nổi. Lắp tay quay dài, soi quãng đi của tay. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Mechanical Advantage of Simple Machines · BoxSand – Flip the Classroom | boxsand.physics.oregonstate.edu | 26/12/2026 | [Tra cứu](https://boxsand.physics.oregonstate.edu/PH201/Mechanics/Mechanical-Advantage/Content/Mechanical-Advantage-of-Simple-Machines) | 01–08 |
+| 2 | University of Maryland · Screw mechanics | huginn.eng.umd.edu | 26/12/2026 | [Tra cứu](https://huginn.eng.umd.edu/ebooks/staticsF2016/resources/_pdfs_/StaticsF16S17__.pdf#page=288) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Mẫu bàn nâng đồ chơi, vít một đầu mối có trục cố định theo chiều cao. Không dùng cho tải thật.

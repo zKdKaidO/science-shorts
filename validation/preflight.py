@@ -747,7 +747,14 @@ def cli(argv):
     if a.mau < 2:
         ap.error("--mau phải ≥ 2")
     try:
-        kq = chay(a.du_an, a.mode, mau=a.mau, output_root=a.output_root)
+        if a.json:
+            # The production CLI combines both streams. Keep Python warnings inside the report.
+            diagnostics = io.StringIO()
+            with contextlib.redirect_stderr(diagnostics):
+                kq = chay(a.du_an, a.mode, mau=a.mau, output_root=a.output_root)
+            kq.engine_output.extend(diagnostics.getvalue().splitlines())
+        else:
+            kq = chay(a.du_an, a.mode, mau=a.mau, output_root=a.output_root)
     except Exception as exc:
         if a.json:
             print(json.dumps(dict(schema=SCHEMA, status="CLI_ERROR", project=a.du_an, mode=a.mode,

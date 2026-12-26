@@ -1,0 +1,14 @@
+Làm sao vẽ được một cú rung khi cả bàn lẫn bút đều rung?
+
+Quán tính tạo chuyển động tương đối giữa khối treo và khung gắn nền, giấy chạy đều biến thời gian thành khoảng cách.
+
+Nguồn khoa học
+https://www.iris.edu/hq/inclass/fact-sheet/how_does_a_seismometer_work?zoombox=0
+https://cse.ssl.berkeley.edu/lessons/indiv/davis/hs/Seismograph.html
+
+#BuildFromScratch #KhoaHoc #NhatNam #Shorts
+
+Ảnh “Long-period vertical seismogram on paper”, USGS Earthquake Hazards Program, phạm vi công cộng. Bản ghi thực tại trạm Kevo ở Phần Lan được đặt riêng trong đoạn kết để người xem đối chiếu với dải giấy của chiếc máy trên bàn.
+https://www.usgs.gov/media/images/long-period-vertical-seismogram-paper
+https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/paper-record.jpg
+Ngày lấy 26/12/2026. Thu vừa khung, giữ nguyên bản quét. Khay, giá treo, cuộn giấy và bút được dựng riêng.

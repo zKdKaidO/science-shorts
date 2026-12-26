@@ -1,0 +1,1 @@
+Đồ họa do kênh tự dựng bằng mã trong art.py. Không dùng ảnh, clip hay âm thanh bên ngoài. Đối chiếu hình học lá thước với nghiên cứu Cambridge (https://www.repository.cam.ac.uk/items/13715ceb-11a2-451a-a4da-667a1a7a0d69).

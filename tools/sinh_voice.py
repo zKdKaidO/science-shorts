@@ -108,6 +108,10 @@ def hau_ky(y, sr_vao=SR):
     giam = max(0.0, db(np.max(np.abs(y))) - PEAK_TRAN)
     if giam:
         y = y * 10 ** (-giam / 20)
+    from khu_click import clean
+    y, cuts = clean(y)
+    if cuts:
+        print("Đã loại click cô lập khỏi giọng tổng hợp (giây):", cuts)
     return y.astype(np.float32), giam
 
 
@@ -178,6 +182,17 @@ class EngineGOmni:
         self.num_step = num_step
         h = hashlib.sha256(self.ref.read_bytes() + self.ref_text.encode()).hexdigest()
         self.id = f"{MO_HINH}|ref:{h}|step:{num_step}"
+        self.old_id = self.id
+        self.ref_audio = str(self.ref)
+        # Work on a float copy. Never rewrite the speaker's reference or transcript.
+        from khu_click import clean
+        if self.ref.suffix.lower() == ".wav" and sf.info(self.ref).samplerate == SR:
+            samples, rate = sf.read(self.ref, always_2d=True, dtype="float32")
+            samples, edits = clean(samples)
+            if edits:
+                self.ref_audio = (np.ascontiguousarray(samples.T), rate)
+                self.id += "|ref_clean:" + hashlib.sha256(samples.tobytes()).hexdigest()
+                print("Đã lọc click trên bản tham chiếu trong RAM (giây):", edits)
         self.nhan = f"AI clone ({self.ref.stem})"
 
     def nap(self):
@@ -188,7 +203,7 @@ class EngineGOmni:
         dev = next(self.model.parameters()).device
         if dev.type != "cuda":
             sys.exit(f"DỪNG: G-OmniVoice không nằm trên GPU ({dev}).")
-        self.prompt = self.model.create_voice_clone_prompt(ref_audio=str(self.ref), ref_text=self.ref_text)
+        self.prompt = self.model.create_voice_clone_prompt(ref_audio=self.ref_audio, ref_text=self.ref_text)
         return f"{MO_HINH} · {dev} · num_step={self.num_step} · tham chiếu {self.ref.name}"
 
     def sinh(self, texts):
@@ -214,6 +229,8 @@ def main():
     ap.add_argument("--ra", help="thư mục ra (mặc định video_<ten>/voice)")
     ap.add_argument("--loi-v2", action="store_true", help="Bật mốc lời v2 kể cả với kịch bản cũ")
     ap.add_argument("--force", action="store_true", help="sinh lại khung AI kể cả khi cache khớp")
+    ap.add_argument("--reuse-only-existing", action="store_true",
+                    help="Giữ WAV có cache khớp, chỉ sinh khung còn thiếu. Dừng khi có file khác.")
     a = ap.parse_args()
 
     if not a.video:
@@ -242,8 +259,17 @@ def main():
     cache = json.loads(cache_p.read_text(encoding="utf-8")) if cache_p.is_file() else {}
     cache = {k: (v if isinstance(v, dict) else {"key": v, "wav": None}) for k, v in cache.items()}
 
-    def khoa(k):
-        return hashlib.sha256(f"{eng.id}|{takes}|{van_ban[k]}".encode()).hexdigest()
+    def khoa(k, identity=None):
+        return hashlib.sha256(f"{identity or eng.id}|{takes}|{van_ban[k]}".encode()).hexdigest()
+
+    def khop(k, w):
+        c = cache.get(str(k), {})
+        if c.get("key") == khoa(k):
+            return True
+        # Keep previously aligned takes only when both the original key
+        # (text, reference, settings) and the actual audio still match.
+        return (eng.old_id != eng.id and c.get("key") == khoa(k, eng.old_id)
+                and w.is_file() and c.get("wav") == bam_file(w))
 
     def la_ban_ai(k):
         """khung_NN.wav hiện có là do script sinh (không phải bản thu thật)?"""
@@ -260,6 +286,9 @@ def main():
     for k in ds:
         w = ra / f"khung_{k:02d}.wav"
         khac = [ra / f"khung_{k:02d}.{e}" for e in DUOI_THU if (ra / f"khung_{k:02d}.{e}").is_file()]
+        if a.reuse_only_existing and (khac or a.force or (w.exists() and
+                (not khop(k, w) or cache[str(k)].get("wav") != bam_file(w)))):
+            sys.exit(f"VOICE_CONFLICT {k}: giữ nguyên giọng hiện có, kiểm tra cache và lời.")
         if khac:
             if la_ban_ai(k):
                 go_ban_ai(k)
@@ -268,7 +297,7 @@ def main():
                 nguon[k] = ("thu", khac[0], "")
         elif w.is_file() and not la_ban_ai(k):
             nguon[k] = ("thu", w, "")
-        elif a.force or cache.get(str(k), {}).get("key") != khoa(k) or not w.is_file():
+        elif a.force or not khop(k, w) or not w.is_file():
             can.append(k)
         else:
             nguon[k] = ("cache", w, "")
@@ -313,7 +342,7 @@ def main():
     for k, row in loi.items():
         w = ra / f"khung_{k:02d}.wav"
         c = cache.get(str(k), {})
-        if (c.get("key") == khoa(k) and w.is_file() and c.get("wav") == bam_file(w)
+        if (khop(k, w) and w.is_file() and c.get("wav") == bam_file(w)
                 and not any(w.with_suffix("." + e).is_file() for e in DUOI_THU)):
             row.update(wav=c["wav"], key=c["key"], nguon="ai")
             if c.get("nhip"):
@@ -354,4 +383,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    from gpu_lock import exclusive
+    with exclusive():
+        sys.exit(main())

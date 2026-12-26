@@ -1,0 +1,12 @@
+Làm sao những viên bi rơi ngẫu nhiên lại tự xếp thành ngọn đồi?
+
+Ở bảng Galton lý tưởng, nhiều chuỗi rẽ cùng kết thúc ở giữa hơn ở rìa nên xác suất dồn vào giữa.
+
+Nguồn khoa học
+https://pirt.asu.edu/node/5941
+
+#BuildFromScratch #KhoaHoc #NhatNam #Shorts
+
+Ảnh bảng Galton
+Galton box 1.jpg · Klaus-Dieter Keller (2010) · Wikimedia Commons · Phạm vi công cộng do tác giả công bố (PD-self). Ảnh nguyên khung, chỉ thu nhỏ để đặt trong khung dọc.
+https://commons.wikimedia.org/wiki/File:Galton_box_1.jpg

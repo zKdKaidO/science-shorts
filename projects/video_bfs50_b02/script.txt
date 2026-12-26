@@ -1,0 +1,158 @@
+# Sao bút bấm nhớ được lần trước ngòi đang thò hay thụt? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 141 giây · 8 khung · 478 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Một kiểu bút dùng cam quay, không khẳng định mọi bút bấm dùng đúng hình rãnh này.  
+**Tin gốc (móc):** https://repositorio.comillas.edu/jspui/bitstream/11531/35524/1/TFG-%20Acosta%20Bejarano%2C%20Beatriz.pdf#page=50
+
+[Bảng xếp hạng](README.md) · [Đọc liền lời của nhóm](02_Build_From_Scratch.md)
+
+## Bố cục
+
+- B02 · Build From Scratch · Cơ khí chính xác · 96/100 V2
+- Mở bằng hành động — Ấn ruột qua thân bút trong suốt.
+- Cơ chế — Răng nghiêng biến một phần hành trình bấm thành góc quay, đưa vấu lần lượt vào rãnh dài và bậc chặn.
+- Kết — Đóng thân trong và viết rồi cài lên áo.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay ruột bút và lò xo đặt cạnh áo trắng. Dựng mặt cắt trong có vấu vàng trên chính vòng xoay, dùng lại vị trí rãnh qua cả hai lượt. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Ấn ruột qua thân bút trong suốt   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Mình luồn ruột bút vào ống này, lấy ngón cái đẩy từ phía sau. Viết được tên mình rồi. Giờ bỏ túi, ngòi vẫn thò ra thế này thì chiếc áo trắng tiêu mất. Mình muốn ấn một cái cho ngòi thò ra, ấn y hệt lần nữa cho nó rụt vào. Làm sao cùng một nút mà mỗi lần nghe một lệnh khác nhau?
+
+**Kiến thức:** Hai trạng thái đầu ngòi. [1, 2]  
+**Hình ảnh & chuyển động:** Ấn ruột qua thân bút trong suốt. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–19 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Lồng lò xo vào đầu ruột   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Thử cho ngòi tự rụt trước. Mình lồng một chiếc lò xo vào đầu ruột bút. Một đầu tì lên vai nhỏ của ruột, đầu còn lại tựa vào cổ vỏ bút. Bấm xuống, ruột đi tới và lò xo ngắn lại. Nhả tay, lò xo đẩy ruột lùi về. Tốt rồi. Giờ bạn thử vừa giữ nút vừa viết đi.
+
+**Kiến thức:** Lò xo hồi. [1, 2]  
+**Hình ảnh & chuyển động:** Lồng lò xo vào đầu ruột. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 19–37 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Đặt cổ xoay có vấu vàng sau ruột   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Khó chịu quá. Phải có thứ gì đó giữ ruột ở phía trước thay ngón tay mình. Ngay sau đuôi ruột bút mình đặt một cái vòng có thể xoay. Bên hông vòng nhô ra một cái tai nhỏ màu vàng. Mình bổ dọc thân bút để bạn nhìn thấy cái tai này đang chạy trong một rãnh dài bên trong vỏ.
+
+**Kiến thức:** Vấu dẫn trong rãnh. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt cổ xoay có vấu vàng sau ruột. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 37–55 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Cắt bậc cụt bên cạnh rãnh dài   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Khi nhả nút, lò xo đẩy cả ruột lẫn vòng lùi theo rãnh dài. Ngòi biến mất. Mình làm thêm một cái bậc nằm cạnh rãnh. Lần này bấm xuống hết cỡ rồi dùng tay xoay vòng một chút. Buông ra xem. Cái tai vừa lùi đã đụng bậc. Ngòi còn thò đúng một đoạn, mình viết được rồi.
+
+**Kiến thức:** Độ sâu giới hạn hành trình. [1, 2]  
+**Hình ảnh & chuyển động:** Cắt bậc cụt bên cạnh rãnh dài. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 55–73 s  
+**Chữ trên hình:** Bậc ngắn · Rãnh dài  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Kê hai mặt răng xiên của nút và vòng   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Vậy vấn đề còn lại là ai xoay hộ cái vòng mỗi lần bấm? Mình gắn mặt răng nghiêng vào đáy nút, cho nó tì lệch lên mặt nghiêng của vòng. Nút có gờ giữ nên chỉ đi thẳng. Còn cái vòng, khi bị ép vào một mặt dốc như thế, lại muốn trượt ngang một chút quanh trục bút.
+
+**Kiến thức:** Mặt dốc đổi hướng lực. [1, 2]  
+**Hình ảnh & chuyển động:** Kê hai mặt răng xiên của nút và vòng. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 73–90 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Theo vấu vừa qua khỏi vách dẫn   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Bấm chậm nhé. Lúc đầu vấu vàng còn kẹt giữa hai vách nên vòng chưa xoay được. Ấn sâu thêm, vấu vừa thoát khỏi đầu vách. Tách. Răng nghiêng đẩy nó lệch sang bên. Buông ngón tay, lò xo đưa vấu trở lên gặp mặt dốc dẫn nó về bậc ngắn. Ngòi bút ở lại bên ngoài.
+
+**Kiến thức:** Xoay lúc vấu thoát vách. [1, 2]  
+**Hình ảnh & chuyển động:** Theo vấu vừa qua khỏi vách dẫn. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 90–107 s  
+**Chữ trên hình:** Giữ ngòi  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Bấm lần hai, theo vấu vào rãnh sâu   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Giờ vẫn ngón tay ấy, vẫn bấm thẳng xuống đúng quãng vừa rồi. Vấu rời bậc và vòng lại xoay thêm một nấc theo cùng chiều. Chỉ khác là chỗ chờ nó lần này lại là miệng rãnh dài. Lò xo tha hồ đẩy cả cụm về tận phía sau. Ngòi rút hẳn vào trong.
+
+**Kiến thức:** Trở về theo rãnh dài. [1, 2]  
+**Hình ảnh & chuyển động:** Bấm lần hai, theo vấu vào rãnh sâu. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 107–123 s  
+**Chữ trên hình:** Thu ngòi  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Đóng thân trong và viết rồi cài lên áo   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình đánh dấu một chấm lên vòng trước khi đóng vỏ. Bấm để viết, chấm quay đi một nấc. Bấm để cài lên áo, chấm lại bước thêm một nấc nữa. Cái nút trên đầu lần nào cũng trở về chỗ cũ. Còn cái vòng nằm khuất bên dưới thì giữ lại dấu vết của lần mình vừa bấm.
+
+**Kiến thức:** Lưu trạng thái bằng góc quay. [1, 2]  
+**Hình ảnh & chuyển động:** Đóng thân trong và viết rồi cài lên áo. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 123–141 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai vị trí dừng của vấu là nguyên lý mẫu cam xoay, không ấn định số răng hoặc góc chia. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 96/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Răng nghiêng biến một phần hành trình bấm thành góc quay, đưa vấu lần lượt vào rãnh dài và bậc chặn. |
+| Tò mò | 20/20 | Nút trở về chỗ cũ còn vấu giữ lại trạng thái lần bấm trước. |
+| Tin cậy | 19/20 | Tư liệu thiết kế cam và cơ cấu bút cho phép kiểm tra từng lần nhả. |
+| Hình ảnh | 15/15 | Ấn ruột qua thân bút trong suốt → Kê hai mặt răng xiên của nút và vòng → Đóng thân trong và viết rồi cài lên áo. |
+| Dễ giải thích | 8/10 | Phải nhìn thấy mặt nghiêng và thời điểm vấu thoát vách. |
+| Mới với kênh | 4/5 | Cơ khí chính xác · Đặt cổ xoay có vấu vàng sau ruột. Bấm lần hai, theo vấu vào rãnh sâu. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Universidad Pontificia Comillas · Cam pin and rotating mechanism | repositorio.comillas.edu | 26/12/2026 | [Tra cứu](https://repositorio.comillas.edu/jspui/bitstream/11531/35524/1/TFG-%20Acosta%20Bejarano%2C%20Beatriz.pdf#page=50) | 01–08 |
+| 2 | US3334615A · Retractable writing instrument | patents.google.com | 26/12/2026 | [Tra cứu](https://patents.google.com/patent/US3334615A/en) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Một kiểu bút dùng cam quay, không khẳng định mọi bút bấm dùng đúng hình rãnh này.

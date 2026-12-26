@@ -1,0 +1,6 @@
+Tạo hình bằng mã riêng trong art.py. Không chép ảnh hay âm từ tài liệu tham khảo.
+breath.wav deep.wav short.wav
+Các tiếng thử rời được dựng bằng make_impulses.py từ nhiễu khí và cộng hưởng cột khí một đầu kín, dựa theo tần số cơ bản lý tưởng của hai chiều dài 22 cm và 13 cm. Không dùng âm quay hiện trường hay giai điệu.
+Iowa State University https://learning.physics.iastate.edu/organ-pipesvibrating-columns-air
+Princeton University https://popgoesthepage.princeton.edu/pan-pipes/
+Joe Wolfe, UNSW, Woodwind Acoustics https://newt.phys.unsw.edu.au/jw/reprints/Wolfe_AT2018.pdf

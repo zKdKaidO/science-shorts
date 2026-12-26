@@ -1,0 +1,157 @@
+# Làm sao máy đếm tự nhớ một chục khi số chín về số không? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 139 giây · 8 khung · 473 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Mẫu đếm tiến có chốt định vị, không sao chép nguyên cơ cấu máy Pascal và không dùng để đếm lùi.  
+**Tin gốc (móc):** https://www.cs.cmu.edu/~dst/Pascaline/pascaline-slides.pdf#page=19
+
+[Bảng xếp hạng](README.md) · [Đọc liền lời của nhóm](02_Build_From_Scratch.md)
+
+## Bố cục
+
+- B05 · Build From Scratch · Cơ khí tính toán · 92/100 V2
+- Mở bằng hành động — Thả nắp chai qua cửa và xoay bánh số.
+- Cơ chế — Một răng truyền duy nhất ăn khớp một lần mỗi vòng làm bánh mười nấc kế bên tiến đúng một số.
+- Kết — Thả chiếc nắp thứ một trăm.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Quay nắp chai và ô số bìa. Tách lớp bánh hiển thị, tầng truyền và chốt định vị, dùng răng có khe hở đủ để nhả. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Thả nắp chai qua cửa và xoay bánh số   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Thêm một nắp chai, mình xoay một nấc. Bảy, tám, chín. Đến cái nắp thứ mười thì ô cửa lại hiện số không. Hộp nặng trĩu mà máy bảo chẳng có gì. Mình muốn giữ đúng chiếc bánh này, chỉ thêm một cách để nó báo cho hàng bên cạnh biết vừa đủ một chục.
+
+**Kiến thức:** Hết một vòng đơn vị. [1]  
+**Hình ảnh & chuyển động:** Thả nắp chai qua cửa và xoay bánh số. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–16 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Lắp cửa số hàng chục bên trái   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Mình đặt thêm một bánh giống hệt bên trái. Mỗi bánh ghi từ không tới chín, mỗi số có một răng ở phía sau. Cho hai vành răng ăn thẳng vào nhau nhé. Xoay hàng đơn vị lên một nấc. Ôi, hàng chục bên kia cũng chạy một nấc theo, còn chạy ngược chiều nữa. Mới một nắp mà đã nhảy cả chục.
+
+**Kiến thức:** Ghép răng liên tục sai nhịp. [1]  
+**Hình ảnh & chuyển động:** Lắp cửa số hàng chục bên trái. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 16–35 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Tách hai tầng bánh số và tầng truyền   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Gỡ hai vành ra xa một chút. Bạn nhìn đúng lúc hàng đơn vị chuyển từ không lên một, rồi từ một lên hai. Mình có cần chạm vào hàng chục không? Hoàn toàn không. Từ tám sang chín cũng vậy. Có đúng một đoạn ngắn trong cả vòng quay cần truyền chuyển động sang bên kia thôi.
+
+**Kiến thức:** Yêu cầu truyền gián đoạn. [1]  
+**Hình ảnh & chuyển động:** Tách hai tầng bánh số và tầng truyền. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 35–52 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Đặt đĩa một răng sau số chín   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Mình đặt sau bánh đơn vị một cái đĩa quay cùng trục. Trên vành đĩa, xóa hết răng đi, chừa đúng một chiếc màu vàng. Căn sao cho lúc số chín vừa hiện trong cửa, chiếc răng ấy vừa tới sát khe trên bánh hàng chục. Đặt các số ở bánh bên trái theo chiều ngược lại vì hai bánh sẽ quay ngược nhau.
+
+**Kiến thức:** Căn pha răng nhớ. [1]  
+**Hình ảnh & chuyển động:** Đặt đĩa một răng sau số chín. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 52–71 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Quay chậm từ 08 qua 09 tới 10   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Tám. Răng vàng còn cách một đoạn. Chín. Đầu răng vừa tới miệng khe. Thả cái nắp thứ mười, bánh bên phải đi thêm một nấc về số không. Đúng lúc ấy, răng vàng quét qua khe, đẩy bánh bên trái đi vừa một răng rồi rời ra. Ghép hai ô cửa lại xem. Một, không. Được mười rồi.
+
+**Kiến thức:** Chuyển từ chín sang mười. [1]  
+**Hình ảnh & chuyển động:** Quay chậm từ 08 qua 09 tới 10. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 71–88 s  
+**Chữ trên hình:** 09 → 10  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Ấn lá lò xo vào từng hõm định vị   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Khoan, lúc chiếc răng vàng đã đi khỏi, cái gì ngăn bánh hàng chục lắc qua lắc lại khi mình bê hộp? Mình khoét mười hõm đều nhau quanh mặt bên và tì một lá lò xo có đầu tròn vào đó. Mỗi lần đổi số, đầu tròn leo qua gờ rồi rơi xuống hõm kế. Chữ số đứng ngay giữa cửa.
+
+**Kiến thức:** Chốt định vị số. [1]  
+**Hình ảnh & chuyển động:** Ấn lá lò xo vào từng hõm định vị. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 88–106 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Lắp tầng truyền trăm sau hàng chục   `[47 tiếng · ~13.9 s]`
+
+**Voice:** Bây giờ mình muốn đếm đến một trăm. Sau hàng chục lại gắn một đĩa có đúng một răng, lần này với tới bánh hàng trăm. Đưa hai ô đầu về chín mươi chín. Bạn theo chiếc răng vàng đầu tiên, mình theo chiếc thứ hai nhé.
+
+**Kiến thức:** Lặp tầng truyền. [1]  
+**Hình ảnh & chuyển động:** Lắp tầng truyền trăm sau hàng chục. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 106–120 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Thả chiếc nắp thứ một trăm   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Cạch. Đơn vị về không, kéo hàng chục từ chín về không. Chính bước đó lại kéo hàng trăm từ không lên một. Ba cửa số đổi cùng một lượt dù mình chỉ xoay một nấc bên phải. Để đếm cả trăm nắp chai, mỗi bánh ở đây thật ra chỉ cần biết đếm tới chín, rồi nhờ cái răng duy nhất báo sang bên.
+
+**Kiến thức:** Nhớ qua hai hàng. [1]  
+**Hình ảnh & chuyển động:** Thả chiếc nắp thứ một trăm. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 120–139 s  
+**Chữ trên hình:** 099 → 100  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Mỗi vòng 10 nấc, một lần truyền đi 1/10 vòng. Từ 09 sang 10, từ 099 sang 100 là phép đếm minh họa. | [1] | Ví dụ giả định, không ghi như số đo |
+
+## Căn cứ chấm V2 · 92/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Một răng truyền duy nhất ăn khớp một lần mỗi vòng làm bánh mười nấc kế bên tiến đúng một số. |
+| Tò mò | 19/20 | Mười nắp chai làm lộ điểm yếu của một bánh số. |
+| Tin cậy | 18/20 | Tài liệu cơ cấu đếm hỗ trợ nguyên lý, cần thử việc truyền nhiều tầng. |
+| Hình ảnh | 15/15 | Thả nắp chai qua cửa và xoay bánh số → Quay chậm từ 08 qua 09 tới 10 → Thả chiếc nắp thứ một trăm. |
+| Dễ giải thích | 8/10 | Một răng duy nhất giải thích phép nhớ một, phải căn đúng lúc nhả. |
+| Mới với kênh | 3/5 | Cơ khí tính toán · Tách hai tầng bánh số và tầng truyền. Lắp tầng truyền trăm sau hàng chục. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Carnegie Mellon · One-tooth carry gear | cs.cmu.edu | 26/12/2026 | [Tra cứu](https://www.cs.cmu.edu/~dst/Pascaline/pascaline-slides.pdf#page=19) | 01–08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Mẫu đếm tiến có chốt định vị, không sao chép nguyên cơ cấu máy Pascal và không dùng để đếm lùi.

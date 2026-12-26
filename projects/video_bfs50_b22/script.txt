@@ -1,0 +1,157 @@
+# Làm sao biến hộp bánh thành lò dùng nắng? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 141 giây · 8 khung · 480 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Thử trên hộp nhỏ với nhiệt kế và sáp. Không dùng để khẳng định nhiệt độ an toàn khi nấu thức ăn.  
+**Tin gốc (móc):** https://sternberg.fhsu.edu/education-outreach/documents/Make-Your-Own-Solar-Oven.pdf#page=1
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/B22.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- B22 · Build From Scratch · Năng lượng mặt trời · 92/100 V2
+- Mở bằng hành động — Đặt mẩu sáp giữa hộp bánh rỗng.
+- Cơ chế — Tấm phản xạ đưa thêm bức xạ vào, đáy sẫm hấp thụ, cửa trong và vách cách nhiệt giảm các đường thoát nhiệt.
+- Kết — So hai mẩu sáp với đồ thị thực đo.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay hai mẫu sáp, ô trong và cánh hắt dưới nắng, tránh hắt vào mắt. Ghi đúng nhiệt kế từng mẫu. Nếu không có số đo, bỏ đồ thị kết quả, giữ câu hỏi so sánh. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Đặt mẩu sáp giữa hộp bánh rỗng   `[47 tiếng · ~13.9 s]`
+
+**Voice:** Đặt mẩu sáp vào hộp bánh, đem phơi nắng. Đóng nắp cho hơi nóng khỏi chạy mất nhé. Chờ đã, đóng kín thế này thì nắng vào bằng lối nào? Liệu sáp trong hộp có mềm trước mẩu sáp bên ngoài? Ta cần sửa cái nắp trước.
+
+**Kiến thức:** Năng lượng đi vào hộp. [1]  
+**Hình ảnh & chuyển động:** Đặt mẩu sáp giữa hộp bánh rỗng. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–14 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Mở ô trên nắp và giữ lại cánh bìa   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình mở một ô lớn, chừa một cạnh để phần bìa vừa cắt có thể dựng lên. Nắng đã rọi tới chiếc đĩa nhỏ ở đáy. Giờ cho hai miếng bìa giống nhau, một đen một trắng, ra cùng chỗ nắng. Mình đặt đầu đo sát mặt sau từng tấm. Tấm nào tận dụng được ánh sáng tốt hơn?
+
+**Kiến thức:** Đối chứng bề mặt. [1]  
+**Hình ảnh & chuyển động:** Mở ô trên nắp và giữ lại cánh bìa. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 14–31 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Lót đáy tối và đặt đĩa kim loại lên   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Trong cặp bìa mình chọn, tấm tối hắt trả ít ánh sáng hơn, hấp thụ nhiều hơn và nóng lên rõ hơn. Mình lót nó vào đáy hộp, đặt chiếc đĩa mỏng có sáp lên trên. Giờ đáy đã ấm, nhưng một cơn gió vừa thổi ngang qua là không khí ấm trong hộp được thay luôn bằng không khí ngoài trời.
+
+**Kiến thức:** Hấp thụ bức xạ. [1]  
+**Hình ảnh & chuyển động:** Lót đáy tối và đặt đĩa kim loại lên. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 31–50 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Căng tấm trong che ô cửa   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Mình bịt ô vừa mở bằng một tấm trong, ép sát mép để gió khó lùa qua. Khác với cái nắp bìa ban đầu, tấm này vẫn cho phần lớn ánh nắng đi vào. Nó cũng hạn chế việc không khí ấm liên tục thoát ra theo những luồng đối lưu. Còn một đường thất thoát mà bạn có thể tìm ở thành hộp.
+
+**Kiến thức:** Giảm đối lưu ra ngoài. [1]  
+**Hình ảnh & chuyển động:** Căng tấm trong che ô cửa. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 50–68 s  
+**Chữ trên hình:** Giữ khí ấm  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Chèn lớp giấy vò giữa thành kép   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đáy và thành hộp truyền nhiệt ra bàn và môi trường xung quanh. Mình đặt thêm một lớp hộp bên ngoài, lót dưới đáy và chèn giấy vò xốp vào khoảng giữa. Những túi khí nhỏ bị giữ lại giúp nhiệt khó truyền qua hơn. Còn cánh bìa dựng lên lúc đầu, từ nãy tới giờ mình chưa dùng tới đúng không?
+
+**Kiến thức:** Hạn chế dẫn nhiệt. [1]  
+**Hình ảnh & chuyển động:** Chèn lớp giấy vò giữa thành kép. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 68–87 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Dán mặt phản sáng và chỉnh vệt nắng   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình bọc mặt trong cánh bìa bằng giấy nhôm phẳng. Nghiêng nó từ từ, nhìn vệt sáng phản chiếu đi trên mặt bàn rồi trượt vào đúng ô cửa. Bây giờ một phần ánh nắng lẽ ra rơi bên cạnh hộp cũng được hắt xuống đáy. Kê một thanh chống giữ cánh ở góc này, tránh hắt về phía mắt.
+
+**Kiến thức:** Tăng lượng nắng đi vào. [1]  
+**Hình ảnh & chuyển động:** Dán mặt phản sáng và chỉnh vệt nắng. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 87–104 s  
+**Chữ trên hình:** Hắt thêm nắng  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Đặt đối chứng bên cạnh và ghi nhiệt theo thời gian   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Thử lại với hai mẩu sáp cùng loại, cùng kích thước trên hai đĩa giống nhau. Một đĩa nằm trong hộp, đĩa kia ở ngoài. Mình theo dõi nhiệt độ cả hai từ cùng thời điểm. Nếu trời đổi mây, cả hai mẫu cùng chịu. Khi bóng nắng dịch đi, chỉnh cánh phản xạ để vệt sáng vẫn lọt vào cửa.
+
+**Kiến thức:** So nhiệt độ đồng thời. [1]  
+**Hình ảnh & chuyển động:** Đặt đối chứng bên cạnh và ghi nhiệt theo thời gian. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 104–122 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — So hai mẩu sáp với đồ thị thực đo   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Sáp có mềm tới mức nào còn tùy loại sáp và hôm ấy nắng ra sao. Nhiệt kế mới là thứ giúp mình kiểm tra chiếc lò. Nhìn lại cái nắp tưởng thừa lúc đầu. Phần khoét ra cho nắng đi qua, phần còn lại gom thêm nắng, còn ô trong suốt giữ bớt hơi ấm. Một cái nắp bây giờ làm tới ba việc.
+
+**Kiến thức:** Phụ thuộc điều kiện nắng. [1]  
+**Hình ảnh & chuyển động:** So hai mẩu sáp với đồ thị thực đo. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 122–141 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai mẫu là phương án so sánh, chưa có kết quả đo. Không dùng mẫu để ăn. | [1] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 92/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Tấm phản xạ đưa thêm bức xạ vào, đáy sẫm hấp thụ, cửa trong và vách cách nhiệt giảm các đường thoát nhiệt. |
+| Tò mò | 18/20 | Nắp hộp vừa phải mở cho nắng vào vừa phải giữ khí ấm. |
+| Tin cậy | 19/20 | Bản hướng dẫn cho cấu tạo, kết quả nhiệt phải tự đo. |
+| Hình ảnh | 15/15 | Đặt mẩu sáp giữa hộp bánh rỗng → Chèn lớp giấy vò giữa thành kép → So hai mẩu sáp với đồ thị thực đo. |
+| Dễ giải thích | 9/10 | Mỗi thử nghiệm thay một đường vào hoặc ra của năng lượng. |
+| Mới với kênh | 2/5 | Năng lượng mặt trời · Lót đáy tối và đặt đĩa kim loại lên. Đặt đối chứng bên cạnh và ghi nhiệt theo thời gian. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Make Your Own Solar Oven | sternberg.fhsu.edu | 26/12/2026 | [Tra cứu](https://sternberg.fhsu.edu/education-outreach/documents/Make-Your-Own-Solar-Oven.pdf#page=1) | 01–08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Thử trên hộp nhỏ với nhiệt kế và sáp. Không dùng để khẳng định nhiệt độ an toàn khi nấu thức ăn.

@@ -5,6 +5,7 @@ CPU chỉ tính vị trí các vật thể và chuyển dữ liệu khung hình 
 
 import argparse
 from contextlib import contextmanager
+from fractions import Fraction
 import hashlib
 import json
 import math
@@ -26,6 +27,7 @@ from .design_tokens import DUCK, PAD_GAIN, SFX_GAIN, SFX_LEAD, SFX_LEVEL
 ROOT = CORE_ROOT
 THANH_PHAM = CORE_ROOT / "outputs"   # mp4 hoàn chỉnh của mọi video nằm chung ở đây
 KHUNG = []
+VISUAL_PROJECT = None
 SFX = {}
 VIDEO_NAME = "demo"
 AUTO_SFX = True
@@ -37,9 +39,10 @@ from .design_tokens import GRAIN as GRAIN_MAC_DINH
 
 def configure(config, directory):
     """Cấu hình video riêng, lõi không bị phụ thuộc video.py."""
-    global KHUNG, SFX, VIDEO_NAME, ROOT, AUTO_SFX, ARCHIVE, NHAC, AM_THANH
+    global KHUNG, SFX, VIDEO_NAME, ROOT, AUTO_SFX, ARCHIVE, NHAC, AM_THANH, VISUAL_PROJECT
     from . import timeline
     KHUNG = list(config.KHUNG)
+    VISUAL_PROJECT = config if getattr(config, "KIEM_HINH", False) or hasattr(config, "BEATS") else None
     SFX = getattr(config, "SFX", {})
     NHAC = getattr(config, "NHAC", None)
     AM_THANH = getattr(config, "AM_THANH", None)
@@ -104,7 +107,13 @@ def voice_duration(path):
     stream = next((s for s in info["streams"] if s["codec_type"] == "audio"), None)
     if stream is None:
         raise ValueError(f"Không có audio trong {path}")
-    duration = float(stream.get("duration") or info["format"]["duration"])
+    # ffprobe rounds decimal seconds to six digits. At an exact frame boundary
+    # rounding up by a fraction of a microsecond used to add a whole video frame.
+    if (Path(path).suffix.lower() == ".wav" and isinstance(stream.get("duration_ts"), int)
+            and stream.get("time_base")):
+        duration = float(stream["duration_ts"] * Fraction(stream["time_base"]))
+    else:
+        duration = float(stream.get("duration") or info["format"]["duration"])
     if not math.isfinite(duration) or duration <= 0:
         raise ValueError(f"Thời lượng âm thanh không hợp lệ: {path}")
     return duration
@@ -116,7 +125,11 @@ def plan(voices=None):
     rows = []
     for k, name, fn, default, fin, fout in KHUNG:
         voice = voice_file(k, voices)
-        duration = voice_duration(voice) + PAD if voice else default
+        # A scene can reserve a listening or observation beat after the voice.
+        tail = getattr(fn, "hold_after", PAD)
+        if not math.isfinite(tail) or tail < 0:
+            raise ValueError("Khoảng giữ hình không hợp lệ ở khung {}".format(k))
+        duration = voice_duration(voice) + tail if voice else default
         frames = math.ceil(duration * FPS - 1e-9)
         rows.append(
             dict(
@@ -297,8 +310,7 @@ def render_clip(renderer, row, out):
         )
         with subprocess.Popen(cmd, stdin=subprocess.PIPE) as ff:
             try:
-                for i in range(row["frames"]):
-                    pixels = renderer.frame_yuv(row, i)
+                for pixels in renderer.iter_yuv(row, range(row["frames"])):
                     t = time.perf_counter()
                     ff.stdin.write(pixels)
                     pipe_time += time.perf_counter() - t
@@ -428,6 +440,12 @@ def main(argv=None):
     rows = plan()
     selected = [r for r in rows if r["k"] in ids]
     part = selected if any("-" in a for a in args.scenes) else rows
+    design = None
+    if VISUAL_PROJECT is not None and ROOT != CORE_ROOT / "projects" / "template":
+        from tools import visual_direction as direction
+        release = (not (args.preview or args.draft or args.only)
+                   and not any("-" in a for a in args.scenes) and root == ROOT.resolve())
+        design = direction.prepare(ROOT, VISUAL_PROJECT, rows, out / "preview", not release)
     for r in selected:
         print(
             f"{r['k']:02d}  {r['D']:6.2f}s  {r['voice'].name if r['voice'] else '(thời lượng mặc định)'}  {r['name']}"
@@ -449,9 +467,14 @@ def main(argv=None):
                 for pct in (15, 45, 75, 97):
                     pixels = renderer.frame(r, r["frames"] * pct // 100)
                     im = Image.frombuffer("RGBA", (W, H), pixels, "raw", "RGBA", 0, 1)
-                    im.convert("RGB").save(
-                        directory / f"khung_{r['k']:02d}_{pct:02d}.png", compress_level=3
-                    )
+                    dest = directory / f"khung_{r['k']:02d}_{pct:02d}.png"
+                    meta = None
+                    if design and not args.draft:
+                        from PIL.PngImagePlugin import PngInfo
+                        meta = PngInfo()
+                        meta.add_text("ss-design", design)
+                        meta.add_text("ss-sample", dest.stem)
+                    im.convert("RGB").save(dest, compress_level=3, pnginfo=meta)
             # Contact sheet: từ các frame GPU đã đọc về, PIL chỉ dùng tạo ảnh xem trước.
             pictures = sorted(directory.glob("khung_*.png"))
             if pictures:
@@ -465,6 +488,10 @@ def main(argv=None):
                     sheet.paste(thumb, ((idx%cols)*162, (idx//cols)*288))
                 sheet.save(directory / "contact.jpg", quality=85)
             print(f"Đã xuất {4 * len(selected)} ảnh vào {directory}")
+            if design and not args.draft and len(selected) == len(rows) and root == ROOT.resolve():
+                key = direction.review_id(directory, [r["k"] for r in rows], design)
+                print("Sau khi xem và đối chiếu với WAV, ghi nhận xét trong shot_plan.md dưới " +
+                      direction.REVIEW + key)
         else:
             prepare_audio(rows, out, not args.no_sfx)
             digest = source_hash()

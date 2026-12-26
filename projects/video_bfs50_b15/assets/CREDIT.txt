@@ -1,0 +1,2 @@
+Hộp, cửa sổ, tay và chậu cây do dự án tự vẽ trong art.py. Không dùng ảnh chụp hay âm thanh của người khác.
+Dựng theo cơ chế buồng tối, kiểm chứng với https://www.pa.uky.edu/sciworks/pinhole.htm và https://visionbook.mit.edu/lenses.html

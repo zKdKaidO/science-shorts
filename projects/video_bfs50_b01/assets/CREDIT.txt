@@ -1,0 +1,1 @@
+Đồ họa do kênh tự dựng bằng mã trong art.py. Không dùng ảnh, clip hay âm thanh bên ngoài. Đối chiếu cấu tạo khóa kéo với YKK (https://www.ykk.com/english/ykk/tech/01.html, https://www.ykk.com/english/ykk/tech/03.html).

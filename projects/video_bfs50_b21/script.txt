@@ -1,0 +1,157 @@
+# Làm sao để chậu cây tự lấy nước từ tầng dưới? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 141 giây · 8 khung · 478 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Mức hút phụ thuộc giá thể, chiều cao, cây và thời tiết. Cần làm ẩm ban đầu, tránh ngập toàn vùng rễ.  
+**Tin gốc (móc):** https://extension.illinois.edu/blogs/hort-home-landscape/2015-06-22-self-watering-containers
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/B21.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- B21 · Build From Scratch · Vật lý đất · 92/100 V2
+- Mở bằng hành động — Đặt chậu húng lên hộp nước.
+- Cơ chế — Nước thấm theo mạng lỗ nhỏ liên tục từ kho chứa lên giá thể khô hơn. Lỗ tràn duy trì khoảng khí.
+- Kết — Đặt húng trở lại, đánh dấu mực và độ ẩm.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay khăn giấy thấm nước màu riêng. Dùng nước thường với cây, cắt lớp cốc bấc trong hộp, đánh dấu lỗ tràn dưới sàn. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Đặt chậu húng lên hộp nước   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình đặt chậu húng lên trên một hộp nước đầy. Ngày mai nếu đất bắt đầu khô, làm sao nó lấy được nước đang nằm ngay dưới chân? Bạn nhìn qua cái khe này nhé. Đáy chậu và mặt nước chỉ cách nhau một đoạn ngắn, mà nước chẳng tự nhảy qua được. Hay là mình hạ cả chậu xuống?
+
+**Kiến thức:** Đường dẫn từ kho đến đất. [1]  
+**Hình ảnh & chuyển động:** Đặt chậu húng lên hộp nước. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–18 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Hạ đáy chậu ngập nước rồi nhấc lên   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Nhúng ngập phần dưới, nước vào được các lỗ thoát ngay. Nhưng nếu cứ cho cả vùng rễ ngâm trong nước, những khoảng trống trong đất vốn chứa không khí sẽ bị nước chiếm mất. Rễ cây cũng cần oxy. Mình muốn phần lớn đất nằm phía trên, chỉ có một con đường nhỏ đi xuống kho nước thôi.
+
+**Kiến thức:** Thông khí cho rễ. [1]  
+**Hình ảnh & chuyển động:** Hạ đáy chậu ngập nước rồi nhấc lên. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 18–35 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Gấp khăn giấy bắc qua mép cốc   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Thử một chuyện trước nhé. Mình nhúng góc khăn giấy khô vào cốc nước màu. Tay mình chẳng hề bóp cốc, vậy mà một vệt ướt cứ từ từ bò lên cao. Soi vào tờ giấy, giữa các sợi có vô số khe nhỏ nối nhau. Nước bám vào bề mặt dễ ướt, kéo theo phần nước bên cạnh men dần vào các khe.
+
+**Kiến thức:** Thấm trong lỗ nhỏ. [1]  
+**Hình ảnh & chuyển động:** Gấp khăn giấy bắc qua mép cốc. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 35–54 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Đặt cốc đục lỗ giữa sàn ngăn   `[51 tiếng · ~15.1 s]`
+
+**Voice:** Thử lấy đất trồng làm bấc nhé. Trong hộp lớn, lắp một tấm sàn kê cao để có kho nước phía dưới. Khoét một lỗ giữa sàn, thả vào đó cái cốc nhỏ có nhiều khe quanh thành. Đáy cốc chạm gần đáy hộp còn miệng cốc ngang với mặt sàn.
+
+**Kiến thức:** Cốc làm bấc. [1]  
+**Hình ảnh & chuyển động:** Đặt cốc đục lỗ giữa sàn ngăn. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 54–69 s  
+**Chữ trên hình:** Bấc hút  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Nối cột giá thể ẩm với lớp đất trên   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Cho giá thể dễ thấm đã làm ẩm vào cốc, lấp tiếp cùng loại lên trên sàn. Miết nhẹ chỗ tiếp giáp cho khỏi hở. Thế là mình có một đường gồm những lỗ nhỏ nối từ dưới nước lên sát vùng rễ. Phía trên mất dần nước, nước bên dưới có thể thấm bù lên qua con đường ấy.
+
+**Kiến thức:** Tiếp xúc giá thể liên tục. [1]  
+**Hình ảnh & chuyển động:** Nối cột giá thể ẩm với lớp đất trên. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 69–87 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Châm nước qua ống góc, làm lộ mức quá cao   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Giờ muốn đổ thêm vào kho mà không xới đất thì sao? Mình cắm một ống châm nước ở góc, chạy xuyên sàn xuống dưới. Rót thử. Khoan, ham chứa cho nhiều quá, mặt nước đã vượt qua cả tấm sàn. Như vậy mình lại quay về cái chậu bị ngâm lúc đầu. Cần giới hạn mực nước.
+
+**Kiến thức:** Mực nước trong kho. [1]  
+**Hình ảnh & chuyển động:** Châm nước qua ống góc, làm lộ mức quá cao. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 87–104 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Mở lỗ tràn thấp hơn sàn   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Mình mở một lỗ bên thành hộp, thấp hơn mặt sàn một chút. Châm tiếp đến khi nước bắt đầu tràn ra lỗ, rồi dừng. Nhìn mặt cắt nhé. Ngay dưới sàn vẫn còn một khe không khí. Chỉ có cái cốc chứa giá thể ở giữa là ăn sâu xuống nước. Cái bấc còn nối mà phần lớn đáy chậu đã thoáng.
+
+**Kiến thức:** Lỗ giới hạn mực nước. [1]  
+**Hình ảnh & chuyển động:** Mở lỗ tràn thấp hơn sàn. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 104–122 s  
+**Chữ trên hình:** Lỗ tràn  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Đặt húng trở lại, đánh dấu mực và độ ẩm   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bây giờ mới đặt cây húng vào và tưới ẩm ban đầu. Mình đánh dấu mực nước, kiểm tra đất quanh rễ qua từng ngày trước khi quyết định bao lâu phải châm thêm. Cây đâu có cái van biết tự khóa. Điều mình làm được là dành cho nước một lối đi lên, còn không khí vẫn có chỗ để đi vào.
+
+**Kiến thức:** Điều kiện sử dụng thực tế. [1]  
+**Hình ảnh & chuyển động:** Đặt húng trở lại, đánh dấu mực và độ ẩm. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 122–141 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Lỗ tràn và ống nạp đặt theo cấu tạo mẫu [1], không hứa số ngày tự tưới. | [1] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 92/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 29/30 | Nước thấm theo mạng lỗ nhỏ liên tục từ kho chứa lên giá thể khô hơn. Lỗ tràn duy trì khoảng khí. |
+| Tò mò | 18/20 | Cùng lúc cho nước một đường đi và giữ khoảng khí dưới đáy. |
+| Tin cậy | 18/20 | Khuyến nông Illinois mô tả bấc đất và giới hạn mức nước. |
+| Hình ảnh | 15/15 | Đặt chậu húng lên hộp nước → Nối cột giá thể ẩm với lớp đất trên → Đặt húng trở lại, đánh dấu mực và độ ẩm. |
+| Dễ giải thích | 9/10 | Có minh họa khăn thấm, còn phải giải thích lỗ tràn. |
+| Mới với kênh | 3/5 | Vật lý đất · Gấp khăn giấy bắc qua mép cốc. Mở lỗ tràn thấp hơn sàn. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Self Watering Containers · Hort in the Home Landscape · Illinois Extension · Illinois | extension.illinois.edu | 26/12/2026 | [Tra cứu](https://extension.illinois.edu/blogs/hort-home-landscape/2015-06-22-self-watering-containers) | 01–08 |
+
+## Hiểu sai phổ biến đã tránh
+
+- Mức hút phụ thuộc giá thể, chiều cao, cây và thời tiết. Cần làm ẩm ban đầu, tránh ngập toàn vùng rễ.

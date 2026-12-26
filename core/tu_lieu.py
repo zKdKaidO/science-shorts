@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 
 from PIL import Image, ImageOps
 
-from .engine import W, H, blit, ease_io, fade_win, size_of
+from .engine import W, H, FPS, blit, ease_io, fade_win, size_of
 from .the_chu import ghi_nguon
 
 
@@ -111,6 +111,8 @@ def clip(img, folder, u, t0, t1, *, credit, fps=30, toc=1., zoom=(1., 1.), pan=(
     if t0 <= u < t1:
         # Giữ glob("*.jpg") cả khi thiếu thư mục để preflight nhận diện lỗi clip.
         n = _count(folder, folder.stat().st_mtime_ns if folder.is_dir() else None)
-        i = min(n, 1 + int((u-t0)*fps*toc + 1e-9))
+        # Không trộn hai khung nguồn ở điểm cắt. Lia và độ mờ vẫn theo u.
+        elapsed = max(0., round(u * FPS) / FPS - t0)
+        i = min(n, 1 + int(elapsed*fps*toc + 1e-9))
         folder = folder / f"{i:04d}.jpg"
     return _show(img, folder, credit, u, t0, t1, zoom, pan, fade, None)

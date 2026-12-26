@@ -1,0 +1,158 @@
+# Làm sao một quả bóng tự khóa vòi khi bồn nước đầy? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 139 giây · 8 khung · 473 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Mẫu dòng nhỏ cấp bằng trọng lực. Van phao thực có nhiều kiểu, không dùng làm bộ chống tràn.  
+**Tin gốc (móc):** https://courses.grainger.illinois.edu/ECE486/sp2025/documentation/lectures/slides_2014/lec01.pdf#page=3
+
+Lời gốc đã duyệt · data/proposals/50_kich_ban_20261226/B20.md · Codex dựng trực tiếp.
+
+## Bố cục
+
+- B20 · Build From Scratch · Điều khiển cơ học · 93/100 V2
+- Mở bằng hành động — Rót từ bình cao vào hộp trong.
+- Cơ chế — Phao nâng tay đòn ép van khi mực nước cao, mực hạ thì van mở. Đó là phản hồi âm.
+- Kết — Chuyển hình sang bồn chứa có phao thật.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Quay bình nước nhỏ, vòi áp thấp, phao và thanh chốt đặt trong khay hứng. Quay cận nút và chốt từ cùng phía thành bể. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Rót từ bình cao vào hộp trong   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Mình mở nước cho chảy vào cái bể nhỏ này. Đến vạch xanh, bạn nhắc mình khóa nhé. Chết rồi, mải nhìn máy quay, nước vượt vạch mất rồi. Để lần sau khỏi phải nhờ bạn canh, mình thả một quả bóng xuống bể. Ít nhất thì nó luôn biết mặt nước đang ở đâu.
+
+**Kiến thức:** Theo dõi mực nước. [1, 2]  
+**Hình ảnh & chuyển động:** Rót từ bình cao vào hộp trong. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–16 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Kẻ chấm trên bóng rồi xả một ít   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Múc ra một ca, bóng đi xuống. Rót lại, bóng đi lên. Nó theo mực nước khá tốt, chỉ có điều bây giờ nó lại trôi sang tận góc bên kia. Mình cần quả bóng đưa được tin ấy tới đúng cái vòi. Gắn nó vào đầu một thanh nhẹ, đầu kia bắt vào thành bể bằng chốt xoay.
+
+**Kiến thức:** Phao và chốt quay. [1, 2]  
+**Hình ảnh & chuyển động:** Kẻ chấm trên bóng rồi xả một ít. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 16–34 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Cắt cận ống mềm và nút cao su   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình dùng bình đặt cao cấp nước qua một ống nhỏ, áp lực nhẹ thôi. Miệng ống hướng thẳng xuống. Thử lấy miếng cao su mềm ấn từ dưới lên. Dòng nước ngừng ngay. Buông ra, nước lại chảy. Vậy muốn quả bóng làm thay tay mình, chỉ cần đưa miếng cao su lên đúng lúc bóng đi lên.
+
+**Kiến thức:** Van ép kín miệng ống. [1, 2]  
+**Hình ảnh & chuyển động:** Cắt cận ống mềm và nút cao su. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 34–51 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Gắn nút sai bên trục rồi dời lại   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình đặt miếng cao su ở phía bên kia chốt xoay. Nâng bóng lên thử. Ôi, miếng cao su đi xuống, mở vòi còn rộng hơn. Đổi lại nhé. Đặt nút trên chính đoạn thanh từ chốt tới quả bóng, ngay dưới miệng ống. Giờ bóng đi lên, nút cũng đi lên. Đúng chiều rồi, thử cho nước vào nào.
+
+**Kiến thức:** Chiều dịch chuyển của nút. [1, 2]  
+**Hình ảnh & chuyển động:** Gắn nút sai bên trục rồi dời lại. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 51–69 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Soi giọt rỉ rồi dời nút sát chốt   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bóng đã nổi tới vạch mà miệng ống còn rỉ từng giọt. Mình dịch cả miệng ống và nút lại gần chốt xoay hơn, còn quả bóng vẫn ở đầu xa. Với cùng lực nâng ở đầu thanh dài, đoạn ngắn sát trục giờ có thể ép nút mạnh hơn. Đổi lại nó chỉ đi lên được một đoạn nhỏ.
+
+**Kiến thức:** Lực ép và tầm dịch chuyển. [1, 2]  
+**Hình ảnh & chuyển động:** Soi giọt rỉ rồi dời nút sát chốt. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 69–86 s  
+**Chữ trên hình:** Cánh tay đòn  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Chỉnh độ cao đầu ống tại vạch xanh   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình nâng quả bóng bằng tay tới đúng vị trí khi nước ngang vạch xanh, rồi hạ miệng ống vừa chạm kín nút. Buông tay, xả bớt nước và để bể tự đầy lại. Ban đầu nước chảy nhanh. Mặt nước dâng dần, bóng nâng thanh, khe dưới miệng ống hẹp lại. Giọt cuối cùng vừa rơi đúng gần vạch.
+
+**Kiến thức:** Đặt ngưỡng mực nước. [1, 2]  
+**Hình ảnh & chuyển động:** Chỉnh độ cao đầu ống tại vạch xanh. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 86–104 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Múc một ca ra khi không chạm van   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Khóa được vòi một lần thì có gì hay? Bạn lấy giúp mình một ca nước trong bể, đừng đụng vào quả bóng nhé. Bóng hạ theo mặt nước, miếng cao su cũng rời miệng ống. Nước tự chảy vào thay phần vừa mất. Đến gần mực cũ, chính lượng nước mới vào lại làm vòi đóng.
+
+**Kiến thức:** Tự bù nước khi hạ mức. [1, 2]  
+**Hình ảnh & chuyển động:** Múc một ca ra khi không chạm van. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 104–121 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Chuyển hình sang bồn chứa có phao thật   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Đó là lý do trong một số bồn chứa nước, bạn chỉ thấy một quả phao nối với cái cần mà nó biết cả lúc mở lẫn lúc khóa. Ban đầu mình giao bạn việc đứng canh vạch xanh. Giờ mực nước vừa là thứ mình muốn giữ ổn định, vừa là thứ trực tiếp điều khiển cái vòi giữ nó ổn định.
+
+**Kiến thức:** Vòng phản hồi âm. [1, 2]  
+**Hình ảnh & chuyển động:** Chuyển hình sang bồn chứa có phao thật. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 121–139 s  
+**Chữ trên hình:** Phản hồi âm  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Một ca nước chỉ tạo thay đổi mực để thử đáp ứng. Không nêu lưu lượng đo được. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 93/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Phao nâng tay đòn ép van khi mực nước cao, mực hạ thì van mở. Đó là phản hồi âm. |
+| Tò mò | 18/20 | Múc mất một ca lại khiến bể tự trả nước về vạch. |
+| Tin cậy | 19/20 | Có sơ đồ điều khiển phản hồi và mô tả bồn thật. |
+| Hình ảnh | 15/15 | Rót từ bình cao vào hộp trong → Soi giọt rỉ rồi dời nút sát chốt → Chuyển hình sang bồn chứa có phao thật. |
+| Dễ giải thích | 9/10 | Theo dõi chiều quay ở hai bên chốt là đủ để đặt nút. |
+| Mới với kênh | 2/5 | Điều khiển cơ học · Cắt cận ống mềm và nút cao su. Múc một ca ra khi không chạm van. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | Control All Around Us: The Toilet Tank | courses.grainger.illinois.edu | 26/12/2026 | [Tra cứu](https://courses.grainger.illinois.edu/ECE486/sp2025/documentation/lectures/slides_2014/lec01.pdf#page=3) | 01–08 |
+| 2 | Worthy of Praise: The Modern Flush Toilet – Illumin Magazine - USC Viterbi School of Engineering | illumin.usc.edu | 26/12/2026 | [Tra cứu](https://illumin.usc.edu/worthy-of-praise-the-modern-flush-toilet/) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Mẫu dòng nhỏ cấp bằng trọng lực. Van phao thực có nhiều kiểu, không dùng làm bộ chống tràn.

@@ -1,0 +1,158 @@
+# Làm sao ghép cửa vòm mà viên giữa không rơi xuống? — kịch bản (bản 1, đã duyệt ngày 26/12/2026)
+
+**Thời lượng:** khoảng 140 giây · 8 khung · 476 tiếng  
+**Nhịp đọc:** 3,5 tiếng/giây, nghỉ 0,5 giây mỗi khung.  
+**Đọc:** Chỉ đọc phần Voice. Chờ người xem nhìn thấy kết quả trước lời giải.  
+**Ranh giới nội dung:** Mẫu khối xốp nhẹ có mố ổn định, tải nhỏ. Viên khóa cần cả chuỗi tiếp xúc và mố chịu lực.  
+**Tin gốc (móc):** https://askabiologist.asu.edu/what-keystone
+
+[Bảng xếp hạng](README.md) · [Đọc liền lời của nhóm](02_Build_From_Scratch.md)
+
+## Bố cục
+
+- B11 · Build From Scratch · Kiến trúc chịu lực · 94/100 V2
+- Mở bằng hành động — Chừa đường cho tàu gỗ qua.
+- Cơ chế — Các viên hình nêm tì nén qua mặt nghiêng, truyền lực xuống và đẩy ngang ra hai chân vòm.
+- Kết — Đẩy tàu qua khi hai tay rời vòm.
+- Màu cố định — vàng cho điểm đang theo dõi, lam cho đối chứng. Giữ màu thật của vật.
+- Hình và tư liệu — Tự quay vòm xốp với tàu gỗ, mố có cữ tháo được. Đặt máy thẳng mặt vòm. Chỉ thêm mũi tên khi các mặt nêm tì sát. Chỉ dùng tư liệu bên ngoài khi đã kiểm tra quyền.
+
+---
+
+### Khung 01 — Chừa đường cho tàu gỗ qua   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình dựng hai bức tường bằng những khối xốp. Bạn đẩy đoàn tàu nhỏ này qua cửa nhé. Vừa khít rồi. Giờ phải xếp thêm một hàng gạch trên đầu cửa, mà giữa hai bức tường lại rộng hơn hẳn chiều dài một viên. Viên đầu tiên mình đặt vào giữa rơi thẳng xuống đường ray. Không dùng keo thì làm sao?
+
+**Kiến thức:** Khoảng vượt cửa. [1, 2]  
+**Hình ảnh & chuyển động:** Chừa đường cho tàu gỗ qua. Giữ một nhịp trước khi hé đáp án.  
+**Góc máy:** Toàn sang cận · 0–18 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 02 — Kê đống xốp tạm đúng giữa ray   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình chồng một cột xốp tạm từ dưới lên, thế là đặt được viên giữa. Tàu tới đâu rồi? À, đầu tàu đụng luôn cái cột. Đổi sang một tấm đỡ cong kê bên dưới để lúc xếp xong có thể rút cả tấm ra. Bây giờ cứ xếp gạch hình hộp dọc theo đường cong này thử xem.
+
+**Kiến thức:** Khuôn đỡ trong lúc lắp. [1, 2]  
+**Hình ảnh & chuyển động:** Kê đống xốp tạm đúng giữa ray. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Cận chi tiết · 18–36 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 03 — Phóng khe tam giác giữa hai viên hộp   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Nhìn hai viên cạnh nhau. Mép trong gần chạm, còn phía ngoài lại hở toác ra thành hình tam giác. Mình muốn cả hai mặt bên tì sát vào nhau để viên này có thể đẩy lên viên kế bên. Vậy giữ mặt ngoài rộng, gọt cho mặt trong hẹp lại. Mỗi viên giờ trông giống một miếng quạt nhỏ.
+
+**Kiến thức:** Tiếp xúc mặt nêm. [1, 2]  
+**Hình ảnh & chuyển động:** Phóng khe tam giác giữa hai viên hộp. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám theo chuyển động · 36–53 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 04 — Xếp nêm từ hai chân lên cùng lúc   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Đặt đầu hẹp quay về tâm vòng cung nhé. Mình xếp từ chân trái lên một viên, rồi chân phải lên một viên, giữ hai bên cân nhau trên tấm đỡ. Tới gần đỉnh, còn đúng một khoảng trống loe phía trên, thắt phía dưới. Nhìn cái khe này bạn đoán ra hình viên cuối cùng chưa?
+
+**Kiến thức:** Đầu hẹp hướng vào trong. [1, 2]  
+**Hình ảnh & chuyển động:** Xếp nêm từ hai chân lên cùng lúc. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đặc tả · 53–70 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 05 — Hạ viên vàng vào đỉnh và rút khuôn   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Mình hạ viên màu vàng từ trên xuống cho hai mặt nghiêng của nó áp sát vào hàng bên cạnh. Đây là viên khóa vòm. Nhấc tay, hạ khuôn đỡ thật từ từ. Khi viên giữa muốn đi xuống, phần rộng của nó bị hai viên bên giữ lại. Mà chính nó cũng đang đẩy hai viên ấy sang hai phía.
+
+**Kiến thức:** Khóa chuỗi nén. [1, 2]  
+**Hình ảnh & chuyển động:** Hạ viên vàng vào đỉnh và rút khuôn. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Đổi góc để lộ cơ chế · 70–88 s  
+**Chữ trên hình:** Viên khóa vòm  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 06 — Đặt chân vòm lên hai tấm trượt   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Thử thay hai chân tường bằng hai miếng đế trượt rất dễ trên bàn. Vừa rút khuôn, chân trái và chân phải bị đẩy xa nhau. Khe trên đỉnh mở rộng, viên vàng lọt xuống. Mình đã gọt khớp từng viên rồi mà vẫn sập. Vậy lực từ viên trên cùng rốt cuộc đi đến tận đâu?
+
+**Kiến thức:** Trượt ngang ở chân. [1, 2]  
+**Hình ảnh & chuyển động:** Đặt chân vòm lên hai tấm trượt. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** Bám điểm đánh dấu · 88–105 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 07 — Chặn ngang mố rồi tô đường truyền lực   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Từ đỉnh, các viên tì nén lên nhau dọc theo hai nhánh cong, cuối cùng truyền lực xuống chân. Đến đó vẫn còn một phần đẩy ngang ra ngoài. Mình gắn hai cữ chắc vào tấm nền, kê sát mặt ngoài hai chân để chúng không trượt ra. Dựng lại đúng những viên cũ rồi rút khuôn thêm lần nữa.
+
+**Kiến thức:** Phản lực của mố. [1, 2]  
+**Hình ảnh & chuyển động:** Chặn ngang mố rồi tô đường truyền lực. Giữ các chi tiết đã lắp, cho thấy điểm tiếp xúc trước khi thử.  
+**Góc máy:** So cạnh nhau · 105–122 s  
+**Chữ trên hình:** Lực đẩy ngang  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+---
+
+### Khung 08 — Đẩy tàu qua khi hai tay rời vòm   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Đường ray trống rồi. Đẩy đoàn tàu từ đầu này sang đầu kia, bỏ cả hai tay ra cho rõ nhé. Viên màu vàng đang lơ lửng ngay trên nóc tàu. Muốn biết ai giữ nó, mình phải lần từ hai mặt nghiêng nhỏ xíu trên đỉnh, qua hết hàng gạch, tới tận hai cái chặn nằm ngoài đường ray.
+
+**Kiến thức:** Truyền tải qua hai nhánh. [1, 2]  
+**Hình ảnh & chuyển động:** Đẩy tàu qua khi hai tay rời vòm. Khớp bố cục đầu, dừng trên bằng chứng.  
+**Góc máy:** Trở về góc mở · 122–140 s  
+**Chữ trên hình:** —  
+**Công thức:** —  
+**Âm thanh:** Giọng kể, chừa nhịp quan sát.  
+**Tham chiếu engine:** core.tu_lieu, vector_layer
+
+## Số liệu dùng trong kịch bản
+
+| Dữ kiện và điều kiện | Căn cứ | Trạng thái |
+|---|---|---|
+| Hai mố chặn ngang, một viên khóa trên đỉnh trong mẫu. Không tính tải cho công trình. | [1] [2] | Đã đối chiếu |
+
+## Căn cứ chấm V2 · 94/100
+
+| Tiêu chí | Điểm | Nhận xét |
+|---|---:|---|
+| Khoa học và phù hợp | 30/30 | Các viên hình nêm tì nén qua mặt nghiêng, truyền lực xuống và đẩy ngang ra hai chân vòm. |
+| Tò mò | 19/20 | Có viên khóa vẫn sập nếu chân tường trượt. |
+| Tin cậy | 19/20 | Tư liệu kiến trúc và cơ học giải thích vai trò mố. |
+| Hình ảnh | 15/15 | Chừa đường cho tàu gỗ qua → Hạ viên vàng vào đỉnh và rút khuôn → Đẩy tàu qua khi hai tay rời vòm. |
+| Dễ giải thích | 9/10 | Khối nêm và đế trượt chỉ ra hai thành phần lực. |
+| Mới với kênh | 2/5 | Kiến trúc chịu lực · Phóng khe tam giác giữa hai viên hộp. Chặn ngang mố rồi tô đường truyền lực. |
+
+## Bảng nguồn
+
+| # | Nguồn | Đơn vị | Ngày tra cứu | Link | Dùng cho khung |
+|---|---|---|---|---|---|
+| 1 | What is a Keystone? · Ask A Biologist | askabiologist.asu.edu | 26/12/2026 | [Tra cứu](https://askabiologist.asu.edu/what-keystone) | 01–08 |
+| 2 | MIT Masonry · Thrust line tutorial | web.mit.edu | 26/12/2026 | [Tra cứu](https://web.mit.edu/masonry/interactiveThrust/tutorials/tutorial3.pdf#page=3) | Đối chiếu cơ chế |
+
+## Hiểu sai phổ biến đã tránh
+
+- Mẫu khối xốp nhẹ có mố ổn định, tải nhỏ. Viên khóa cần cả chuỗi tiếp xúc và mố chịu lực.
