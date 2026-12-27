@@ -75,5 +75,7 @@ if __name__=='__main__':
     utf8_cli_streams()                      # Phase 02B: log tiếng Việt khi stdout/stderr bị chuyển hướng
     if len(sys.argv)>1:                     # python preflight.py <video> [--json] -> preflight một project
         from validation.preflight import cli
-        sys.exit(cli(sys.argv[1:]))
+        from tools.gpu_lock import exclusive
+        with exclusive():
+            sys.exit(cli(sys.argv[1:]))
     sys.exit(main())

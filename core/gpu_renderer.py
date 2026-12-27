@@ -2,6 +2,7 @@
 dựng cảnh, bloom, tone-map và cả bước đổi màu RGB -> YUV 4:2:0 cho NVENC."""
 
 from collections import OrderedDict
+import os
 from time import perf_counter
 import glfw
 import moderngl as gl
@@ -64,6 +65,8 @@ class Renderer:
     def __init__(self, profile=False, archive=None, motion_samples=3):
         self.window = self.ctx = None
         self.motion_samples = max(0,min(8,int(motion_samples)))
+        self._pack_buffers = []
+        self._sync_readback = os.environ.get("VISUAL_SYNC_READBACK") == "1"
         self.mesh_buffers = OrderedDict()
         self.textures = OrderedDict()
         self.profile = profile
@@ -228,6 +231,9 @@ class Renderer:
         ctx.copy_framebuffer(atlas_fb, ms)
         atlas.build_mipmaps()
         atlas.filter = (gl.LINEAR_MIPMAP_LINEAR, gl.LINEAR)
+        # A draft skips the accumulation pass. Its first clear must restore a
+        # live framebuffer, not the temporary multisample atlas released below.
+        self.scene.use()
         for resource in (mesh, data, ibo, vbo, program, neighbors, ms, atlas_fb):
             resource.release()
         return atlas
@@ -634,8 +640,7 @@ class Renderer:
         self.times["read"] += perf_counter() - read_start
         return self.pixels
 
-    def frame_yuv(self, row, index):
-        """Khung YUV420p (Y, rồi U, rồi V) đã đổi màu trên GPU, gửi thẳng cho NVENC."""
+    def _write_yuv(self, row, index, target):
         self._compose(row, index)
         read_start = perf_counter()
         self._hoan_thien(self.yuv, index if getattr(design_tokens, "HAT_DONG", False) else 0)
@@ -645,13 +650,69 @@ class Renderer:
             fbo.use()
             self.yuv["plane"] = plane
             self.yuv_quad.render(gl.TRIANGLE_STRIP)
-            fbo.read_into(self.yuv_bytes, components=1, alignment=1, write_offset=offset)
+            fbo.read_into(target, components=1, alignment=1, write_offset=offset)
             offset += size
         self.times["read"] += perf_counter() - read_start
+
+    def frame_yuv(self, row, index):
+        """Synchronous YUV420p reference. The next call reuses this bytearray."""
+        self._write_yuv(row, index, self.yuv_bytes)
         return self.yuv_bytes
+
+    def _prepare_readback(self, row, index):
+        """Check the first frame against the same three FBOs before streaming."""
+        self.frame_yuv(row, index)
+        start = perf_counter()
+        try:
+            for _ in range(2):
+                self._pack_buffers.append(self.ctx.buffer(reserve=len(self.yuv_bytes)))
+            for buf in self._pack_buffers:
+                offset = 0
+                for fbo, _, size in self.planes:
+                    fbo.read_into(buf, components=1, alignment=1, write_offset=offset)
+                    offset += size
+                if buf.read() != self.yuv_bytes:
+                    raise ValueError("Dữ liệu YUV trong bộ đệm không khớp")
+        except (gl.Error, ValueError, MemoryError) as exc:
+            self._sync_readback = True
+            self._release_pack_buffers()
+            print(f"Không dùng PBO, chuyển sang đọc đồng bộ: {exc}", flush=True)
+        else:
+            print("YUV420p: 2 PBO, khung đầu khớp từng byte", flush=True)
+        self.times["read"] += perf_counter() - start
+
+    def _release_pack_buffers(self):
+        while self._pack_buffers:
+            self._pack_buffers.pop().release()
+
+    def _download(self, buf):
+        start = perf_counter()
+        buf.read_into(self.yuv_bytes)
+        self.times["read"] += perf_counter() - start
+        return self.yuv_bytes
+
+    def iter_yuv(self, row, indices):
+        """Submit frame n before downloading n-1. Consume each result immediately."""
+        pending = None
+        for index in indices:
+            if self._sync_readback:
+                yield self.frame_yuv(row, index)
+            elif not self._pack_buffers:
+                self._prepare_readback(row, index)
+                yield self.yuv_bytes
+            else:
+                a, b = self._pack_buffers
+                current = b if pending is a else a
+                self._write_yuv(row, index, current)
+                if pending is not None:
+                    yield self._download(pending)
+                pending = current
+        if pending is not None:
+            yield self._download(pending)
 
     def close(self):
         if self.ctx:
+            self._release_pack_buffers()
             for _, texture in self.textures.values():
                 texture.release()
             self.textures.clear()

@@ -1,0 +1,1 @@
+Tự dựng các lớp giấy phân màu theo từng gáy để theo dõi góc nghiêng mà video nhìn từ trên xuống sẽ che. Kiểm theo hình 1 và 2 của Alarcón. Hình vẽ và hoạt họa gốc của kênh Nhật Nam. Không dùng ảnh hoặc clip bên ngoài.

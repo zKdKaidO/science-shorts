@@ -1,0 +1,81 @@
+# Vì sao đôi giày và đầu ngón tay cùng kêu két? — kịch bản (bản 2)
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 144.9 giây · 8 khung · 493 tiếng
+**Phong cách:** hidden-connection
+
+**Góc 1:** Một đầu ngón tay trên kính có thể làm được điều gì giống đế giày bóng rổ?
+**Góc 2:** Tắt tiếng phim quay từ dưới sàn, có biết được âm cao thế nào không?
+**Góc 3:** Cùng cọ trên kính, sao chỉ một trong hai miếng cao su phát tiếng rít rõ?
+**Mở 1:** Bạn thử nhắm mắt lại nhé. Nghe tiếng này, bạn có hình dung ra ai đó vừa thắng gấp trên sân bóng rổ không? Thế mà có lúc, chỉ cần miết đầu ngón tay trên mặt kính, mình cũng nghe thấy một tiếng két rất giống như vậy.
+**Mở 2:** Nếu mình tắt tiếng đoạn phim này, chỉ nhìn đế giày trượt trên kính, bạn có thể đoán tiếng rít của nó cao tới đâu không?
+**Mở 3:** Hai miếng cao su này cùng trượt trên kính. Bạn nghe thử xem miếng nào giống tiếng giày trên sân bóng hơn nhé.
+**Chọn mở:** 1
+**Lý do chọn:** Câu đầu cho người nghe một việc để đoán rồi lập tức đổi vật, ai có bàn tay đều theo được. Câu hai đòi hình dung cách đo. Câu ba thử được rất nhanh nhưng chưa gợi câu chuyện sân bóng.
+**Từ điều đã biết:** Cùng có ma sát, âm nghe khác nhau. Muốn phân biệt phải nhìn nhịp chuyển động ngay tại mặt tiếp xúc.
+**Mạch thắc mắc:** Hai tiếng két, hai miếng cao su, sàn kính, vệt rời mặt kính, nhịp lặp khớp cao độ, vai trò của gân, trở lại đầu ngón tay.
+**Thử đổi điều kiện:** Mở rộng vùng tiếp xúc từ ngón tay sang lòng bàn tay.
+**Điều kiện và giới hạn:** Số liệu chỉ dành cho mẫu thí nghiệm. Dùng âm tự tạo để minh họa, không dùng làm bằng chứng. Nếp thảm minh họa sự tách cục bộ, không biểu diễn chính xác hình học của xung.
+
+## Soát lời tại chỗ
+
+**Người xem:** “Bạn thử nhắm mắt lại nhé” cần khoảng hở có tiếng két rõ để người xem kịp đoán.
+**Học sinh:** “Cả hai đều có ma sát” dẫn tới đối chứng mặt phẳng và mặt có gân, rồi kiểm lại bằng lòng bàn tay.
+**Khoa học:** “Với chiếc giày trong thí nghiệm” giới hạn giá trị tần số. Hình 1 đo nhịp quang và âm hơi khác nhau. Không dùng một tín hiệu để giả làm hai phép đo.
+
+### Khung 01 — Cùng một tiếng két   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bạn thử nhắm mắt lại nhé. Nghe tiếng này, bạn có hình dung ra ai đó vừa thắng gấp trên sân bóng rổ không? Thế mà có lúc, chỉ cần miết đầu ngón tay trên mặt kính, mình cũng nghe thấy một tiếng két rất giống như vậy. Giữa đế giày và đầu ngón tay có gì giống nhau nhỉ?
+**Kiến thức:** Hai bề mặt mềm có thể phát tiếng rít khi trượt trên nền cứng. [1]
+**Hình ảnh & chuyển động:** Giày hãm ngang vạch sân. Từ đường phản sáng trên sàn chuyển sang đầu ngón tay lướt trên kính.
+
+### Khung 02 — Cùng có ma sát   `[52 tiếng · ~15.4 s]`
+
+**Voice:** Chắc bạn nghĩ ngay đến ma sát. Đúng rồi. Nhưng thử nghe hai miếng cao su này nhé. Cũng kéo trên kính, miếng thứ nhất nghe sột soạt. Còn miếng thứ hai lại rít lên. Cả hai đều có ma sát. Vậy riêng cái tiếng cao chói tai ấy, ở đâu ra?
+**Kiến thức:** So sánh hai loại bề mặt cao su trong thí nghiệm. [2]
+**Hình ảnh & chuyển động:** Hai khối trượt riêng rồi cùng nhau. Nhấn hai dạng âm thanh.
+
+### Khung 03 — Nhìn dưới đế giày   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Muốn biết, mình phải nhìn vào đúng chỗ đế giày chạm sàn. Mà sàn gỗ che kín rồi, nhìn bằng cách nào? Các nhà khoa học thay sàn bằng một tấm kính, rồi quay từ dưới lên. Họ bố trí ánh sáng khéo đến mức, chỗ nào cao su chạm kính thì chỗ đó sáng lên.
+**Kiến thức:** Chụp vùng tiếp xúc bằng phản xạ toàn phần bị suy giảm. [1, hình 1a]
+**Hình ảnh & chuyển động:** Mở mặt cắt bàn kính. Đổi sang góc camera ở dưới. Dấu gân giày hiện trên nền tối.
+
+### Khung 04 — Một nếp nhăn chạy qua   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bạn để ý vệt tối này. Nó chạy vụt qua một gân cao su dưới đế giày. Vệt tối đi đến đâu, cao su nhấc khỏi kính đến đó. Vừa đi qua, cao su đã áp xuống trở lại. Giống như khi mình đẩy một nếp nhăn chạy dọc tấm thảm. Chỉ một đoạn thảm nhô lên, hai bên vẫn nằm sát sàn.
+**Kiến thức:** Xung tách cục bộ di chuyển. Nếp thảm chỉ ví hình dạng. [1, hình 1d]
+**Hình ảnh & chuyển động:** Phóng đại một gân qua mặt cắt. Một nếp nổi truyền trên thảm, đánh dấu điểm cố định.
+
+### Khung 05 — Hai cách đếm   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Nhưng một vệt tối thì liên quan gì đến âm thanh? Mình chọn đúng một điểm trên gân giày. Cứ mỗi lần chỗ đó tối đi, mình đánh một dấu. Nhìn xem, các dấu cách nhau gần như đều tăm tắp. Bây giờ mình đặt bên dưới nó đường ghi âm của tiếng két, rồi so hai nhịp này với nhau.
+**Kiến thức:** Phép đối chiếu quang học và âm học đồng thời. [1, hình 1b–f]
+**Hình ảnh & chuyển động:** Con trỏ cố định ghi dấu khi khe đi qua, so chu kỳ với sóng âm.
+
+### Khung 06 — Nhịp thành tiếng   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Với chiếc giày trong thí nghiệm, những vệt tối lặp lại với nhịp khoảng bốn nghìn tám trăm lần mỗi giây. Còn tiếng két? Đếm số dao động của âm cũng ra xấp xỉ từng ấy. Từng lần tách ra rồi áp lại diễn ra nhanh quá, tai mình nghe thành một tiếng rít liền mạch. Nhịp dao động càng nhanh, âm mình nghe càng cao.
+**Kiến thức:** Nhịp xung 4.830 ± 20 Hz và âm cơ bản 4.800 ± 50 Hz ở mẫu trong bài. [1]
+**Hình ảnh & chuyển động:** Đối chiếu hai vạch tần số và thu nhỏ khoảng thời gian minh họa.
+
+### Khung 07 — Bí mật trên mặt cao su   `[76 tiếng · ~22.2 s]`
+
+**Voice:** Vậy sao miếng cao su đầu tiên lại chỉ kêu sột soạt? Lật lên bạn sẽ thấy, mặt nó phẳng. Những vệt tách chạy đủ hướng, chẳng theo nhịp nào rõ rệt. Còn miếng kia có gân hẹp. Gân giới hạn đường đi của các vệt tách, giúp chúng lặp lại đều đặn. Thế là mình nghe rõ một âm cao. Đổi độ dày của khối cao su, cao độ ấy cũng có thể thay đổi.
+**Kiến thức:** Gân hẹp định hướng xung. Tần số còn tùy vật liệu và hình học. [1, 2]
+**Hình ảnh & chuyển động:** Lật cả hai khối, rồi đặt kính lên. Đối chiếu các vệt hỗn loạn với đường chạy giới hạn.
+
+### Khung 08 — Đổi đầu ngón tay thành lòng bàn tay   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Giờ quay lại bàn tay nhé. Đầu ngón tay giống một gân mềm. Thế nếu áp cả lòng bàn tay lên kính, bạn đoán tiếng nào sẽ rõ hơn? Trong thí nghiệm, lòng bàn tay phẳng hơn, các vệt tách xuất hiện thất thường. Vẫn có tiếng cọ, nhưng cái nhịp đều tạo ra tiếng két thì mất đi.
+**Kiến thức:** Đối chiếu ngón và lòng bàn tay tại hình bổ sung 6, 7, phim bổ sung 1. [1]
+**Hình ảnh & chuyển động:** Chuyển gân cao su sang đầu ngón. Mở rộng thành lòng bàn tay, đối chiếu dấu tiếp xúc và trở lại sân.
+
+## Bảng nguồn
+
+[1] A. Djellouli và cộng sự, Squeaking at soft–rigid frictional interfaces, Nature, 2026. Hình 1 và phần đối chiếu ngón tay, lòng bàn tay.
+https://www.nature.com/articles/s41586-026-10132-3
+https://openscholar.huji.ac.il/sites/default/files/shmuel.rubinstein/files/adel_nature2026_squeaking_at_soft-rigid_frictional_interfaces.pdf
+
+[2] Harvard SEAS, The Physics of a Squeak, 25/02/2026. Đối chiếu hai mẫu cao su và vai trò của gân.
+https://seas.harvard.edu/news/physics-squeak

@@ -1,0 +1,8 @@
+Kênh Nhật Nam · 27/12/2026
+Đồ họa gốc được vẽ bằng code trong scenes/. Không chèn ảnh, phim, nhạc hay bản ghi của bên thứ ba.
+Các mẫu âm thanh sau tạo riêng bằng chương trình fx.py của project. Nguồn tín hiệu là nhiễu lọc và dao động có tần số thay đổi do dự án tự tạo, không phải bản thu của nghiên cứu.
+san.wav — đế giày, cảnh 01
+ngon.wav — đầu ngón tay, cảnh 01, 08
+co.wav — cọ không đều, cảnh 02, 07, 08
+rit.wav — gân cao su, cảnh 02, 06, 07
+Nguồn cơ chế và các số đo dùng làm dữ liệu cho cảnh 03–08 đã liệt kê ở script.txt và title.txt. Không dùng lại biểu đồ hoặc ảnh từ công bố.

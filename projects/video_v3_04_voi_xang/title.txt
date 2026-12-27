@@ -1,0 +1,15 @@
+Tay vẫn bóp cò, sao vòi xăng tự ngắt?
+
+Một chiếc xe máy và một chiếc ô tô có bình xăng rất khác nhau. Cùng một vòi bơm cơ khí, làm sao nó biết lúc nào cần dừng? Từ một chiếc đòn bẩy, mình lần theo đường khí đến chiếc lỗ nhỏ ngay đầu vòi.
+
+Bài giải thích nguyên lý ngắt theo mức xăng ở kiểu vòi tự động có buồng màng. Từng thiết kế còn có thể dùng các chốt an toàn riêng.
+
+Tài liệu
+Husky Corporation · Pressure Activated/Interlock Nozzles
+https://www.husky.com/technical-bulletins/pressure-activated-interlock-nozzles/
+CSA Group · CSANe 21ATEX9142U, trang 2
+https://www.husky.com/wp-content/uploads/2024/07/CSANe-21ATEX9142U-Iss-2.pdf
+US4031930 · Automatic shut-off nozzle with lockable vapor relief valve
+https://www.freepatentsonline.com/4031930.html
+
+#VatLy #KhoaHoc #NhatNam #Shorts

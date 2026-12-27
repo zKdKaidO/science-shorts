@@ -1,0 +1,73 @@
+# Vì sao luộc một quả trứng mà cứ hai phút lại vớt ra? — kịch bản (bản 2, chỉnh xưng hô theo yêu cầu)
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 145.7 giây · 8 khung · 496 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Vì sao cứ hai phút phải chuyển nồi?
+**Góc 2:** Làm sao giữ lòng đỏ mềm trong khi lòng trắng đông chắc?
+**Góc 3:** Nhiệt độ trung bình như nhau có nấu trứng giống nhau?
+**Mở 1:** Mình có hai nồi nước, một nồi đang sôi, một nồi chỉ ba mươi độ. Muốn luộc quả trứng này, bạn chọn nồi nào?
+**Mở 2:** Bạn có thể vừa làm nguội quả trứng ở ngoài, vừa làm nóng nó ở trong được không?
+**Mở 3:** Vì sao không đập trứng ra mà mình vẫn nấu riêng được lòng trắng với lòng đỏ?
+**Chọn mở:** 1
+**Lý do chọn:** Câu thứ nhất có hai đồ vật và một lựa chọn ngay trước mắt. Câu thứ hai cần biết đường truyền nhiệt, câu thứ ba dễ khiến người xem tưởng lòng trắng và lòng đỏ được tách ra.
+**Từ điều đã biết:** Trứng lòng đào chín bên ngoài trước.
+**Mạch thắc mắc:** Vì sao dùng hai nồi, tại sao cùng quả trứng mà có hai nhịp nhiệt độ, sao không pha chung?
+**Thử đổi điều kiện:** Pha nước trước khi luộc.
+**Điều kiện và giới hạn:** 67 độ là dự báo trong trường hợp nghiên cứu. So sánh kết quả theo cảm quan. Không khẳng định thời gian áp dụng cho mọi cỡ trứng.
+
+### Khung 01 — Hai nồi cho một quả trứng   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Mình có hai nồi nước, một nồi đang sôi, một nồi chỉ ba mươi độ. Muốn luộc quả trứng này, bạn chọn nồi nào? Có một nhóm nghiên cứu ở Ý chọn cả hai. Cứ hai phút, họ lại vớt quả trứng ở nồi này, chuyển sang nồi kia. Làm thế để được cái gì?
+**Kiến thức:** Quy trình thí nghiệm nguyên vỏ, mục Methods tr. 8 [1].
+**Hình ảnh & chuyển động:** Trứng trên muỗng chuyển từ nồi bốc hơi sang nồi ấm, dấu trên vỏ đi theo.
+
+### Khung 02 — Bổ đôi trước đã   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Bạn thử nhìn hai nửa quả trứng trên đĩa nhé. Mình muốn phần lòng trắng đông lại, đủ chắc để cắt được thành miếng. Còn lòng đỏ ở giữa thì vẫn mềm, mịn như kem. Khó ở chỗ, hai phần ấy nằm sát nhau, mà nhiệt độ hợp với phần này lại chưa chắc đã hợp với phần kia.
+**Kiến thức:** Đích về cấu trúc của hai phần, tr. 1 và 5 [1].
+**Hình ảnh & chuyển động:** Hai nửa trứng tách ra trên đĩa. Cận vào lòng đỏ, khoanh viền lòng trắng.
+
+### Khung 03 — Đun lâu hay đun nhẹ   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Cứ để trong nước sôi thật lâu thì lòng trắng chắc rồi. Nhưng lòng đỏ cũng sẽ cứng theo. Thế thì mình hạ nhiệt độ nước xuống, giữ ở sáu mươi lăm độ suốt một tiếng xem sao. Lần này lòng đỏ mềm như ý, nhưng đến lượt lòng trắng lại mềm quá. Giờ bạn thử nghĩ ngược lại.
+**Kiến thức:** Mẫu luộc chín 12 phút và mẫu giữ 65 °C trong 60 phút, bảng 2 và tr. 8 [1].
+**Hình ảnh & chuyển động:** Hai quả đặt cạnh nhau, lòng đỏ và lòng trắng chịu độ lún khác nhau.
+
+### Khung 04 — Nóng từ ngoài vào   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Tại sao trứng lòng đào lại có thể chín bên ngoài mà bên trong vẫn còn lỏng? Vì nhiệt cần thời gian để truyền vào trong. Bạn nhìn ngay chỗ sát vỏ này. Nước sôi làm lớp lòng trắng ở đây nóng lên trước. Rồi lớp ấy lại truyền nhiệt cho lớp kế bên, cứ thế vào tới giữa.
+**Kiến thức:** Truyền nhiệt không ổn định theo vị trí trong trứng, hình 2 [1].
+**Hình ảnh & chuyển động:** Mặt cắt lớn và một vệt nhiệt lan từ viền về tâm.
+
+### Khung 05 — Đổi nồi trước khi tâm đổi theo   `[70 tiếng · ~20.5 s]`
+
+**Voice:** Vậy, ngay khi lớp ngoài đã nóng mà ở giữa còn chưa kịp nóng lên bao nhiêu, mình chuyển trứng sang nồi nước ba mươi độ. Lớp sát vỏ bắt đầu nguội. Nhưng bạn để ý nhé, nếu phần lòng trắng sát lòng đỏ vẫn nóng hơn lòng đỏ, nhiệt vẫn tiếp tục truyền vào trong. Mình đang làm nguội bên ngoài, mà ở giữa vẫn có thể nóng lên.
+**Kiến thức:** Dòng nhiệt cục bộ tùy chênh lệch nhiệt độ, hình 1b tr. 2 [1].
+**Hình ảnh & chuyển động:** Phóng đại lớp sát vỏ đang tỏa nhiệt và lớp sâu còn truyền nhiệt vào tâm.
+
+### Khung 06 — Hai nơi, hai nhịp   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Hai phút sau, lại chuyển về nước sôi. Cứ hai phút nóng, hai phút nguội, lặp lại tám vòng, tổng cộng ba mươi hai phút. Nếu theo dõi nhiệt độ ở hai chỗ, bạn sẽ thấy một chuyện rất hay. Sát vỏ, nhiệt độ lên xuống liên tục. Càng đi sâu, những đợt lên xuống ấy càng nhỏ dần.
+**Kiến thức:** Mỗi chu kỳ kéo dài bốn phút, hình 1 và tr. 8 [1].
+**Hình ảnh & chuyển động:** Đồng hồ lịch sử nhiệt độ, hai dấu ở viền và giữa cùng chuyển theo thời gian.
+
+### Khung 07 — Tâm quả trứng   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Theo tính toán của nhóm nghiên cứu, sau khi nóng dần lên, nhiệt độ ở tâm lòng đỏ gần như đứng yên quanh sáu mươi bảy độ. Trong khi đó, lớp lòng trắng bên ngoài vẫn có những khoảng thời gian rất nóng để đông lại. Đến đây, bạn sẽ hỏi, thế sao không pha hai nồi nước ấy với nhau cho nhanh?
+**Kiến thức:** Mức gần 67 °C là kết quả tính cho tâm sau quá trình làm nóng, tr. 3 [1].
+**Hình ảnh & chuyển động:** Hai đường nhiệt độ tách biệt, tâm hầu như phẳng. Đặt câu hỏi về trộn hai nồi.
+
+### Khung 08 — Pha chung thì sao   `[72 tiếng · ~21.1 s]`
+
+**Voice:** Pha đều hai phần nước bằng nhau, mình lại về khoảng sáu mươi lăm độ. Lúc ấy, lòng trắng mất luôn những lần được ngâm trong nước sôi. Khi thử với trứng thật, nhóm nghiên cứu thấy lòng trắng gần giống lòng trắng trứng luộc chín, còn lòng đỏ lại giống lòng đỏ trứng nấu ở sáu mươi lăm độ. Một quả trứng, mà cứ như mình đã nấu riêng từng phần.
+**Kiến thức:** Kết quả cảm quan hình 4, tr. 5 [1]. Pha đều nước cùng khối lượng, bỏ qua trao đổi nhiệt với môi trường.
+**Hình ảnh & chuyển động:** Hai phần nước đi tới cùng một mức nhiệt. Đặt trứng nấu luân phiên ở giữa hai mẫu đối chiếu.
+
+## Bảng nguồn
+
+[1] Emilia Di Lorenzo và cộng sự, Periodic cooking of eggs, Communications Engineering 4, 5 (2025), hình 1–2 và 4, bảng 2, mục Methods. Bài gốc tại CNR.
+https://www.cnr.it/it/news/allegato/3059
+https://doi.org/10.1038/s44172-024-00334-w
+

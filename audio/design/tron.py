@@ -16,6 +16,8 @@ Bật trong video.py (không có AM_THANH -> pipeline dùng luồng âm thanh c�
 Xem docs/api/AUDIO_CONTRACT.md (bàn giao Audio Integration) cho đầy đủ trường.
 """
 import json
+import hashlib
+from pathlib import Path
 
 import numpy as np
 
@@ -32,6 +34,50 @@ KHOA_HOP_LE = {"phien_ban", "giong", "nhac", "ambience", "sfx", "master", "khep_
 def bat(cfg):
     """video.py có bật hệ âm thanh v2 không."""
     return isinstance(cfg, dict) and cfg.get("phien_ban") == 2
+
+
+def _silence_take(samples, path, edit):
+    """Mute one auditioned interval, in seconds, only on that exact take."""
+    start, end, digest = edit
+    if hashlib.sha256(Path(path).read_bytes()).hexdigest() != digest:
+        raise ValueError("Giọng đã thay đổi, cần nghe lại đoạn sửa")
+    a, b = round(start * SR), round(end * SR)
+    fade = round(.006 * SR)
+    if not 0 <= a < a + 2*fade < b <= len(samples):
+        raise ValueError("Khoảng sửa giọng nằm ngoài bản thu hoặc quá ngắn")
+    out = samples.copy()
+    gain = np.sin(np.linspace(0., np.pi/2, fade)) ** 2
+    if samples.ndim == 2:
+        gain = gain[:, None]
+    out[a:a+fade] *= gain[::-1]
+    out[a+fade:b-fade] = 0
+    out[b-fade:b] *= gain
+    return out
+
+
+def _splice_repeat(samples, path, edit):
+    """Crossfade an auditioned repeated syllable, restoring time in the next pause."""
+    if hashlib.sha256(Path(path).read_bytes()).hexdigest() != edit["wav"]:
+        raise ValueError("Sai bản thu đã nghe khi nối từ lặp")
+    a, b, stop = edit["samples"]
+    fade = SR // 50
+    if (any(type(t) is not int for t in (a, b, stop))
+            or not (0 <= a < a + fade < b < b + 2*fade < stop <= len(samples))
+            or b-a > SR//2 or stop-a > 4*SR):
+        raise ValueError("Khoảng nối từ lặp không hợp lệ")
+    if np.max(np.abs(samples[stop-fade:stop])) > .01:
+        raise ValueError("Điểm bù thời gian phải nằm trong khoảng nghỉ")
+    out = samples.copy()
+    ramp = np.sin(np.linspace(0, np.pi/2, fade)) ** 2
+    if samples.ndim == 2:
+        ramp = ramp[:, None]
+    end = stop - (b-a)
+    out[a:end] = samples[b:stop]
+    out[a:a+fade] *= ramp
+    out[a:a+fade] += samples[a:a+fade] * ramp[::-1]
+    out[end-fade:end] *= ramp[::-1]
+    out[end:stop] = 0.
+    return out
 
 
 def kiem_cau_hinh(cfg):
@@ -55,15 +101,42 @@ def dung_timeline(rows, voices_dir, cfg, video_name, sfx_cu_dict=None, auto_even
     # 1. giọng đặt ở đầu mỗi khung, đúng như luồng cũ
     voice = np.zeros((n, 2), np.float32)
     off = 0
+    edits = []
+    cue_path = Path(voices_dir) / "noi_loi.json" if voices_dir is not None else None
+    splices = {}
+    if cue_path is not None and cue_path.is_file():
+        if cue_path.is_symlink() or cue_path.stat().st_size > 16384:
+            raise ValueError("Tệp nối lời không hợp lệ")
+        splices = json.loads(cue_path.read_text("utf-8"))
+        if not isinstance(splices, dict) or set(splices) - {
+                str(r["k"]) for r in rows if r.get("voice")}:
+            raise ValueError("Tệp nối lời không khớp với các khung có giọng")
+    settings = cfg.get("giong")
+    declick = isinstance(settings, dict) and settings.get("loc_click", False)
     for r, m in zip(rows, sizes):
         if r.get("voice"):
             v = AT.read_audio(r["voice"])[:m]
+            if str(r["k"]) in splices:
+                v = _splice_repeat(v, r["voice"], splices[str(r["k"])])
+            take = settings.get("khoang_lang", {}).get(r["k"]) if isinstance(settings, dict) else None
+            if take is not None:
+                v = _silence_take(v, r["voice"], take)
+            if declick:
+                from tools.khu_click import clean
+                v, cuts = clean(v)
+                edits.extend(dict(khung=r["k"], tu=a, den=b) for a,b in cuts)
             voice[off:off + len(v)] = v
         off += m
     voice, info_giong = giong.xu_ly(voice, cfg.get("giong", "ban_B"))
     bao_cao = {"phien_ban": 2, "tong_s": round(n / SR, 3), "giong": info_giong, "nguon_moc_loi": bo.nguon_tu,
                "canh_bao": []}
     lop = {"voice": voice}
+    if splices:
+        bao_cao["noi_loi"] = splices
+    if declick:
+        bao_cao["loc_click"] = edits
+    if isinstance(settings, dict) and settings.get("khoang_lang"):
+        bao_cao["khoang_lang"] = {k: edit[:2] for k, edit in settings["khoang_lang"].items()}
     nhac_c = nhac.cau_hinh(cfg.get("nhac")) if dung_sfx else None
     if nhac_c:
         mus, info = nhac.lam_nhac(nhac_c, bo, n, video_name)
@@ -78,7 +151,8 @@ def dung_timeline(rows, voices_dir, cfg, video_name, sfx_cu_dict=None, auto_even
         lop["amb"] = amb * dsp.duck_gain(voice, amb_c["duck_db"], n=n)
     sfx_c = sfx.cau_hinh(cfg.get("sfx")) if dung_sfx else None
     if sfx_c:
-        fx, bang, cb = sfx.dung_track(sfx_c, bo, n)
+        directory = Path(voices_dir).parent if voices_dir is not None else None
+        fx, bang, cb = sfx.dung_track(sfx_c, bo, n, directory=directory)
         if sfx_c["giu_sfx_cu"] or sfx_c["tu_dong"]:
             fx = fx + sfx.sfx_cu(rows, sfx_cu_dict if sfx_c["giu_sfx_cu"] else {},
                                  auto_events if sfx_c["tu_dong"] else {}, n, real_time, level or {}, lead, sfx_gain,

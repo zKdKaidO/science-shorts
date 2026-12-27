@@ -12,6 +12,7 @@ import argparse
 import contextlib
 import importlib.util
 from core.projects import temporary_video as nap_tam, project_scripts
+from tools.shorts_v3.address import address_errors
 import io
 import json
 import math
@@ -678,6 +679,9 @@ def chay(du_an, mode="production", env=None, mau=61, output_root=None,
             kq.them(PASS, "PROJECT_LOAD_OK", N, "Nạp được video.py", path=directory / "video.py")
             rows = kiem_khung(kq, module)
             kiem_file_du_an(kq, directory, mode, ban_giao)
+            for file, field in address_errors(directory, module=module):
+                kq.them(ERROR, "V3_ADDRESS", N, f"Cách xưng hô chưa đúng ở {file.name}, {field}",
+                        "Dùng mình – bạn hoặc lược đại từ. Cập nhật lời thu và phụ đề khi đổi lời.", path=file)
             if rows:
                 from core import pipeline
                 pipeline.configure(module, directory)
@@ -747,7 +751,14 @@ def cli(argv):
     if a.mau < 2:
         ap.error("--mau phải ≥ 2")
     try:
-        kq = chay(a.du_an, a.mode, mau=a.mau, output_root=a.output_root)
+        if a.json:
+            # The production CLI combines both streams. Keep Python warnings inside the report.
+            diagnostics = io.StringIO()
+            with contextlib.redirect_stderr(diagnostics):
+                kq = chay(a.du_an, a.mode, mau=a.mau, output_root=a.output_root)
+            kq.engine_output.extend(diagnostics.getvalue().splitlines())
+        else:
+            kq = chay(a.du_an, a.mode, mau=a.mau, output_root=a.output_root)
     except Exception as exc:
         if a.json:
             print(json.dumps(dict(schema=SCHEMA, status="CLI_ERROR", project=a.du_an, mode=a.mode,

@@ -220,3 +220,52 @@ def moc(vd):
         out[k] = row["hien_thi"]
     return out
 
+
+def nhip_chu(vd):
+    """Display only. Use intact groups even when one uncertain word disables CUES.
+
+    A run without anchors shares one display beat in the gap between verified
+    neighbours. Never infer separate word times or promote the row to trusted.
+    """
+    vd = Path(vd)
+    result = moc(vd) or {}
+    if not (vd / "moc_loi.json").is_file():
+        return result
+    meta = doc(vd / "loi_doc.json")["khung"]
+    raw = doc(vd / "moc_chu.json") if (vd / "moc_chu.json").is_file() else {}
+    for k, row in doc(vd / "moc_loi.json")["khung"].items():
+        if k in raw and row.get("chu_sha256") != bam_chu(raw[k]):
+            raise ValueError("Mốc chữ đã đổi ở khung " + k)
+        if k in result or not row["hien_thi"] or not meta[k].get("tach_ok"):
+            continue
+        groups = meta[k]["nhom"]
+        low = set(row["thap"])
+        known = [g[0] for i, g in enumerate(groups) if i not in low]
+        if known != [mark[0] for mark in row["hien_thi"]]:
+            raise ValueError("Mốc không khớp nhóm đã xác minh ở khung " + k)
+        with wave.open(str(vd / ("khung_" + k + ".wav")), "rb") as f:
+            end = f.getnframes()/f.getframerate()
+        marks, pending = [], []
+        seq = iter(row["hien_thi"])
+        last = 0.
+        for i, (word, _) in enumerate(groups):
+            if i in low:
+                pending.append(word)
+                continue
+            _, a, b = next(seq)
+            if not last <= a < b <= end:
+                raise ValueError("Mốc chữ ngoài WAV ở khung " + k)
+            if pending and a > last:
+                marks.append([" ".join(pending), last, a])
+                pending.clear()
+            marks.append([" ".join(pending + [word]), a, b])
+            pending.clear()
+            last = b
+        if pending:
+            if last < end:
+                marks.append([" ".join(pending), last, end])
+            else:
+                marks[-1][0] += " " + " ".join(pending)
+        result[k] = marks
+    return result
+

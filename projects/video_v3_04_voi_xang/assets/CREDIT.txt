@@ -1,0 +1,3 @@
+van.wav · Hiệu ứng van cơ khí tạo riêng trong dự án bằng foley.py từ nhiễu và đáp ứng va chạm, dùng tại khung 01, 02, 03 và 07. Không lấy âm thanh ngoài.
+Hình vẽ gốc. Đồ họa vector, thiết kế cơ khí minh họa, dàn chữ và điều khiển chuyển động được tạo riêng bằng mã. Không sao chép hình Husky, CSA hay tác giả bằng sáng chế. Tài liệu trong title.txt và script.txt chỉ dùng để đối chiếu cơ chế.
+Đã khảo sát hai ảnh Wikimedia Commons Pumping gas by hand.JPG và Filling petrol.jpg, máy chủ nguồn trả HTTP 429. Không đưa vào thiết kế.

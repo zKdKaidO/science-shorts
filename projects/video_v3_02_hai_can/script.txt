@@ -1,0 +1,72 @@
+# Ngón tay chưa chạm đáy, cái cân đang cân gì? — kịch bản (bản 2, chỉnh xưng hô theo yêu cầu)
+
+**Quy trình:** Science Shorts V3
+**Phong cách:** Intuition Trap
+**Ước tính:** 485 tiếng · 142.6 giây
+**Góc 1:** Cân ở dưới nhận lực bằng đường nào?
+**Góc 2:** Vật nhẹ đi ở cân trên, cân dưới thay đổi bao nhiêu?
+**Góc 3:** Hai vật nặng khác nhau có thể làm cân dưới tăng bằng nhau không?
+**Mở 1:** Mình đố bạn làm cho số trên cái cân này tăng lên, mà không được chạm vào cân, cũng không được chạm vào thành hay đáy cốc.
+**Mở 2:** Treo một quả nặng trên một cái cân. Nhúng nó vào cốc đặt trên cái cân thứ hai. Bạn đoán cái nào đổi số?
+**Mở 3:** Hai cục kim loại này nặng nhẹ khác nhau. Vậy mà lúc nhúng vào nước, cái cân bên dưới lại cho cùng một số.
+**Chọn mở:** 1
+**Lý do chọn:** Một lời thách có đủ điều kiện từ đầu. Đổi sang hai cân để người đoán đúng vẫn còn bài toán thứ hai. Giữ bí mật hai khối kim loại đến cuối.
+**Mạch thắc mắc:** Không chạm cốc → Đứng im vẫn có lực → Hai cái cân cùng đổi → Tìm hai mươi gam → Nước đỡ hộ bằng cách nào → Đổi vật đang xét → Cân lượng nước nào → Hai vật cùng kích thước
+
+## Thẩm định V3
+**Người xem:** Lời đố giữ trọn điều kiện, con số chỉ hiện sau khi nhúng.
+**Học sinh:** Túi có người đỡ nối được lực nâng vật với lực tay phải chịu. Hai vật ngoài vỏ như nhau để tách khối lượng khỏi thể tích.
+**Khoa học:** Hai cân độc lập, cốc không tràn, vật không chạm đáy. Hai mươi gam là ví dụ theo số đọc, bỏ qua sợi treo mảnh, sức căng bề mặt và lực nổi trong không khí.
+
+### Khung 01 — Không chạm cốc   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Mình đố bạn làm cho số trên cái cân này tăng lên, mà không được chạm vào cân, cũng không được chạm vào thành hay đáy cốc. Mình đặt cốc nước lên, đưa cân về số không. Giờ mình chỉ nhúng một ngón tay vào nước thôi. Bạn nhìn số bên dưới nhé.
+**Kiến thức:** Giữ ngón tay cách đáy cốc trong lúc số cân tăng. [1, 2]
+**Hình ảnh & chuyển động:** Giữ ngón tay cách đáy cốc trong lúc số cân tăng.
+
+### Khung 02 — Đứng im vẫn có lực   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Số tăng thật. Có thể bạn nghĩ, lúc mình nhúng tay vào, nước bị khuấy lên nên cân mới nhảy. Vậy mình giữ nguyên ngón tay, đợi cho nước yên hẳn. Cân vẫn chưa về không. Nhúng thêm một đốt nữa, con số lại lớn hơn. Thế cái cân đang cân phần nào của ngón tay?
+**Kiến thức:** Gợn lắng, ngón tay dừng, rồi hạ sâu hơn trong khi số ổn định ở từng độ sâu. [1, 2]
+**Hình ảnh & chuyển động:** Gợn lắng, ngón tay dừng, rồi hạ sâu hơn trong khi số ổn định ở từng độ sâu.
+
+### Khung 03 — Hai cái cân cùng đổi   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Để dễ thấy, mình thay ngón tay bằng một cục kim loại treo trên cái cân thứ hai. Lúc còn ở ngoài, cân trên chỉ một trăm gam. Bây giờ hạ từ từ cho cục kim loại chìm hẳn. Không để chạm đáy nhé. Giả sử cân trên chỉ còn tám mươi gam. Bạn đoán xem, cân dưới tăng bao nhiêu?
+**Kiến thức:** Cân treo có giá riêng bên trên cốc, chỉ từ một trăm về tám mươi. Che số dưới. [1, 2]
+**Hình ảnh & chuyển động:** Cân treo có giá riêng bên trên cốc, chỉ từ một trăm về tám mươi. Che số dưới.
+
+### Khung 04 — Tìm hai mươi gam   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Đúng bằng hai mươi gam mà cái cân trên vừa hụt đi. Khoan, mình có lấy mất miếng kim loại nào đâu. Bạn thử xách một cái túi nặng. Nếu mình đưa tay đỡ bên dưới, bạn có thấy nhẹ tay hơn không? Cái túi vẫn như cũ, chỉ có điều, giờ đã có người đỡ phụ.
+**Kiến thức:** Mở số cân dưới, đối chiếu độ thay đổi. Chuyển sang quai túi căng và tay đỡ đáy. [1, 2]
+**Hình ảnh & chuyển động:** Mở số cân dưới, đối chiếu độ thay đổi. Chuyển sang quai túi căng và tay đỡ đáy.
+
+### Khung 05 — Nước đỡ hộ bằng cách nào   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Nước cũng đang đỡ phụ như vậy. Nhìn hai mặt nằm ngang của cục kim loại này nhé. Nước ở phía trên ép xuống. Nước ở phía dưới đẩy lên. Mặt dưới nằm sâu hơn, nên với cùng một diện tích, nước đẩy vào mặt dưới mạnh hơn. Gộp lại, mình được một lực hướng lên.
+**Kiến thức:** Mặt cắt với hai hàng mũi tên cùng bề rộng, mũi tên đáy dài hơn, rồi giữ phần chênh. [1, 2]
+**Hình ảnh & chuyển động:** Mặt cắt với hai hàng mũi tên cùng bề rộng, mũi tên đáy dài hơn, rồi giữ phần chênh.
+
+### Khung 06 — Đổi vật đang xét   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đó là lực đẩy Ác-si-mét. Giờ quay lại cái túi nhé. Lúc mình đưa tay đỡ cái túi lên, có phải cái túi cũng đè tay mình xuống không? Ở đây cũng vậy. Cục kim loại được nước đẩy lên bao nhiêu, nó cũng ép nước xuống bấy nhiêu. Lực này truyền qua cốc, xuống đúng cái cân thứ nhất của mình.
+**Kiến thức:** Tách lực lên vật và lực lên nước, nối đến đế cân dưới. [1, 2]
+**Hình ảnh & chuyển động:** Tách lực lên vật và lực lên nước, nối đến đế cân dưới.
+
+### Khung 07 — Cân lượng nước nào   `[79 tiếng · ~23.1 s]`
+
+**Voice:** Vậy tại sao nhúng thêm một đốt tay thì số lại tăng? Vì phần tay chìm trong nước đã chiếm thêm chỗ. Cứ tưởng tượng mình lấy ra đúng phần nước vừa đủ lấp chỗ đó. Phần nước ấy nặng bao nhiêu, thì số trên cân dưới tăng thêm bấy nhiêu. Còn cục kim loại, một khi đã chìm hẳn, có hạ sâu thêm thì nó cũng đâu chiếm thêm chỗ. Bởi vậy số cân gần như đứng yên.
+**Kiến thức:** Tô phần thể tích chìm rồi đem khối nước cùng hình đặt cạnh cốc. [1, 2]
+**Hình ảnh & chuyển động:** Tô phần thể tích chìm rồi đem khối nước cùng hình đặt cạnh cốc.
+
+### Khung 08 — Hai vật cùng kích thước   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Hai cục này giống hệt nhau về kích thước, nhưng cục bên phải nặng gấp đôi. Mình lần lượt treo từng cục cho ngập hẳn, vẫn không chạm đáy. Cân bên dưới có tăng gấp đôi không? Bạn để ý, cả hai chiếm chỗ của cùng một lượng nước. Cho nên, lần nào cân dưới cũng tăng đúng hai mươi gam.
+**Kiến thức:** So hai khối cùng thể tích với hai lần đọc đúng bằng nhau. [1, 2]
+**Hình ảnh & chuyển động:** So hai khối cùng thể tích với hai lần đọc đúng bằng nhau.
+
+## Bảng nguồn
+
+[1] https://instructional-resources.physics.uiowa.edu/2b4015-buoyancy-finger-water-and-scale
+[2] https://www.physics.purdue.edu/demos/display_page.php?item=2B-09

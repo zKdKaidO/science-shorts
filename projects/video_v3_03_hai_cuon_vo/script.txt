@@ -1,0 +1,72 @@
+# Chỉ kéo ngang, ai ép hai cuốn vở chặt đến thế? — kịch bản (bản 2, chỉnh xưng hô theo yêu cầu)
+
+**Quy trình:** Science Shorts V3
+**Phong cách:** Everyday Mystery
+**Ước tính:** 471 tiếng · 138.6 giây
+**Góc 1:** Chỉ kéo ngang, ai đang ép các tờ giấy vào nhau?
+**Góc 2:** Nếu số tờ tăng gần mười lần, lực kéo có tăng gần mười lần?
+**Góc 3:** Không bớt một tờ, làm thế nào để kéo hai cuốn vở ra nhẹ hơn?
+**Mở 1:** Bạn cầm cuốn màu xanh, mình cầm cuốn màu vàng. Bây giờ mỗi người kéo một cuốn về phía mình. Dễ quá, đúng không? Giờ mình thử đổi cách xếp nhé.
+**Mở 2:** Mỗi tờ giấy chỉ cần kéo nhẹ là tuột. Lồng chúng vào nhau thì có cần mạnh thêm đúng bằng số tờ không?
+**Mở 3:** Cùng hai cuốn vở. Tại sao lúc kéo ra được một khúc rồi, phần còn lại lại dễ hơn hẳn?
+**Chọn mở:** 1
+**Lý do chọn:** Trải nghiệm hai người kéo cho thấy ngay khác biệt giữa đặt chồng và lồng từng tờ. Đến giữa bài mới hỏi lực ép đến từ đâu.
+**Mạch thắc mắc:** Một người một cuốn → Kéo mãi chẳng ra → Tờ giấy dưới quyển sách → Nhìn thật sát gáy → Sợi dây qua hộp → Chính người kéo đang ép → Từ lớp ngoài vào giữa → Giữ nguyên số tờ
+
+## Thẩm định V3
+**Người xem:** Thử hai lần bằng cùng hai quyển vở, câu hỏi tại sao khó kéo xuất hiện ngay khi người xem biết cách xếp.
+**Học sinh:** Ví dụ rút tờ giấy là mốc để hỏi lực ép tới từ đâu. Chốt bằng một dự đoán giữ nguyên số trang.
+**Khoa học:** Chỉ xét kéo dọc gáy đối nhau và các lớp giấy đan xen, không khẳng định bất khả tách. Có lực tiếp xúc nhỏ ban đầu. Thí nghiệm Alarcón và Taub kiểm cơ chế với chồng giấy kẹp gáy.
+
+### Khung 01 — Một người một cuốn   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bạn cầm cuốn màu xanh, mình cầm cuốn màu vàng. Bây giờ mỗi người kéo một cuốn về phía mình. Dễ quá, đúng không? Giờ mình thử đổi cách xếp nhé. Mình lấy một tờ bên này, đặt lên một tờ bên kia. Rồi lại một tờ bên này, một tờ bên kia. Cứ thế cho đến hết.
+**Kiến thức:** Tách hai cuốn vở rồi lồng xen từng tờ theo màu của gáy. [1, 2]
+**Hình ảnh & chuyển động:** Tách hai cuốn vở rồi lồng xen từng tờ theo màu của gáy.
+
+### Khung 02 — Kéo mãi chẳng ra   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Vẫn hai cuốn vở ấy, mình chẳng bôi tí keo nào cả. Bạn cầm chắc lấy gáy, cùng kéo lại thử xem. Ơ, lần này sao mà nặng thế? Có thể bạn nghĩ, vì bây giờ có rất nhiều tờ giấy cọ vào nhau. Đúng. Nhưng nếu chỉ có thế thì còn một chuyện rất khó hiểu.
+**Kiến thức:** Kéo hai gáy theo trục rồi hé một dải giấy kẹt giữa hai bên. [1, 2]
+**Hình ảnh & chuyển động:** Kéo hai gáy theo trục rồi hé một dải giấy kẹt giữa hai bên.
+
+### Khung 03 — Tờ giấy dưới quyển sách   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Thử rút một tờ giấy nằm dưới một quyển sách. Bây giờ mình đặt thêm tay lên quyển sách, ấn xuống. Lần thứ hai bạn phải kéo mạnh hơn, vì tờ giấy bị ép chặt hơn. Giờ quay lại hai cuốn vở nhé. Mình kéo sang trái. Bạn kéo sang phải. Có ai ấn từ trên xuống đâu?
+**Kiến thức:** Tờ giấy rút qua đáy sách khó hơn khi tăng lực ép. Đối chiếu với lực kéo ngang ở hai gáy. [1, 2]
+**Hình ảnh & chuyển động:** Tờ giấy rút qua đáy sách khó hơn khi tăng lực ép. Đối chiếu với lực kéo ngang ở hai gáy.
+
+### Khung 04 — Nhìn thật sát gáy   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Mình xoay ngang để nhìn từ mép giấy vào nhé. Ngay chỗ gáy màu vàng này, chỉ có giấy của một cuốn thôi. Còn ở giữa, cứ hai tờ màu vàng lại có một tờ màu xanh chen vào. Thành ra chồng giấy ở giữa dày lên. Bạn nhìn theo cái mép của tờ vàng trên cùng này.
+**Kiến thức:** Gáy một lớp, vùng lồng hai lớp, đánh dấu trang vàng phải leo dốc. [1, 2]
+**Hình ảnh & chuyển động:** Gáy một lớp, vùng lồng hai lớp, đánh dấu trang vàng phải leo dốc.
+
+### Khung 05 — Sợi dây qua hộp   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Từ gáy đi vào giữa, tờ giấy phải đi chếch lên một đoạn. Bạn cứ hình dung mình vắt một sợi dây qua một cái hộp, rồi kéo hai đầu dây xuống thấp. Dây căng lên, nó có ghì cái hộp xuống mặt bàn không? Bây giờ thay sợi dây bằng chính tờ giấy đang nằm nghiêng ấy.
+**Kiến thức:** Dây qua hộp căng xuống tại góc, nối góc nghiêng thực tế của trang trên. [1, 2]
+**Hình ảnh & chuyển động:** Dây qua hộp căng xuống tại góc, nối góc nghiêng thực tế của trang trên.
+
+### Khung 06 — Chính người kéo đang ép   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Lúc bạn kéo gáy ra xa, đoạn giấy nghiêng căng lên. Ở đầu cao, nó kéo về phía gáy, nghĩa là vừa kéo sang ngang, vừa ghì xuống. Tờ dưới cùng thì ngược lại, nó ghì lên. Thế là những tờ ở giữa bị kẹp. Mà hai bên càng cố kéo, cái kẹp ấy lại càng chặt.
+**Kiến thức:** Tách lực căng thành hai thành phần rồi lật chiều mũi tên đứng ở trang dưới cùng. [1, 2]
+**Hình ảnh & chuyển động:** Tách lực căng thành hai thành phần rồi lật chiều mũi tên đứng ở trang dưới cùng.
+
+### Khung 07 — Từ lớp ngoài vào giữa   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Giờ đến chỗ hay nhất. Tờ bên ngoài ghì xuống, khiến tờ ngay bên dưới khó trượt hơn. Muốn kéo tờ ấy ra, mình phải kéo nó căng hơn. Nhưng chính nó cũng nằm nghiêng, nên nó lại ép thêm lên lớp tiếp theo. Cứ thế, một chút lực ép ban đầu được khuếch đại qua nhiều lớp giấy.
+**Kiến thức:** Lần từ hai lớp ngoài vào lõi, thắp lần lượt sức căng và lực ép ở các mặt tiếp xúc. [1, 2]
+**Hình ảnh & chuyển động:** Lần từ hai lớp ngoài vào lõi, thắp lần lượt sức căng và lực ép ở các mặt tiếp xúc.
+
+### Khung 08 — Giữ nguyên số tờ   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Giờ mình vẫn dùng đủ số tờ ấy, nhưng chỉ lồng hai cuốn vào nhau một đoạn ngắn thôi. Bạn đoán còn khó kéo như cũ không? Nhìn từ gáy đến chỗ giấy bắt đầu chồng lên nhau. Đoạn đường dài ra, mà vẫn chỉ leo lên từng ấy. Dốc thoải hơn, giấy ghì xuống ít hơn. Lần này, hai cuốn tuột ra dễ hơn hẳn.
+**Kiến thức:** So hai độ lồng khi số trang không thay đổi rồi tách hẳn hai gáy. [1, 2]
+**Hình ảnh & chuyển động:** So hai độ lồng khi số trang không thay đổi rồi tách hẳn hai gáy.
+
+## Bảng nguồn
+
+[1] https://arxiv.org/pdf/1508.03290
+[2] https://pubmed.ncbi.nlm.nih.gov/34047866/
