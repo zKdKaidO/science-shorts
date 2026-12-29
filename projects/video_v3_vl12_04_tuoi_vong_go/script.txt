@@ -1,0 +1,81 @@
+# Cùng cháy trong một bếp, sao hai mẩu than cách nhau 200 tuổi? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 145.7 giây · 8 khung · 496 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Cùng một đám lửa, sao hai mẩu than có thể lệch nhau tới hai thế kỷ?
+**Góc 2:** Còn một phần tư carbon 14 thì đã qua bao lâu?
+**Góc 3:** Chọn mảnh nào để đo thời gian nhóm bếp?
+**Mở 1:** Bạn gắp giúp mình hai mẩu than trong cái bếp cổ này nhé.
+**Mở 2:** Nhà khảo cổ có thể lấy tuổi mẩu than làm tuổi ngôi nhà không?
+**Mở 3:** Một chiếc đồng hồ bắt đầu chạy từ khi nào trong thân cây?
+**Chọn mở:** 1
+**Lý do chọn:** Việc chọn hai mảnh vỡ cho phép thử lại ở cuối. Câu về ngôi nhà đưa thêm một sự kiện. Câu về đồng hồ chưa cho thấy chỗ dễ nhầm.
+**Từ điều đã biết:** Mỗi năm thân cây có thể mọc thêm một vòng gỗ bên ngoài, lõi cũ vẫn ở đó.
+**Mạch thắc mắc:** Cùng bếp → hai tuổi → ráp lại khúc củi → khi nào vật nhận carbon → chia đôi hai lượt → kiểm bằng vòng cây → chọn mẫu gần sự kiện hơn.
+**Thử đổi điều kiện:** Giữ đám lửa, đổi từ lõi gỗ sang hạt lúa mới thu hoạch.
+**Điều kiện và giới hạn:** Chênh 200 năm là tình huống giả định. Tỉ lệ còn một phần tư so với ban đầu trong mẫu kín, dùng bán rã vật lý xấp xỉ 5.730 năm. Không đồng nhất với tuổi quy ước BP, năm lịch hoặc sai số phòng thí nghiệm.
+
+**Thẩm định độc lập, người xem — Đạt.** “Có ai dán nhầm túi không nhỉ?” Đố ngay từ vật thật, rồi cho ghép hai đường vân để loại nghi ngờ.
+**Thẩm định độc lập, học sinh — Đạt.** “Mình chọn hạt lúa.” Lý do chọn dựa trên khoảng cách giữa lúc mẫu nhận carbon và lúc cháy, nên sẽ đổi nếu hạt lúa cất kho lâu.
+**Thẩm định độc lập, khoa học — Đạt.** “Một nửa của phần đang còn.” Hai kỳ vật lý cho 1/4 sau khoảng 11.460 năm theo NTNU. Oxford và Penn State giải thích hiệu chuẩn và tuổi sẵn có của lõi gỗ. Tình huống 200 năm là giả định.
+
+### Khung 01 — Hai mẩu than   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bạn gắp giúp mình hai mẩu than trong cái bếp cổ này nhé. Mẩu to bỏ vào túi bên trái, mẩu nhỏ bỏ vào túi bên phải. Giả sử biết chắc cả hai cùng cháy trong một đám lửa. Vậy mà khi đo tuổi, mẩu bên trái lại già hơn bên phải tới hai trăm năm. Có ai dán nhầm túi không nhỉ?
+**Kiến thức:** Tình huống giả định theo hiệu ứng gỗ cũ [3].
+**Hình ảnh & chuyển động:** Bếp đất và hai túi trên cùng bàn. Mẩu tam giác và mẩu cong có hoa văn vòng cây. Đặt hai thẻ trượt lệch 200 năm.
+
+### Khung 02 — Ráp lại khúc củi   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Thử tua ngược đám lửa. Hai mẩu than trở lại thành gỗ. Bạn ghép thử hai đường vân này xem. Vừa khít. Hóa ra còn cùng một khúc củi cơ. Mẩu lớn nằm sát tâm thân cây, mẩu nhỏ nằm ngoài cùng. Cứ mỗi năm cây này mọc thêm một vòng. Mình bóc dần từ ngoài vào nhé.
+**Kiến thức:** Vòng tăng trưởng hàng năm ở loài được chọn [2,3].
+**Hình ảnh & chuyển động:** Ghép hai miếng vào đúng hốc trên lát cắt nguyên. Dùng hai vết cắt nhận diện liên tục. Tua các vòng co lại.
+
+### Khung 03 — Hai ngày sinh   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Vòng ngoài vừa biến mất rồi, mẩu bên trong vẫn còn. Mười năm, năm mươi năm, hai trăm năm. Tới đây mới gặp lúc phần gỗ ở giữa vừa hình thành. Nhưng hai mẩu đã cháy đen thế kia, còn thấy vòng nào đâu mà đếm? Muốn đọc tuổi của chúng, mình cần giữ lại một thứ có sẵn trong gỗ. Đó là carbon.
+**Kiến thức:** Hai phần mô có tuổi hình thành khác nhau trước khi đốt [2,3].
+**Hình ảnh & chuyển động:** Dải năm lùi đúng hai thế kỷ giữa hai vòng chọn. Một đường vân hóa thành cận cảnh sợi gỗ và các chấm carbon.
+
+### Khung 04 — Cánh cửa khép lại   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Lúc tạo ra thớ gỗ này, cây lấy khí carbon dioxide từ không khí qua lá. Lẫn trong số carbon đi vào có một ít carbon mười bốn. Cứ một thời gian lại có những hạt nhân carbon mười bốn tự biến đổi. Khi thớ gỗ ấy ngừng nhận thêm carbon, những hạt đã mất đi chẳng còn được bù vào nữa.
+**Kiến thức:** Carbon 14 phóng xạ đi vào qua quang hợp, phân rã xảy ra liên tục [1].
+**Hình ảnh & chuyển động:** Lần từ không khí qua lá vào một vòng xác định. Vòng sau tiếp tục nhận chấm mới khi vòng trong đã dừng. Chấm đổi màu khi phân rã.
+
+### Khung 05 — Đồng hồ đếm ngược   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Lấy lượng carbon mười hai bền trong mẫu làm mốc. Mình theo dõi xem cứ ngần ấy carbon mười hai thì còn bao nhiêu carbon mười bốn. Giả sử lúc đầu đầy một thanh như thế này. Qua khoảng năm nghìn bảy trăm ba mươi năm, trung bình còn nửa thanh. Thêm chừng ấy năm nữa, bạn gạt đi bao nhiêu?
+**Kiến thức:** Tỉ lệ giảm theo hàm mũ trong mẫu kín, bán rã vật lý xấp xỉ [1,2].
+**Hình ảnh & chuyển động:** Hàng mốc xám giữ nguyên. Thanh vàng co theo thời gian, dừng ở một nửa. Tách nửa còn lại thành hai ô bằng nhau.
+
+### Khung 06 — Tờ nhãn suýt dán   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Một nửa của phần đang còn. Vậy là còn một phần tư ban đầu. Hai lần chia đôi mất khoảng mười một nghìn bốn trăm sáu mươi năm. Mình lấy bút ghi luôn tuổi cái bếp nhé? Khoan. Vừa rồi mình biết rõ thanh lúc đầu dài bao nhiêu. Với mẩu than thật, ai đứng bên cái cây ngày ấy mà đo hộ mình?
+**Kiến thức:** Hai lần bán rã chỉ là bài toán lý tưởng [1,2].
+**Hình ảnh & chuyển động:** Thanh còn 25 phần trăm. Chữ 2 × 5.730 đi vào nhãn nháp, bút dừng trước ô tuổi bếp. Chuyển sang mặt cắt có mốc năm.
+
+### Khung 07 — Cây giữ sổ   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Tỉ lệ carbon mười bốn trong khí quyển từng lên xuống. May mà còn những vòng cây đã biết rõ năm hình thành. Đo lần lượt từng vòng, người ta lập được bảng đối chiếu. Dò kết quả của mẩu than vào đó, có thể ra cả một khoảng năm. Và đấy vẫn là tuổi phần gỗ đã đem đốt.
+**Kiến thức:** Hiệu chuẩn theo lưu trữ có tuổi lịch độc lập, có thể ra nhiều khoảng [2].
+**Hình ảnh & chuyển động:** Đặt vòng có mốc lên trục năm, nối thành đường lượn. Dải kết quả cắt đường, chiếu xuống khoảng năm. Không gán năm lịch cụ thể.
+
+### Khung 08 — Chọn lại   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Bây giờ bạn biết vì sao hai túi than lại lệch nhau rồi đấy. Nếu muốn biết lúc nào người ta nhóm bếp, bên cạnh còn một hạt lúa cháy, giả sử vừa gặt về đã rơi vào đúng đám lửa ấy. Bạn chọn mẫu nào? Mình chọn hạt lúa. Nó đâu phải đợi hai trăm năm trong thân cây mới đến lượt cháy.
+**Kiến thức:** Mẫu ngắn ngày có quan hệ rõ với sự kiện giảm sai lệch gỗ cũ [3].
+**Hình ảnh & chuyển động:** Trả hai túi về đúng chỗ. Mở cận hạt lúa đã có từ đầu, bút đánh dấu túi thứ ba. Giữ lịch và bếp tách riêng.
+
+## Bảng nguồn
+
+[1] NTNU University Museum, Radiocarbon dating. Quang hợp, tỉ lệ carbon 14 trên carbon 12, trao đổi với môi trường và chu kỳ bán rã.
+https://www.ntnu.edu/museum/radiocarbon-dating
+
+[2] Oxford Radiocarbon Accelerator Unit, Radiocarbon Calibration. Bán rã vật lý 5730 năm, quy ước 5568 năm, vòng cây và khoảng năm lịch.
+https://c14.arch.ox.ac.uk/calibration.html
+
+[3] Penn State Radiocarbon Laboratory, A Pocket Guide to Radiocarbon Sampling (2024), tr. 4–5. Hiệu ứng gỗ cũ và lựa chọn mẫu sinh trưởng ngắn.
+https://iee.psu.edu/sites/default/files/document/Radiocarbon%20Sampling%20Pocket%20Guide%202024.pdf#page=4

@@ -1,0 +1,81 @@
+# Cân đủ bốn hạt, sao ghép lại bỗng nhẹ đi? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 145.7 giây · 8 khung · 496 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Cân bốn hạt trước và sau khi liên kết thì thiếu gì?
+**Góc 2:** Tại sao phải nạp năng lượng để tách hạt nhân?
+**Góc 3:** Tra nhầm cột nào khiến cân lệch thêm?
+**Mở 1:** Bạn đếm hộ mình bốn viên này nhé.
+**Mở 2:** Bạn có thể cân một lượng năng lượng không?
+**Mở 3:** Hạt nhân heli có mất đi hạt nào sau khi ráp lại không?
+**Chọn mở:** 1
+**Lý do chọn:** Mời kiểm kê tạo ra phản xạ đếm lại bốn viên. Năng lượng còn trừu tượng, còn nói mất hạt quá sớm dễ lộ đáp án.
+**Từ điều đã biết:** Muốn nhấc viên bi từ hõm lên mặt bàn phải cung cấp năng lượng.
+**Mạch thắc mắc:** Cân rời → cân chung → tìm thứ văng ra → nhấc bi → đối chiếu mức năng lượng → đọc độ hụt khối → kiểm đúng cột.
+**Thử đổi điều kiện:** Đưa nhầm nguyên tử trung hòa lên cân rồi lấy hai electron ra khỏi phép so.
+**Điều kiện và giới hạn:** Hai phép cân tưởng tượng so các khối lượng nghỉ. Hõm chỉ diễn tả chênh lệch năng lượng. Không gán nhiệt thất thoát của viên bi cho phản ứng. Hạt nhân heli 4 không gồm electron. Các số liệu được làm tròn sau khi tính.
+
+**Thẩm định độc lập, người xem — Đạt.** “Lật đĩa lên xem.” Mở lại cùng đĩa cân lúc nói “Mình đã đặt lên đó những gì?” để chỉ rõ phần được cân.
+**Thẩm định độc lập, học sinh — Đạt.** “Mình chỉ mượn cái hõm để so hai mức năng lượng thôi nhé.” Ví von có giới hạn rõ, nếu cung cấp đủ năng lượng cho hệ thì mới tách rời được bốn hạt.
+**Thẩm định độc lập, khoa học — Đạt.** “khoảng hai mươi tám phẩy ba triệu electron vôn.” Tính lại từ khối lượng nghỉ CODATA của hai proton, hai neutron và hạt alpha, chênh 0,0303766 u tương ứng 28,2956 MeV. Đối chiếu công thức OpenStax [3].
+
+### Khung 01 — Đếm trước khi cân   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Bạn đếm hộ mình bốn viên này nhé. Hai đỏ, hai xám. Bây giờ cân riêng từng viên, cộng hết các số lại rồi ghi lên tờ giấy này. Mình ghép cả bốn thành một cụm. Bạn đoán cân cả cụm thì số hiện lên có khác con số trên tờ giấy không? Thiếu một chút.
+**Kiến thức:** Đĩa cân tượng trưng cho phép cộng khối lượng nghỉ [1,2].
+**Hình ảnh & chuyển động:** Bốn viên ký hiệu p và n vào cân lần lượt, lưu một vạch chuẩn. Ghép trên đĩa. Kim lệch nhẹ, cận cảnh khoảng lệch.
+
+### Khung 02 — Có rơi viên nào đâu   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Lật đĩa lên xem. Chẳng rơi viên nào cả. Trên chiếc cân tưởng tượng này, hai viên đỏ là hai proton, hai viên xám là hai neutron. Lần đầu mình cộng khối lượng của chúng khi đứng yên, cách xa nhau. Lần sau mình cân riêng cái lõi của nguyên tử heli, gồm đúng bốn hạt ấy đã liên kết với nhau.
+**Kiến thức:** Heli 4 có hai proton và hai neutron [1,2].
+**Hình ảnh & chuyển động:** Nghiêng đĩa quan sát dưới đáy. Đưa cả bốn hạt lên nền kính, lần lượt làm sáng từng hạt rồi ghép lại.
+
+### Khung 03 — Tháo ngược lại   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Thay vì tìm xem lúc ráp đã mất cái gì, bạn thử tháo cái lõi ra giúp mình nhé. Kéo hai viên đỏ sang một bên, hai viên xám sang một bên. Sao khó kéo thế? Muốn đưa cả bốn hạt ra xa nhau, mình phải cung cấp năng lượng. Chỗ này giống hệt một món đồ chơi mình có ngay trên bàn.
+**Kiến thức:** Phải cấp tối thiểu năng lượng liên kết để tách hoàn toàn [2].
+**Hình ảnh & chuyển động:** Tay kéo hai quai trên hình minh họa, đường tách dang dở. Một viên bi bên cạnh lăn vào hõm.
+
+### Khung 04 — Viên bi mắc kẹt   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Một viên bi nằm dưới đáy hõm. Muốn đặt nó lên mặt bàn, bạn phải nâng nó lên. Giờ thả cho bi lăn xuống. Nó leo lên bờ bên kia, lăn về, rồi thấp dần. Đến lúc bi nằm yên dưới đáy, phần năng lượng mình vừa bỏ vào đã đi đâu? Một phần làm bi và mặt bàn nóng lên chút xíu.
+**Kiến thức:** Bảo toàn năng lượng, liên hệ chênh hai mức [2].
+**Hình ảnh & chuyển động:** Dùng bát cong lõm, mốc ngang tại đáy và miệng, quỹ đạo lắc giảm biên rồi dừng. Không vẽ lửa hay ánh sáng phát ra từ bi.
+
+### Khung 05 — Rời khỏi đĩa   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Mình chỉ mượn cái hõm để so hai mức năng lượng thôi nhé. Trong hạt nhân, tương tác giữa các hạt giúp chúng ở mức năng lượng thấp hơn khi đứng riêng. Lúc hạt nhân hình thành, phần năng lượng chênh lệch có thể được bức xạ mang đi. Mình đã đặt lên đó những gì?
+**Kiến thức:** Hệ liên kết đã giải phóng năng lượng, phân biệt toàn hệ và phần giữ lại [2].
+**Hình ảnh & chuyển động:** Hai mốc ngang của hõm khớp hai mức nghỉ. Mũi tên năng lượng thoát khỏi vùng đang cân. Không ấn định cơ chế hình thành một bước.
+
+### Khung 06 — Chênh ở đâu   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Chỉ có cái lõi. Phần năng lượng đã đi ra ngoài đâu có nằm trên đĩa nữa. Theo hệ thức của Einstein, năng lượng nghỉ của một vật bằng khối lượng của nó nhân với bình phương tốc độ ánh sáng. Cái lõi có năng lượng nghỉ thấp hơn. Bởi vậy, khi cân riêng nó, mình đọc được một khối lượng nhỏ hơn.
+**Kiến thức:** Quan hệ E₀ = mc² với hai trạng thái nghỉ [1,2].
+**Hình ảnh & chuyển động:** Cố định vùng đĩa cân. Trượt một thước giữa hai mức khối lượng và năng lượng. Nhấn hai dấu chỉ tương ứng.
+
+### Khung 07 — Đọc khe hở   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Lấy số trên giấy trừ số trên cân, mình được phần chênh gọi là độ hụt khối. Ở đây nó chỉ khoảng ba phần trăm của một đơn vị khối lượng nguyên tử. Nhân phần chênh ấy với bình phương tốc độ ánh sáng, ra khoảng hai mươi tám phẩy ba triệu electron vôn. Đấy chính là năng lượng liên kết của hạt nhân này.
+**Kiến thức:** 4,03188 u trừ 4,00151 u, độ hụt xấp xỉ 0,03038 u từ số chưa làm tròn [1,2].
+**Hình ảnh & chuyển động:** Phóng to vạch cách, hiển thị 0,03038 u và 28,3 MeV. Không ghi 3% khối lượng toàn hạt nhân.
+
+### Khung 08 — Tờ giấy thứ hai   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Bạn tra bảng ra số khác à? Nhìn tên cột nhé. Khối lượng nguyên tử heli trung hòa. Vậy là bạn cân thêm cả hai electron ở ngoài rồi. Đổi về đúng cột hạt nhân nhé. Khớp rồi đấy. Bốn hạt vẫn đủ. Cái cân vừa chỉ cho mình biết muốn tháo chúng ra thì phải bỏ vào ít nhất bao nhiêu năng lượng.
+**Kiến thức:** Không lẫn khối lượng hạt alpha với nguyên tử trung hòa [1,2].
+**Hình ảnh & chuyển động:** Vỏ có hai chấm âm hiện khi trỏ nhầm cột. Chọn cột hạt nhân, trả vạch và giấy về góc máy ban đầu.
+
+## Bảng nguồn
+
+[1] NIST, CODATA 2022. Khối lượng nghỉ proton, neutron, hạt alpha và quy đổi u sang MeV trên c bình phương.
+https://physics.nist.gov/cuu/pdf/all.pdf
+
+[2] Southern Methodist University, The Mass Defect of the Nucleus and Nuclear Binding Energy, mục 31.3. Năng lượng liên kết 28,3 MeV và phân biệt khối lượng nguyên tử, hạt nhân.
+https://www.physics.smu.edu/sdalley/1301_S15/Quantum_Test.pdf#page=9
+
+[3] OpenStax, University Physics 3, §10.2. Đối chiếu độc lập độ hụt khối tính từ khối lượng nghỉ và năng lượng liên kết.
+https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy

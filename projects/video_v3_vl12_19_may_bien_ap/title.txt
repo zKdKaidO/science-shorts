@@ -1,0 +1,11 @@
+Đường dây nào thắp sáng bóng đèn bên kia?
+
+Lấy hai cây bút màu lần từ nguồn và bóng đèn. Hai nét chẳng gặp nhau, nhưng thay số vòng ở một bên lại đổi điện áp bên kia. Cùng mở một chiếc máy biến áp nhỏ.
+
+Nguồn tham khảo
+Southern Illinois University, Transformer Theory and Operation
+https://www.engr.siu.edu/staff2/spezia/Web332b/Lecture%20Notes/Lesson%208_et332b.pdf
+Carnegie Mellon University, Faraday’s Law and Lenz’s Law
+https://research.phys.cmu.edu/physdemos/home/faradays-law-and-lenzs-law/
+
+#VatLy12 #KhoaHoc #Shorts

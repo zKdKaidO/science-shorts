@@ -1,0 +1,79 @@
+# Đứng bên này lá vàng, sao hứng được hạt vừa bay đi? — kịch bản V3 (bản 1, đã duyệt theo lô ngày 29/12/2026)
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.1 giây · 8 khung · 480 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Chuyển màn đếm chớp sang phía hạt xuất phát thì chuyện gì xảy ra?
+**Góc 2:** Hạt có thể quay đầu khi chưa chạm vật cứng không?
+**Góc 3:** Làm sao vẽ bên trong nguyên tử từ những chấm quanh nó?
+**Mở 1:** Bạn cầm giúp mình cái màn hứng này nhé.
+**Mở 2:** Bạn ném một viên bi vào tờ giấy, nó có quay về không?
+**Mở 3:** Vì sao một số cực ít lại quan trọng hơn cả đám đông?
+**Chọn mở:** 1
+**Lý do chọn:** Mở bằng động tác hứng hạt cho người xem tự chọn phía. Viên bi dễ dẫn sang va chạm. Đám đông chưa có vật mốc.
+**Từ điều đã biết:** Biết đường bay ban đầu và nơi một vật rơi tới thì đoán được nó đã đổi hướng.
+**Mạch thắc mắc:** Đếm phía trước → đổi chỗ màn → gặp chớp ngược → thử hai kiểu phân bố điện tích → đổi đường đến → dựng lại hai cụm chớp.
+**Thử đổi điều kiện:** Dời đường ngắm khỏi tâm, rồi đưa màn về chỗ nhộn nhịp nhất.
+**Điều kiện và giới hạn:** Vòng đo và các chấm đánh dấu là cách kể gộp nhiều lượt đếm. So hạt cùng tốc độ, lá mỏng. Tán xạ góc lớn gợi điện tích tập trung, riêng góc lệch không xác định dấu. Dấu dương và phân bố khối lượng theo hiểu biết hiện nay.
+
+**Soát độc lập — Đạt.** Người xem có mục tiêu ngay ở “Muốn hứng được nhiều nhất”. Học sinh có căn cứ để loại va chạm cứng ở “Vẫn còn một khe ở giữa”. Về khoa học, “Giờ mình biết hạt nhân ấy mang điện dương” tách kết luận ngày nay khỏi dấu điện tích trong phép đo 1911. Đã đối chiếu Rutherford và Purdue. Giữ chớp bên trái thành dấu đã ghi khi màn quay về bên phải.
+
+### Khung 01 — Giữ lấy tấm màn   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Bạn cầm giúp mình cái màn hứng này nhé. Từ bên trái, từng hạt nhỏ xíu đang lao về phía lá vàng. Hạt nào bay trúng màn thì chỗ ấy lóe lên một cái. Muốn hứng được nhiều nhất, bạn đặt màn ở đâu? Bên phải lá vàng à? Để mình kéo màn qua thử nhé.
+**Kiến thức:** Màn phát sáng khi hạt alpha tới [2].
+**Hình ảnh & chuyển động:** Bàn tối, lá vàng mảnh dựng đứng ở giữa vòng chia vạch. Cần trượt màu đồng mang màn xanh sang phải. Tia tới từ trái. Giữ một nhịp đoán.
+
+### Khung 02 — Đếm không xuể   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Một, hai, ba. Khoan, mình đếm không kịp nữa rồi. Đánh một chấm lên vành tròn mỗi lần có một chớp nhé. Chỗ này dày đặc. Nhích màn lên trên một chút. Thưa dần. Giờ mình muốn nhờ bạn một việc nghe hơi ngược đời. Kéo màn sang tận bên trái, về phía hạt vừa xuất phát ấy.
+**Kiến thức:** Số đếm giảm nhanh khi góc tăng, cùng điều kiện hứng [1,2].
+**Hình ảnh & chuyển động:** Mỗi lần dừng cùng khoảng quan sát. Ghim chấm ngoài vành. Kéo màn men cung trên, tránh chặn chùm đi vào.
+
+### Khung 03 — Đợi trong tối   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Tối thui. Chờ thêm chút nữa. Kìa, một chớp! Muốn tới được chỗ này, hạt phải ngoặt lại hơn một góc vuông. Đầu thế kỷ trước, hai nhà vật lý Geiger và Marsden đã bắt gặp những hạt hiếm hoi như thế. Họ đếm từng chớp qua kính hiển vi. Giờ mình thử tìm xem cái gì đã bẻ đường bay của hạt nhé.
+**Kiến thức:** Tán xạ về phía tới, quan sát chớp [1–3].
+**Hình ảnh & chuyển động:** Chớp đơn ở cung trên trái sau lúc đợi. Dựng hướng đi và đường vuông góc, khoanh chớp. Hiện kính và tên hai người rồi tiến vào lá vàng.
+
+### Khung 04 — Trải ra   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Phóng to một nguyên tử vàng lên. Những hạt bay vào gọi là hạt alpha, mang điện dương. Mình cũng có một lượng điện tích dương trong nguyên tử. Bạn thử trải đều nó ra khắp quả cầu này. Cùng dấu thì đẩy nhau. Cho một hạt alpha bay nhanh qua xem. Có lệch đấy. Nhưng chỉ một tí thôi.
+**Kiến thức:** Điện tích dương phân tán trong mẫu nguyên tử cũ, xét hạt nhanh [1].
+**Hình ảnh & chuyển động:** Lá mở ra vùng nguyên tử. Dấu cộng rải mờ, electron nhỏ ở ngoài quỹ đạo đang xét. Ghi vệt mảnh từ trái qua, giữ vết xuất phát.
+
+### Khung 05 — Gom lại   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Có khi qua nhiều nguyên tử, mỗi lần lệch một tí, cuối cùng cũng quay về được chứ? Khổ nỗi, lần này lệch lên, lần sau lại có thể lệch xuống. Với lá vàng mỏng thế này, tính ra số hạt quay về theo cách ấy ít hơn hẳn số đếm được. Thử gom phần điện dương vào một chỗ xem sao.
+**Kiến thức:** Nhiều độ lệch nhỏ ngẫu nhiên khó giải thích đủ chớp góc lớn [1].
+**Hình ảnh & chuyển động:** Theo một quỹ đạo qua nhiều nguyên tử, cho lệch cả hai phía. Trở về cùng vòng tròn, giữ nguyên số dấu cộng rồi gom sát tâm.
+
+### Khung 06 — Dừng trước khi chạm   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Giữ nguyên tốc độ ban đầu. Lần này mình cho hạt lao thẳng về phía tâm. Càng đến gần chỗ điện tích dồn lại, lực đẩy càng mạnh. Bạn nhìn khoảng cách giữa từng dấu chân của hạt nhé. Ngắn dần, ngắn dần. Dừng hình! Vẫn còn một khe ở giữa. Thả ra nào. Nó chạy ngược về rồi.
+**Kiến thức:** Đường tới chính tâm trong trường đẩy, hạt dừng ở khoảng cách hữu hạn [1].
+**Hình ảnh & chuyển động:** Ghi vị trí cách đều theo thời gian, mũi tên lực luôn hướng trái. Dừng ở khe chưa chạm. Chạy lại và phân biệt vệt trở về.
+
+### Khung 07 — Lệch một chút   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình nâng đường ngắm lên một chút. Hạt lượn qua bên cạnh rồi vòng về phía chiếc màn của bạn. Nâng thêm nữa. Lần này nó đi tiếp sang phải. Chỗ tập trung điện tích càng nhỏ thì càng dễ đi qua mà chẳng tới gần. Bởi vậy mình phải chờ mãi mới thấy một chớp ở bên trái.
+**Kiến thức:** Với cùng năng lượng, đến càng lệch tâm thì góc tán xạ càng nhỏ [1,2].
+**Hình ảnh & chuyển động:** Cố định vùng tâm nhỏ. Xếp ba đường từ cùng phía với khoảng lệch tăng. Khớp đường quay lại với chấm trên trái, tuyệt đối không cho va vào lõi.
+
+### Khung 08 — Bỏ sót một chớp   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Từ những phép đếm ở nhiều góc, Rutherford đề xuất nguyên tử có một cái lõi bé xíu. Giờ mình biết hạt nhân ấy mang điện dương và chứa gần hết khối lượng nguyên tử. Bạn kéo màn về bên phải như lúc đầu nhé. Hứng được nhiều thật. Có điều, chớp sáng làm lộ cái lõi lại nằm sau lưng mình.
+**Kiến thức:** Suy luận từ phân bố góc, tính chất của hạt nhân theo mô hình hiện nay [1–3].
+**Hình ảnh & chuyển động:** Lùi về toàn bàn. Đưa màn sang phải. Bên trái giữ dấu cũ trên vành, tuyệt đối không phát chớp mới ở vị trí không còn màn.
+
+## Bảng nguồn
+
+[1] E. Rutherford, The Scattering of α and β Particles by Matter and the Structure of the Atom (1911), tr. 669–672. Xét cả lệch nhiều lần và một lần lệch mạnh, dấu điện tích trung tâm chưa được xác định chỉ bằng kết quả ấy.
+https://www.physics.utoronto.ca/~phy326/cc/Rutherford1911.pdf
+
+[2] Purdue University, The Gold Foil Experiment. Màn kẽm sulfide, các góc tán xạ và hạt nhân mang điện dương.
+https://chemed.chem.purdue.edu/genchem/history/rutherford
+
+[3] American Institute of Physics, Alpha Particles and the Atom. Bối cảnh nhóm thí nghiệm và sự hình thành ý tưởng hạt nhân.
+https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html

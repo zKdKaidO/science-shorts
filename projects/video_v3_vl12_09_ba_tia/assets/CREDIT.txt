@@ -1,0 +1,9 @@
+Nhật ký ảnh và clip thật. Lặp mỗi khối cho một tài nguyên đã dùng.
+Tên file / khung / thời gian hiện
+Tên tác phẩm / tác giả / tổ chức
+URL gốc / mã nguồn / ngày truy cập
+Giấy phép / URL điều khoản / bằng chứng và yêu cầu ghi công
+Thay đổi đã thực hiện / người chỉnh
+Dòng nguồn nhỏ trên hình / vị trí
+Dòng ghi công đầy đủ trong title.txt
+Nếu quyền dùng chưa rõ, thay tài nguyên hoặc tự minh họa. Không bỏ nghĩa vụ giấy phép để rút gọn chữ.

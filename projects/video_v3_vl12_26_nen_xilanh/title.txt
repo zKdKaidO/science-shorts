@@ -1,0 +1,11 @@
+Ép từ vạch 40 xuống 20, sao áp suất vẫn chưa gấp đôi?
+
+Đèn chỉ sáng nếu áp suất giữ được ở mức gấp đôi. Mình thêm một đoạn ống nối, và cái chốt đang đặt đúng bỗng hóa ra đặt sai.
+
+Nguồn tham khảo
+https://www.grc.nasa.gov/www/k-12/airplane/eqstat.html
+https://openstax.org/books/university-physics-volume-2/pages/3-6-adiabatic-processes-for-an-ideal-gas
+https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+https://www.vernier.com/files/sample_labs/vernier_easylink-dataquest-inverse_variation.pdf
+
+#VatLy12 #KhoaHoc #Shorts

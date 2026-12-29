@@ -85,12 +85,45 @@ def danh_sach_cue(c, bo):
     return out
 
 
-def dung_track(c, bo, n, lech_dinh=0.12):
+def mau_du_an(directory, name):
+    """Read an explicitly credited PCM sample from the current project's assets."""
+    import re
+    import wave
+    from pathlib import Path
+    if directory is None or not re.fullmatch(r"mau:[A-Za-z0-9_-]+\.wav", name):
+        raise ValueError("Tên mẫu WAV dự án không hợp lệ")
+    root = Path(directory).resolve()
+    folder = (root / "assets").resolve()
+    file = (folder / name[4:]).resolve()
+    if folder.parent != root or file.parent != folder or not file.is_file():
+        raise ValueError("Thiếu mẫu trong assets của dự án")
+    if name[4:] not in (folder / "CREDIT.txt").read_text(encoding="utf-8-sig").split():
+        raise ValueError("Thiếu ghi công mẫu " + name)
+    try:
+        with wave.open(str(file), "rb") as f:
+            channels = f.getnchannels()
+            n = f.getnframes()
+            if f.getframerate() != SR or f.getsampwidth() != 2 or channels not in (1, 2) or not 0 < n <= SR*15:
+                raise ValueError("Mẫu cần PCM16 48 kHz, mono hoặc stereo, tối đa 15 s")
+            data = np.frombuffer(f.readframes(n), dtype="<i2")
+    except (EOFError, wave.Error) as exc:
+        raise ValueError("WAV không hợp lệ") from exc
+    if data.size != n*channels or not data.any():
+        raise ValueError("Mẫu bị cắt hoặc câm")
+    x = data.reshape(n, channels).astype(np.float32) / 32768
+    return x if channels == 2 else x.repeat(2, axis=1)
+
+
+def dung_track(c, bo, n, lech_dinh=0.12, *, directory=None):
     """Dải SFX (n, 2) trên một timeline liền (đuôi âm không bị cắt ở cuối khung) + bảng cue + cảnh báo."""
     buf = np.zeros((n, 2), np.float32)
     bang, canh_bao = [], []
     for t, cue in danh_sach_cue(c, bo):
-        s, id_ = lay_am(cue["am"], tuple(cue.get("tham_so", ())), (bo.khung_tai(t), "{:.3f}".format(t)))
+        if cue["am"].startswith("mau:"):
+            id_ = cue["am"]
+            s = mau_du_an(directory, id_)
+        else:
+            s, id_ = lay_am(cue["am"], tuple(cue.get("tham_so", ())), (bo.khung_tai(t), "{:.3f}".format(t)))
         muc = cue.get("muc", c["muc_mac_dinh"])
         s = s * 10 ** ((muc - dsp.lufs_m_max(s)) / 20)
         can = cue.get("can", "dau")

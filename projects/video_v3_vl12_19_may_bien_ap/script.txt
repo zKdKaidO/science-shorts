@@ -1,0 +1,81 @@
+# Đường dây nào thắp sáng bóng đèn bên kia? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 144.0 giây · 8 khung · 490 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Lần từ bóng đèn về nguồn xem có nối được một nét không.
+**Góc 2:** Chỉ thay cuộn dây, làm sao biến sáu vôn thành ba vôn?
+**Góc 3:** Vì sao ngừng thay đổi dòng điện thì đầu ra mất tín hiệu?
+**Mở 1:** Bạn lấy bút đỏ nhé. Từ bóng đèn đang sáng này, bạn tô dọc theo dây cho tới khi nào gặp nguồn điện thì dừng.
+**Mở 2:** Bạn cần ba vôn, mình chỉ có sáu vôn. Chia đôi kiểu gì đây?
+**Mở 3:** Hai cuộn dây cách điện, vậy cái gì đi được từ cuộn này sang cuộn kia?
+**Chọn mở:** 1
+**Lý do chọn:** Lượt tô đem đến một chỗ vướng nhìn thấy ngay. Mở hai chỉ nói con số, mở ba tiết lộ trước chuyện hai cuộn cách điện.
+**Từ điều đã biết:** Một bóng đèn trong mạch đơn giản cần đường kín để có dòng điện.
+**Mạch thắc mắc:** Hai nét tách biệt → mở lõi → tìm phần thay đổi chung → nối tải → đếm vòng → kiểm công suất → thử dòng không đổi.
+**Thử đổi điều kiện:** Xét bằng hình dòng một chiều ổn định ở đầu vào.
+**Điều kiện và giới hạn:** Máy biến áp cách ly lý tưởng điện áp thấp, điện áp và dòng là giá trị hiệu dụng. Đo điện áp không tải trước, tải thuần trở phù hợp khi so công suất. Trường hợp dòng sơ cấp được giữ không đổi chỉ xét về lý thuyết, không nối nguồn một chiều vào máy thật.
+
+**Thẩm định độc lập, người xem — Đạt.** “Ơ, lại về bóng đèn rồi.” Hai nét bút khép kín ở hai phía làm rõ điều cần giải ngay khi chưa mở hộp.
+**Thẩm định độc lập, học sinh — Đạt.** “Mỗi vòng xuất hiện một điện áp cảm ứng nho nhỏ.” Tỉ số vòng giải được cả 3 V và 12 V. Tách bước chưa tải khỏi bước nối đèn giúp tránh suy tăng điện áp là tăng công suất.
+**Thẩm định độc lập, khoa học — Đạt.** “Hai bên đều sáu oát.” Theo SIU và [3], 12 V × 0,5 A và 6 V × 1 A áp dụng với tải thuần trở, máy lý tưởng. Đồng hồ đo hở mạch hiểu là vôn kế lý tưởng. Dùng nguồn bổ sung vì lần kiểm này trang Carnegie Mellon không tải được.
+
+### Khung 01 — Lạc đường rồi   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Bạn lấy bút đỏ nhé. Từ bóng đèn đang sáng này, bạn tô dọc theo dây cho tới khi nào gặp nguồn điện thì dừng. Đi vào cái hộp. Quấn quanh trụ sắt. Đi ra ở đầu bên kia. Ơ, lại về bóng đèn rồi. Bạn đi thêm một vòng nữa xem. Vẫn chẳng gặp nguồn điện đâu cả.
+**Kiến thức:** Cuộn thứ cấp khép mạch qua đèn. [1]
+**Hình ảnh & chuyển động:** Lần đường đỏ trên mạch bên phải, xoắn qua trụ phải rồi về chân đèn còn lại. Không nối xuyên lõi.
+
+### Khung 02 — Đổi bút   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Thử đi từ phía mình xem sao. Mình lấy bút xanh, bắt đầu ở nguồn điện xoay chiều. Theo sợi dây này, lại gặp một cuộn dây khác, vòng qua trụ bên trái rồi quay về đúng nguồn điện. Hai nét bút còn cách nhau cả một khoảng. Vậy mình thử tháo vỏ cái hộp này ra nhé.
+**Kiến thức:** Máy biến áp có hai cuộn không nối điện với nhau. [1]
+**Hình ảnh & chuyển động:** Bút xanh bắt đầu ở đầu trên nguồn rồi quay về cực còn lại. Nhấc vỏ, để nguyên hai nét.
+
+### Khung 03 — Chung một đường nào   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Hai cái trụ mà mình vừa thấy thật ra là hai cạnh của cùng một cái khung sắt ghép từ nhiều lá mỏng. Dòng điện trong cuộn xanh tạo ra từ trường. Bạn nhìn đường màu vàng chạy trong lõi nhé. Nó đi xuyên qua lòng cuộn xanh, vòng sang bên phải, xuyên qua cả cuộn đỏ, rồi khép lại.
+**Kiến thức:** Từ thông chính liên kết hai cuộn nhờ lõi có độ từ thẩm cao. [1,2]
+**Hình ảnh & chuyển động:** Lõi chữ nhật có vân lá mỏng. Lần theo một đường biểu diễn từ trường. Giữ tách hẳn khỏi đường dây, không dùng hạt chạy như dòng điện.
+
+### Khung 04 — Cái gì thay đổi   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Dòng điện bên xanh liên tục đổi chiều. Từ trường trong lõi cũng mạnh lên, yếu đi rồi đảo chiều. Phần từ trường xuyên qua mỗi vòng dây đỏ cứ thế thay đổi. Mỗi vòng xuất hiện một điện áp cảm ứng nho nhỏ. Quấn cùng chiều thì những phần nhỏ ấy cộng lại. Bóng đèn có dòng điện chạy qua rồi đấy.
+**Kiến thức:** Cảm ứng do từ thông biến thiên. Mạch thứ cấp kín có tải. [1,2]
+**Hình ảnh & chuyển động:** Mũi tên vàng tại chỗ đảo hướng chứ không chạy dọc lõi. Cận hai vòng, hai phần tăng điện áp cùng dấu, rồi đèn sáng.
+
+### Khung 05 — Đếm vòng thử   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Tháo bóng ra, thay bằng đồng hồ nhé. Giả sử sáu vôn đặt vào hai trăm vòng bên xanh. Mỗi vòng bên đỏ cũng đón được gần như cùng một thay đổi từ thông như một vòng bên xanh. Vậy nếu bên đỏ chỉ có một trăm vòng, bạn chờ đồng hồ báo bao nhiêu? Khoảng ba vôn. Thử bốn trăm vòng xem.
+**Kiến thức:** Với biến áp lý tưởng, tỉ số điện áp hiệu dụng bằng tỉ số số vòng. [1]
+**Hình ảnh & chuyển động:** Giữ 200 vòng và 6 V bên trái. Bên phải thay cuộn sau khi tắt nguồn. Đồng hồ số AC hiện 3 V. Không ghép hai cuộn ra cùng lúc.
+
+### Khung 06 — Lời gấp đôi à   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Mười hai vôn. Bỏ vào sáu vôn, lấy ra mười hai vôn. Hay là mình vừa kiếm được gấp đôi năng lượng rồi nhỉ? Bạn để ý lúc chưa mắc đèn. Đồng hồ vẫn báo mười hai vôn, nhưng mạch bên đỏ đang hở, có dòng điện đáng kể nào chạy qua để thắp sáng bóng đèn đâu?
+**Kiến thức:** Đo không tải bằng vôn kế trở kháng lớn, công suất ra gần bằng không. [1]
+**Hình ảnh & chuyển động:** Cận 12 V. Chân đèn ở ngoài đường dây. Ampe kế thứ cấp gần 0, đèn rời giữ tối.
+
+### Khung 07 — Một ampe đổi lấy nửa ampe   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Nối một bóng đèn mười hai vôn thích hợp vào nhé. Cuộn đỏ có dòng điện, cũng tạo ra từ trường. Cuộn xanh phải lấy thêm dòng từ nguồn. Bỏ qua hao phí, nếu bóng đèn bên mười hai vôn cần nửa ampe thì bên sáu vôn phải nhận hẳn một ampe. Bạn nhân thử đi. Hai bên đều sáu oát.
+**Kiến thức:** Tải thuần trở, máy lý tưởng, bỏ qua dòng từ hóa. [1]
+**Hình ảnh & chuyển động:** Hiện cuộn 400 vòng. Ghép bàn số 12 V × 0,5 A bên đèn rồi 6 V × 1 A bên nguồn. Cùng hiện 6 W.
+
+### Khung 08 — Hai nét bút   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Để mình đố bạn một câu cuối. Giả sử mình giữ dòng điện bên xanh đứng yên ở một giá trị, một chiều. Sau lúc thay đổi ban đầu, từ trường còn đấy, nhưng có thay đổi nữa không? Hết rồi. Bên đỏ mất điện áp. Bây giờ cho dòng bên xanh đổi chiều liên tục. Đèn lại sáng. Còn hai nét bút vẫn chẳng hề chạm nhau.
+**Kiến thức:** Từ thông không đổi khiến suất điện động cảm ứng bằng không. Chỉ xét ý tưởng, không đấu dòng một chiều. [2]
+**Hình ảnh & chuyển động:** Không minh họa can thiệp dây thật. Làm phẳng đường biểu diễn dòng, mũi tên đứng yên, rồi trở lại xoay chiều và toàn cảnh hai nét tách biệt.
+
+## Bảng nguồn
+
+[1] Southern Illinois University, Transformer Theory and Operation · Liên kết từ thông, quan hệ số vòng với điện áp và dòng của máy lý tưởng.
+https://www.engr.siu.edu/staff2/spezia/Web332b/Lecture%20Notes/Lesson%208_et332b.pdf
+
+[2] Carnegie Mellon University, Faraday’s Law and Lenz’s Law · Dòng cuộn thứ nhất biến thiên làm đổi từ thông qua cuộn thứ hai.
+https://research.phys.cmu.edu/physdemos/home/faradays-law-and-lenzs-law/
+
+[3] UCF OpenStax, Transformers, mục 15.6. Điện áp theo tỉ số vòng và công suất vào ra lý tưởng.
+https://pressbooks.online.ucf.edu/osuniversityphysics2/chapter/transformers/

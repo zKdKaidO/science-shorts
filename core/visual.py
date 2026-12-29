@@ -5,7 +5,7 @@ from functools import lru_cache
 from math import sin,cos,tau
 import numpy as np
 from .engine import W,H
-from .visual_geometry import bezier,path,fill,strip,spline,grid,ribbon,loft
+from .visual_geometry import bezier,path,fill,strip,spline,grid,ribbon,loft,_segment
 from .hoat_hinh import seg,smoothstep,tween,lerp
 from .timeline import scene_time
 from .khong_gian import look_at
@@ -98,6 +98,14 @@ def vector_layer(layer,viewbox=(W,H)):
 def color(c):
     return np.array([list(bytes.fromhex(k)) for k in c.split('/')],float)/255
 
+@lru_cache(512)
+def _stops(c):
+    rgb = color(c)
+    if rgb.shape not in ((1,3),(2,3),(3,3)):
+        raise ValueError("Expected one to three RRGGBB stops")
+    mid = rgb[1] if len(rgb)==3 else (rgb[0]+rgb[-1])*.5
+    return np.concatenate((rgb[0], mid, rgb[-1])).astype('f4')
+
 angles=np.linspace(0,tau,81)
 disk=np.stack([np.cos(angles),np.sin(angles)],1)
 circle=np.stack([disk[:-1]*0,disk[:-1],disk[1:]],1).reshape(-1,2)
@@ -131,19 +139,18 @@ class Pen:
             raise ValueError("Expected xy triangles")
         data=np.empty((len(p),15),'f4')
         data[:,:2]=p@self.mat[:2,:2].T+self.mat[:2,2]
-        rgb=color(c)
-        if rgb.shape not in ((1,3),(2,3),(3,3)):
-            raise ValueError("Expected one to three RRGGBB stops")
-        if len(rgb)>1 or k==3:
+        data[:,4:13]=_stops(c)
+        if '/' in c or k==3:
             data[:,2:4]=(p-p.min(0))/np.maximum(np.ptp(p,axis=0),1e-6)
         else:data[:,2:4]=0
-        data[:,4:7]=rgb[0]
-        data[:,7:10]=rgb[1] if len(rgb)==3 else (rgb[0]+rgb[-1])*.5
-        data[:,10:13]=rgb[-1]
         data[:,13:]=min(a,1),k
         self.batch.append(data)
     def shape(self,c,*pts,a=1,k=0): self.paint(fill(pts),c,a,k)
-    def line(self,c,w,*pts,a=1): self.paint(strip(path(pts),w),c,a)
+    def line(self,c,w,*pts,a=1):
+        if len(pts)==2 and len(pts[0])==len(pts[1])==2 and np.isscalar(w):
+            self.paint(_segment(pts[0],pts[1],w),c,a)
+        else:
+            self.paint(strip(path(pts),w),c,a)
     def oval(self,c,x,y,rx,ry=None,a=1,k=0):
         self.paint(circle*[rx,rx if ry is None else ry]+[x,y],c,a,k)
     def rect(self,c,x,y,w,h,a=1,k=0): self.paint(box*[w,h]+[x,y],c,a,k)

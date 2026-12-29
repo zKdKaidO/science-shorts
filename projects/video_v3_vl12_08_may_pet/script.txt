@@ -1,0 +1,78 @@
+# Hai đèn cùng chớp, sao máy PET biết nhìn vào đâu? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 144.9 giây · 8 khung · 493 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Chỉ nối hai đèn sáng có điểm được nơi phát tín hiệu không?
+**Góc 2:** Đèn nào báo trước thì điểm phát gần bên nào?
+**Góc 3:** Bao nhiêu đường mới thành ảnh?
+**Mở 1:** Bạn căng giúp mình một sợi chỉ qua hai bóng đèn vừa chớp nhé.
+**Mở 2:** Vì sao máy PET cần cả một vòng đầu dò?
+**Mở 3:** Một tấm ảnh có thể được ghép từ những đường chỉ không?
+**Chọn mở:** 1
+**Lý do chọn:** Đặt một hạt cườm lên chỉ tạo được đáp án có thể bác bỏ ngay. Tên máy và phép ví von ảnh chưa cho người xem việc làm.
+**Từ điều đã biết:** Hai điểm xác định một đường. Cùng tốc độ thì đường ngắn đến trước.
+**Mạch thắc mắc:** Căng chỉ → trượt cườm → tìm gốc hai tín hiệu → thử một và hai đầu dò → kiểm thời gian → ghép nhiều đường → trả cườm.
+**Thử đổi điều kiện:** Dịch cườm về bên trái trên cùng sợi chỉ mà không đổi đèn.
+**Điều kiện và giới hạn:** Máy ghi sự kiện hủy cặp chứ không nhìn trực tiếp từng nguyên tử. Đường nối gần đúng, chênh thời gian hữu hạn, ảnh phục dựng theo thống kê. Không suy chẩn đoán từ một vùng sáng.
+
+**Thẩm định độc lập, người xem — Đạt.** “Mình thử nhé. Tách.” Hai chớp giống nhau khi hạt đổi chỗ là bằng chứng trực quan cho việc chưa đủ thông tin.
+**Thẩm định độc lập, học sinh — Đạt.** “Đèn trái báo trước.” Có thể suy ngược tín hiệu nào tới trước nếu dịch sang phải, vẫn cần tô cả một đoạn vì có sai số.
+**Thẩm định độc lập, khoa học — Đạt.** “gần như ngược chiều nhau.” Đúng với tài liệu IAEA về hủy cặp, ghi trùng phùng và chênh thời gian. ACR/RSNA xác nhận máy ghi sự phân bố chất đánh dấu, tránh gán một chấm sáng cho bệnh cụ thể.
+
+### Khung 01 — Xỏ hạt cườm   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Bạn căng giúp mình một sợi chỉ qua hai bóng đèn vừa chớp nhé. Mình xỏ thêm một hạt cườm vào giữa. Giả sử có một chỗ phát ra hai tín hiệu về hai phía ngược nhau, trúng đúng hai đèn ấy. Bạn đặt hạt cườm vào chỗ vừa xảy ra chuyện đi.
+**Kiến thức:** Hai tín hiệu lý tưởng đối hướng cho một đường gần đúng [1].
+**Hình ảnh & chuyển động:** Vòng 32 đèn tắt, đôi trái phải sáng. Căng chỉ qua cườm gỗ giữa hai bóng, dấu hỏi sát cườm. Không vẽ vụ nổ.
+
+### Khung 02 — Thử xê dịch   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Chính giữa à? Mình thử nhé. Tách. Hai đèn sáng. Giờ mình lén đẩy hạt cườm sang trái một đoạn, vẫn cho hai tín hiệu chạy dọc sợi chỉ. Tách. Ơ, cũng đúng hai đèn ban nãy. Nếu chỉ được nhìn xem đèn nào sáng, bạn có nhận ra mình vừa dịch hạt cườm không?
+**Kiến thức:** Chưa xét chênh lệch thời gian nhận [1].
+**Hình ảnh & chuyển động:** Cườm trượt sang trái, hai tín hiệu cùng tốc độ, bên trái nhận trước một ít. Giữ dấu hai đèn sau cả hai lượt.
+
+### Khung 03 — Tháo vỏ máy   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Gắn những bộ phận chuyên bắt tín hiệu vào chỗ các bóng đèn. Bạn đang nhìn vào một lát cắt của máy chụp PET. Bên trong cơ thể có một lượng nhỏ chất đánh dấu do nhân viên y tế đưa vào. Có vùng tập trung nhiều chất ấy hơn vùng khác. Việc của máy là vẽ ra được chỗ nào nhiều, chỗ nào ít.
+**Kiến thức:** Phân bố dược chất phóng xạ [2].
+**Hình ảnh & chuyển động:** Biến bóng thành đầu dò đồng tâm quanh hình cắt mềm. Những chấm nhỏ tập trung theo hai vùng rộng hẹp khác nhau.
+
+### Khung 04 — Hai tín hiệu từ đâu   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Phóng to một chấm này nhé. Một hạt nhân trong chất đánh dấu phát ra một hạt gọi là positron. Nó giống electron về khối lượng nhưng mang điện dương. Đi một quãng ngắn, chậm lại rồi gặp một electron, hai hạt có thể hủy nhau. Thường thì từ đó có hai hạt ánh sáng năng lượng cao bay đi gần như ngược chiều nhau.
+**Kiến thức:** Phát positron và hủy cặp là hai sự kiện khác vị trí [1].
+**Hình ảnh & chuyển động:** Hai chấm trái dấu gặp sau một quãng cong, điểm hủy cách chấm đầu. Từ đó hai photon tỏa gần đối hướng.
+
+### Khung 05 — Che nửa vòng   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Mình che nửa vòng bên trái. Phía bên phải vừa bắt được một hạt. Nó đi từ hướng nào tới? Có bao nhiêu đường vẽ được tới cái đèn này cơ mà. Bỏ tay ra. À, bên trái cũng báo gần như cùng lúc. Nếu cả thời gian lẫn năng lượng đều phù hợp, máy giữ lại cặp ấy. Sợi chỉ của bạn xuất hiện rồi.
+**Kiến thức:** Cửa thời gian và năng lượng không loại hết cặp sai [1].
+**Hình ảnh & chuyển động:** Che nửa vòng để chỉ còn một đầu ghi, xòe quạt các hướng. Bỏ che, một cặp được nối, giữ sợi ngang.
+
+### Khung 06 — Chậm lại một chút   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Nhớ lần mình đẩy hạt cườm sang trái không? Cả hai xuất phát cùng lúc, cùng tốc độ, nhưng đường bên trái ngắn hơn. Đèn trái báo trước. Một số máy đo được cả khoảng chênh cực nhỏ ấy để thu hẹp vùng cần tìm. Vẫn còn sai số, nên mình chỉ dám tô sáng một đoạn thôi.
+**Kiến thức:** Thời gian bay và độ phân giải hữu hạn [1].
+**Hình ảnh & chuyển động:** Khớp hai mốc tới trên hai vạch thời gian. Chỉ tô vùng gần trái, không đánh dấu một điểm chính xác.
+
+### Khung 07 — Dệt thành ảnh   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Cứ giữ từng cặp như thế. Một sợi ngang. Một sợi xiên. Thêm hàng nghìn sợi từ đủ mọi góc. Chỗ này bắt đầu dày lên rồi. Nhưng hai sợi có thể vô tình cắt nhau. Có hạt còn đổi hướng giữa đường, có tín hiệu bị ghép nhầm. Máy phải tính đến cả những chuyện ấy khi ghép ảnh.
+**Kiến thức:** Thuật toán tái tạo và hiệu chỉnh suy giảm, tán xạ, ghép nhầm [1].
+**Hình ảnh & chuyển động:** Giao giả lóe rồi mờ. Lần lượt nhiều hướng quanh hai vùng. Đổi lớp đường sang ảnh ước lượng, tránh khẳng định mỗi giao là một nguồn.
+
+### Khung 08 — Giấu lại hạt cườm   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Giờ mình thấy vùng tập trung nhiều chất đánh dấu rồi. Mô bình thường cũng có thể hiện sáng, nên bác sĩ còn phải xem đấy là mô gì, dùng chất nào. Mình tắt bớt đèn, chỉ để sáng lại đúng hai bóng lúc đầu nhé. Lần này nếu chưa cho bạn xem bóng nào báo trước, bạn sẽ chỉ vào đâu? Mình chỉ cả sợi dây.
+**Kiến thức:** Bản chất thông tin phân tử và bối cảnh diễn giải [1,2].
+**Hình ảnh & chuyển động:** Ảnh mờ dần, giữ lại hai bóng đầu. Chỉ sáng cả dây, cườm ẩn đi.
+
+## Bảng nguồn
+
+[1] IAEA, PET/CT Atlas on Quality Control and Image Artefacts, mục 2.1, hình 2.1–2.3. Hủy cặp, ghi trùng phùng, thời gian bay, tán xạ và trùng ngẫu nhiên.
+https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1642web-16821314.pdf#page=22
+
+[2] ACR và RSNA, PET/CT. Chất đánh dấu, sự phân bố và vai trò đọc ảnh của chuyên gia.
+https://www.radiologyinfo.org/en/info/pet

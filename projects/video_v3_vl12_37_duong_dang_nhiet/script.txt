@@ -1,0 +1,78 @@
+# Hai tấm ảnh đều chỉ 300 K, sao ở giữa lại nóng tới 400 K? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 142.6 giây · 8 khung · 485 tiếng
+**Phong cách:** what-if
+
+**Góc 1:** Khôi phục đoạn phim mất giữa hai lần đo nhiệt độ.
+**Góc 2:** Có bao nhiêu cách đi giữa cùng hai trạng thái?
+**Góc 3:** Biến chiếc nhiệt kế thành một hình chữ nhật được không?
+**Mở 1:** Bạn kéo thanh tua đến cuối đoạn phim giúp mình nhé.
+**Mở 2:** Gấp đôi chiều ngang nhưng hạ bớt chiều cao, diện tích có đổi không?
+**Mở 3:** Muốn giữ khí mát như cũ phải bẻ đường nào?
+**Chọn mở:** 1
+**Lý do chọn:** Tua phim cho thấy hai kết quả trùng nhau và khoảng trống cần xem lại. Hai câu sau cần đồ thị trước.
+**Từ điều đã biết:** Cùng điểm đi và đến chưa chắc cùng đường đi.
+**Mạch thắc mắc:** Hai ảnh trùng số → đường thẳng → đếm gạch → miếng thứ tư → hạ áp suất → uốn cong đường → thử tua lại.
+**Thử đổi điều kiện:** Giữ hai đầu, thay đường thẳng bằng đường đẳng nhiệt.
+**Điều kiện và giới hạn:** Lượng khí lý tưởng cố định, đi qua các trạng thái gần cân bằng có điều khiển nhiệt và áp suất ngoài. Gốc trục bằng 0. Không đồng nhất diện tích pV với nhiệt độ, không dùng diện tích dưới quá trình để suy T.
+
+**Thẩm định độc lập, người xem — Đạt.** “Mình định cắt bỏ đoạn giữa cho gọn.” Người xem nhận ngay vai người biên tập cần giữ hay bỏ một đoạn. Hai nhiệt kế bị che ở cuối thử lại đúng quyết định ấy.
+**Thẩm định độc lập, học sinh — Đạt.** “Chia đôi ô cần bỏ” biến đường cong thành việc xếp lại hình. Trên cùng bề ngang hai lít, hai chiều cao phân biệt 400 K và 300 K.
+**Thẩm định độc lập, khoa học — Đạt.** “Dừng ở chính giữa đoạn thẳng nhé.” Với hệ cố định theo phương trình NASA, pV tỉ lệ T. Tích V(400 − 100V) đạt đỉnh ở 2 L. Cùng đó đường đẳng nhiệt qua 150 kPa. Đếm hình chữ nhật từ gốc là chính xác.
+
+### Khung 01 — Có gì ở giữa   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Bạn kéo thanh tua đến cuối đoạn phim giúp mình nhé. Chiếc nhiệt kế màu cam gắn bên hông ống khí chỉ ba trăm kelvin. Tua về giây đầu xem. Cũng ba trăm kelvin. Mình định cắt bỏ đoạn giữa cho gọn. Bạn có đồng ý không? Khoan, sao ở đây lại có một khung hình nhiệt kế nhảy lên tận bốn trăm thế này?
+**Kiến thức:** Hai trạng thái cùng nhiệt độ tuyệt đối, chưa biết nhiệt độ dọc đường. [1]
+**Hình ảnh & chuyển động:** Bàn dựng phim có hai ảnh rời và dải phim nhỏ dùng làm vật thể giữa bàn. Không dùng thanh tiến độ trên video. Lộ một ảnh đọc 400.
+
+### Khung 02 — Bút ghi đường đi   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Mình nối ống khí kín với một cây bút đặc biệt. Khí chiếm càng nhiều chỗ thì bút càng đi xa sang phải. Áp suất càng cao thì ngòi bút càng lên cao. Bạn cho chạy lại nhé. Mình điều chỉnh để ngòi bút đi xuống theo đúng đoạn thẳng này. Lượng khí trong ống vẫn nguyên.
+**Kiến thức:** Trục V tính theo lít, trục p tuyệt đối theo kPa. [1]
+**Hình ảnh & chuyển động:** Ống nằm ngang, cơ cấu bút hai chiều, nét thẳng từ (1,300) đến (3,100). Gốc 0 rõ.
+
+### Khung 03 — Cắt một miếng bìa   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bắt đầu với một lít khí, áp suất ba trăm kilôpascal. Từ chỗ ngòi bút, bạn kẻ thẳng xuống, rồi kẻ ngang sang trái. Được một hình chữ nhật. Cứ mỗi ô rộng một lít, cao một trăm kilôpascal. Bạn đếm xem, ba ô xếp đứng. Cuối phim, ba lít, một trăm kilôpascal. Vẫn ba ô, lần này nằm ngang.
+**Kiến thức:** Hai đầu có pV = 300 kPa·L = 300 J. [2]
+**Hình ảnh & chuyển động:** Hình chữ nhật neo tại gốc. Ba ô thẳng đứng hóa thành ba ô ngang, cùng kích thước.
+
+### Khung 04 — Thước đo nhiệt độ   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Tại sao lại ngồi đếm ô khi đang cần nhiệt độ? Chiều ngang là thể tích. Chiều cao là áp suất. Nhân lại được diện tích hình chữ nhật. Với từng ấy khí lý tưởng, tích này lớn gấp mấy lần thì nhiệt độ tính theo kelvin cũng lớn gấp chừng ấy lần. Ba ô ứng với ba trăm kelvin. Vậy một ô ứng với bao nhiêu?
+**Kiến thức:** pV = nRT. Chỉ có với nR = 1 J/K trong ví dụ này thì một ô ứng với 100 K. [1,2]
+**Hình ảnh & chuyển động:** Ngòi bút chạm góc trên phải. Nhấn mỗi cạnh rồi tô đầy. Giữ nhãn hệ đang xét.
+
+### Khung 05 — Ô thừa   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Một trăm. Dừng ở chính giữa đoạn thẳng nhé. Hai lít, hai trăm kilôpascal. Bạn kẻ lại hình chữ nhật xem. Hai ô dưới, hai ô trên. Ơ, tự nhiên thừa ra một ô! Bốn ô là bốn trăm kelvin. Vậy là nếu cắt đoạn giữa, mình bỏ mất đúng lúc đám khí nóng nhất.
+**Kiến thức:** Đoạn p = 400 − 100V cho pV = 400 − 100(V−2)², cực đại ở 2 L. [1]
+**Hình ảnh & chuyển động:** Dừng ở (2,200), bốn ô hiện lần lượt. Cho chấm đi qua hai phía để thấy diện tích co lại.
+
+### Khung 06 — Bỏ một ô   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Thử quay một đoạn phim khác. Lần này giữ đúng ba trăm kelvin từ đầu đến cuối. Vẫn ở vị trí hai lít, bạn phải lấy bớt đi một ô. Lấy góc trên bên phải à? Hình chữ nhật lại bị khuyết rồi. Chia đôi ô cần bỏ, rồi bớt ở mỗi cột một nửa nhé.
+**Kiến thức:** Tại V = 2 L, áp suất cần đạt 150 kPa. [1]
+**Hình ảnh & chuyển động:** Ô khuyết lấp lại. Bỏ hai nửa hàng trên, hai cột cùng cao 1,5 ô.
+
+### Khung 07 — Đổi đường   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Ngòi bút vừa hạ xuống vạch một trăm năm mươi kilôpascal. Đến chỗ một lít rưỡi thì sao? Muốn đủ ba ô, cần cao hai ô. Mình chấm thêm một điểm ở đây. Cứ thế nối thật nhiều điểm lại, một đường cong hiện ra bên dưới đoạn thẳng cũ. Đấy là đường đẳng nhiệt. Nghĩa là nhiệt độ được giữ nguyên suốt quãng đường.
+**Kiến thức:** p = 300/V trong đơn vị đã chọn. [1]
+**Hình ảnh & chuyển động:** Tạo các hình đủ ba ô tại V = 1,5 và 2. Nối đường trơn qua các điểm, giữ đoạn cũ mảnh hơn.
+
+### Khung 08 — Thử cắt lại   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Giờ mình có hai đoạn phim, tấm ảnh đầu như nhau, tấm cuối cũng giống hệt nhau. Bạn thử che cả hai cái nhiệt kế rồi nhìn riêng nét bút xem. Đường nào từng nóng đến bốn trăm? Đường thẳng. Còn đường cong kia, hình chữ nhật cứ đổi dáng suốt, mà xếp kiểu gì cũng vừa đúng ba ô.
+**Kiến thức:** Chỉ so hai đường đang xét, không quy mọi đường cong là đẳng nhiệt. [1,2]
+**Hình ảnh & chuyển động:** Đặt đồng thời hai vệt đầu bút tại V = 2. Mở nắp nhiệt kế lần lượt đọc 400 và 300, ghép lại hai tấm phim.
+
+## Bảng nguồn
+
+[1] NASA Glenn, Equation of State. Quan hệ giữa áp suất, nhiệt độ tuyệt đối và thể tích của một lượng khí xác định.
+https://www.grc.nasa.gov/www/k-12/airplane/eqstat.html
+
+[2] OpenStax, University Physics 2, §2.1. Khí lý tưởng, áp suất tuyệt đối, lượng chất, phương trình khí thực.
+https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas

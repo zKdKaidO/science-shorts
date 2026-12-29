@@ -1,0 +1,78 @@
+# Hai chiếc la bàn xếp chồng, sao một kim rẽ trái, một kim rẽ phải? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.1 giây · 8 khung · 480 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Làm hai kim ở hai tầng quay ngược phía bằng một nút bấm.
+**Góc 2:** Bằng cách nào nhận ra chiều dòng điện mà không nhìn nguồn?
+**Góc 3:** Từ đâu có vòng tròn quanh một sợi dây thẳng?
+**Mở 1:** Bạn giữ hộ mình cái la bàn này nhé. Mình muốn đầu đỏ rẽ sang trái mà cả hai đứa đều không được xoay hộp.
+**Mở 2:** Nếu kim la bàn đã lệch, làm sao phân biệt dây điện với một thỏi nam châm giấu dưới bàn?
+**Mở 3:** Một sợi dây có thể cho cả bốn chiếc la bàn chỉ bốn hướng khác nhau không?
+**Chọn mở:** 1
+**Lý do chọn:** Câu đầu cho người xem nhiệm vụ và một giới hạn rõ ràng. Câu hai kéo sang chuyện tìm nam châm. Câu ba cần bốn đạo cụ trước khi kịp thử.
+**Từ điều đã biết:** Kim nam châm treo tự do trong mặt phẳng ngang tự chọn một hướng.
+**Mạch thắc mắc:** Lệch trái → loại tiếng động → đảo dòng → xếp bốn kim quanh dây → lấy tay phải đoán kim trên → đối chiếu hai tầng.
+**Thử đổi điều kiện:** Giữ nguyên dòng, thêm la bàn phía bên kia dây, sau đó ngắt.
+**Điều kiện và giới hạn:** Thiết bị thí nghiệm có giới hạn dòng và công tắc nhấn nhả, nhánh về ở xa. Đoạn hoạt động thẳng, dài so với khoảng cách đến kim. Kim đủ nhỏ và xa nhau để tương tác giữa chúng không đáng kể. Hướng Bắc trên giấy là hướng đầu đỏ khi chỉ có trường nền.
+
+**Thẩm định độc lập, người xem — Đạt.** “Bạn lấy bút kẻ một vạch ngay dưới đầu kim.” Vạch mực cho người xem tự so trước và sau mỗi lần bấm.
+**Thẩm định độc lập, học sinh — Đạt.** “Có khi nào cái nút làm rung bàn không?” Bấm khi ngắt nguồn loại được nguyên nhân khác. Đổi tầng đặt la bàn kiểm luôn hướng vòng quanh dây.
+**Thẩm định độc lập, khoa học — Đạt.** “Ở dưới dây, mấy ngón tay vòng sang trái.” Dây phía trên kim, dòng hướng Bắc, từ trường dây dưới nó hướng Tây. Cần dùng thành phần nằm ngang của từ trường Trái Đất khi dựng, phù hợp thí nghiệm Purdue và Harvard.
+
+### Khung 01 — Giữ nguyên cái hộp   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Bạn giữ hộ mình cái la bàn này nhé. Mình muốn đầu đỏ rẽ sang trái mà cả hai đứa đều không được xoay hộp. Bạn lấy bút kẻ một vạch ngay dưới đầu kim. Rồi, bỏ tay ra nào. Mình bấm cái nút bên kia bàn. Tách. Kìa, đầu đỏ bỏ vạch chạy sang trái rồi!
+**Kiến thức:** Hướng ban đầu theo thành phần ngang của từ trường nền. [1]
+**Hình ảnh & chuyển động:** Nhìn từ trên, vạch Bắc hướng lên. Thân hộp kẹp chặt, đoạn dây trên kim hơi mảnh, nút bên phải. Kim dao động nhỏ rồi ổn định.
+
+### Khung 02 — Tiếng tách thứ hai   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Có khi nào cái nút làm rung bàn không? Mình ngắt nguồn điện của bộ thí nghiệm, đợi kim trở về chỗ cũ. Bạn bấm mạnh hơn chút nữa xem. Vẫn nghe tách đấy. Kim lại chẳng nhúc nhích. Nối nguồn trở lại nhé. Lần này nhìn dọc theo vạch mực. Có cái gì căng ngay bên trên nó kìa.
+**Kiến thức:** Phép đối chứng giữ thao tác bấm, bỏ dòng điện trong nhánh đo. [1]
+**Hình ảnh & chuyển động:** Cận lẫy nguồn về tắt. Cắt ngang qua kim để lộ dây đồng chạy song song vạch ngay phía trên. Dùng cùng điểm lấy nét khi bật lại.
+
+### Khung 03 — Dây nằm im   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Một sợi dây đồng. Nãy giờ nó nằm im ở đấy. Chỉ lúc bạn bấm nút mới có dòng điện chạy qua. Mình cho dòng điện đi từ đuôi kim về phía đầu đỏ lúc ban đầu. Đầu đỏ rẽ trái. Giờ ngắt điện, gạt nút đảo chiều rồi bấm lại. Ơ, sang phải rồi!
+**Kiến thức:** Nhìn từ trên, dòng theo hướng Bắc trên dây ở trên kim cho trường hướng Tây ngay dưới dây. Đảo dòng đảo trường. [1,2]
+**Hình ảnh & chuyển động:** Giữ hình từ trên, cố định đầu Bắc ở mép trên. Chỉ hiện mũi tên dòng khi bật. Lưu hai vạch góc lệch đối xứng.
+
+### Khung 04 — Bốn cái kim   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Dòng điện chạy dọc theo dây, sao kim lại thích quay ngang thế nhỉ? Mình dựng dây thẳng đứng, cho nó xuyên qua giữa tấm bìa. Đặt bốn cái la bàn nhỏ xung quanh. Bây giờ cho dòng điện đi từ dưới lên. Bạn nối thử mấy đầu kim lại xem. Chúng gần như đang đuổi nhau quanh một vòng tròn.
+**Kiến thức:** Bốn kim chỉ gần tiếp tuyến khi trường của dây trội hơn trường nền. [2]
+**Hình ảnh & chuyển động:** Đưa camera lên đỉnh tấm bìa. Dòng đi lên hướng người xem. Lần lượt sáng bốn cung ngược chiều kim đồng hồ, mũi đỏ tiếp tuyến gần đúng.
+
+### Khung 05 — Bàn tay không chạm dây   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Hóa ra dòng điện tạo ra một từ trường bao quanh dây. Muốn biết nó vòng theo chiều nào, bạn giơ tay phải lên, tưởng tượng đang nắm sợi dây nhé. Ngón cái chỉ theo chiều dòng điện, tức là hướng lên. Nhìn bốn ngón còn lại đang khum lại kìa. Chúng vòng đúng chiều mấy cái kim vừa chỉ đấy.
+**Kiến thức:** Quy tắc nắm tay phải với chiều dòng quy ước, đối chiếu trực tiếp vòng kim. [2]
+**Hình ảnh & chuyển động:** Bàn tay phải ở ngoài thiết bị. Ngón cái theo dây. Chiếu vòng khum lên mặt bìa, cùng chiều kim trên bìa.
+
+### Khung 06 — Thêm một tầng   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Giữ nguyên bàn tay ấy. Mình đặt dây nằm ngang trở lại, ngón cái chỉ dọc theo vạch mực về phía Bắc. Ở dưới dây, mấy ngón tay vòng sang trái. Thế còn ngay trên dây? Sang phải rồi. Vậy nếu mình kê thêm một chiếc la bàn ở tầng trên thì sao? Bạn thử đoán trước khi mình bấm nhé.
+**Kiến thức:** Hai điểm đối diện qua trục nhận hai hướng trường ngược nhau. [1,2]
+**Hình ảnh & chuyển động:** Góc xiên để thấy hai tầng. Neo màu cho đầu Bắc, ngón cái cùng hướng dòng. Hai cung trái phải thuộc cùng một vòng, để trống kim tầng trên.
+
+### Khung 07 — Hai con đường   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đúng là mỗi kim rẽ một bên. Nhưng sao chẳng cái nào quay ngang hẳn? Bạn thử đi ba bước về phía trước rồi bước thêm hai bước sang trái. Từ điểm xuất phát nhìn tới chỗ bạn đang đứng, có phải là một đường chéo không? Mình cũng vẽ được hai mũi tên như thế cho chiếc kim ở tầng dưới.
+**Kiến thức:** Cộng vectơ thành phần ngang của trường nền với trường do dây, ba và hai bước là ví dụ hình học. [1,2]
+**Hình ảnh & chuyển động:** Tách tầng dưới ra trái, tầng trên sang phải, giữ trục Bắc. Ba bước xanh hướng lên và hai bước vàng bên trái. Nối chéo từ gốc.
+
+### Khung 08 — Trở về một vạch   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Một mũi tên là từ trường của Trái Đất, vẫn chỉ dọc theo vạch cũ. Mũi tên kia do dòng điện tạo ra, chỉ sang trái. Đầu đỏ nằm theo đường chéo. Lên tầng trên, chỉ có mũi tên thứ hai đổi chiều. Nào, bạn nhả nút đi. Hai mũi tên ngang biến mất. Hai đầu đỏ lại cùng chỉ về một hướng.
+**Kiến thức:** Trong mặt ngang, hai kim theo trường tổng hợp. Ngắt dòng để kiểm lại khi chỉ có trường nền. [1,2]
+**Hình ảnh & chuyển động:** Chồng hai đường chéo phản chiếu. Khi nhả nút hai mũi ngang co về, để kim lắc tắt dần trên vạch đầu.
+
+## Bảng nguồn
+
+[1] Purdue University, 6B-01 · Dây song song đặt trên kim, công tắc và đổi chiều dòng.
+https://www.physics.purdue.edu/demos/display_page.php?item=6B-01
+
+[2] Harvard University, Oersted’s Experiment · Bốn kim quanh dây thẳng đứng, từ trường nền và chiều nắm tay phải.
+https://sciencedemonstrations.fas.harvard.edu/presentations/oersteds-experiment

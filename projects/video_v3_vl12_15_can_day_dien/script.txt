@@ -1,0 +1,78 @@
+# Không lấy gì ra, sao chiếc cân lại báo âm hai gam? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.1 giây · 8 khung · 480 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Biến chiếc cân thành dụng cụ đo lực từ qua số âm.
+**Góc 2:** Cân được gì khi dây ở trên giá riêng?
+**Góc 3:** Suy ra độ mạnh của từ trường từ hai gam như thế nào?
+**Mở 1:** Mình đặt khối nam châm lên cân. Bạn bấm nút đưa số về không nhé.
+**Mở 2:** Muốn cân sợi dây này, bạn có cần tháo nó xuống không?
+**Mở 3:** Hai gam có thể cho mình biết từ trường mạnh đến đâu không?
+**Chọn mở:** 1
+**Lý do chọn:** Mở bằng trừ bì tạo chuẩn để số âm có nghĩa. Mở hai dễ khiến người xem nghĩ đến khối lượng dây, mở ba cần biết sẵn từ trường.
+**Từ điều đã biết:** Khi ấn thêm xuống đĩa, cân tăng dù chưa thả vật vào.
+**Mạch thắc mắc:** Cân âm → dùng lò xo tái hiện → tìm cặp lực giữa dây và nam châm → đảo chiều → tính ngược → xoay dây.
+**Thử đổi điều kiện:** Giảm nửa dòng rồi xoay đoạn dây song song với từ trường.
+**Điều kiện và giới hạn:** Số chỉ là ví dụ tính với trường đều, đoạn dây hữu hiệu nằm ngang và giá độc lập, bỏ qua lực lên các nhánh khác. Chọn cân có trừ bì hiển thị số âm. Thí nghiệm trên bộ nguồn giới hạn dòng trong phòng học.
+
+**Thẩm định độc lập, người xem — Đạt.** “Có ai vừa lấy hai gam ra khỏi đĩa cân không?” Số âm lôi cuốn vì nam châm vẫn ở nguyên trên đĩa.
+**Thẩm định độc lập, học sinh — Đạt.** “Chân nó đặt ở đâu?” Thấy chỗ đỡ nằm ngoài đĩa mới hiểu lý do hai lực không triệt tiêu trên màn hình.
+**Thẩm định độc lập, khoa học — Đạt.** “Kết quả gần hai phần mười tesla.” Hai gam ứng với 0,0196 N, chia cho 2 A và 0,05 m ra 0,196 T. Tài liệu cân dòng của WSU và Mississippi College hỗ trợ quan hệ phụ thuộc góc. Chỉ xét đoạn dây chịu lực trong khe.
+
+### Khung 01 — Mất hai gam   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Mình đặt khối nam châm lên cân. Bạn bấm nút đưa số về không nhé. Giờ trên đĩa vẫn còn nguyên khối nam châm này. Mình chỉ bật điện cho sợi dây ở trên kia thôi. Giả sử cân hiện âm hai gam. Bạn nhìn quanh xem. Có ai vừa lấy hai gam ra khỏi đĩa cân không?
+**Kiến thức:** Trừ bì khi chưa cấp dòng. Mức −2 g là tình huống tính, không gán cho số đo thực. [1]
+**Hình ảnh & chuyển động:** Toàn cảnh đĩa, nam châm chữ U, dây có giá riêng. Cận cân từ 0 sang −2,00 g. Không nhấc khối khỏi đĩa.
+
+### Khung 02 — Thử kéo nó lên   `[75 tiếng · ~21.9 s]`
+
+**Voice:** Tạm tắt điện đã. Bạn móc giúp mình một cái lò xo vào quai trên khối nam châm. Kéo lên nhẹ thôi. Dừng. Âm hai gam rồi kìa. Nam châm vẫn nằm trên đĩa. Có điều bây giờ tay bạn đang đỡ hộ chiếc cân một chút. Cân chỉ phải đỡ phần còn lại. Bạn thả chậm tay ra xem. Đấy, nó lại về không. Giờ kéo lên đúng chừng ấy một lần nữa nhé.
+**Kiến thức:** Lực đỡ của đĩa giảm bằng lực kéo lên khi đứng yên. [1]
+**Hình ảnh & chuyển động:** Quai cách điện ở ngoài khe. Lò xo căng lên, mũi tên lực đỡ ngắn lại, nam châm giữ tiếp xúc đĩa.
+
+### Khung 03 — Đầu còn lại   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Khoan tháo lò xo nhé. Tay bạn kéo nam châm lên. Thế cái gì đang kéo ngón tay bạn xuống? Vẫn cái lò xo ấy, ở đầu bên kia. Giờ mình tháo nó ra. Bật điện lại, cân lại báo âm. Nếu nam châm được kéo lên thì vật nào ở đây bị kéo xuống?
+**Kiến thức:** Ví von lò xo nhẹ, cân bằng để nhận ra hai vật. Trong thí nghiệm thật là tương tác từ, không có dây nối cơ. [1]
+**Hình ảnh & chuyển động:** Tô hai đầu lò xo, tháo hẳn. Hai dấu tròn mờ lưu vị trí vật được kéo. Lộ đoạn dây giữa hai cực.
+
+### Khung 04 — Phần dây ở trong khe   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Nhìn ngang nào. Có một đoạn dây đồng luồn qua khe giữa hai cực nam châm. Khe hở vẫn còn cả trên lẫn dưới. Khi dòng điện đi ngang qua từ trường ở đây, nam châm đẩy đoạn dây xuống. Đoạn dây có dòng điện cũng kéo khối nam châm lên bằng một lực mạnh đúng bằng thế.
+**Kiến thức:** Chiều lực theo tích có hướng của dòng và trường. Cặp lực ngược chiều, cùng độ lớn. [1,2]
+**Hình ảnh & chuyển động:** Cực Bắc trái, Nam phải. Dòng đi vào màn hình, lực lên dây xuống dưới. Mũi tên trên nam châm hướng lên. Không vẽ lực đặt vào khe rỗng.
+
+### Khung 05 — Hai cái giá   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Dây bị đẩy xuống thì sao cân chẳng cộng hai gam vào lại nhỉ? Bạn lần theo cái giá đang giữ sợi dây đi. Chân nó đặt ở đâu? Trên mặt bàn, ngoài đĩa cân. Thế nên phần bị đẩy xuống đi vào cái giá ấy. Trên cân, mình chỉ thấy phần được kéo lên thôi.
+**Kiến thức:** Chỉ nam châm truyền tải vào đĩa. Giá đỡ dây đặt độc lập. [1]
+**Hình ảnh & chuyển động:** Bám từ đáy dây tới chân giá bám mặt bàn. Vạch sáng bao đúng vật trên cân. Xem lại dấu âm khi đường lực tách ra.
+
+### Khung 06 — Đổi dấu   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Giờ mình đảo chiều dòng điện. Dây được đẩy lên, khối nam châm ép xuống. Bạn đoán số mấy? Cộng hai gam. Vậy lực ép thêm mạnh chừng nào? Bằng sức nặng của một vật hai gam. Đổi ra là hai phần nghìn kilôgam, nhân với gia tốc trọng trường, được gần hai phần trăm niutơn.
+**Kiến thức:** Độ lớn lực bằng Δm nhân g, lấy g xấp xỉ 9,8 m/s² được 0,0196 N. [1]
+**Hình ảnh & chuyển động:** Nút đảo về giữa trước khi đổi chiều. Hiện +2,00 g rồi một quả cân cạnh đĩa, không đặt lên đĩa. Quy đổi 0,002 × 9,8 ≈ 0,02 N.
+
+### Khung 07 — Đo ngược   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Đoạn dây vuông góc với từ trường. Lực này lớn gấp đôi nếu mình chỉ tăng gấp đôi dòng điện, hoặc tăng gấp đôi chiều dài đoạn dây trong khe. Muốn biết riêng từ trường mạnh đến đâu, mình chia lực cho cả hai. Hai ampe, năm xăng ti mét, đổi ra mét trước nhé. Kết quả gần hai phần mười tesla.
+**Kiến thức:** Đo ở góc vuông, B = F/(IL) với L = 0,05 m. [1,2]
+**Hình ảnh & chuyển động:** Mốc chiều dài chỉ phần dây hữu hiệu. Từng số thế vào B = 0,0196/(2 × 0,05) ≈ 0,20 T.
+
+### Khung 08 — Vẫn có điện   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Thử lại nào. Giảm dòng điện còn một ampe. Cân còn cộng một gam. Giờ mình xoay đoạn dây trong khe cho nó nằm dọc theo từ trường. Bạn nhìn cả hai màn hình nhé. Một bên vẫn một ampe. Bên kia, về không. Vậy mà từ đầu đến giờ, chẳng có miếng nam châm nào bị lấy đi cả.
+**Kiến thức:** Góc song song cho lực gần bằng không trong bố trí lý tưởng. [1,2]
+**Hình ảnh & chuyển động:** Giảm dòng, tắt để chỉnh giá. Giữ đoạn dây nằm ngang trong khe rộng. Bật lại, đóng hình hai số 1 A và 0 g cạnh vật nguyên vẹn.
+
+## Bảng nguồn
+
+[1] Washington State University, Lab 6 Current Balance · Đồ thị lực, bố trí khung dây trên giá, trừ bì và đổi chiều dòng trong khe.
+https://s3.wp.wsu.edu/uploads/sites/892/2020/01/102-Lab-6.-Current-Balance.pdf
+
+[2] Mississippi College, The Current Balance · Lực phụ thuộc chiều dài, dòng điện và góc với trường.
+https://www.mc.edu/academics/programs/physics/application/files/8815/1543/7515/PHY_152-252-The_Current_Balance.pdf

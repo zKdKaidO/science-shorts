@@ -1,0 +1,96 @@
+# Cùng một lon nước, sao chỗ 24 độ, chỗ 73 độ? — kịch bản V3 (bản 1, đã duyệt theo lô 38 bài ngày 29/12/2026)
+
+**Thời lượng:** khoảng 150.8 giây · 9 khung · 512 tiếng
+
+**Quy trình:** Science Shorts V3
+**Phong cách:** everyday-mystery
+**Nhịp phụ:** Build From Scratch. Cùng người xem hoàn thiện một phép đo. Giữ hai chiếc lon, chiếc máy, cuộn băng và đế có một hoặc hai chấm trong cùng không gian.
+
+**Góc 1:** Làm sao tìm được lon nước nóng nếu camera thấy cả hai lon đều xanh?
+**Góc 2:** Bàn tay chưa chạm vào mặt hộp nóng, sao trên ảnh nhiệt đã có đủ năm ngón?
+**Góc 3:** Sơn trắng và sơn đen khác nhau đến thế, sao máy lại cho hai màu gần giống nhau?
+**Góc 4:** Vì sao người đo phải dán thêm một vật lên chính thứ họ muốn đo?
+**Mở 1:** Bạn cầm hộ mình chiếc camera nhiệt nhé. Trong hai lon này có một lon đựng nước nóng.
+**Mở 2:** Miếng băng dính này nóng hơn cái lon gần năm mươi độ thật à?
+**Mở 3:** Bạn có thể soi gương trong bóng tối được không?
+**Chọn mở:** 1
+**Lý do chọn:** Câu một cho người xem việc để làm ngay. Câu hai nêu con số đắt nhưng chưa phân biệt số máy báo với nhiệt độ thật. Câu ba dễ làm người nghe chờ một bài về mắt.
+**Từ điều đã biết:** Soi gương, gập một ngón thì ngón trong gương gập theo. Hình trên gương chứa thông tin về người đứng trước nó.
+**Mạch thắc mắc:** Tìm lon nóng → hai lon đều xanh → vệt sáng sao lại giống vết xé → kiểm hai mặt hộp bằng đầu đo → thấy bàn tay → lần theo tia từ tường và từ mặt hộp → chọn chỗ để ngắm → xoay lon thử lại.
+**Thử đổi điều kiện:** Xoay phần dán ra sau khi nước vẫn nóng. Cho khán giả giữ hoặc đổi câu trả lời.
+**Điều kiện và giới hạn:** Đo phần thành lon, tránh miệng và đáy. Phòng mát, mặt bóng có độ phát xạ thấp, hai lon phản xạ cùng nền, máy giữ thang màu và đặt cho lớp phủ phát xạ cao. Màu là quy ước. Chỉ hai con số ở khung 03 lấy từ phép đo đã công bố. Vị trí trái phải, đế, vết xé, các động tác và đầu dò là cách kể bằng hình của kênh. Chọn băng chịu được nhiệt độ sử dụng, không trong suốt ở dải đo, đủ rộng và biết độ phát xạ. Không thử bằng tay.
+**Kế thừa:** Bản cũ mở bằng tên dụng cụ. Ở bản mới, khối Leslie giải quyết tranh cãi giữa hai số đo. Giữ phép so hai mặt sơn, phản xạ trên kim loại và đo bằng miếng dán. Bỏ phần bình giữ nhiệt để dành chỗ cho thử lại trên cùng hai lon.
+**Thẩm định độc lập, người xem — Đạt.** “Xanh lè. Bên phải. Cũng xanh lè.” Hai lần thử tạo ra nhu cầu dùng cuộn băng. Chuyển sang khối Leslie hơi đột ngột, nên nối hình vùng kim loại ở tâm ngắm sang cùng vị trí trên hộp và giữ cả hai lon ở hậu cảnh.
+**Thẩm định độc lập, học sinh — Đạt.** “Mình gập một ngón. Nó cũng gập theo.” Từ ảnh trong gương có thể dự đoán máy sẽ báo cao hơn nếu đổi bức tường mát lấy vật ấm hơn mà giữ nguyên nhiệt độ hộp.
+**Thẩm định độc lập, khoa học — Đạt.** “Máy đang được chỉnh để đo mặt sơn.” Cài đặt ấy và nền mát giải thích chiều sai số. Đã đối chiếu hai số đo [1], hai biến thể khối Leslie [2,3] và cơ chế phản xạ [4,5]. Riêng khung 03 chỉ hiện cận lon nóng để tránh lẫn bên trái trong ảnh gốc với bên phải trong tình huống trên bàn.
+
+### Khung 01 — Tìm lon nước nóng   `[54 tiếng · ~15.9 s]`
+
+**Voice:** Bạn cầm hộ mình chiếc camera nhiệt nhé. Trong hai lon này có một lon đựng nước nóng. Đừng chạm tay vào. Bạn tìm được lon nào không? Soi bên trái thử xem. Xanh lè. Bên phải. Cũng xanh lè. À, mình còn một cuộn băng dính. Hay là mình dùng cái này nhỉ?
+**Kiến thức:** Bài toán phỏng theo phép so hai lon của FLIR [1]. Hạn chế tầm nhìn ở phần thành kim loại bóng đang phản chiếu cùng một bức tường mát.
+**Hình ảnh & chuyển động:** Mở bằng hai lon kim loại có cùng kích thước. Đặt một chấm tròn và hai chấm trên hai đế gỗ. Đưa máy qua trái rồi sang phải, giữ thang màu. Chỉ thấy thân lon. Cuộn băng lăn vào, khựng lại.
+
+### Khung 02 — Vệt sáng bị xé mất một góc   `[54 tiếng · ~15.9 s]`
+
+**Voice:** Thật ra trước khi rót nước, mình đã dán một mẩu vào lưng mỗi lon rồi. Bạn cứ giữ máy ở đấy. Mình xoay cái đế một chút nhé. Ơ, có một vệt sáng rực lên kìa. Nhìn kỹ xem. Vệt ấy có cả cái góc bị xé xéo, y hệt miếng băng dính.
+**Kiến thức:** Chi tiết vết xé dùng để nhận diện vùng dán. Miếng dán phù hợp được dán trước khi làm nóng, chờ cân bằng. [1]
+**Hình ảnh & chuyển động:** Tua ngắn về lúc hai lon rỗng. Dán hai mẩu có cùng vết xé rồi trở lại. Chỉ xoay đế bằng tay quay, lon hai chấm bên phải lộ vệt vàng, bên trái lộ mẩu gần màu nền. Trở về ánh sáng thường để khớp vết xé.
+
+### Khung 03 — Chênh gần năm chục độ   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Đây là số đo thật của một hãng camera nhiệt. Trên miếng băng dính, gần bảy mươi ba độ. Dịch sang phần kim loại ngay bên cạnh, chỉ còn khoảng hai mươi tư độ. Thế thì lạ thật. Miếng băng dính lấy đâu ra nhiệt mà nóng hơn cả cái lon đang làm nóng nó?
+**Kiến thức:** Số đo biểu kiến của FLIR trên cùng một lon nóng, lần lượt 72,8 °C và 23,5 °C [1]. Câu hỏi thử giả thuyết, chưa kết luận về chênh lệch nhiệt độ thật.
+**Hình ảnh & chuyển động:** Vẽ lại phép đo, ghi FLIR nhỏ bên cạnh số liệu. Một tâm ngắm di chuyển giữa hai vùng đủ rộng, đóng băng hình khi hai số cùng xuất hiện. Giữ nguyên thang màu.
+
+### Khung 04 — Mượn một cái hộp   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình thử bỏ hẳn băng dính đi nhé. Đây là khối Leslie. Cứ hình dung một cái lon vuông, mỗi mặt được làm một kiểu. Mình đổ nước nóng vào. Hai đầu đo áp sát mặt sơn đen và mặt kim loại bóng báo nóng gần như nhau. Còn trên camera của bạn thì sao? Lại một bên vàng, một bên xanh.
+**Kiến thức:** Khối nước nóng [2], so bề mặt ở gần cùng nhiệt độ [3,4]. Hai đầu đo tiếp xúc là phép đối chứng minh họa riêng. Giữ cài đặt độ phát xạ cao và cố định thang màu.
+**Hình ảnh & chuyển động:** Cắt khớp từ miếng băng sang mặt sơn đen của chiếc hộp. Dùng hai đầu dò có sẵn từ đầu, cột nhiệt gần ngang. Mở màn hình máy. Để lại hai lon trên bàn.
+
+### Khung 05 — Một bàn tay trong hộp   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Giữ nguyên máy nhé. Mình đứng lệch sang một bên, giơ tay lên. Bạn thấy mấy ngón tay ở trên mặt xanh không? Mình gập một ngón. Nó cũng gập theo. Khoan đã. Tay mình còn cách cái hộp cả một đoạn. Bạn gặp chuyện này mỗi sáng, lúc đứng đánh răng trước cái gì nhỉ?
+**Kiến thức:** Phản xạ hồng ngoại trên kim loại nhẵn bóng [4,5]. Tay ấm hơn tường, nằm ngoài đường nhìn thẳng tới hộp.
+**Hình ảnh & chuyển động:** Cùng góc nhìn, một ô nhỏ cho thấy tay thật, máy và hộp cách nhau. Tay phản chiếu ấm hơn tường, lạnh hơn mặt sơn. Cho khán giả tự nhận ra trước khi lộ gương.
+
+### Khung 06 — Gương soi được cả hồng ngoại   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Đúng rồi, cái gương. Bàn tay, bức tường, rồi cả cái hộp nóng đều phát ra một thứ ánh sáng mắt mình không thấy được, gọi là tia hồng ngoại. Bạn nhìn đường đi từ bàn tay nhé. Gặp mặt bóng, tia ấy phản xạ vào ống kính. Mình hạ tay xuống. Giờ cái gì đang soi gương? Bức tường mát phía sau mình.
+**Kiến thức:** Máy nhận tín hiệu do vật tự phát và tín hiệu từ môi trường phản xạ [4,5]. Phần này lần theo đường phản xạ.
+**Hình ảnh & chuyển động:** Gương phòng tắm lóe lên và đổi thành mặt bóng tại đúng vị trí. Nhìn từ trên xuống. Giữ vị trí thấu kính, vẽ đúng góc tới và góc phản xạ. Hạ tay để lộ đường từ tường.
+
+### Khung 07 — Hộp nóng đâu rồi   `[73 tiếng · ~21.4 s]`
+
+**Voice:** Thế còn tia hồng ngoại do chính mặt kim loại nóng phát ra đâu? Vẫn có đấy. Nhưng ở cùng nhiệt độ, mặt bóng này tự phát ra ít hơn mặt sơn rất nhiều. Mình gọi đó là độ phát xạ thấp. Máy đang được chỉnh để đo mặt sơn. Gặp mặt bóng, nó thu chủ yếu là tia từ bức tường mát phản chiếu tới. Thế là nó báo thấp hẳn đi.
+**Kiến thức:** Khác biệt trong dải hồng ngoại máy thu. Máy đặt cho bề mặt phát xạ cao sẽ đánh giá thấp nhiệt độ mặt bóng trong cảnh này [3,4].
+**Hình ảnh & chuyển động:** Tách đường cam mảnh xuất phát ở kim loại khỏi đường xanh từ tường. Đổi qua mặt sơn, phần tự phát nổi rõ. Chuyển qua mặt sơn trắng, duy trì góc đo.
+
+### Khung 08 — Xoay đế lại lần nữa   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Thử mặt sơn trắng xem. Vẫn sáng gần như mặt sơn đen. Hóa ra nhìn màu sơn thôi thì chưa đoán được. Giờ bạn biết mình cần miếng băng dính để làm gì rồi đấy. Loại này phát hồng ngoại rất tốt. Dán sát, đợi nó nóng bằng thành lon, rồi chỉnh máy cho đúng với miếng dán. Nào, bạn chọn lon nào?
+**Kiến thức:** So sánh hai loại sơn cụ thể [3]. Chờ cân bằng với thành lon, băng phù hợp dải đo và nhiệt độ, đủ rộng cho điểm đo và cài máy phù hợp [1,4].
+**Hình ảnh & chuyển động:** Giữ khung hai mặt sơn. Cắt khớp về miếng dán. Máy đã đặt cho độ phát xạ cao của băng. Chớp nhẹ tâm ngắm giữa hai miếng, chưa báo đáp án.
+
+### Khung 09 — Trả camera   `[31 tiếng · ~9.4 s]`
+
+**Voice:** Lon bên phải, đúng rồi. Giờ mình xoay miếng dán ra đằng sau nhé. Vệt nóng biến mất rồi. Nước đã kịp nguội chưa? Thế bạn có đổi đáp án không?
+**Kiến thức:** Che khuất vùng phát xạ cao chỉ thay đổi tín hiệu trên ảnh, nước chưa kịp nguội đáng kể. [1,4]
+**Hình ảnh & chuyển động:** Đế hai chấm xoay đúng nửa vòng về hình đầu. Vệt sáng rời khung theo mép lon, máy lại thấy hai mảng xanh. Giữ một nhịp, chấm chọn còn nguyên dưới lon phải.
+
+## Bảng nguồn
+
+[1] Teledyne FLIR, Use Low-Cost Materials to Increase Target Emissivity, mục Electrical Tape và Further Recommendations. Trong ảnh thử với hai lon, trên lon nóng máy chỉ 72,8 °C ở chỗ dán và 23,5 °C trên kim loại. Dùng số liệu đã làm tròn, không sử dụng ảnh của hãng.
+https://www.flir.com/en-ca/discover/rd-science/use-low-cost-materials-to-increase-target-emissivity/
+
+[2] University of Iowa, 4B40.30, Leslie’s Cube. Hộp đựng nước nóng, so mặt có sơn với mặt kim loại.
+https://instructional-resources.physics.uiowa.edu/4b4030-leslies-cube
+
+[3] Oberlin College, Leslie Cube. Cùng nhiệt độ, mặt nhôm bóng phát yếu hơn mặt sơn trong dải đo. Hai lớp sơn trắng và đen cho tín hiệu gần nhau. Thiết bị này dùng bóng đèn bên trong.
+https://www2.oberlin.edu/physics/catalog/demonstrations/thermo/lesliecube.html
+
+[4] Teledyne FLIR, How Does Emissivity Affect Thermal Imaging? Vật bóng phản xạ bức xạ nền. Hiệu chỉnh theo bề mặt, nhiệt độ phản xạ và vùng đo.
+https://www.flir.com/en-ca/discover/professional-tools/how-does-emissivity-affect-thermal-imaging/
+
+[5] Teledyne FLIR, Can Thermal Imaging See Through Walls? Mục metal. Kim loại nhẵn bóng có thể đóng vai trò gương hồng ngoại.
+https://www.flir.com/discover/home-outdoor/can-thermal-imaging-see-through-walls/

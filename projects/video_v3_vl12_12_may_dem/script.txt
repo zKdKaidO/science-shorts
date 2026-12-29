@@ -1,0 +1,78 @@
+# Máy đếm 420 tiếng, lùi xa gấp đôi sao vẫn còn tới 120? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 146.6 giây · 8 khung · 499 tiếng
+**Phong cách:** intuition-trap
+
+**Góc 1:** Đoán số máy hiện khi kéo xa gấp đôi.
+**Góc 2:** Bỏ nguồn đi sao máy còn kêu?
+**Góc 3:** Vùng hứng lớn lên thế nào khi lùi đầu dò?
+**Mở 1:** Bạn kéo cái máy đếm trên màn hình từ vạch một sang vạch hai nhé.
+**Mở 2:** Nguồn đã biến mất, tiếng tách ở đâu ra?
+**Mở 3:** Bốn trăm hai mươi chia bốn mà ra một trăm hai mươi à?
+**Chọn mở:** 1
+**Lý do chọn:** Hai vạch trượt giúp trải nghiệm cú đoán hụt. Tiếng nền để dành cho nút thắt. Câu số học cho biết đáp án quá sớm.
+**Từ điều đã biết:** Một vùng vuông tăng đôi mỗi chiều thì rộng gấp bốn.
+**Mạch thắc mắc:** Kéo máy → thử chia bốn → bỏ nguồn → tách nền → vẽ vùng hứng → tính riêng từng phần → nghe lại.
+**Thử đổi điều kiện:** Tắt riêng phần nguồn trong hình và kiểm số nền ở cả hai vị trí.
+**Điều kiện và giới hạn:** Ví dụ tính trên màn hình, máy đếm lý tưởng, nguồn điểm đẳng hướng không đổi, nền ổn định, cùng thời gian, cùng hiệu suất, đầu đo nhỏ quay đúng hướng, bỏ qua hấp thụ và tán xạ. Không dùng để xác định vùng an toàn.
+
+**Thẩm định độc lập, người xem — Đạt.** “Tách.” Sau lần bỏ nguồn vẫn nghe tín hiệu, nên khán giả có lý do xem lại dự đoán.
+**Thẩm định độc lập, học sinh — Đạt.** “Bạn nhìn mẩu màu xám mình vừa đặt bên cạnh kìa.” Miếng nền tách rời giúp dự đoán nếu nền khác đi thì phải thay số nào.
+**Thẩm định độc lập, khoa học — Đạt.** “Nếu đầu dò nhỏ và đường đi gần như không bị cản” là điều kiện của nguồn điểm đẳng hướng trong bài. Theo cách trừ nền của UTA, (420 − 20)/4 + 20 = 120. Không suy liều hay giới hạn an toàn từ phép đếm này.
+
+### Khung 01 — Nhích thêm một vạch   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bạn kéo cái máy đếm trên màn hình từ vạch một sang vạch hai nhé. Đây, khoảng cách từ máy tới chấm sáng đã tăng gấp đôi. Ở vạch một, mỗi phút máy đếm được trung bình bốn trăm hai mươi tiếng tách. Bạn đoán sang vạch hai còn bao nhiêu? Một nửa à? Mình thử chia bốn xem sao.
+**Kiến thức:** Tình huống số liệu giả định theo nguyên tắc đo [1].
+**Hình ảnh & chuyển động:** Đầu dò trên ray có hai nấc cách đều. Chấm trái cố định, mặt thu luôn vuông góc với ray. Hai thẻ 210 và 105.
+
+### Khung 02 — Cả hai cùng trượt   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Một trăm lẻ năm. Ghi lại nhé. Giờ cho đồng hồ chạy qua nhiều phút, lấy trung bình. Ơ, khoảng một trăm hai mươi. Vậy là bạn với mình cùng đoán trượt. Mình muốn thử xem riêng cái máy có vấn đề gì không. Tạm cho chấm sáng này biến mất khỏi hình. Bạn nghe thấy gì không?
+**Kiến thức:** Dùng trung bình kỳ vọng làm điểm tựa, mỗi lượt có thể khác [1].
+**Hình ảnh & chuyển động:** Lần lượt số đếm từng phút 114, 127, 119 rồi trung bình 120. Tắt riêng điểm sáng. Để tiếng tách nền thưa.
+
+### Khung 03 — Ai còn gõ   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Tách. Lại một tiếng nữa. Dù đã bỏ nguồn mình đang xét, máy vẫn đếm trung bình hai mươi xung mỗi phút. Kéo về vạch một. Vẫn quanh hai mươi. Đó là phần nền, chẳng hạn do bức xạ tự nhiên xung quanh. Mình đánh màu xám cho hai mươi tiếng này nhé. Giờ cho chấm sáng xuất hiện lại.
+**Kiến thức:** Tách nền ổn định trong bài [1].
+**Hình ảnh & chuyển động:** Giữ hai ô xám mỗi ô mười xung kỳ vọng trên cùng máy. Bật chấm trở lại khi máy về vạch một.
+
+### Khung 04 — Bóc phần xám   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Cột bốn trăm hai mươi đã trở lại rồi. Bóc đoạn màu xám phía dưới ra đặt tạm cạnh đây. Vậy riêng nguồn này đóng góp trung bình bốn trăm tiếng mỗi phút. Bây giờ mới tới chuyện vì sao mình lại muốn chia cho bốn. Bạn nhìn từ phía chấm sáng ra phía đầu máy nhé. Thấy cái ô vuông nhỏ kia không?
+**Kiến thức:** Tín hiệu thuần ở vị trí đầu là 420 − 20 [1].
+**Hình ảnh & chuyển động:** Bóc đúng phần xám trên thanh chia tỉ lệ, giữ bên cạnh. Quay ngang qua vai nguồn tới mặt vuông đầu dò.
+
+### Khung 05 — Bốn ô vuông   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Cứ tưởng tượng từ chấm này, những hạt ánh sáng năng lượng cao bay ra đều về mọi hướng. Mình căng bốn sợi chỉ từ chấm tới bốn góc ô vuông. Nối dài chúng ra tới vạch hai. Gấp đôi khoảng cách, khung chỉ rộng gấp đôi, cao cũng gấp đôi. Lấy cái ô ban đầu ướm thử. Vừa đúng bốn ô.
+**Kiến thức:** Chùm góc cố định chắn diện tích tăng theo bình phương trên hai mặt song song [1].
+**Hình ảnh & chuyển động:** Đường chiếu phối cảnh từ một điểm qua khung gần tới bốn góc khung xa. Tách 2 × 2 trên mặt xa.
+
+### Khung 06 — Ô nào là máy   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Chùm vừa đủ lọt qua khung gần giờ trải ra cả bốn ô ở khung xa. Trong khi đó, máy của bạn có lớn lên chút nào đâu. Mặt hứng vẫn chỉ rộng bằng một ô. Nếu đầu dò nhỏ và đường đi gần như không bị cản, nó nhận được khoảng một phần tư. Bốn trăm chia bốn còn một trăm. Khớp chưa nhỉ?
+**Kiến thức:** Đầu dò nhỏ so với khoảng cách, cùng hiệu suất và hướng [1].
+**Hình ảnh & chuyển động:** Thay khung xa bằng bốn ô viền mỏng. Mặt máy thật phủ một ô tương đương ở giữa, xóa ba phần ánh sáng ngoài mặt máy.
+
+### Khung 07 — Trả lại tiếng tách   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Thiếu đúng hai mươi. Bạn nhìn mẩu màu xám mình vừa đặt bên cạnh kìa. Mình kéo máy ra xa cái chấm, chứ có kéo nó ra xa toàn bộ những thứ tạo nên phần nền đâu. Lắp lại vào dưới cột một trăm. Một trăm hai mươi. Bây giờ thử chạy riêng một phút nhé. Số vẫn có thể nhích lên hoặc xuống đấy.
+**Kiến thức:** Kỳ vọng 100 + 20. Nền không đổi là giả thiết đã thử [1].
+**Hình ảnh & chuyển động:** Nối thanh xám dưới vàng. Đổi từ kết quả nhiều phút sang một phút mới, số riêng khác 120, tránh lẫn trung bình.
+
+### Khung 08 — Chấm tắt lần cuối   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Nếu nguồn trải rộng, hoặc có tường làm bức xạ đổi hướng, bài tính này còn phải sửa. Đừng lấy hai vạch trên hình để chọn khoảng cách an toàn ngoài đời nhé. Giờ mình tắt cái chấm lần cuối. Bạn có muốn sửa dự đoán lúc đầu không? Lần này, ngay cả khi chẳng còn thấy chấm nào, mình vẫn chờ tiếng tách ấy.
+**Kiến thức:** Không suy khoảng cách an toàn, còn có thời gian và che chắn [2].
+**Hình ảnh & chuyển động:** Nguồn rộng rồi tường xuất hiện thoáng qua, cất đi. Trở về ray, chỉ nền xám còn lại. Kết bằng một tiếng tách.
+
+## Bảng nguồn
+
+[1] UT Arlington, Shelf Ratio and Inverse Square Law. Lấy trung bình, trừ nền trước khi kiểm quan hệ nghịch đảo bình phương.
+https://cdn.web.uta.edu/-/media/project/website/science/physics/documents/degree-programs/physics-lab/nuclear-lab/lab-shelf-ratio.ashx
+
+[2] US EPA, Protecting Yourself from Radiation. Thời gian, khoảng cách và che chắn trong bảo vệ bức xạ.
+https://www.epa.gov/radiation/protecting-yourself-radiation

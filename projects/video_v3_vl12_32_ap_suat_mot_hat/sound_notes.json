@@ -1,0 +1,247 @@
+[
+  {
+    "khung": 1,
+    "t_hh": 3.44,
+    "am": "crackle",
+    "muc": -31,
+    "ly_do": "Quy ước loa phát liền nhiều tiếng va"
+  },
+  {
+    "khung": 2,
+    "t_hh": 0.08,
+    "am": "pop",
+    "muc": -28,
+    "ly_do": "Lần đầu chạm vách phải"
+  },
+  {
+    "khung": 2,
+    "t_hh": 5.41,
+    "am": "pop",
+    "muc": -28,
+    "ly_do": "Trở lại vách phải sau một vòng"
+  },
+  {
+    "khung": 3,
+    "t_hh": 2.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 1"
+  },
+  {
+    "khung": 3,
+    "t_hh": 3.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 2"
+  },
+  {
+    "khung": 3,
+    "t_hh": 4.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 3"
+  },
+  {
+    "khung": 3,
+    "t_hh": 5.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 4"
+  },
+  {
+    "khung": 3,
+    "t_hh": 6.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 5"
+  },
+  {
+    "khung": 3,
+    "t_hh": 7.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 6"
+  },
+  {
+    "khung": 3,
+    "t_hh": 8.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 7"
+  },
+  {
+    "khung": 3,
+    "t_hh": 9.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 8"
+  },
+  {
+    "khung": 3,
+    "t_hh": 10.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 9"
+  },
+  {
+    "khung": 3,
+    "t_hh": 11.5,
+    "am": "tick",
+    "muc": -33,
+    "ly_do": "Va chạm cách một giây, lượt 10"
+  },
+  {
+    "khung": 4,
+    "t_hh": 2,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 1"
+  },
+  {
+    "khung": 4,
+    "t_hh": 2.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 2"
+  },
+  {
+    "khung": 4,
+    "t_hh": 3,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 3"
+  },
+  {
+    "khung": 4,
+    "t_hh": 3.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 4"
+  },
+  {
+    "khung": 4,
+    "t_hh": 4,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 5"
+  },
+  {
+    "khung": 4,
+    "t_hh": 4.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 6"
+  },
+  {
+    "khung": 4,
+    "t_hh": 5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 7"
+  },
+  {
+    "khung": 4,
+    "t_hh": 5.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 8"
+  },
+  {
+    "khung": 4,
+    "t_hh": 6,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 9"
+  },
+  {
+    "khung": 4,
+    "t_hh": 6.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 10"
+  },
+  {
+    "khung": 4,
+    "t_hh": 7,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 11"
+  },
+  {
+    "khung": 4,
+    "t_hh": 7.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 12"
+  },
+  {
+    "khung": 4,
+    "t_hh": 8,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 13"
+  },
+  {
+    "khung": 4,
+    "t_hh": 8.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 14"
+  },
+  {
+    "khung": 4,
+    "t_hh": 9,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 15"
+  },
+  {
+    "khung": 4,
+    "t_hh": 9.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 16"
+  },
+  {
+    "khung": 4,
+    "t_hh": 10,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 17"
+  },
+  {
+    "khung": 4,
+    "t_hh": 10.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 18"
+  },
+  {
+    "khung": 4,
+    "t_hh": 11,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 19"
+  },
+  {
+    "khung": 4,
+    "t_hh": 11.5,
+    "am": "tick",
+    "muc": -31,
+    "ly_do": "Va chạm cách nửa giây, lượt 20"
+  },
+  {
+    "khung": 5,
+    "t_hh": 1.136,
+    "am": "pop",
+    "muc": -34,
+    "ly_do": "Bóng chạm lòng bàn tay"
+  },
+  {
+    "khung": 8,
+    "t_hh": 8.37,
+    "am": "crackle",
+    "muc": -31,
+    "ly_do": "Nhiều va chạm nối nhau sau khi thêm hạt"
+  }
+]

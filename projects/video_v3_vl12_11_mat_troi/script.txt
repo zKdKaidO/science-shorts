@@ -1,0 +1,87 @@
+# Nến thiếu ôxy thì tắt. Ai tiếp ôxy cho Mặt Trời? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 144.6 giây · 8 khung · 492 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Cắt đường cấp ôxy, bên nào tắt?
+**Góc 2:** Bốn proton đẩy nhau làm sao thành heli?
+**Góc 3:** Năng lượng bên trong đến lớp sáng ngoài cùng bằng đường nào?
+**Mở 1:** Bạn kéo cái cốc trên màn hình xuống, úp lên ngọn nến này nhé.
+**Mở 2:** Nếu Mặt Trời đang cháy, sao chẳng thấy ai tiếp nhiên liệu?
+**Mở 3:** Vì sao bên trong Mặt Trời có những hạt cùng dấu vẫn dính lại?
+**Chọn mở:** 1
+**Lý do chọn:** Nến tắt tạo đối chiếu tức thì. Câu tiếp nhiên liệu dễ khiến nghĩ Mặt Trời không tiêu thụ hydro. Điện tích cần một hình ảnh cụ thể hơn.
+**Từ điều đã biết:** Nến tắt khi thiếu ôxy và hai điện tích cùng dấu đẩy nhau.
+**Mạch thắc mắc:** Cốc úp → phản ứng của nến → phóng vào lõi sao → thử hai proton → ghép nhiều bước → đếm khối lượng → lần ra ánh sáng → trả lại cốc.
+**Thử đổi điều kiện:** Bỏ đường cấp ôxy, so ngọn nến với phản ứng trong lõi Mặt Trời.
+**Điều kiện và giới hạn:** Thiếu ôxy để duy trì cháy khác với cạn sạch. Không suy rằng Mặt Trời không chứa ôxy. Đi theo chuỗi proton chính, không khẳng định mọi lần xuyên hầm đều dẫn tới tổng hợp. Không cho photon từ lõi chạy thẳng ra ngoài.
+
+**Thẩm định độc lập, người xem — Đạt.** “Ai tiếp ôxy cho Mặt Trời suốt hàng tỉ năm vậy?” Ngọn nến vừa tắt tạo đúng nhu cầu tìm hiểu về Mặt Trời.
+**Thẩm định độc lập, học sinh — Đạt.** “Bạn nhớ hai cái chấm hiđrô này giúp mình.” Theo lại hai hạt nhân sau khi nến cháy giúp phân biệt đổi liên kết với đổi hạt nhân.
+**Thẩm định độc lập, khoa học — Đạt.** “tính gộp cả chuỗi” tránh suy ra bốn hạt phải va đồng thời. Đã kiểm ACS, NASA, bài giảng Illinois, Texas và Stanford về ôxy, xuyên hầm, chuỗi proton và năng lượng đi ra.
+
+### Khung 01 — Đậy một bên   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bạn kéo cái cốc trên màn hình xuống, úp lên ngọn nến này nhé. Ngọn lửa bé dần. Tắt rồi. Vì không khí ở ngoài chẳng vào thêm được nữa, bên trong cốc dần thiếu ôxy để nến tiếp tục cháy. Thế còn quả cầu lửa khổng lồ này? Ai tiếp ôxy cho Mặt Trời suốt hàng tỉ năm vậy?
+**Kiến thức:** Nến tắt khi điều kiện cháy không còn, ôxy có thể vẫn còn [1,2].
+**Hình ảnh & chuyển động:** Cốc trượt theo ngón tay trên màn hình, ngọn nến tắt. Đĩa Mặt Trời cạnh bên vẫn sáng. Không hướng dẫn dùng lửa thật.
+
+### Khung 02 — Tìm đúng chỗ   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Trước khi tìm bình ôxy, mình thử nhìn thật gần ngọn lửa đã nhé. Đây là hơi sáp từ cây nến. Khi cháy, các nguyên tử trong hơi sáp và khí ôxy đổi bạn, ghép thành những phân tử mới. Chẳng hạn hai nguyên tử hiđrô ghép với một nguyên tử ôxy thành nước. Bạn nhớ hai cái chấm hiđrô này giúp mình.
+**Kiến thức:** Phản ứng hóa học và sản phẩm cháy [1].
+**Hình ảnh & chuyển động:** Nhóm H, C và O chia lại, đủ số hai bên, phóng vào phân tử nước. Hai chấm H mang vòng sáng.
+
+### Khung 03 — Cùng là hiđrô   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bây giờ mình đi thẳng vào lõi Mặt Trời. Cũng gặp hiđrô. Nhưng ở nhiệt độ hàng triệu độ, rất nhiều electron đã rời khỏi hạt nhân. Với loại hiđrô phổ biến nhất, cái lõi trơ trọi còn lại chỉ là một proton. Cho hai proton tiến lại gần nhau thử xem. Ơ, chưa chạm đã quay đi rồi.
+**Kiến thức:** Vật chất ion hóa ở lõi, proton mang điện dương [2,3].
+**Hình ảnh & chuyển động:** Hai vòng sáng chuyển sang hai proton trong lõi. Không vẽ phân tử nước rời nến bay vào Mặt Trời. Dấu cộng hiện, đường tiếp cận cong ra.
+
+### Khung 04 — Thử thêm lần nữa   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Cả hai cùng mang điện dương nên đẩy nhau. Bay nhanh hơn nào. Lại bật ra. Bạn cứ hình dung mình đẩy viên bi lên một con dốc. Chưa đủ đà qua đỉnh thì nó lăn về. Nếu proton nào cũng cư xử hệt viên bi, với nhiệt độ ở đây, sẽ có quá ít cặp đến được đủ gần.
+**Kiến thức:** Hàng rào Coulomb, hạn chế cách xét cổ điển [3].
+**Hình ảnh & chuyển động:** Quỹ đạo hai hạt đổi thành đường mức năng lượng. Bi trên dốc quay về. Đường đỉnh cao hơn mức đang xét.
+
+### Khung 05 — Một cơ hội nhỏ   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Nhưng ở kích thước này có một chuyện viên bi quen thuộc của mình chẳng làm được. Dù chưa đủ năng lượng vượt đỉnh, proton vẫn có một cơ hội nhỏ sang được bên kia rào cản. Người ta gọi đó là xuyên hầm lượng tử. Cơ hội để hai hạt kết hợp rất nhỏ. Bù lại, trong lõi sao có vô số cặp đang thử.
+**Kiến thức:** Xác suất xuyên hầm, vẫn cần phản ứng hạt nhân thích hợp [3,4].
+**Hình ảnh & chuyển động:** Thu viên bi ra khỏi cảnh. Đường sóng mờ dần trong rào, vệt nhỏ bên kia. Lùi ra nhiều cặp, cực ít tiếp cận.
+
+### Khung 06 — Bốn thành một   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Theo một cặp thành công nhé. Một trong hai proton biến đổi thành neutron. Cặp ấy gắn lại, đồng thời có những hạt khác bay ra. Qua thêm nhiều bước, tính gộp cả chuỗi, bốn hạt nhân hiđrô góp thành một hạt nhân heli gồm hai proton và hai neutron. Bốn hạt đâu cần lao vào cùng một chỗ cùng một lúc.
+**Kiến thức:** Nhánh proton–proton I, positron và neutrino phát ra ở bước đầu [4].
+**Hình ảnh & chuyển động:** Dựng hai chuỗi song song. Mỗi cặp thành đơteri kèm positron và neutrino, thêm proton thành heli 3, rồi ghép hai nhân và trả hai proton.
+
+### Khung 07 — Phần nhẹ đi   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Thử cộng khối lượng nghỉ của các hạt trước và sau cả chuỗi. Phía sau nhẹ hơn một chút. Phần chênh ấy ứng với năng lượng tỏa ra. Những hạt gọi là neutrino mang một phần đi. Phần còn lại truyền dần qua các lớp của Mặt Trời. Tới lớp mình nhìn thấy, gọi là quang cầu, ánh sáng mới lên đường tới Trái Đất.
+**Kiến thức:** Năng lượng giải phóng, neutrino và quang cầu [2,4,5].
+**Hình ảnh & chuyển động:** Vạch cân lệch ít, neutrino đi xuyên ra. Nhiều lần trao đổi và đối lưu tới quang cầu. Từ đó mới vẽ tia ra ngoài.
+
+### Khung 08 — Trả lại cái cốc   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Bạn nhìn lại hai chấm hiđrô ở ngọn nến nhé. Sau khi cháy, tìm trong phân tử nước vẫn thấy hai hạt nhân hiđrô ấy. Còn ở Mặt Trời, chính các hạt nhân đã đổi thành loại khác. Thế nên mình cất cái cốc đi nhé. Phản ứng làm Mặt Trời sáng đâu cần ôxy.
+**Kiến thức:** Nhiệt hạch khác phản ứng hóa học [1,2,4].
+**Hình ảnh & chuyển động:** Trả lại cốc, hai chấm H trong nước và nhóm hạt nhân heli bên phải. Không đặt bình ôxy thật cạnh lửa.
+
+## Bảng nguồn
+
+[1] American Chemical Society, Flame Out. Hơi sáp phản ứng với ôxy và ngọn nến tắt trong cốc.
+https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/flame-out.html
+
+[2] NASA, Sun Facts. Lõi sao, quang cầu và đường truyền năng lượng.
+https://science.nasa.gov/sun/facts/
+
+[3] University of Illinois, Physics 214 Lecture 10, tr. 22–23. Xuyên hầm qua rào thế đẩy.
+https://courses.physics.illinois.edu/phys214/su2013/lectures/lecture13.pdf#page=22
+
+[4] University of Texas at Austin, Lecture 10, tr. 22–23. Các bước chuỗi proton và neutrino.
+https://chandra.as.utexas.edu/L10.pdf#page=22
+
+[5] Stanford Solar Center, How does the Sun produce energy? Chênh lệch khối lượng trong chuỗi proton.
+https://solar-center.stanford.edu/FAQ/Qfusion.html

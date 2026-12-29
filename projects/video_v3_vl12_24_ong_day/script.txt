@@ -1,0 +1,78 @@
+# Quấn thêm cả trăm vòng dây, sao nam châm chẳng mạnh thêm bao nhiêu? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 144.0 giây · 8 khung · 490 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Quấn thêm một trăm vòng cho đúng chỗ.
+**Góc 2:** Giữ nguồn cũ có giữ được dòng cũ?
+**Góc 3:** Chọn đoạn nào trong ống để đặt đầu đo?
+**Mở 1:** Chín mươi tám, chín mươi chín, một trăm. Mỏi tay chưa? Mình cần bạn quấn thêm chừng ấy vòng nữa.
+**Mở 2:** Bạn đếm hộ mình xem trong cái cửa sổ tí hon này có mấy vòng dây.
+**Mở 3:** Hai cuộn giống nhau về số vòng có cho cùng một từ trường không?
+**Chọn mở:** 1
+**Lý do chọn:** Nhập cuộc giữa lúc quấn dây để cú hụt có lý do. Câu hai thiếu đích đo, câu ba chưa có vật mốc.
+**Từ điều đã biết:** Dồn cùng số vòng vào đoạn ngắn hơn làm chỗ giữa có nhiều vòng sát nhau hơn.
+**Mạch thắc mắc:** Đếm đủ → đo hụt → mở ô một xăng ti mét → thấy vòng xa → dồn vào chỗ trống → thử lại với nguồn giữ điện áp.
+**Thử đổi điều kiện:** Giữ điện áp thay vì giữ dòng, đổi chỗ đo ra gần miệng.
+**Điều kiện và giới hạn:** Ống lõi không khí dài so với đường kính, một lớp dây mảnh, dòng ổn định. So phần giữa trên trục, không so lực hút của lõi sắt hay số vật nâng được. Khi so điện trở, cùng chất, tiết diện và nhiệt độ.
+
+**Thẩm định độc lập, người xem — Đạt.** “Chín mươi tám, chín mươi chín, một trăm.” Bắt đầu khi sắp quấn xong làm rõ cái giá của lần đo chẳng tăng bao nhiêu.
+**Thẩm định độc lập, học sinh — Đạt.** “Chỉ chừa một ô cửa rộng đúng một xăng ti mét.” Đếm qua cửa phân biệt 100/20 và 200/40 với 200/20 thay vì học thuộc ký hiệu.
+**Thẩm định độc lập, khoa học — Đạt.** “Với cái ống dài và hẹp như thế này” UCF mục 12.6 và 9.3 xác nhận quan hệ mật độ vòng, dòng điện và điện trở dây. Chỉ so ở giữa ống dài, cùng dòng, dùng xấp xỉ khi chiều dài hữu hạn.
+
+### Khung 01 — Một trăm vòng nữa   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Chín mươi tám, chín mươi chín, một trăm. Mỏi tay chưa? Mình cần bạn quấn thêm chừng ấy vòng nữa. Mục tiêu là làm cho từ trường ở giữa cái ống này mạnh gấp đôi. Đây, mình đã cắm sẵn một đầu đo nhỏ vào chính giữa. Để công bằng, cả hai lần đo mình đều giữ dòng điện ở cùng một mức.
+**Kiến thức:** Đo độ lớn cảm ứng từ dọc trục trong ống dài lõi không khí. [1]
+**Hình ảnh & chuyển động:** Ống bìa dài rỗng trên gá, dây đồng bọc màu cam, đầu dò vạch giữa. Lộ thước phía dưới, ghi số vòng 100, dòng như nhau.
+
+### Khung 02 — Quấn nối dài   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Một trăm vòng đầu, bạn quấn đều trên đoạn dài hai mươi xăng ti mét. Giờ thêm năm mươi vòng bên trái, thêm năm mươi vòng bên phải. Dài ra thành bốn mươi xăng ti mét. Bạn kiểm lại giúp mình. Đúng hai trăm vòng rồi chứ? Bật điện nhé. Ơ, số đo ở giữa gần như vẫn y nguyên.
+**Kiến thức:** Chiều dài tăng cùng tỉ lệ số vòng, mật độ không đổi. [1]
+**Hình ảnh & chuyển động:** Thêm hai đầu mỗi bên 10 cm, giữ đầu đo đứng yên. Chỉ hình dung vạch đều, dùng phóng lớn cho số vòng. Trả về cùng thang đo.
+
+### Khung 03 — Mất công rồi à   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Hay là mấy vòng mới quấn chưa có điện chạy qua? Bạn lần theo dây từ đầu bên này tới tận đầu bên kia xem. Một sợi liền, không hề chia nhánh. Cùng một dòng điện chạy qua đủ cả hai trăm vòng. Mình lấy tấm bìa này che bớt đi nhé. Chỉ chừa một ô cửa rộng đúng một xăng ti mét.
+**Kiến thức:** Cường độ dòng một chiều ổn định trong một dây liên tục. [1,2]
+**Hình ảnh & chuyển động:** Đi dọc một đường xoắn từ trái sang phải. Tấm bìa đục cửa, kéo đúng tâm của cuộn, khung phóng đại bên cạnh.
+
+### Khung 04 — Đếm qua ô cửa   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Nhìn qua ô cửa, bạn đếm được mấy vòng? Năm. Mình kéo đoạn phim về lúc chỉ có một trăm vòng ban đầu. Vẫn năm. Nếu bạn là cái đầu đo nằm giữa ống, những vòng dây gần bạn nhất từ đầu tới giờ có thay đổi chút nào không? Không hề. Toàn bộ vòng mới đều nằm tít ngoài hai đầu.
+**Kiến thức:** Mật độ 100/20 = 200/40 = 5 vòng mỗi cm. [1]
+**Hình ảnh & chuyển động:** Cửa có hai cạnh nằm giữa hai vạch. Đồng bộ hai hình trước sau, cùng năm đỉnh dây dưới kính phóng đại, phần ngoài mờ đi.
+
+### Khung 05 — Xa thì sao   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Mỗi vòng có dòng điện chạy qua đều góp vào từ trường ở đầu đo. Nhưng một vòng đặt càng xa về phía đầu ống thì phần nó góp ở giữa càng nhỏ. Với cái ống dài và hẹp như thế này, giữ nguyên dòng điện, muốn tăng gấp đôi số đo ở giữa thì mình phải tăng gấp đôi cái gì nào?
+**Kiến thức:** Trường trên trục của một vòng giảm theo khoảng cách. Ống đủ dài có B ở giữa gần tỉ lệ số vòng trên chiều dài với I cố định. [1]
+**Hình ảnh & chuyển động:** Đánh dấu ba vòng bằng nhau từ giữa ra đầu. Lần lượt cho mũi tên cùng chiều tại đầu dò ngắn dần. Giữ mốc 1 cm.
+
+### Khung 06 — Tìm chỗ trống   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Số vòng trong mỗi xăng ti mét. Bạn tháo giúp mình hai đoạn dây mới quấn ở hai đầu. Đem từng vòng len vào khoảng trống giữa những vòng cũ nhé. Vẫn hai trăm vòng, nhưng gói gọn trên hai mươi xăng ti mét. Đặt tấm bìa lên lần nữa. Bây giờ mở cửa ra, mình đếm được mười vòng. Thử đo nào.
+**Kiến thức:** Quấn lại đều cùng chiều trên đoạn ban đầu, không kéo đứt dây. [1]
+**Hình ảnh & chuyển động:** Tắt nguồn, tháo dây rồi cuốn lại cùng chiều thành một lớp. Ô cửa phóng lớn đúng mười vòng gồm cũ và mới, vạch đầu dò ở giữa.
+
+### Khung 07 — Được rồi, khoan đã   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Gần gấp đôi rồi. Bạn kéo đầu đo ra sát miệng ống xem. Số chỉ lại giảm. Đến đây coi như mình đã biết phải đặt dây ở đâu và đo ở đâu. Còn một cái bẫy nữa. Từ đầu mình vẫn giữ dòng điện như cũ. Nếu mình chỉ giữ nguyên điện áp của nguồn thì sao?
+**Kiến thức:** Trường gần đầu ống hữu hạn nhỏ hơn ở phần giữa. Giữ điện áp không đảm bảo dòng giữ nguyên. [1,2]
+**Hình ảnh & chuyển động:** Đưa đầu dò sát miệng, đánh dấu đường trường tỏa ra. Đưa về tâm. Chuyển núm chọn giữ dòng sang giữ điện áp.
+
+### Khung 08 — Xin thêm cây thước   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Thêm dây, điện trở tăng. Cùng điện áp thì dòng điện lại giảm. Lợi được mấy vòng chen vào gần, mình có thể mất bớt vì dòng yếu đi. Nên lần tới bạn bảo đã quấn đủ hai trăm vòng, mình sẽ xin xem thêm cây thước, cái ampe kế, và cả chỗ bạn đặt đầu đo nữa.
+**Kiến thức:** Dây cùng vật liệu và tiết diện, ổn nhiệt, nguồn áp giữ nguyên. [1,2]
+**Hình ảnh & chuyển động:** So hai cuộn 100 và 200 vòng cùng chiều dài thân 20 cm ở cùng điện áp. Chốt vào ba vật người xem kiểm được, tấm bìa ở giữa.
+
+## Bảng nguồn
+
+[1] OpenStax, University Physics II, mục 12.6 tại UCF · Trường trên trục ống hữu hạn, giới hạn ống dài, biểu thức B theo mật độ vòng và dòng điện.
+https://pressbooks.online.ucf.edu/osuniversityphysics2/chapter/solenoids-and-toroids/
+
+[2] OpenStax, University Physics II, mục 9.3 tại UCF · Điện trở dây đồng nhất theo chiều dài, cùng vật liệu và tiết diện, quan hệ giữa điện áp với dòng điện.
+https://pressbooks.online.ucf.edu/osuniversityphysics2/chapter/resistivity-and-resistance/

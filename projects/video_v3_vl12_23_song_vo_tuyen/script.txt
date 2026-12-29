@@ -1,0 +1,81 @@
+# Tiếng vỗ tay trên tàu vũ trụ về tới Trái Đất bằng đường nào? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 144.9 giây · 8 khung · 493 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Ở đâu tiếng vỗ tay dừng lại, ở đâu nó xuất hiện lần nữa?
+**Góc 2:** Mũi tên trên hình sóng đang chuyển động hay đứng yên?
+**Góc 3:** Làm thế nào để biết khoảng cách giữa hai đỉnh sóng?
+**Mở 1:** Mình đang ở trong khoang tàu vũ trụ. Bạn ở dưới mặt đất. Đeo tai nghe vào nhé. Mình vỗ tay một cái.
+**Mở 2:** Bên ngoài khoang chẳng có không khí, bạn có nghe được tiếng trong này không?
+**Mở 3:** Sóng đi thẳng mà sao cứ vẽ thành đường lượn?
+**Chọn mở:** 1
+**Lý do chọn:** Câu một thiết lập chỗ phát và chỗ nhận tức thì. Câu hai dễ thành hỏi đáp thuộc lòng. Câu ba hữu ích sau khi đã nhìn thấy sóng.
+**Từ điều đã biết:** Tai nghe cần rung để tạo âm. Một đường đồ thị cho giá trị ở nhiều điểm, không nhất thiết vẽ đường đi.
+**Mạch thắc mắc:** Vỗ tay → không khí dừng ở vỏ tàu → micro → đổi sang sóng vô tuyến → đọc hai mũi tên → anten nhận → tắt tiếng thử lại.
+**Thử đổi điều kiện:** Tắt phần phát âm ở tai nghe nhưng giữ thu và hiển thị tín hiệu.
+**Điều kiện và giới hạn:** Tình huống giả định với sóng vô tuyến, liên lạc một chiều khi có đường truyền. Dùng sóng phẳng phân cực thẳng vùng xa, ví dụ 100 MHz chỉ để tính bước sóng, không gán cho tàu cụ thể.
+
+**Thẩm định độc lập, người xem — Đạt.** “Mình vỗ tay một cái.” Phép tắt tiếng tai nghe ở cuối làm rõ hai lần tạo âm thanh khác nhau.
+**Thẩm định độc lập, học sinh — Đạt.** “Gốc của chúng có hề chạy đi đâu không?” Đứng yên tại một điểm rồi đuổi theo đỉnh giúp người xem tự phân biệt dao động và lan truyền.
+**Thẩm định độc lập, khoa học — Đạt.** “mỗi phần dài khoảng ba mét.” Đối chiếu NASA và UCF. Sóng phẳng xa nguồn với điện trường lên, từ trường hướng ra màn hình cho hướng truyền sang phải. Lấy 300 triệu chia 100 triệu ra khoảng ba mét.
+
+### Khung 01 — Nghe thấy chưa   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Mình đang ở trong khoang tàu vũ trụ. Bạn ở dưới mặt đất. Đeo tai nghe vào nhé. Mình vỗ tay một cái. Nghe thấy chưa? Khoan đã. Bạn vừa nghe thấy một thứ đáng lẽ chẳng đi qua nổi khoảng trống giữa hai đứa mình. Thử đi theo tiếng vỗ tay nhé.
+**Kiến thức:** Âm trong khoang có không khí, liên lạc bằng vô tuyến. [1,2]
+**Hình ảnh & chuyển động:** Góc đôi hai găng tay trong khoang có áp suất, đầu thu và tai nghe trong phòng. Cho thấy đường ngắm tới Trái Đất, không dùng hình người cụ thể.
+
+### Khung 02 — Ra tới cửa   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Hai bàn tay chạm nhau, không khí ở giữa bị dồn lại. Chỗ không khí này ép chỗ kế bên, thế là âm thanh truyền đi. Nhưng ra ngoài kia gần như chẳng có không khí để tiếp tục đẩy nhau. May mà trước khi tới vách khoang, tiếng vỗ tay còn gặp một thứ khác. Cái micro ngay trước mặt mình.
+**Kiến thức:** Âm cơ học cần môi trường, chân không không cho âm truyền. [1]
+**Hình ảnh & chuyển động:** Tô gợn nén tới micro trong khoang, không kéo gợn xuyên vỏ tàu. Cận màng rung dưới lưới.
+
+### Khung 03 — Đi nhờ một nhịp khác   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Màng micro rung, biến những thay đổi áp suất thành tín hiệu điện. Bộ phát dùng tín hiệu ấy để điều khiển một dao động điện nhanh hơn nhiều. Hình dung mình bật tắt đèn theo ám hiệu. Cái mình muốn bạn nhận ra là cách mình nhấp nháy. Ở đây thứ mang tin ra ngoài lại là sóng vô tuyến.
+**Kiến thức:** Khái quát việc điều chế thông tin, đèn chỉ minh họa tín hiệu mang tin. [2]
+**Hình ảnh & chuyển động:** Từ đường xung của tiếng vỗ sang sóng mang đổi biên độ minh họa. Đèn hiện trên tay trong góc ảnh rồi chuyển sang anten.
+
+### Khung 04 — Không cần không khí   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Ở anten phát, các điện tích dao động. Quanh chúng có điện trường và từ trường biến đổi. Một phần năng lượng lan ra xa dưới dạng sóng điện từ. Sóng vô tuyến cũng thuộc họ này, giống như ánh sáng. Ánh sáng Mặt Trời vượt khoảng trống tới được chỗ bạn thì sóng vô tuyến cũng đi qua chân không được.
+**Kiến thức:** Sóng do điện tích gia tốc, truyền được trong chân không. [1,3]
+**Hình ảnh & chuyển động:** Phóng ra xa anten. Hai chùm ánh sáng và vô tuyến cùng đi qua khoảng không, tuyệt đối không tạo dải hạt vật chất dọc đường.
+
+### Khung 05 — Hai mũi tên   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Giờ mình dừng hình ở một đoạn cách xa anten. Bạn chọn một điểm trên đường truyền nhé. Mình vẽ mũi tên đỏ chỉ điện trường, mũi tên xanh chỉ từ trường. Trong ví dụ này, một cái hướng lên trên, một cái chĩa về phía bạn. Còn sóng thì đi sang phải. Ba hướng ấy vuông góc với nhau từng đôi một.
+**Kiến thức:** Sóng phẳng phân cực thẳng, E hướng lên và B hướng ra màn hình thì E × B sang phải. [3]
+**Hình ảnh & chuyển động:** Trục truyền ngang. Cận một điểm với mũi E lên và B ra bằng phối cảnh có đầu chấm. Cho thêm các điểm cùng phương.
+
+### Khung 06 — Cái gì đi xa   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Cho thời gian chạy tiếp. Bạn giữ mắt ở đúng điểm ấy nhé. Hai mũi tên cùng ngắn lại, biến mất rồi mọc ra ngược chiều. Gốc của chúng có hề chạy đi đâu không? Nối các đầu mũi tên đỏ ở nhiều vị trí lại, bạn được đường lượn sóng quen thuộc. Bây giờ thử đuổi theo một cái đỉnh xem. Phải chạy rồi đấy!
+**Kiến thức:** Biến thiên trường tại một điểm khác chuyển động của pha. [3]
+**Hình ảnh & chuyển động:** Một điểm gốc trắng giữ cố định. Chỉ đánh dấu đỉnh trong lần chạy thứ hai, cho nó đi thẳng, không vẽ quỹ đạo ngoằn ngoèo.
+
+### Khung 07 — Cách nhau bao xa   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Trong chân không, mỗi giây sóng đi được gần ba trăm triệu mét. Lấy ví dụ một sóng lặp lại một trăm triệu lần trong một giây. Chia quãng đường ấy thành một trăm triệu phần bằng nhau, mỗi phần dài khoảng ba mét. Dừng hình lại nào. Từ đỉnh này tới đỉnh kế bên, là một bước sóng.
+**Kiến thức:** Ví dụ c chia f, bước sóng gần 3 m ở 100 MHz. [1,3]
+**Hình ảnh & chuyển động:** Kẻ thước theo trục nối hai đỉnh cùng pha kế nhau. Biểu diễn phần chia bằng phép tính 300 000 000 / 100 000 000.
+
+### Khung 08 — Tiếng vỗ tay thứ hai   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Tới anten thu, điện trường làm điện tích trong anten chuyển động. Máy thu lấy lại tín hiệu của tiếng vỗ tay. Bạn thử tắt tiếng tai nghe đi. Máy vẫn nhận được, bạn chẳng nghe gì. Bật lại nhé. Lúc này màng loa mới làm không khí bên tai bạn rung. Một tiếng vỗ tay ở hai nơi, ở giữa là cả một quãng im lặng.
+**Kiến thức:** Tín hiệu nhận và tái tạo âm là hai khâu riêng. [2,3]
+**Hình ảnh & chuyển động:** Máy thu vẫn hiện tín hiệu khi ngắt loa. Vỗ lần nữa khi bật loa, cận màn tai nghe. Cắt lại khoảng không yên tĩnh giữa hai đầu.
+
+## Bảng nguồn
+
+[1] NASA, Anatomy of an Electromagnetic Wave · So sánh sóng cơ và sóng điện từ trong chân không.
+https://science.nasa.gov/ems/02_anatomy/
+
+[2] NASA, Small Spacecraft Systems, Communications · Mục 9 về điều chế tín hiệu, anten phát và thu qua khoảng không.
+https://www.nasa.gov/wp-content/uploads/2024/02/9.soa-comm-2023-final.pdf
+
+[3] OpenStax, University Physics II, mục 16.2 tại UCF · Điện trường và từ trường trong sóng phẳng, tương tác với anten.
+https://pressbooks.online.ucf.edu/osuniversityphysics2/chapter/plane-electromagnetic-waves/

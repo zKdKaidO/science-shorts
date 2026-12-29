@@ -1,0 +1,78 @@
+# Quạt chỉ quay được một đoạn, hai nửa vòng đồng cứu nó thế nào? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 142.3 giây · 8 khung · 484 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Đánh dấu đỏ trên cạnh khung để tìm lúc hai lực đổi từ giúp sang cản.
+**Góc 2:** Cùng pin ấy, sao cứ nửa vòng dòng trong khung lại đảo?
+**Góc 3:** Động cơ một khung đứng lại tại đâu thì khó khởi động nhất?
+**Mở 1:** Bạn giữ giúp mình cái quạt này, mình cần nó thổi bay mẩu giấy kia. Bật điện nhé.
+**Mở 2:** Bạn có kịp đảo công tắc hai lần trong mỗi vòng quay không?
+**Mở 3:** Tại sao một động cơ đã có dòng điện vẫn đứng im?
+**Chọn mở:** 1
+**Lý do chọn:** Dùng một mẩu giấy làm bằng chứng đích đến. Hai cách khác cần biết trước vai trò của bộ đảo chiều hoặc điểm chết.
+**Từ điều đã biết:** Hai bàn tay đẩy ở hai bên vô lăng làm bánh lái quay.
+**Mạch thắc mắc:** Giấy không bay → hai cạnh khung → mất cánh tay đòn → vượt điểm chết → đảo bằng tay → đặt hai nửa đồng lên trục → thử lại.
+**Thử đổi điều kiện:** Đặt trục đứng yên ngay ở điểm chết, thêm các cuộn lệch góc và cổ góp phù hợp.
+**Điều kiện và giới hạn:** Động cơ một chiều đơn giản, từ trường đều. Giả sử tiếp xúc tốt, tải nhẹ và đủ quán tính. Hoạt động qua điểm chết tùy tải và vị trí ban đầu.
+
+**Thẩm định độc lập, người xem — Đạt.** “Trên bàn còn thừa hai mảnh đồng cong cong.” Hai chi tiết rời hé lộ cách sửa mà không nói trước tên cổ góp.
+**Thẩm định độc lập, học sinh — Đạt.** “Nó đi xuyên qua đâu? Ngay giữa trục.” Đường tác dụng đi qua trục giải thích lúc mất mômen, sau đó mới cần đổi chiều.
+**Thẩm định độc lập, khoa học — Đạt.** “Hai đầu khung tự đổi chỗ tiếp xúc với pin.” Tài liệu Rice và Michigan khớp cơ chế cổ góp, điểm chết và nhiều khung. Với dòng đi ra ở cạnh trái và từ trường từ trái qua phải, lực hướng lên, hai khe phải trùng chổi khi khung qua điểm chết.
+
+### Khung 01 — Mẩu giấy không bay   `[54 tiếng · ~15.9 s]`
+
+**Voice:** Bạn giữ giúp mình cái quạt này, mình cần nó thổi bay mẩu giấy kia. Bật điện nhé. Cánh quạt nhích rồi. Ơ, sao lại quay ngược về? Nó lắc thêm mấy cái rồi đứng luôn. Trên bàn còn thừa hai mảnh đồng cong cong. Bạn thử đoán xem mình lắp thiếu ở đâu.
+**Kiến thức:** Khung có dòng một chiều không đảo sẽ dao động tắt dần quanh vị trí cân bằng nếu có ma sát. [1,2]
+**Hình ảnh & chuyển động:** Mẩu giấy dưới mép chặn, quạt trên đế. Cánh sơn một chấm. Hai nửa ống đồng ở cạnh. Thử bằng xung nguồn ngắn, ngắt khi kẹt.
+
+### Khung 02 — Hai bên vô lăng   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Tháo cánh quạt ra, nhìn dọc theo trục nhé. Mình có một khung dây đặt giữa hai cực nam châm. Dòng điện đi ra phía bạn ở cạnh bên trái, rồi vòng về ở cạnh bên phải. Từ trường đẩy bên trái lên, đẩy bên phải xuống. Bạn thử đặt hai tay lên vô lăng rồi đẩy như thế xem. Quay được rồi!
+**Kiến thức:** Trường từ trái sang phải. Dòng ra ở trái cho lực lên, dòng vào ở phải cho lực xuống. [1,2]
+**Hình ảnh & chuyển động:** Chấm và đuôi tên trên hai tiết diện. Hai mũi tên lực cùng độ dài. Vô lăng chồng khớp quay chiều kim đồng hồ.
+
+### Khung 03 — Kẹt ở đâu   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Mình sơn cạnh vừa đi lên màu đỏ. Bạn trông hộ mình cạnh đỏ này. Nó đi từ bên trái lên cao dần. Tới đúng đỉnh thì dừng hình nhé. Bây giờ kéo dài mũi tên lực ở cạnh đỏ. Nó đi xuyên qua đâu? Ngay giữa trục. Mũi tên bên dưới cũng thế. Cả hai hết tác dụng làm quay.
+**Kiến thức:** Khi đường tác dụng đi qua trục, mômen bằng không, lực trên mỗi cạnh vẫn có thể khác không. [1,2]
+**Hình ảnh & chuyển động:** Chưa có cổ góp, tương đương cấp qua hai vành trượt riêng. Mũi tên xuyên tâm chỉ ở tư thế trên dưới. Cho thấy trục và đường nét đứt.
+
+### Khung 04 — Vừa qua đỉnh   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Cạnh đỏ đang có đà, nó vẫn qua được đỉnh. Nhưng nhìn kỹ nhé. Sang bên phải, muốn đi tiếp theo chiều cũ thì cạnh đỏ phải đi xuống. Trong khi lực từ vẫn đang đẩy nó lên! Vậy là chính cái lực đã giúp mình quay lúc đầu bây giờ lại hãm mình lại. Bạn nghĩ ra cách sửa chưa?
+**Kiến thức:** Qua vị trí mômen bằng không, mômen đổi dấu nếu không đảo dòng. [1]
+**Hình ảnh & chuyển động:** Đỏ ở góc trên phải, chuyển động xuống phải, lực hướng lên. Cố định cực nam châm. Quay chậm rồi treo hình.
+
+### Khung 05 — Tới lượt bạn gạt   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Mình đưa bạn cái công tắc đảo chiều dòng điện trong khung. Đợi cạnh đỏ lên tới đỉnh. Gạt! Lực trên cạnh đỏ đổi xuống dưới, vừa khéo. Nhưng nửa vòng sau nó lại sắp qua điểm thấp nhất. Gạt nữa. Nào, gạt. Gạt. Bạn mà buông tay thì khi nào mình mới được ngồi hóng mát đây?
+**Kiến thức:** Mỗi nửa vòng đảo dòng đúng lúc, giữ mômen cùng chiều ở hai phía điểm chết. [1,2]
+**Hình ảnh & chuyển động:** Trở về trước đỉnh một nhịp. Công tắc trên mô hình điện áp thấp đảo theo đúng hai vị trí dọc. Đầu đỏ xoay liên tiếp.
+
+### Khung 06 — Hai nửa ống đồng   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Cái gì trên bàn này biết chính xác lúc nào khung đã quay được nửa vòng? Chính cái trục của nó. Mình ôm hai mảnh đồng lúc nãy quanh trục, chừa hai khe cách điện. Mỗi mảnh nối với một đầu khung dây. Còn hai miếng tì vào vòng đồng, gọi là chổi tiếp xúc, thì đứng yên và nối với hai cực pin.
+**Kiến thức:** Cổ góp hai phiến cách điện, chổi tì cố định. [1,2]
+**Hình ảnh & chuyển động:** Cận phóng nổ trục cách điện, hai bán trụ riêng có khe. Mỗi dây dẫn một màu đúng mảnh đồng. Hai chổi đối diện ép từ trái phải.
+
+### Khung 07 — Đúng nhịp rồi   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Để mắt vào miếng đồng có chấm đỏ nhé. Lúc đầu nó chạm chổi bên trái. Quay nửa vòng, giờ nó chạm chổi bên phải. Hai đầu khung tự đổi chỗ tiếp xúc với pin. Dòng điện đảo chiều đúng lúc, dù pin chẳng hề xoay. Hai mảnh đồng ấy hợp lại thành cái mà người ta gọi là cổ góp.
+**Kiến thức:** Đóng ngắt ở ranh giới phiến khi mômen gần bằng không, có khoảng hở ngắn. [1,2]
+**Hình ảnh & chuyển động:** So nửa vòng trước sau. Pin đứng yên, hai màu phiến đi theo hai cạnh. Tắt mũi tên dòng ở khe rồi bật lại chiều ngược.
+
+### Khung 08 — Lắp lại cánh quạt   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Lỡ lúc bật điện, cạnh đỏ đứng yên đúng trên đỉnh thì lấy đâu ra đà? Nhiều động cơ dùng thêm những cuộn dây đặt lệch đi, để lúc cuộn này khó xoay thì cuộn khác vẫn có thể đẩy tiếp. Giờ lắp cánh quạt lại nhé. Bạn cứ để yên cái công tắc đấy. Ơ, mẩu giấy của mình đâu rồi?
+**Kiến thức:** Nhiều cuộn với cổ góp nhiều phiến thích hợp giúp khởi động và làm đều mômen. [2]
+**Hình ảnh & chuyển động:** Bổ sung các cuộn lệch, đổi sang cổ góp nhiều phiến. Chốt quạt ở đế, mẩu giấy bay khỏi bàn. Hai mảnh đồng không còn ở góc bàn.
+
+## Bảng nguồn
+
+[1] Rice University, The DC Motor · Đổi dấu mômen, quán tính qua điểm chết và cổ góp cơ khí.
+https://www.ece.rice.edu/~jdw/435/book/ch8.pdf
+
+[2] University of Michigan, EECS461 Lecture 5 · Trang 4–6, chổi tiếp xúc, điểm chết và động cơ nhiều cuộn.
+https://www.eecs.umich.edu/courses/eecs461/lecture/Lecture5.pdf

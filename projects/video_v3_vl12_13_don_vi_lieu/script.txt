@@ -1,0 +1,81 @@
+# Biết vòi phun bao nhiêu giọt, bạn đoán được áo ướt cỡ nào? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 144.3 giây · 8 khung · 491 tiếng
+**Phong cách:** hidden-connection
+
+**Góc 1:** Đếm giọt ở vòi có tính được độ ướt của áo không?
+**Góc 2:** Vì sao một nghìn becquerel chưa cho biết liều?
+**Góc 3:** Có thể đổi joule thành gray khi chưa biết khối lượng không?
+**Mở 1:** Bạn treo chiếc áo trắng này lên dây nhé.
+**Mở 2:** Một nghìn becquerel bằng bao nhiêu sievert?
+**Mở 3:** Bạn chia một jun vào hai khối bằng nhau thì mỗi bên nhận được gì?
+**Chọn mở:** 1
+**Lý do chọn:** Dời áo tạo phép thử dễ thấy. Câu đơn vị đòi biết hai tên mới. Phép chia bỏ mất chặng quan trọng từ nguồn đến vật.
+**Từ điều đã biết:** Giữ nguyên vòi phun, cùng thời gian vẫn có thể hứng được lượng nước khác nhau.
+**Mạch thắc mắc:** Dịch áo → giữ vòi → đọc nhãn nguồn → lần theo một phần năng lượng → chia khối lượng → cân nhắc loại bức xạ và mô → dựng lại vòi.
+**Thử đổi điều kiện:** Thay đổi vị trí áo trong cùng một giây, giữ nguyên số giọt phát ra.
+**Điều kiện và giới hạn:** Chỉ mượn vòi nước để tách số phát ra và phần nhận được. Một phân rã có thể kèm nhiều bức xạ. Chia liều là bài toán đơn vị, không dùng hoạt độ để tính nguy cơ cá nhân hay để quyết định an toàn.
+
+**Thẩm định độc lập, người xem — Đạt.** “mình chưa cho bạn thấy cái vòi đang quay về phía nào cơ mà.” Lùi góc máy để thấy ngay một dữ kiện bị thiếu.
+**Thẩm định độc lập, học sinh — Đạt.** “một jun ấy nhưng chia đều cho hai kilôgam.” Cùng năng lượng mà mỗi kg nhận một nửa. Bỏ ví von đúng lúc để tránh đếm giọt thay phân rã.
+**Thẩm định độc lập, khoa học — Đạt.** “Cả hai đại lượng này đều dùng đơn vị sievert.” Đúng định nghĩa IAEA về liều tương đương và liều hiệu dụng. NRC, EPA và IAEA xác nhận phân rã mỗi giây, năng lượng trên khối lượng và các hệ số trọng số.
+
+### Khung 01 — Đếm ở phía nào   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bạn treo chiếc áo trắng này lên dây nhé. Mình bật vòi tưới cây đúng một giây. Giả sử vòi vừa phun ra một nghìn giọt nước. Bạn có dám đoán trên áo đang dính bao nhiêu giọt không? Khoan, mình chưa cho bạn thấy cái vòi đang quay về phía nào cơ mà. Kéo rộng khung hình ra nhé.
+**Kiến thức:** Ẩn dụ dẫn vào đại lượng tại nguồn và tại nơi nhận [1,2].
+**Hình ảnh & chuyển động:** Cận áo khô trên dây. Vòi ở ngoài khung. Lùi máy lộ vòi quay sang phía kia, vài giọt ở mép.
+
+### Khung 02 — Dời cái móc   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Áo gần như khô nguyên. Dời cái móc sang bên này. Cũng một giây, vẫn một nghìn giọt. Ướt cả một mảng. Thử câu khác nhé. Một mẫu vật có hoạt độ một nghìn becquerel. Đứng cạnh nó thì nhận liều bức xạ bao nhiêu sievert? Bạn thử tìm xem con số một nghìn ấy đang ghi ở đâu.
+**Kiến thức:** So sánh hoạt độ và liều, không đồng nhất giọt với phân rã [1–3].
+**Hình ảnh & chuyển động:** Làm mới áo trước lượt hai. Giữ góc vòi và thời gian. Thẻ 1.000 trượt sang bên nguồn mang đơn vị Bq.
+
+### Khung 03 — Thẻ ở đầu vòi   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Ở đầu vòi. Một becquerel nghĩa là trung bình có một lần phân rã hạt nhân mỗi giây. Vậy tại thời điểm đang xét, trong mẫu này có trung bình một nghìn lần phân rã mỗi giây. Đến đây mình cất cái vòi đi được rồi. Vì mỗi lần phân rã chưa chắc chỉ phát ra một hạt giống hệt những lần khác.
+**Kiến thức:** Hoạt độ là tốc độ phân rã trung bình, không phải số hạt đã hấp thụ [1,2].
+**Hình ảnh & chuyển động:** Giữ thẻ trên mẫu. Chấm đổi màu trong lõi, vệt bức xạ đi các hướng. Không cho mỗi chớp tương ứng đúng một vệt.
+
+### Khung 04 — Theo một vệt   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Có bức xạ đi hẳn sang phía khác. Có phần bị vật cản hấp thụ. Bạn chọn một vệt tới được cơ thể xem. Ngay cả vệt này cũng có thể chỉ truyền một phần năng lượng cho mô rồi đi tiếp. Vậy ở phía người nhận, điều đầu tiên mình muốn cộng lại là năng lượng thật sự được giữ lại trong phần mô đang xét.
+**Kiến thức:** Đường truyền và năng lượng hấp thụ [2,3].
+**Hình ảnh & chuyển động:** Cắt ngang khối vật chất trong suốt. Vệt mất bớt năng lượng, phần truyền lại ở trong khối, phần khác ra ngoài.
+
+### Khung 05 — Cân thêm một lần   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Giả sử một khối vật chất hấp thụ một jun năng lượng. Bạn đặt khối ấy lên cân. Một kilôgam. Vậy mỗi kilôgam nhận một jun, tức liều hấp thụ trung bình bằng một gray. Giờ vẫn một jun ấy nhưng chia đều cho hai kilôgam. Mỗi kilôgam chỉ còn nhận nửa jun. Liều hấp thụ cũng giảm còn nửa gray.
+**Kiến thức:** Đơn vị 1 Gy = 1 J/kg, ví dụ độc lập với mẫu ban đầu [3].
+**Hình ảnh & chuyển động:** Hai khối có cạnh và cân như nhau. Một thanh năng lượng chuyển thành hai nửa. Ghi đơn vị ngay trên cân, không gắn số với người.
+
+### Khung 06 — Chưa tới đích   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Mình vừa đi từ chỗ đếm phân rã sang chỗ tính năng lượng trên mỗi kilôgam. Vẫn chưa gặp sievert đâu. Bởi vì ngay cả khi hai phần mô cùng loại hấp thụ chừng ấy năng lượng trên mỗi kilôgam, tác động sinh học còn có thể khác nhau tùy loại bức xạ. Mình cần biết thứ gì đã truyền năng lượng tới đây.
+**Kiến thức:** Cơ sở sử dụng trọng số loại bức xạ trong bảo vệ bức xạ [2,3].
+**Hình ảnh & chuyển động:** Hai khối ngang nhau nhận từ hai loại vệt. Giữ mức hấp thụ bằng nhau, chỉ đổi ký hiệu loại bức xạ.
+
+### Khung 07 — Hai câu hỏi thêm   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Trong bảo vệ bức xạ, người ta tính thêm hệ số cho từng loại bức xạ để có liều tương đương ở một mô. Muốn tính liều hiệu dụng, còn phải xét độ nhạy của các mô rồi cộng những phần đã tính ấy lại. Cả hai đại lượng này đều dùng đơn vị sievert. 
+**Kiến thức:** Phân biệt liều tương đương và hiệu dụng, không suy chẩn đoán cá nhân [2,3].
+**Hình ảnh & chuyển động:** Chuyển từ một thẻ mô có ký hiệu loại bức xạ sang nhiều thẻ mô có trọng số. Hai kết quả tách biệt cùng ghi Sv.
+
+### Khung 08 — Về đầu dây   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Quay lại chiếc áo. Bạn chỉ dịch cái móc, con số ở vòi đâu có đổi. Với mẫu vật cũng vậy, còn phải biết đó là đồng vị nào, đường tiếp xúc ra sao, ở đâu, bao lâu. Nên nếu ai nhờ đổi thẳng từ becquerel sang sievert, mình sẽ hỏi lại. Bạn đang đếm ở vòi, hay đang nhìn cái áo?
+**Kiến thức:** Không có hệ số quy đổi chung giữa hoạt độ và liều [1–3].
+**Hình ảnh & chuyển động:** Dừng trên hai vị trí áo trong hai lượt, cùng tấm thẻ ở vòi. Đưa khung lại cận chiếc áo ban đầu.
+
+## Bảng nguồn
+
+[1] U.S. Nuclear Regulatory Commission, Becquerel. Một phân rã mỗi giây là đơn vị hoạt độ.
+https://www.nrc.gov/education-regulatory-research/glossary/becquerel-bq
+
+[2] U.S. EPA, Radiation Terms and Units. Hoạt độ, liều, các đại lượng dùng để bảo vệ bức xạ.
+https://www.epa.gov/radiation/radiation-terms-and-units
+
+[3] IAEA, Practical Radiation Technical Manual 3, phần tương tác và liều. Gray và sievert, trọng số bức xạ, mô.
+https://www-pub.iaea.org/mtcd/publications/pdf/prtm-3r1_web.pdf#page=18

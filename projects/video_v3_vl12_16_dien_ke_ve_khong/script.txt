@@ -1,0 +1,81 @@
+# Cùng một tấm ảnh nam châm, sao có tới ba đáp án? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.4 giây · 8 khung · 481 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Ghép ba bức ảnh cùng vị trí nhưng ba trạng thái dòng điện.
+**Góc 2:** Đâu là cách làm kim lệch mạnh hơn?
+**Góc 3:** Làm sao để kim điện kế nhúc nhích khi giữ nguyên nam châm?
+**Mở 1:** Mình che mất cái kim rồi. Bạn đoán giúp mình, nó đang chỉ sang trái, sang phải hay nằm ngay giữa?
+**Mở 2:** Nam châm vào tận giữa cuộn dây rồi, sao hết điện?
+**Mở 3:** Bạn có làm được một cái máy phát điện mà chẳng tốn viên pin nào không?
+**Chọn mở:** 1
+**Lý do chọn:** Mở một thử thách khả năng đọc ảnh. Mở hai bắt đầu muộn trong lúc thử. Mở ba dễ khiến người xem hiểu nhầm nguồn năng lượng.
+**Từ điều đã biết:** Một tấm ảnh không cho biết đoàn tàu vừa đi tới hay đang lùi.
+**Mạch thắc mắc:** Ảnh giấu kim → ba lượt qua một vạch → ghép hai hình để thấy từ thông đổi → đổi thời gian → hở mạch → trả lại khung hình bị mất.
+**Thử đổi điều kiện:** Kẹp nam châm đứng yên, quay cuộn để từ thông đổi.
+**Điều kiện và giới hạn:** Xét vòng dây kín và chuyển động dọc trục ở một phía của cuộn dây. Chọn vạch ngoài miệng cuộn. Bỏ qua độ trễ trong phép xét chiều, chờ kim ổn định khi dừng. Không đồng nhất biên độ kim với điện áp trung bình.
+
+**Thẩm định độc lập, người xem — Đạt.** “Mình che mất cái kim rồi.” Tấm che tạo câu đố có thể làm lại bằng cùng một vạch bút chì.
+**Thẩm định độc lập, học sinh — Đạt.** “Đủ cả ba đáp án rồi.” So ảnh trước với ảnh sau khiến người học phân biệt có từ trường với thay đổi từ thông, kể cả lúc xoay cuộn.
+**Thẩm định độc lập, khoa học — Đạt.** “Thế là điện áp cảm ứng trung bình lớn gấp bốn lần.” Cùng độ biến thiên từ thông, chia thời gian cho bốn thì độ lớn suất điện động trung bình nhân bốn. ASU xác nhận chiều dòng khi đổi chiều chuyển động. Kiểm thêm [3] vì trang Carnegie Mellon không tải được ở lượt kiểm này.
+
+### Khung 01 — Mẩu giấy che kim   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Mình che mất cái kim rồi. Bạn đoán giúp mình, nó đang chỉ sang trái, sang phải hay nằm ngay giữa? Mình cho bạn nhìn hết phần còn lại nhé. Một cuộn dây đồng. Hai đầu dây nối vào chiếc điện kế này. Không có pin. Còn đầu đỏ của nam châm nằm đúng trên vạch bút chì.
+**Kiến thức:** Thiết bị nhận dòng cảm ứng, phép thử dùng điện kế có số không ở giữa. [1]
+**Hình ảnh & chuyển động:** Mặt bàn gỗ, giá cuộn cố định, trục ngang, đầu đỏ bên trái miệng cuộn. Mẩu giấy che riêng thang và kim. Đặt vạch ngoài vùng giữa.
+
+### Khung 02 — Quay lần đầu   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Bỏ tờ giấy ra nhé. Kim lệch sang phải. Bạn nào chọn bên phải thì khoan mừng. Mình kéo đoạn phim lùi lại một chút. Lúc đầu, nam châm còn ở xa. Mình đẩy nó lại gần cuộn dây. Đúng lúc đầu đỏ đi ngang qua vạch bút chì thì mình bấm chụp tấm ảnh vừa rồi.
+**Kiến thức:** Chọn cực và chiều đấu để tiến ứng với lệch phải. [1]
+**Hình ảnh & chuyển động:** Bóc giấy, tua về đầu, phát lại. Vạch đứng yên, giữ đầu đỏ đúng vị trí khi chụp. Lưu ảnh số một.
+
+### Khung 03 — Quay lần thứ hai   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Cứ đẩy tiếp vào giữa cuộn rồi giữ yên. Ơ, kim lại về không. Mình rút nam châm ra nhé. Đầu đỏ vừa đến vạch, chụp. Bạn nhìn hai bức ảnh này xem. Đầu đỏ nằm đúng một chỗ, cuộn dây cũng chẳng xê dịch. Còn hai cái kim thì lại chỉ về hai phía.
+**Kiến thức:** Từ thông gần như cố định khi dừng. Tại vạch, hai chuyển động sinh hai dấu suất điện động đối nhau. [1,2]
+**Hình ảnh & chuyển động:** Không đi xuyên hết cuộn. Dừng ở giữa đủ lâu. Lượt rút qua vạch hướng sang trái, ghép hai ảnh trùng đúng trục.
+
+### Khung 04 — Bức thứ ba   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Vẫn còn một bạn chọn kim nằm giữa. Mình chiều bạn luôn. Đặt nam châm vào đúng vạch ấy, buông tay, chờ kim đứng yên. Chụp. Đủ cả ba đáp án rồi. Thế cái điện kế thấy được điều gì mà mình nhìn chằm chằm vào một tấm ảnh lại không thấy? Thử lật sang tấm ngay trước nó nhé.
+**Kiến thức:** Ba trạng thái khác nhau tại cùng một vị trí khi mạch không đổi. [1,2]
+**Hình ảnh & chuyển động:** Ghép ảnh thứ ba. Chồng khít ba đầu nam châm rồi che mặt đồng hồ. Kéo xuống một hàng ảnh sớm hơn.
+
+### Khung 05 — Hai tấm liền nhau   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Bạn tưởng tượng căng một lớp màng mỏng trong lòng một vòng dây. Mình vẽ vài đường xanh để hình dung từ trường xuyên qua màng. Lúc đầu đỏ tiến lại gần, phần xuyên qua tăng lên. Rút ra, nó giảm đi. Còn khi mình buông tay, các đường vẫn xuyên qua màng đấy. Chỉ có điều, hai ảnh liên tiếp giống hệt nhau.
+**Kiến thức:** Đường sức là cách biểu diễn từ thông có hướng qua một mặt, không phải vật chất đi xuyên. [1,2]
+**Hình ảnh & chuyển động:** Đánh dấu cùng mặt, cùng hướng pháp tuyến ở cả ba phim. Một phía trục. Ghép hai thời điểm từng phim, dùng dải màu theo mật độ.
+
+### Khung 06 — Bấm giờ   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Phần từ trường xuyên qua mặt vòng dây mà mình vừa so gọi là từ thông. Từ thông thay đổi thì giữa hai đầu cuộn xuất hiện điện áp cảm ứng. Thử đi từ vạch xa đến vạch gần trong hai giây. Làm lại đúng quãng ấy trong nửa giây. Lần nào từ thông thay đổi nhiều hơn? Bằng nhau bạn ạ.
+**Kiến thức:** Hai đầu cùng vị trí và hướng nên độ biến thiên từ thông bằng nhau, so suất điện động. [1]
+**Hình ảnh & chuyển động:** Vẽ hai vạch ở cùng phía, chia đôi hai lượt cùng trục. Giữ hai vạch trên cả hai hình. Đóng băng lúc tới đích.
+
+### Khung 07 — Nhanh gấp bốn   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Cùng một thay đổi mà thời gian chỉ còn một phần tư. Thế là điện áp cảm ứng trung bình lớn gấp bốn lần. Đó là điều định luật Faraday cho mình biết. Nhưng bạn thử tháo một đầu dây khỏi điện kế rồi đẩy nam châm vào xem. Điện áp vẫn có thể xuất hiện. Kim đứng im. Vì sao nhỉ?
+**Kiến thức:** Tỉ số độ lớn suất điện động trung bình, cùng cuộn, thay đổi đơn điệu. Không dùng góc kim làm tỉ số. [1,2]
+**Hình ảnh & chuyển động:** Hiện ΔΦ giống nhau, thanh thời gian 2 giây và 0,5 giây. Đặt ×4 trên ký hiệu điện áp trung bình. Phóng đầu dây hở.
+
+### Khung 08 — Cho mình thêm một ảnh   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Dòng điện cần đường về. Nối đầu dây lại nhé. Lần này mình kẹp chặt nam châm ngay trên vạch. Bạn xoay nghiêng cuộn dây để phần từ trường xuyên qua nó giảm đi. Kim lại lệch kìa. Nào, mình che kim lần nữa. Giờ muốn đoán, bạn sẽ xin mình thứ gì? Đúng rồi. Cho xem thêm tấm ảnh ngay trước đó!
+**Kiến thức:** Dòng cảm ứng trong vòng kín do từ thông thay đổi. Xoay làm giảm từ thông, giữ dây nối không tạo thêm vòng hữu hiệu. [1,2]
+**Hình ảnh & chuyển động:** Giữ cố định cực hướng cuộn. Xoay quanh đường kính đứng. Tấm cuối quay lại đúng câu đố đầu, kéo ra ảnh ngay trước lúc chụp.
+
+## Bảng nguồn
+
+[1] Arizona State University, Induction coil with magnet, galvanometer · Điện kế, thay đổi từ thông và tốc độ thay đổi. Hai khoảng thời gian là ví dụ tính của video.
+https://pirt.asu.edu/demos/5K10.20
+
+[2] Carnegie Mellon University, Faraday’s Law and Lenz’s Law · Các cách làm thay đổi từ thông qua cuộn dây kín.
+https://research.phys.cmu.edu/physdemos/home/faradays-law-and-lenzs-law/
+
+[3] UCF OpenStax, Faraday’s Law, mục 13.1. Thay đổi từ thông và suất điện động trung bình.
+https://pressbooks.online.ucf.edu/osuniversityphysics2/chapter/faradays-law/

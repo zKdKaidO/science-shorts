@@ -1,0 +1,84 @@
+# Chiếc loa chỉ biết thụt ra thụt vào, sao nói được cả câu? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 143.7 giây · 8 khung · 489 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Miệng loa không tròn môi, sao phát được chữ ô?
+**Góc 2:** Không khí có phải đi từ loa đến tận tai?
+**Góc 3:** Một cuộn dây rung đủ lớn để nghe bằng cách nào?
+**Mở 1:** Bạn thử nói theo mình nhé. A. Ô. Để ý môi bạn lúc chuyển từ a sang ô xem.
+**Mở 2:** Bạn có thể nhận ra giọng mình bằng một tờ giấy rung không?
+**Mở 3:** Đi theo một chấm không khí trước loa thì bao giờ tới được tai?
+**Chọn mở:** 1
+**Lý do chọn:** Động tác tròn môi dễ thử và lập tức mâu thuẫn với vành loa. Hai cách kia chưa cho mục tiêu là phân biệt lời.
+**Từ điều đã biết:** Đổi nguyên âm bằng cách thay hình dạng miệng, nghe được hai âm dù giữ cùng cao độ.
+**Mạch thắc mắc:** Miệng loa → làm bộ phận tiến lùi → gắn màng → nén giãn → bám một phần khí → so hai dạng dao động → nghe lại.
+**Thử đổi điều kiện:** Giữ cao độ gần giống nhau, đổi nguyên âm. So tín hiệu đầu vào với chuyển động khi màng chạm giới hạn.
+**Điều kiện và giới hạn:** Loa điện động cuộn dây, xét trong dải làm việc và biên độ nhỏ. Hình dạng sóng mang tính minh họa, không gán số tần số cho giọng thu. Phần tử khí đại diện chuyển động có trật tự, bỏ qua chuyển động nhiệt.
+
+**Thẩm định độc lập, người xem — Đạt.** “Nhưng cái miệng loa cứ tròn xoe từ đầu tới cuối.” Tiếng a và ô ai cũng tự thử được. Tấm lưới tách ra dẫn ngay vào cơ chế.
+**Thẩm định độc lập, học sinh — Đạt.** “Còn chấm vàng đâu rồi?” Theo dõi một phần tử khí giúp phân biệt chuyển động dao động với sự lan truyền âm.
+**Thẩm định độc lập, khoa học — Đạt.** “Khi đổi hình dạng miệng, bạn làm nổi bật những thành phần khác nhau.” Đã so vai trò cuộn dây và màng loa ở MIT, Drexel cùng cộng hưởng ở UNSW. Cần giữ cùng chu kỳ cơ bản trên hai đường nguyên âm, thay trọng số các họa âm.
+
+### Khung 01 — Tròn môi   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bạn thử nói theo mình nhé. A. Ô. Để ý môi bạn lúc chuyển từ a sang ô xem. Môi tròn lại đúng không? Giờ mình phát lại hai tiếng ấy qua cái loa này. A. Ô. Bạn vẫn phân biệt được hai tiếng. Nhưng cái miệng loa cứ tròn xoe từ đầu tới cuối. Nó đổi cái gì vậy?
+**Kiến thức:** Nguyên âm có thể phân biệt ở cùng cao độ nhờ khác biệt phổ. [3,4]
+**Hình ảnh & chuyển động:** Hai hình miệng và màng loa cùng kích thước. Môi đổi từ mở rộng sang tròn, vành loa đứng yên. Thể hiện bằng cặp âm trong lời đọc.
+
+### Khung 02 — Làm một cái loa   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình tháo tấm lưới phía trước. Bạn giữ hộ mình cái màng hình nón này đã. Nó rất nhẹ. Ở phía sau có một cuộn dây đồng nhỏ và một bộ nam châm. Nhìn gần nhé. Giữa cái lõi ở chính giữa và vòng kim loại ở ngoài có một khe tròn. Mình luồn cuộn dây vào đúng khe ấy.
+**Kiến thức:** Cấu trúc cực từ, khe từ, cuộn dây và màng. [1]
+**Hình ảnh & chuyển động:** Tháo lưới theo trục. Cắt bổ một góc, vẽ rõ trụ giữa và vành ngoài. Cuộn đồng lồng quanh trụ, còn khe hở.
+
+### Khung 03 — Tiến được rồi   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Trong khe có từ trường. Cho dòng điện chạy qua, các đoạn dây quanh vòng cùng được đẩy về phía trước. Bạn thử đổi chiều dòng điện xem. Cuộn dây lùi rồi. Thay vì ngồi đảo đi đảo lại bằng tay, mình cho tín hiệu điện của đoạn ghi âm điều khiển dòng điện này. Vậy là có thứ biết tiến lùi rồi đấy.
+**Kiến thức:** Từ trường theo bán kính, lực dọc trục đổi chiều khi dòng đảo. [1,2]
+**Hình ảnh & chuyển động:** Giữ từ trường hướng xuyên khe. Hai đoạn đối diện có dòng và trường ngược nhau từng cặp, lực cùng hướng. Cận mũi tên lực trên cuộn.
+
+### Khung 04 — Thiếu cái màng   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Nhưng một cuộn dây bé tí đẩy được bao nhiêu không khí? Trả mình cái màng lúc nãy nhé. Mình gắn đầu nhỏ của màng vào cuộn dây. Mép ngoài treo vào khung qua một vành mềm. Bạn nhìn nghiêng đi. Bây giờ chỉ cần cuộn dây nhích một chút, cả một mặt rộng trước loa cũng nhích theo.
+**Kiến thức:** Vành treo cho phép chuyển động và bộ định tâm hỗ trợ đưa cụm chuyển động về vị trí nghỉ. [1,2]
+**Hình ảnh & chuyển động:** Ghép đỉnh nón vào ống dây, thêm gân nhún ở mép và nhện đỡ sau. Vành cứng đứng yên. Mặt nón tiến lùi cùng cuộn.
+
+### Khung 05 — Gửi một cái đẩy   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Để mình tô vàng một chút không khí sát màng loa. Màng tiến ra, không khí phía trước bị dồn lại, ép phần kế bên. Phần kế bên lại ép phần tiếp theo. Màng lùi vào, không khí ở trước màng thưa ra. Cứ thế, những vùng nén và giãn nối đuôi nhau đi tới tai bạn. Còn chấm vàng đâu rồi?
+**Kiến thức:** Sóng âm dọc trong không khí. [3]
+**Hình ảnh & chuyển động:** Nhìn cạnh màng ở bên trái, tai ở bên phải. Dùng một cụm chấm vàng nhỏ và hai dấu mốc mờ. Vùng mật độ cao đi sang phải.
+
+### Khung 06 — Chấm vàng ở lại   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Vẫn ở gần cái loa. Nó chỉ lắc tới lắc lui quanh chỗ cũ. Thứ đi xa được là những lần nén rồi giãn ấy. Nếu màng lặp đi lặp lại một dao động đơn giản bốn trăm bốn mươi lần mỗi giây, mình nghe được nốt la. Nhưng bạn thử ngân hai tiếng a và ô cùng một độ cao xem.
+**Kiến thức:** 440 Hz minh họa âm đơn tần. Không nhận là tần số giọng. [3,4]
+**Hình ảnh & chuyển động:** Phóng chấm vàng cạnh cùng hai mốc rồi kéo ra tới tai. Vẽ sóng sin 440 Hz trên tờ giấy cạnh loa. Không cần nhạc.
+
+### Khung 07 — Bên trong một nhịp   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Cùng cao độ, một nhịp vẫn dài chừng ấy. Mình phóng to riêng một nhịp thôi nhé. Ở tiếng a, đường cong nhấp nhô thế này. Qua tiếng ô, những chỗ nhấp nhô bên trong đã khác. Vì trong giọng bạn còn nhiều thành phần âm cao hơn. Khi đổi hình dạng miệng, bạn làm nổi bật những thành phần khác nhau.
+**Kiến thức:** Tần số cơ bản và phân bố họa âm, cộng hưởng đường phát âm. [4]
+**Hình ảnh & chuyển động:** So hai chu kỳ cùng bề ngang bằng hình tổng hợp, không gán biểu đồ đo. Tô đậm nét phụ khác nhau trong từng chu kỳ.
+
+### Khung 08 — Cái miệng vẫn tròn   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Đến lượt cái loa, nó chỉ cần đẩy không khí theo được những thay đổi tinh tế ấy. Nếu bắt màng đi xa quá mức nó đi được, âm có thể méo. Nghe lại nào. A. Ô. Môi mình đổi hình để tạo ra hai tiếng. Còn loa đổi cách rung của cùng một cái màng. Đấy, vẫn tròn xoe!
+**Kiến thức:** Độ trung thực bị hạn chế bởi hành trình. Nhấn khác biệt giữa tạo tiếng và tái tạo áp suất âm. [1,2,4]
+**Hình ảnh & chuyển động:** Cắt nghiêng cho thấy giới hạn gân nhún rồi quay lại chính diện. Giữ vành loa tròn ở cả hai âm cuối.
+
+## Bảng nguồn
+
+[1] MIT, How Speakers Work · Cấu tạo khe từ, màng nón và lực dọc trục.
+https://www.mit.edu/course/2/2.972/www/reports/speaker/speaker.html
+
+[2] Drexel University, Speaker Building · Hệ treo, cuộn dây và nam châm điện động.
+https://drexel.edu/~/media/Files/excite/SMT%20Plans%20and%20Worksheets/Speaker%20Building%20Handout.ashx?la=en#page=7
+
+[3] Johns Hopkins University, Sound Waves · Nén giãn lan truyền, dao động tại chỗ và sóng 440 Hz.
+https://www.ams.jhu.edu/dan-mathofmusic/sound-waves/
+
+[4] UNSW, Voice Acoustics, phần cộng hưởng thanh quản và đường phát âm · Nguyên âm qua các vùng tần số được tăng cường khác nhau.
+https://www.phys.unsw.edu.au/jw/voice.html

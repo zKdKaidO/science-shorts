@@ -1,0 +1,19 @@
+Cùng một lon nước, sao chỗ 24 độ, chỗ 73 độ?
+
+Cho bạn một chiếc camera nhiệt và hai lon giống hệt nhau. Một lon đựng nước nóng, vậy mà trên màn hình cả hai đều xanh. Một mẩu băng dính giúp tìm ra lon nóng bằng cách nào?
+
+Cùng thử với khối Leslie và nhìn xem chuyện gì xảy ra khi một ngón tay gập lại trước mặt kim loại bóng.
+
+Hai số trong tiêu đề được làm tròn từ kết quả camera báo trên cùng một lon trong thí nghiệm của FLIR. Tình huống hai lon trên bàn được vẽ lại để giải thích cơ chế.
+
+Nguồn tham khảo
+FLIR · Phép đo hai lon và băng dính
+https://www.flir.com/en-ca/discover/rd-science/use-low-cost-materials-to-increase-target-emissivity/
+FLIR · Độ phát xạ và phản xạ
+https://www.flir.com/en-ca/discover/professional-tools/how-does-emissivity-affect-thermal-imaging/
+Đại học Iowa · Khối Leslie chứa nước nóng
+https://instructional-resources.physics.uiowa.edu/4b4030-leslies-cube
+Oberlin College · So sánh các mặt sơn
+https://www2.oberlin.edu/physics/catalog/demonstrations/thermo/lesliecube.html
+
+#VatLy12 #KhoaHoc #Shorts

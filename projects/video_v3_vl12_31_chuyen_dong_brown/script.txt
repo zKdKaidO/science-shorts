@@ -1,0 +1,78 @@
+# Dừng cả đám khói lại, sao từng chấm vẫn cứ chạy? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.1 giây · 8 khung · 480 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Khóa chuyển động của cả đám thì từng hạt có ngừng?
+**Góc 2:** Chấm sáng dưới kính có phải một phân tử khí?
+**Góc 3:** Một nét zigzag bỏ sót bao nhiêu lần đổi hướng?
+**Mở 1:** Bạn kéo khung hình sang phải giúp mình một chút. Từ từ thôi.
+**Mở 2:** Bạn từng nhìn thấy một phân tử không khí bao giờ chưa?
+**Mở 3:** Hạt khói này vừa đổi hướng mấy lần?
+**Chọn mở:** 1
+**Lý do chọn:** Dịch khung hình khiến khán giả phải tự tìm một vận tốc chung. Câu hai dễ dẫn tới hiểu lầm về kính. Câu ba cần biết mốc thời gian.
+**Từ điều đã biết:** Ngồi cùng tốc độ với xe bên cạnh có cảm giác xe ấy đứng yên.
+**Mạch thắc mắc:** Đuổi đám sao nhỏ → nhận ra hạt khói → đo vị trí → khử trôi → phân tử đẩy lệch → thử thêm mốc.
+**Thử đổi điều kiện:** Ghi thêm các vị trí nằm giữa hai lần chụp.
+**Điều kiện và giới hạn:** Minh họa một trường nhìn hẹp, thành phần trôi chung gần đều. Bỏ vận tốc trung bình chưa loại hết mọi dòng cục bộ. Khoảng lấy mẫu tự chọn. Không chỉ cách tạo hay hít khói.
+
+**Thẩm định độc lập, người xem — Đạt.** “Đây là kính hiển vi.” Mở rộng góc máy trả lời trò đoán đám sao ngay sau thao tác giữ ảnh. Đường bút chì tạo được phép thử khác ở cuối.
+**Thẩm định độc lập, học sinh — Đạt.** “Chấm này lệch lên. Chấm kia lại lệch xuống.” Cặp dấu trên xe chạy song hành tách chuyển động trôi chung khỏi dao động riêng, không cần học trước từ chuyên môn.
+**Thẩm định độc lập, khoa học — Đạt.** “trôi trung bình của đám khói” đúng với thành phần đối lưu chồng lên dao động trong thí nghiệm Harvard. Đường nối thưa không đo đủ quỹ đạo, các điểm bổ sung cần dùng cùng lượt lấy mẫu.
+
+### Khung 01 — Đuổi theo đám sao   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bạn kéo khung hình sang phải giúp mình một chút. Từ từ thôi. Đấy, giữ cho đám sao này nằm giữa màn hình nhé. Sao lạ vậy? Cả đám gần như đứng im rồi, mà cái chấm sáng mình khoanh tròn cứ chạy lung tung. Bạn có cách nào giữ cho cả đám cùng đứng yên được không?
+**Kiến thức:** Chuyển động chung và chuyển động tương đối trong trường nhìn. [1]
+**Hình ảnh & chuyển động:** Đốm đỏ li ti trên nền đen. Dịch cửa sổ quan sát theo tâm đám. Vòng vàng bám một chấm.
+
+### Khung 02 — Đổi đầu kính   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Lùi ra xa một chút xem mình đang ngắm trời ở đâu nào. Đây là kính hiển vi. Phía dưới có một hộp nhỏ chứa chút khói. Người ta chiếu sáng từ bên hông, mình nhìn từ phía trên. Ánh sáng gặp hạt khói, một phần hắt về phía ống kính. Mỗi ngôi sao lúc nãy chính là một hạt khói.
+**Kiến thức:** Buồng quan sát Harvard chiếu ngang, quan sát qua cửa trên. [1]
+**Hình ảnh & chuyển động:** Rút từ trường nhìn tròn ra kính và hộp kín. Một đường sáng đổi hướng vào vật kính, trở về hạt đã khoanh.
+
+### Khung 03 — Bút chì và giấy kính   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Hạt này lớn hơn hẳn một phân tử không khí. Thế mà lát nữa, nhờ nó mình sẽ biết những phân tử không khí quanh nó đang làm gì. Bạn đặt một tờ giấy trong lên màn hình nhé. Cứ mỗi phần mười giây, mình dừng hình, bạn chấm một chấm ngay giữa hạt sáng.
+**Kiến thức:** Lấy mẫu minh họa theo thời gian, không quy số đo cho nguồn Harvard. [1]
+**Hình ảnh & chuyển động:** Giữ máy theo phòng trong đoạn ghi mẫu. Chồng giấy trong theo hệ trục cố định, đánh dấu ở mỗi bước.
+
+### Khung 04 — Một nét chì chạy sang phải   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Nối lại xem. Đường chì ngoằn ngoèo, nhưng có vẻ đang đi dần sang phải. Hay trong hộp có một luồng không khí đang đẩy hạt khói trôi đi? Muốn biết, mình đổi bút màu, theo dõi thêm cả đám hạt ngay bên cạnh. Đúng là tính chung cả đám, chúng đang trôi sang phải đấy.
+**Kiến thức:** Đối lưu có thể chồng lên chuyển động Brown. [1]
+**Hình ảnh & chuyển động:** Tạo vệt của nhiều hạt. Chỉ mũi tên trôi trung bình ngắn hơn độ dài các quỹ đạo cộng lại.
+
+### Khung 05 — Ngồi lên chuyến xe   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Giống như lúc bạn ngồi trên xe buýt, nhìn qua cửa sổ thấy một chiếc xe khác chạy song song, vừa khéo cùng tốc độ. Tự nhiên trông nó như đứng lại. Mình cũng cho khung hình chạy cùng chiều, cùng tốc độ trôi trung bình của đám khói. Giờ bạn nhìn hai chấm sát nhau này nhé.
+**Kiến thức:** Đổi hệ quy chiếu loại phần trôi chung. [1]
+**Hình ảnh & chuyển động:** Hai cửa sổ xe song hành biến thành hai lớp mốc. Trừ véc tơ trung bình khỏi mỗi đường.
+
+### Khung 06 — Kẻ đẩy vô hình   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Chấm này lệch lên. Chấm kia lại lệch xuống. Luồng khí đẩy cả đám cùng đi chỉ kể được một phần câu chuyện thôi. Giờ tưởng tượng mình bé bằng hạt khói này. Xung quanh, vô số phân tử không khí đang lao tới, đập vào mình từ đủ mọi phía. Bên trái đẩy sang, bên phải đẩy lại.
+**Kiến thức:** Phân tử khí truyền động lượng. Hình dung vi mô không ở độ phân giải kính thật. [1,2]
+**Hình ảnh & chuyển động:** Đóng băng chấm rồi mở một mặt cắt vẽ riêng, dùng hạt nhỏ hơn nhiều. Bật xung lực tại từng tiếp xúc.
+
+### Khung 07 — Bên nào thắng   `[75 tiếng · ~21.9 s]`
+
+**Voice:** Tính một lúc thật lâu, hai bên gần như hòa nhau. Nhưng nếu chỉ tính trong một khoảnh khắc rất ngắn thì sao? Chỉ cần bên trái đẩy nhỉnh hơn một chút, hạt khói đã có thể lệch sang phải. Một lát sau, bên dưới lại thắng. Cứ đổi bên bất chợt như thế, hạt khói rung rinh mãi. Đó là chuyển động Brown. Hạt bên cạnh lại bị một nhóm phân tử khác đẩy.
+**Kiến thức:** Thành phần ngẫu nhiên có trung bình gần 0 khi không có lực ưu tiên. [1,2]
+**Hình ảnh & chuyển động:** Hai cụm mũi tên ngắn thay đổi nhanh, giữ từ hai phía vuông góc. Trở lại vệt chì.
+
+### Khung 08 — Nét thẳng biến mất   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bạn nhìn đoạn thẳng giữa hai chấm chì lúc đầu nhé. Mình thả chậm, dừng thêm ở mấy chỗ giữa hai lần chụp. Bạn chấm tiếp đi. Đường thẳng biến đâu mất rồi? Hóa ra đấy là chỗ tay mình kẻ thẳng. Còn hạt khói, ngay giữa hai lần mình nhìn, đã kịp rẽ biết bao nhiêu lần.
+**Kiến thức:** Đoạn nối là nội suy. Dùng lại cùng quỹ đạo, thêm mẫu ở giữa hai lần ghi. [1]
+**Hình ảnh & chuyển động:** Giữ hai mốc, phóng một đoạn. Làm lộ các điểm xen kẽ vốn có và thay nét thẳng bằng đường chi tiết hơn.
+
+## Bảng nguồn
+
+[1] Harvard Natural Sciences Lecture Demonstrations, Brownian Motion of Smoke Particles. Hạt khói tán xạ ánh sáng, rung ngẫu nhiên và trôi theo đối lưu.
+https://sciencedemonstrations.fas.harvard.edu/presentations/brownian-motion-smoke-particles
+
+[2] OpenStax, University Physics 2, §2.2. Va chạm với thành bình, động năng tịnh tiến và tốc độ căn quân phương.
+https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed

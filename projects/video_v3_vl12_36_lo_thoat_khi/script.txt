@@ -1,0 +1,84 @@
+# Bình mất nhiều hạt hơn lại nhẹ đi ít hơn, cân có hỏng không? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 143.4 giây · 8 khung · 488 tiếng
+**Phong cách:** intuition-trap
+
+**Góc 1:** Tại sao máy đếm và cân bầu hai đội khác nhau?
+**Góc 2:** Lỗ như thế nào mới cho từng hạt bay qua độc lập?
+**Góc 3:** Đổi hạt khí thành viên bi có thấy ngay đáp án?
+**Mở 1:** Bạn trông cái máy đếm giúp mình nhé. Mình trông cái cân.
+**Mở 2:** Lỗ trên hai bình to bằng nhau, khí nào thoát nhanh hơn?
+**Mở 3:** Một trăm hạt có nặng hơn ba trăm hạt được không?
+**Chọn mở:** 1
+**Lý do chọn:** Chia việc để cùng giám sát một lần mở đồng thời. Câu hai mơ hồ về đại lượng. Câu ba tiết lộ cách giải quá sớm.
+**Từ điều đã biết:** Đếm số viên bi và cân tổng khối lượng có thể cho hai thứ tự khác nhau.
+**Mạch thắc mắc:** Hai máy chọn hai bên → lỗ cực nhỏ → đếm cơ hội → tốc độ → quy về bi cùng khối lượng → cân lại.
+**Thử đổi điều kiện:** Thay hai đầu đo bằng cùng một loại và phân biệt khi lỗ lớn.
+**Điều kiện và giới hạn:** So giá trị kỳ vọng ban đầu của hai khí lý tưởng đơn nguyên tử có cùng p, T, V. Màng mỏng, hai lỗ bằng nhau và nhỏ hơn nhiều so với quãng đường tự do trung bình của mỗi khí. Ngoài chân không. Cân biểu diễn khối lượng mất sau khi khép cửa, tránh lực giật.
+
+**Thẩm định độc lập, người xem — Đạt.** “Bạn trông cái máy đếm giúp mình nhé. Mình trông cái cân.” Tách hai vai rõ ngay đầu rồi đổi vai, trả được cả hai đáp án.
+**Thẩm định độc lập, học sinh — Đạt.** “Một trăm viên tím đổi được cả nghìn viên vàng.” Quy đổi viên nặng và viên nhẹ cho thấy chiều thắng đảo khi đổi đại lượng. Không gán tỉ số trung bình cho từng lần ngẫu nhiên.
+**Thẩm định độc lập, khoa học — Đạt.** “chỉ hé hai lỗ cực nhỏ trong chốc lát thôi” giữ đúng giới hạn ban đầu. Với hai lỗ như nhau trong chế độ thoát phân tử và NIST cho 39,948 và 4,002602, tỉ số số hạt He/Ar ≈ 3,16 còn khối lượng Ar/He cũng ≈ 3,16.
+
+### Khung 01 — Chia nhau coi máy   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Bạn trông cái máy đếm giúp mình nhé. Mình trông cái cân. Bên trái là bình helium, bên phải là bình argon. Cứ hạt nào thoát ra ngoài, máy của bạn nhảy thêm một số. Hai cái cân của mình thì ghi lại mỗi bình mất bao nhiêu gam. Thử xem hai đứa mình có cùng chỉ vào một bình không nhé.
+**Kiến thức:** So số hạt và khối lượng thoát trong cùng lúc đầu. [1,2]
+**Hình ảnh & chuyển động:** Bình vàng và tím trên hai cân trong buồng chân không. Hai máy đếm cùng màu với bình, đặt cạnh đường ra.
+
+### Khung 02 — Hai người chỉ hai hướng   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Cùng cỡ bình, cùng áp suất, cùng nhiệt độ. Mình mở hai cái cửa bé xíu cùng lúc. Đóng lại. Nào, bên nào mất khí nhanh hơn? Bạn chỉ bên trái à? Mình lại chỉ bên phải. Số hạt bên trái đi ra nhiều hơn hẳn, mà bình phải lại nhẹ đi nhiều hơn. Tua chậm ngay chỗ hai cái cửa xem.
+**Kiến thức:** Xét kỳ vọng trong khoảng ngắn, áp suất chưa giảm đáng kể. [1,2]
+**Hình ảnh & chuyển động:** Ảnh dừng bộ đếm và chênh lệch khối lượng. Chỉ sau khi đóng mới đọc cân.
+
+### Khung 03 — Cửa sổ tí hon   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Đây là một cái lỗ trên một vách rất mỏng. Ngoài kia là chân không. Trong bình, hạt khí bay một đoạn rồi va vào hạt khác, đổi hướng, lại bay tiếp. Mình đo nhiều đoạn như thế, lấy chiều dài trung bình. Hai cái lỗ của mình rộng bằng nhau và còn nhỏ hơn chiều dài ấy rất nhiều.
+**Kiến thức:** Quãng đường tự do trung bình lớn hơn nhiều so với đường kính lỗ. [2]
+**Hình ảnh & chuyển động:** Đường gấp khúc có độ dài khác nhau. Gộp thành đại diện dài hơn đường kính lỗ, độ lớn hạt vẫn nhỏ hơn lỗ.
+
+### Khung 04 — Ai tìm thấy lối ra   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Thành thử hạt nào đang bay trúng cửa thì gần như cứ thế đi thẳng ra ngoài. Muốn gặp cửa nhiều lần, có hai cách. Một là nhét nhiều hạt hơn vào cùng một khoảng. Chuyện này hai bên hòa, vì áp suất và nhiệt độ ban đầu như nhau. Cách thứ hai, cho hạt bay nhanh hơn.
+**Kiến thức:** Thông lượng bằng một phần tư mật độ hạt nhân tốc độ trung bình. [2]
+**Hình ảnh & chuyển động:** Ô mẫu cùng thể tích trong mỗi bình có mật độ tương đương. Nháy sáng ngay lúc qua lỗ, không hút hạt về phía cửa.
+
+### Khung 05 — Đội vàng vượt lên   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Một nguyên tử argon nặng gần bằng mười nguyên tử helium. Cùng nhiệt độ, hạt nhẹ hơn chạy nhanh hơn về trung bình. Bay nhanh hơn thì trong cùng một giây chúng gặp vách nhiều lần hơn. Đội helium vì thế có nhiều cơ hội gặp cửa hơn. Định luật Graham cho biết lợi thế ấy là căn bậc hai của mười lần, khoảng ba phẩy mười sáu lần.
+**Kiến thức:** √(39,948/4,002602) ≈ 3,16. [1,3,4]
+**Hình ảnh & chuyển động:** Giữ hai ô, tăng tốc độ vàng. Tách hai hạt lên bàn cân quy đổi mười chấm vàng, chưa so khối lượng mất.
+
+### Khung 06 — Đổ hạt ra khay   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Cứ tính trung bình, trong lúc bên argon lọt ra một trăm hạt thì bên helium lọt ra khoảng ba trăm mười sáu hạt. Máy đếm của bạn đúng rồi. Giờ mình lấy một khay bi vàng tượng trưng cho helium, một khay bi tím tượng trưng cho argon. Bạn nhớ mỗi viên tím nặng bằng mấy viên vàng không?
+**Kiến thức:** Số chuẩn hóa theo kỳ vọng. Hạt bi đại diện khối lượng, không là phép cân 100 nguyên tử. [1,3,4]
+**Hình ảnh & chuyển động:** Hai khay 100 và 316 chấm ở hai vị trí ban đầu. Chọn một viên tím và nhấc lên.
+
+### Khung 07 — Đổi ra cùng loại bi   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Mười viên. Vậy cứ lấy một viên tím ra thì bỏ vào mười viên vàng. Một trăm viên tím đổi được cả nghìn viên vàng. Đặt lên cân nào. Bên trái ba trăm mười sáu. Bên phải một nghìn. Cùng khoảng thời gian ngắn ấy, bình argon mất khối lượng nhanh gấp khoảng ba phẩy hai lần!
+**Kiến thức:** 1000/316 ≈ 3,16, lấy tròn một chữ số thập phân. [1,3,4]
+**Hình ảnh & chuyển động:** Trải mười viên một nhóm. Kim cân so lượng đã mất nghiêng phải, giữ nhãn khối lượng mất.
+
+### Khung 08 — Đổi việc cho nhau   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Giờ đổi chỗ nhé. Bạn trông cân, mình đếm hạt. Làm lại từ đầu với hai bình như cũ. Lần này bạn sẽ chỉ bên nào? Bên phải. Còn mình chỉ bên trái. Cả hai cùng đúng. Nhớ là mình chỉ hé hai lỗ cực nhỏ trong chốc lát thôi. Mở toang cả nắp ra thì cuộc đua khác rồi.
+**Kiến thức:** Không áp dụng tỷ số trên cho dòng chảy tập thể qua miệng lớn. [2]
+**Hình ảnh & chuyển động:** Tua ngược về bình đầy, đổi màu găng tay của hai người. Hai đầu ngón chỉ ngược như dự đoán, trở về cái cửa tí hon.
+
+## Bảng nguồn
+
+[1] OpenStax, Chemistry 2e, §9.4. Định luật Graham cho tốc độ thoát tính theo số hạt.
+https://openstax.org/books/chemistry-2e/pages/9-4-effusion-and-diffusion-of-gases
+
+[2] Johns Hopkins University, tài liệu thí nghiệm dòng phân tử. Thông lượng qua lỗ nhỏ so với quãng đường tự do trung bình.
+https://pages.jh.edu/chem/fairbr/teach/Exp%202.pdf#page=3
+
+[3] NIST Chemistry WebBook, nguyên tử helium có nguyên tử khối 4,002602.
+https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440597
+
+[4] NIST Chemistry WebBook, nguyên tử argon có nguyên tử khối xấp xỉ 39,95.
+https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440371

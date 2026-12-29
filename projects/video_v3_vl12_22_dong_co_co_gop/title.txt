@@ -1,0 +1,11 @@
+Quạt chỉ quay được một đoạn, hai nửa vòng đồng cứu nó thế nào?
+
+Cùng lắp một động cơ nhỏ. Hai lực đã đủ làm trục quay, nhưng chỉ một lúc sau lại cùng nhau hãm trục. Hai mảnh đồng trên trục giải quyết đúng chỗ ấy.
+
+Nguồn tham khảo
+Rice University, The DC Motor
+https://www.ece.rice.edu/~jdw/435/book/ch8.pdf
+University of Michigan, EECS461 Lecture 5
+https://www.eecs.umich.edu/courses/eecs461/lecture/Lecture5.pdf
+
+#VatLy12 #KhoaHoc #Shorts

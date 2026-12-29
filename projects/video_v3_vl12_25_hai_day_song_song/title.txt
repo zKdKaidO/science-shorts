@@ -1,0 +1,13 @@
+Đảo một công tắc thì hai dây đẩy nhau. Đảo cả hai thì sao?
+
+Bạn giữ công tắc đỏ, mình giữ công tắc xanh. Hai dây hút nhau rồi đẩy nhau theo đúng hai lần gạt. Thử đổi chiều cả hai dòng, sau đó thu hẹp khoảng cách giữa hai dây.
+
+Nguồn tham khảo
+Washington State University, Ampère’s Force Law
+https://wpcdn.web.wsu.edu/wp-labs/uploads/sites/946/2016/05/Lecture_2-3_Amperes-force-law.pdf
+University of Texas at Austin, Forces on Current in Wires
+https://lecturedemos.ph.utexas.edu/demo/232
+OpenStax, University Physics II, mục 12.3 tại UCF
+https://pressbooks.online.ucf.edu/osuniversityphysics2/chapter/magnetic-force-between-two-parallel-currents/
+
+#VatLy12 #KhoaHoc #Shorts

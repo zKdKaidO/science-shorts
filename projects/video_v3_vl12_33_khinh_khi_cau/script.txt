@@ -1,0 +1,81 @@
+# Túi thủng một lỗ khổng lồ, sao vẫn nhấc được cả giỏ người? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.4 giây · 8 khung · 481 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Bỏ gì đi để cái giỏ chịu rời mặt đất?
+**Góc 2:** Tại sao túi mở miệng mà vẫn căng?
+**Góc 3:** Lấy cân nào cân phần không khí bị chiếm chỗ?
+**Mở 1:** Bạn ngồi vào cái giỏ này nhé. Mình lên sau.
+**Mở 2:** Khí nóng đi lên có kéo được cả cái giỏ theo không?
+**Mở 3:** Hai nghìn mét khối khí nóng chở được mấy người?
+**Chọn mở:** 1
+**Lý do chọn:** Đích là nâng giỏ. Câu hai dễ gợi động cơ phản lực, câu ba chưa nói về khối lượng thiết bị.
+**Từ điều đã biết:** Không khí thoát khỏi quả bóng căng làm bóng xẹp.
+**Mạch thắc mắc:** Giỏ còn chạm đất → tìm lỗ mở → khí ra bớt → đếm theo ô → cân cả túi → tính cả giỏ → thử giảm tải.
+**Thử đổi điều kiện:** Ở mốc cân bằng, bỏ một tải nhỏ trong ví dụ trên giấy.
+**Điều kiện và giới hạn:** Phép tính minh họa, không dùng lập tải bay. Khí coi là cùng thành phần, nhiệt độ trong và ngoài gần đều từng vùng, áp suất xấp xỉ nhau cùng cao độ, lấy khối lượng riêng ngoài tròn 1,2 kg/m³. Bỏ sức nổi của phần giỏ.
+
+**Thẩm định độc lập, người xem — Đạt.** “Hay lúc làm túi người ta quên may kín chỗ ấy rồi?” Gắn câu hỏi vào miệng túi và đối chiếu ngay bóng cao su. Khe sáng dưới giỏ cho thấy kết quả sau cùng.
+**Thẩm định độc lập, học sinh — Đạt.** “Thử để lại cái va li kia xem.” Người xem có thể phân biệt tải cần trừ khỏi sức nâng và thấy đúng lúc cân bằng thì chưa tự tăng độ cao.
+**Thẩm định độc lập, khoa học — Đạt.** “áp suất hai bên gần bằng nhau” hợp với phân tích miệng hở ở Lautrup và phương trình khí lý tưởng NASA. Hai ô 1,2 và 1 kg cho dư 400 kg tương đương trên 2.000 m³. Đây chỉ là số minh họa.
+
+### Khung 01 — Lỗ thủng trên đầu   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Bạn ngồi vào cái giỏ này nhé. Mình lên sau. Con khinh khí cầu đã căng tròn, mà sao giỏ vẫn nằm sát đất thế này? Bạn ngước lên thử xem. Ôi, ngay phía trên đầu có cả một cái lỗ to tướng! Hay lúc làm túi người ta quên may kín chỗ ấy rồi?
+**Kiến thức:** Miệng dưới mở là chi tiết của khinh khí cầu khí nóng. [1]
+**Hình ảnh & chuyển động:** Từ giỏ mây dưới đất ngước qua dây lên miệng vải, nhìn rõ vòng hở.
+
+### Khung 02 — Miệng để hở   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Thổi căng một quả bóng cao su rồi buông miệng ra. Xì một cái, bóng xẹp ngay. Vỏ cao su đang kéo vào, ép không khí ra ngoài. Còn cái túi vải này giống một cái bát úp ngược hơn. Khí nóng nhẹ hơn có xu hướng dồn lên phía trên. Miệng túi lại nằm ở dưới.
+**Kiến thức:** Khinh khí cầu vận hành với áp suất dư nhỏ, khí ấm có sức nổi trong khí lạnh hơn. [1,2]
+**Hình ảnh & chuyển động:** Bóng cao su co sát miệng, đổi sang đường cong bát úp vừa khớp mái túi, phân lớp theo màu.
+
+### Khung 03 — Thêm lửa, bớt khí   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình muốn cái giỏ bay lên. Thử làm nóng thêm đám khí trong túi nhé. Khí nóng lên thì muốn nở ra. Nhưng túi đã mở rộng gần hết cỡ rồi. Nhìn kỹ ngay cái miệng túi lúc nãy này. Một phần khí có thể đi ra ngoài. Vậy là chiếc túi vẫn to chừng ấy, mà bên trong lại nhẹ bớt.
+**Kiến thức:** Gần cố định p,V, n giảm khi T tăng. [1,3]
+**Hình ảnh & chuyển động:** Giữ viền căng tại chỗ. Một số chấm thoát phía dưới khi khí nóng lên, không vẽ luồng phụt làm lực đẩy.
+
+### Khung 04 — Hai ô cùng cỡ   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bạn lấy hai cái khung hình lập phương, mỗi chiều một mét. Mình đặt một khung vào trong túi, một khung ở ngoài, ngang nhau nhé. Do miệng túi hở, áp suất hai bên gần bằng nhau. Ở ngoài giả sử là ba trăm kelvin. Bên trong túi khí nóng hơn, ba trăm sáu mươi kelvin. Ô bên nào chứa nhiều khí hơn?
+**Kiến thức:** So hai mẫu cùng thể tích, p xấp xỉ nhau. [1,3]
+**Hình ảnh & chuyển động:** Hai lập phương cạnh 1 m cùng cao độ, một ô cắt vào vỏ và lùi gọn vào trong. Giữ màu.
+
+### Khung 05 — Sáu phần còn năm   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Ở cùng áp suất, khí càng nóng thì trong cùng một ô càng có ít phân tử. Bạn lấy ba trăm chia ba trăm sáu mươi. Được năm phần sáu. Cứ sáu phần khí ở ngoài thì ô bên trong chỉ có năm. Nếu ô ngoài chứa một ký hai trăm gam, ô trong còn đúng một ký. Mới nhẹ đi có hai trăm gam thôi à?
+**Kiến thức:** ρ trong/ρ ngoài ≈ 5/6. [1]
+**Hình ảnh & chuyển động:** Sáu cụm so với năm. Đặt khối chuẩn 200 g chỗ còn thiếu, không hiện cân thực.
+
+### Khung 06 — Ai nâng cả chiếc túi   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Giờ tưởng tượng lấy hết cái túi đi. Đúng chỗ ấy là một khối không khí ngoài trời khổng lồ. Phía dưới nó, áp suất nhỉnh hơn phía trên. Chênh lệch ấy tạo ra lực đẩy lên, vừa đủ đỡ trọng lượng khối khí này. Đặt cái túi về chỗ cũ, không khí xung quanh vẫn đẩy lên như vậy.
+**Kiến thức:** Nguyên lý Archimedes trong khí quyển gần tĩnh. [2]
+**Hình ảnh & chuyển động:** Giữ đường viền túi bằng nét đứt. Cho thấy mũi tên áp suất ép vào, tổng theo chiều lên.
+
+### Khung 07 — Quên cái giỏ   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mỗi mét khối bên trong nhẹ hơn hai trăm gam. Túi to hai nghìn mét khối thì dư ra sức nâng tương đương bốn trăm ký. Chở được bốn trăm ký người cơ à? Khoan, mình quên trừ cái giỏ. Rồi cả vỏ, thiết bị, nhiên liệu. Giả sử tất cả chỗ ấy đã mất hai trăm năm mươi ký.
+**Kiến thức:** Chênh lệch lực nổi và trọng lượng khí trong túi ≈ trọng lượng của 400 kg. [1,2]
+**Hình ảnh & chuyển động:** Một thanh cân sức nâng theo kg tương đương. Đưa từng khối tải vào giỏ, còn phần rỗng vừa 150.
+
+### Khung 08 — Chưa rời được mặt đất   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Còn một trăm năm mươi ký. Nếu hai đứa mình với hành lý vừa đúng chừng ấy, tổng sức nặng vừa bằng lực đẩy. Giờ bạn biết tại sao giỏ còn nằm dưới đất rồi đấy. Thử để lại cái va li kia xem. Nhẹ đi một chút. Nhìn dưới đáy giỏ kìa. Có khe sáng rồi!
+**Kiến thức:** Từ nghỉ cân bằng, giảm tải thì gia tốc đầu hướng lên, bỏ gió và lực neo. [2]
+**Hình ảnh & chuyển động:** Vali nằm lại trên cỏ, khe dưới giỏ dần mở. Kết bằng vòng vải vẫn để hở.
+
+## Bảng nguồn
+
+[1] B. Lautrup, Buoyancy, bản giảng Georgia Tech, Hot-air balloons. Miệng hở, khối lượng riêng và tỷ số nhiệt độ.
+https://cns.gatech.edu/~predrag/courses/PHYS-4421-04/lautrup/book/buoyancy.pdf#page=5
+
+[2] OpenStax, University Physics 1, §14.4. Trọng lượng lưu chất bị chiếm chỗ và điều kiện nổi.
+https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy
+
+[3] NASA Glenn, Equation of State. Quan hệ giữa áp suất, nhiệt độ tuyệt đối và thể tích của một lượng khí xác định.
+https://www.grc.nasa.gov/www/k-12/airplane/eqstat.html

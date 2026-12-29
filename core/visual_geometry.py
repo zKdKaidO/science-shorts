@@ -1,5 +1,6 @@
 """General geometry adapted from Visual Labs 02 and 03."""
 from functools import lru_cache
+from math import isfinite, sqrt
 import numpy as np
 from .ve_tay.phac import _catmull
 
@@ -49,15 +50,34 @@ def loft(profile,solid):
 def path(nodes):
     return _path(tuple(map(tuple,nodes))).copy()
 
+# Every curved segment has the same 22 sample positions. Keep de Casteljau's
+# operation order so animated edges land on exactly the same subpixels.
+_T = np.linspace(0, 1, 23)[1:, None]
+
 @lru_cache(512)
 def _path(nodes):
-    if not nodes or len(nodes[0])!=2 or any(len(q) not in (2,4,6) or not np.isfinite(q).all() for q in nodes):
+    if not nodes or len(nodes[0])!=2 or any(len(q) not in (2,4,6) or not all(map(isfinite, q)) for q in nodes):
         raise ValueError("Expected xy, then xy or quadratic/cubic controls")
-    pts=[nodes[0]]
+    curves = sum(len(q) > 2 for q in nodes)
+    if not curves:
+        return np.array(nodes, float)
+    pts = np.empty((len(nodes) + 21 * curves, 2), float)
+    pts[0] = nodes[0]
+    pos = 1
     for q in nodes[1:]:
-        if len(q)==2: pts.append(q)
-        else: pts.extend(bezier([pts[-1],*np.reshape(q,(-1,2))],np.linspace(0,1,23)[1:]))
-    return np.array(pts,float)
+        if len(q) == 2:
+            pts[pos] = q
+            pos += 1
+            continue
+        controls = np.asarray(q, float).reshape(-1, 2)
+        a = pts[pos-1] + (controls[0] - pts[pos-1]) * _T
+        b = controls[0] + (controls[1] - controls[0]) * _T
+        if len(q) == 6:
+            c = controls[1] + (controls[2] - controls[1]) * _T
+            a, b = a + (b-a)*_T, b + (c-b)*_T
+        pts[pos:pos+22] = a + (b-a)*_T
+        pos += 22
+    return pts
 
 def fill(nodes):
     return _fill(tuple(map(tuple,nodes))).copy()
@@ -65,7 +85,7 @@ def fill(nodes):
 @lru_cache(256)
 def _fill(nodes):
     # Even-odd scan conversion to trapezoids at vertex heights, cached per outline.
-    p=path(nodes)
+    p=_path(nodes)
     if len(p)<3: raise ValueError("Need three points")
     a,b=p,np.roll(p,-1,axis=0)
     h=np.unique(a[:,1])
@@ -74,10 +94,29 @@ def _fill(nodes):
     x,y=a[edges].T
     m=(b[edges,0]-x)/(b[edges,1]-y)
     order=np.lexsort((x+(ys[rows]-y)*m,rows))
-    def at(d):
-        yy=h[rows+d]
-        return np.stack([x+(yy-y)*m,yy],1)[order].reshape(-1,2,2)
-    return np.concatenate([at(0),at(1)],1)[:,[0,1,2,1,3,2]].reshape(-1,2)
+    # Write both edge endpoints into the final two triangles per trapezoid.
+    lo, hi = h[rows], h[rows+1]
+    corners = np.empty((len(rows), 2, 2))
+    corners[:,0,0] = x+(lo-y)*m
+    corners[:,0,1] = lo
+    corners[:,1,0] = x+(hi-y)*m
+    corners[:,1,1] = hi
+    return corners[order].reshape(-1,4,2)[:,[0,2,1,2,3,1]].reshape(-1,2)
+
+
+def _segment(start, end, width):
+    """Two-point scalar-width case of strip(), including its zero-length rule."""
+    x, y = map(float, start)
+    u, v = map(float, end)
+    w = float(width)
+    if w < 0 or not all(map(isfinite, (x, y, u, v, w))):
+        raise ValueError("Need finite xy points and nonnegative widths")
+    dx, dy = 2*(u-x), 2*(v-y)
+    norm = max(1e-7, sqrt(dx*dx + dy*dy))
+    nx, ny = -dy*w*.5/norm, dx*w*.5/norm
+    a, b = (x-nx,y-ny), (x+nx,y+ny)
+    c, d = (u-nx,v-ny), (u+nx,v+ny)
+    return np.array((a,b,c,b,d,c))
 
 def strip(p,width):
     p=np.asarray(p,float)

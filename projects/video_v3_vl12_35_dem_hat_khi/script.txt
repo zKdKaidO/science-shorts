@@ -1,0 +1,84 @@
+# Hai bình khí hòa nhau, sao một bên lại nặng gấp bảy? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 142.9 giây · 8 khung · 486 tiếng
+**Phong cách:** intuition-trap
+
+**Góc 1:** Đếm hạt và cân, đội thắng khác nhau thế nào?
+**Góc 2:** Đếm lại từng nguyên tử có đổi kết quả không?
+**Góc 3:** Có cách nào đếm thứ không thấy bằng mắt?
+**Mở 1:** Bạn giữ hộ mình ba tấm thẻ này. Một, hai và bảy.
+**Mở 2:** Cùng một lít, có chắc hai bên nhiều hạt như nhau?
+**Mở 3:** Bảy, hai hay một, bạn chọn tỷ số nào?
+**Chọn mở:** 1
+**Lý do chọn:** Ba thẻ có vai trò khác nhau và cùng quay lại cuối bài. Câu hai thiếu ràng buộc, câu ba có số nhưng thiếu đồ vật.
+**Từ điều đã biết:** Hai khay bằng nhau về số quả vẫn có thể nặng khác nhau.
+**Mạch thắc mắc:** Cân → khay trứng → bình khí → đếm mol → ghép cặp → cân từng hạt → đếm nguyên tử.
+**Thử đổi điều kiện:** Bỏ quy ước một phân tử tính một, chuyển sang đếm từng nguyên tử.
+**Điều kiện và giới hạn:** Hai khí gần lý tưởng, cùng V, p tuyệt đối, T. Đã trừ khối lượng vỏ bằng phép cân so với cùng bình được hút hết khí ở cùng môi trường. Mọi số làm tròn.
+
+**Thẩm định độc lập, người xem — Đạt.** “Một, hai và bảy.” Ba thẻ cho ba câu hỏi khác nhau. Thẻ số hai còn lại khiến người xem muốn đợi đến lúc đổi cách đếm.
+**Thẩm định độc lập, học sinh — Đạt.** “Một khay trứng cút, một khay trứng gà.” So từng ô gỡ được vì sao bằng số hạt mà khối lượng khác. Khi đếm nguyên tử, giữ nguyên cặp N₂.
+**Thẩm định độc lập, khoa học — Đạt.** “Một lít đổi ra một phần nghìn mét khối.” Đối chiếu OpenStax với NIST, khoảng 0,0401 mol cho 2,414 × 10²² hạt. Khối lượng xấp xỉ 0,16 g và 1,12 g, tỉ số đúng với giả thiết.
+
+### Khung 01 — Ba tấm thẻ   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Bạn giữ hộ mình ba tấm thẻ này. Một, hai và bảy. Mình có hai bình giống nhau, mỗi bình một lít. Bên trái chứa helium. Bên phải chứa nitơ. Đã trừ vỏ bình rồi nhé. Bạn nhìn cân đi. Riêng phần khí bên phải nặng gần gấp bảy lần bên trái. Đặt thẻ số bảy xuống đây nào.
+**Kiến thức:** So khối lượng hai khí ở điều kiện khung 3, đã trừ bì. [1,3,4]
+**Hình ảnh & chuyển động:** Hai bình trong giống nhau trên cân. Đặt thẻ 7 lên hình cân. Khung nhỏ ghi sẵn 100 kPa và 300 K trên mỗi đồng hồ.
+
+### Khung 02 — Mượn hai khay trứng   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bây giờ mình muốn đếm xem bình bên phải nhiều hạt gấp mấy lần bình bên trái. Có cần thêm một thẻ số bảy nữa không nhỉ? Bạn nhìn hai khay trứng này. Một khay trứng cút, một khay trứng gà. Cân lên lệch hẳn. Nhưng cứ đặt một quả vào từng ô thì khay nào cũng đủ mười hai quả.
+**Kiến thức:** Ví von cho sự tách biệt giữa số vật và khối lượng. [2]
+**Hình ảnh & chuyển động:** Hai khay cùng 12 lỗ. Lấp đầy, đối chiếu theo cột. Giữ hai bình ở mép bàn.
+
+### Khung 03 — Lỗ vô hình   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Phiền một cái là bình khí đâu có chia ô cho mình đếm. Đành nhờ hai cái đồng hồ trên nắp vậy. Nhiệt độ hai bên đều ba trăm kelvin. Áp suất tuyệt đối cùng một trăm kilôpascal. Thể tích cũng bằng nhau. Chỉ ba con số này thôi, mình có thể tính xem mỗi bên có bao nhiêu hạt.
+**Kiến thức:** Khí lý tưởng tuân theo pV = nRT. [1,2]
+**Hình ảnh & chuyển động:** Phóng mặt đồng hồ và dấu thể tích. Xếp bộ ba số ngang hàng giữa hai bình.
+
+### Khung 04 — Chia thành từng nhóm   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Mình gom hạt thành từng nhóm to bằng nhau gọi là mol. Muốn tìm số mol, lấy áp suất nhân thể tích, rồi chia cho nhiệt độ tuyệt đối và chia cho một hằng số chung. Bạn thử điền số cho bình bên trái nhé. Một lít đổi ra một phần nghìn mét khối. Tính ra khoảng không phẩy không bốn mol.
+**Kiến thức:** n = 100000 × 0,001/(8,314 × 300) ≈ 0,04009 mol. [2]
+**Hình ảnh & chuyển động:** Thay số đúng đơn vị vào một phép tính, lộ giá trị 0,0401.
+
+### Khung 05 — Đổi chỗ hai bình   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bây giờ đổi sang bình bên phải. Có số nào trong phép tính phải thay không? Chẳng có số nào cả. Mỗi bên chứa chừng hai phẩy bốn nhân mười mũ hai mươi hai hạt. Từng ấy hạt bên này ghép đôi vừa hết với bên kia. Đấy là ý của định luật Avogadro. Thẻ số một có chỗ rồi nhé.
+**Kiến thức:** N = nNₐ ≈ 2,41 × 10²². Cùng p, V, T ở giới hạn lý tưởng. [1,2]
+**Hình ảnh & chuyển động:** Các ô số không đổi khi thay bình. Hiện một nhúm đại diện ghép từng hàng một với một, chưa phóng cấu tạo.
+
+### Khung 06 — Cân từng nhóm   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Giờ quay lại chuyện cái cân. Một mol helium nặng khoảng bốn gam. Một mol nitơ lại nặng gần hai mươi tám gam. Đúng như hai khay trứng, số lượng bằng nhau, từng món lại nặng nhẹ khác nhau. Vậy phần khí trong bình trái nặng chừng không phẩy mười sáu gam. Bình bên phải là một phẩy mười hai gam.
+**Kiến thức:** n nhân M, tỷ lệ khoảng 7. [2,3,4]
+**Hình ảnh & chuyển động:** Dòng khối lượng gắn vào đúng bình. Hạ xuống màn cân ban đầu, ghép thẻ 7 với 28/4.
+
+### Khung 07 — Đếm đến tận cùng   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bạn còn cầm thẻ nào? Số hai à? Mình đổi luật lần cuối nhé. Lần này đếm từng nguyên tử. Bạn kéo kính lại gần một hạt helium. Chỉ một nguyên tử đứng riêng. Kéo sang một hạt nitơ. Ơ, có hai nguyên tử dính với nhau. Lúc nãy cả cặp này được tính là một phân tử.
+**Kiến thức:** Helium đơn nguyên tử và khí nitơ dạng N₂. [3,4]
+**Hình ảnh & chuyển động:** Kính vẽ cắt lớp, không giả ảnh thật. Hạt vàng đơn và cặp xanh nối nhau. Giữ cặp nguyên khi đếm.
+
+### Khung 08 — Mỗi thẻ một chỗ   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Giờ cứ mỗi nguyên tử ở bình trái, bạn tìm được hai nguyên tử bên phải. Đặt nốt thẻ số hai xuống. Mình chưa hề bơm thêm hay lấy bớt tí khí nào nhé. Cân lên, gấp bảy. Đếm hạt khí, hòa. Tách ra đếm từng nguyên tử, lại gấp đôi. Thế mà lúc đầu suýt nữa mình đi kiếm thêm thẻ số bảy.
+**Kiến thức:** Đổi đại lượng so sánh, không tách vật lý phân tử. [1,3,4]
+**Hình ảnh & chuyển động:** Đặt ba thẻ tại cân, cặp hạt và từng chấm nguyên tử. Chỉ gạch dấu lên hai đầu của cặp, không bẻ liên kết.
+
+## Bảng nguồn
+
+[1] OpenStax, Chemistry 2e, §9.2. Định luật Avogadro và phương trình khí lý tưởng.
+https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law
+
+[2] OpenStax, University Physics 2, §2.1. Khí lý tưởng, áp suất tuyệt đối, lượng chất, phương trình khí thực.
+https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas
+
+[3] NIST Chemistry WebBook, nguyên tử helium có nguyên tử khối 4,002602.
+https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440597
+
+[4] NIST Chemistry WebBook, phân tử N₂ có phân tử khối 28,0134.
+https://webbook.nist.gov/cgi/cbook.cgi?ID=C7727379

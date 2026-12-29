@@ -1,0 +1,78 @@
+# Bọt khí đã nở gấp đôi, sao nhìn nó vẫn bé thế? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 142.0 giây · 8 khung · 483 tiếng
+**Phong cách:** intuition-trap
+
+**Góc 1:** Hai vòng tròn nào vừa khít bọt khi nổi lên?
+**Góc 2:** Áp suất chỗ mặt nước có về không?
+**Góc 3:** Thước ngang bỏ qua hai chiều nào?
+**Mở 1:** Bạn chọn giúp mình cái vòng để hứng bọt khí này nhé.
+**Mở 2:** Chưa kịp nuốt thêm khí, sao cái bọt đã to lên?
+**Mở 3:** Ngay sát mặt nước có còn ai ép cái bọt không?
+**Chọn mở:** 1
+**Lý do chọn:** Vòng so kích thước biến chữ nở thành lựa chọn cụ thể. Hai câu sau mới xử lý riêng áp suất.
+**Từ điều đã biết:** Kéo ảnh to gấp đôi thì bề ngang cũng gấp đôi.
+**Mạch thắc mắc:** Chọn vòng → cột nước biến mất → khí nở → thử ba chiều → đo vòng → thêm nhiệt → cho bọt đi qua.
+**Thử đổi điều kiện:** Đổi nhiệt độ ở mặt hồ từ 290 K lên 300 K.
+**Điều kiện và giới hạn:** Ví dụ bọt hình cầu giữ lượng khí, bỏ qua sức căng bề mặt, nhập bọt, truyền khối và vận tốc dòng. Làm tròn p khí quyển và ρgh ở 10 m đều 100 kPa. Hai vòng chỉ là nét chuẩn trên ảnh có cùng tỷ lệ.
+
+**Thẩm định độc lập, người xem — Đạt.** “Một vòng rộng gấp đôi, một vòng chỉ rộng thêm khoảng một phần tư.” Lựa chọn đủ rõ để nhớ đến cuối, khi vòng nhỏ vừa khít.
+**Thẩm định độc lập, học sinh — Đạt.** “Tám cái hộp rồi!” Đếm ô theo ba trục cho thấy gấp đôi đường kính sẽ vượt xa mục tiêu thể tích. Bước kiểm thêm bằng tăng nhiệt là hợp lý.
+**Thẩm định độc lập, khoa học — Đạt.** “Coi như khí bên trong vẫn ở nhiệt độ cũ.” Với áp suất làm tròn 200 và 100 kPa theo OpenStax, phương trình khí NASA cho tỉ số đường kính 1,260. Tăng 290 lên 300 K cho 2,069 mL và 1,274 lần đường kính.
+
+### Khung 01 — Hai cái vòng   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Bạn chọn giúp mình cái vòng để hứng bọt khí này nhé. Mình đang nhìn một bọt tròn ở dưới hồ, sâu mười mét. Lúc lên đến mặt nước, thể tích của nó sẽ gần gấp đôi. Mình vẽ sẵn hai vòng trên màn hình. Một vòng rộng gấp đôi, một vòng chỉ rộng thêm khoảng một phần tư. Bạn chọn cái nào vừa khít?
+**Kiến thức:** Vòng 2D trên ảnh giữ cùng tỷ lệ, giả thiết khí nở đẳng nhiệt. [1,2]
+**Hình ảnh & chuyển động:** Góc cắt hồ cố định. Chỉ nét viền vàng cho 2d và viền trắng cho 1,26d ở sát mặt, d là đường kính ban đầu.
+
+### Khung 02 — Đếm thứ đang ép   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Khoanh bọt lại cho khỏi lẫn đã. Giả sử suốt đường đi nó chẳng nhận thêm tí khí nào. Thế sao lại dám chắc nó sẽ nở ra? Bạn nhìn thẳng lên trên. Có cả một cột nước cao bằng tòa nhà ba tầng. Hơn nữa, ngay trên mặt hồ còn có không khí đang đè xuống nữa.
+**Kiến thức:** Áp suất tại độ sâu bằng tổng phần khí quyển và phần do trọng lượng nước. [1]
+**Hình ảnh & chuyển động:** Tô vàng phần không khí và xanh lam phần cột nước, mũi tên áp suất từ mọi phía quanh bọt.
+
+### Khung 03 — Hai phần gần bằng   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Hay ở chỗ, mười mét nước ngọt này góp vào áp suất gần bằng cả phần khí quyển phía trên. Cứ tính tròn mỗi phần một trăm kilôpascal. Vậy quanh bọt lúc này là hai trăm. Cho bọt nổi lên nhé. Bạn nhìn phần màu xanh đang ngắn dần đi. Sát mặt nước rồi. Còn lại bao nhiêu?
+**Kiến thức:** ρgh ≈ 98 kPa, gần bằng p khí quyển. [1]
+**Hình ảnh & chuyển động:** Cột áp chia màu. Lúc bọt qua 5 m, phần xanh chỉ còn nửa. Mốc vàng đứng yên.
+
+### Khung 04 — Vẫn còn bầu trời   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Một trăm. Nước phía trên gần hết rồi chứ bầu trời có đi đâu đâu. Sức ép giảm còn một nửa. Coi như khí bên trong vẫn ở nhiệt độ cũ. Bị ép ít hơn thì từng ấy khí chiếm chỗ nhiều hơn. Từ một mililít thành hai mililít. Đến đây vòng rộng gấp đôi nghe có vẻ hợp lý nhỉ?
+**Kiến thức:** Áp suất trong bọt xấp xỉ áp ngoài. V tăng gấp đôi khi p giảm một nửa và T không đổi. [2]
+**Hình ảnh & chuyển động:** So hai mức 1 và 2 mL trong hai ống tiết diện đều. Tránh cho đáp án đường kính trước.
+
+### Khung 05 — Kéo cả ba chiều   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Mình tạm nhốt bọt vào cái hộp trong suốt ôm vừa khít nó. Giờ kéo hộp cho nó rộng gấp đôi. Bạn xếp được hai hộp cũ bên cạnh nhau. Muốn vẫn ôm vừa một quả cầu, phải kéo chiều cao gấp đôi nữa. Thành bốn. Còn chiều sâu? Kéo nốt ra. Tám cái hộp rồi!
+**Kiến thức:** Hộp cùng dạng tăng thể tích theo lập phương kích thước. [2] và hình học.
+**Hình ảnh & chuyển động:** Lần lượt nhân đôi ba kích thước, khung xếp 2 × 2 × 2. Không kéo biến dạng bọt thành tám phần cầu.
+
+### Khung 06 — Thừa tới sáu phần   `[71 tiếng · ~20.8 s]`
+
+**Voice:** Quả cầu lúc nào cũng chiếm cùng một phần của cái hộp vừa khít nó. Vậy nếu đường kính gấp đôi, thể tích cũng phải gấp tám. Mình chỉ cần gấp hai thôi. Thử tăng mỗi chiều lên một phẩy hai sáu lần xem. Một phẩy hai sáu lần theo chiều ngang, chừng ấy lần theo chiều cao và cả chiều sâu. Nhân ba số ấy lại, vừa được gần hai.
+**Kiến thức:** V cầu = πd³/6. 1,26³ ≈ 2. [2] và phép tính hình học.
+**Hình ảnh & chuyển động:** Hai khối cầu nội tiếp hai lập phương. Cho ba thừa số xuất hiện theo từng cạnh, cùng thu về 1,26.
+
+### Khung 07 — Vòng nào trúng   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Bạn kéo cái vòng nhỏ lại đây. Vừa khéo, đường kính chỉ tăng khoảng hai mươi sáu phần trăm. Nếu nước gần mặt hồ ấm hơn thì sao? Giả sử khí kịp ấm từ hai trăm chín mươi lên ba trăm kelvin. Thể tích nhích thêm một chút, lên khoảng hai phẩy không bảy mililít.
+**Kiến thức:** V₂/V₁ ≈ 2 × 300/290 ≈ 2,069 nếu dùng áp suất tròn. [2]
+**Hình ảnh & chuyển động:** Trả lại tỷ lệ cũ, vòng nhỏ khớp. Nhiệt kế sáng thêm, vệt mới nhỉnh hơn nét cũ.
+
+### Khung 08 — Phóng to mép bọt   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Để ý sát mép vòng nhé. Đường kính bây giờ tăng khoảng hai mươi bảy phần trăm so với ban đầu. Bọt ngoài hồ còn có thể méo hoặc nhập vào nhau. Còn với cái bọt tròn của mình, bạn đo ngang rất đúng. Chỉ là nó còn nở cả lên trên, xuống dưới, rồi về phía bạn nữa.
+**Kiến thức:** Căn bậc ba của 2,069 gần 1,274. Giới hạn giả thiết hình cầu. [1,2]
+**Hình ảnh & chuyển động:** Phóng chỗ hở 1,26 và 1,274. Xoay góc một phần tư để thấy trục chiều sâu chĩa ra phía máy.
+
+## Bảng nguồn
+
+[1] OpenStax, University Physics 1, §14.1. Áp suất tại độ sâu h, phương trình 14.4.
+https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure
+
+[2] NASA Glenn, Equation of State. Quan hệ giữa áp suất, nhiệt độ tuyệt đối và thể tích của một lượng khí xác định.
+https://www.grc.nasa.gov/www/k-12/airplane/eqstat.html

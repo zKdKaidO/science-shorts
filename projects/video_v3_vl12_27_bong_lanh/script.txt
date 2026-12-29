@@ -1,0 +1,81 @@
+# Quả bóng vừa lọt qua cái vòng, ai bơm nó căng lại? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.4 giây · 8 khung · 481 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Dùng cái vòng bắt quả bóng tự thú có xì hơi không?
+**Góc 2:** Vì sao hai lần số độ C lại cho thể tích chỉ nhích chút xíu?
+**Góc 3:** Bỏ lớp cao su, không khí còn co khi lạnh không?
+**Mở 1:** Bạn giữ cái vòng này nhé. Mình thả quả bóng xuống.
+**Mở 2:** Từ hai mươi độ lên bốn mươi độ, quả bóng có to gấp đôi không?
+**Mở 3:** Mình bỏ đi cả lớp vỏ bóng thì thử thế nào?
+**Chọn mở:** 1
+**Lý do chọn:** Thả bóng tạo kết quả dễ thấy trước khi hỏi. So số độ cần thêm điều kiện. Bỏ vỏ chỉ có lý khi đã thấy nó làm vướng phép đo.
+**Từ điều đã biết:** Một quả bóng xì hơi dễ đi lọt vòng hơn.
+**Mạch thắc mắc:** Mắc vòng → qua được → lại mắc → thay vỏ bằng pít tông → làm ấm → chọn mốc đo → thử ngược.
+**Thử đổi điều kiện:** Đưa bóng về căn phòng cũ rồi đổi chính đường kính của vòng.
+**Điều kiện và giới hạn:** Bóng mềm chứa khí khô, biến đổi nhỏ, vòng có kích thước được chọn sát cỡ bóng, không ép bóng. Chỉ tính tỷ lệ ở xi lanh kín, pít tông ngang nhẹ ít ma sát và áp suất ngoài cố định. Chờ cân bằng.
+
+**Thẩm định độc lập, người xem — Đạt.** “Đừng bóp bóng. Đừng tháo nút.” Hai giới hạn khiến phép thử có lý do. Dấu sao và cùng một vòng giữ được mạch quan sát khi quay lại từ xi lanh.
+**Thẩm định độc lập, học sinh — Đạt.** “Mình đã bắt đầu đếm từ giữa đường rồi.” Điểm gốc đổi thang gỡ dự đoán gấp đôi. Mốc 0 °C tương ứng 9,32 ô giúp tự kiểm.
+**Thẩm định độc lập, khoa học — Đạt.** “Quả bóng còn có lớp cao su” giới hạn đúng phép áp dụng Charles. BYU có ví dụ bóng vào tủ lạnh, NASA cho quan hệ đẳng áp. 10 × 313,15/293,15 ≈ 10,68 ô chỉ gắn với xi lanh.
+
+### Khung 01 — Vừa khít   `[51 tiếng · ~15.1 s]`
+
+**Voice:** Bạn giữ cái vòng này nhé. Mình thả quả bóng xuống. Kẹt rồi. Mình đã lựa cái vòng bé hơn quả bóng đúng một chút xíu. Đừng bóp bóng. Đừng tháo nút. Có cách nào đưa nó lọt qua vòng này, rồi làm cho nó mắc lại y như cũ không?
+**Kiến thức:** Phép thử có điều kiện về khe hở, kích thước và độ mềm. [1]
+**Hình ảnh & chuyển động:** Vòng ngang mảnh vừa đỡ bóng nhẹ. Vẽ ngôi sao trên nút thắt. Không chèn lực từ tay.
+
+### Khung 02 — Mất hơi rồi à   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Mình cho quả bóng vào ngăn mát. Cái vòng bạn cứ giữ bên ngoài. Đợi một lát. Bây giờ thả lại xem. Lọt rồi đấy! Nếu nhìn mỗi đoạn này, bạn hoàn toàn có lý khi nghi quả bóng bị xì hơi. Mình để nó nằm nguyên trên bàn, quay mặt có cái nút về phía bạn nhé.
+**Kiến thức:** Làm lạnh có thể làm giảm thể tích, giả sử vòng cỡ thích hợp. [1]
+**Hình ảnh & chuyển động:** Giữ vòng cố định. Cắt thời gian bằng đồng hồ, bóng qua nhẹ, ngôi sao vẫn nguyên.
+
+### Khung 03 — Chẳng ai bơm cả   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Lát sau thả thêm lần nữa. Lại kẹt. Chẳng ai bơm mà nó cũng to lên được à? Mình muốn biết chỉ riêng chuyện nóng lạnh có đủ làm được việc này không. Khổ nỗi, vỏ cao su lúc căng, lúc chùng. Mỗi lần như thế, nó lại có thể ép phần khí bên trong mạnh yếu khác nhau.
+**Kiến thức:** Vỏ đàn hồi thay đổi điều kiện áp suất. Khôi phục kích thước không chứng minh kín tuyệt đối. [1,2]
+**Hình ảnh & chuyển động:** Giữ góc máy. So đường viền ở ba lần thả. Phóng mũi tên co của vỏ.
+
+### Khung 04 — Thay lớp cao su   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Đổi vỏ bóng lấy một cái ống nằm ngang nhé. Mình nhốt khí bằng một pít tông trượt rất nhẹ. Một bên là khí trong ống. Bên kia là không khí trong phòng. Cứ để hai bên đẩy nhau. Khi pít tông đứng yên, hai bên ép mạnh như nhau. Mình đánh dấu chỗ này bằng sợi dây đỏ.
+**Kiến thức:** Tiết diện hai phía bằng nhau, bỏ qua ma sát và thành phần trọng lực dọc trục. [2]
+**Hình ảnh & chuyển động:** Thành bóng chuyển thành ống, pít tông nằm bên phải. Dây đỏ quấn ngoài ống, không vướng hành trình.
+
+### Khung 05 — Ai đẩy vào   `[74 tiếng · ~21.6 s]`
+
+**Voice:** Giờ làm lạnh phần khí bị nhốt. Các phân tử khí chuyển động chậm đi về trung bình. Mỗi giây, chúng đẩy lên pít tông yếu hơn. Nhìn này, không khí trong phòng đẩy pít tông vào rồi. Cùng từng ấy phân tử bị dồn vào chỗ hẹp hơn, chúng lại đập lên mặt pít tông dày hơn. Thế là hai bên cân nhau trở lại. Bạn thấy khí có cần thoát ra đâu.
+**Kiến thức:** So lực ngay sau làm lạnh khi chưa kịp co, rồi trạng thái mới cùng áp suất. [2,3]
+**Hình ảnh & chuyển động:** Giữ vạch đỏ. Cụm hạt trong ống chậm đi. Pít tông dịch trái cho đến khi hai mũi tên bằng nhau.
+
+### Khung 06 — Đi gấp đôi chứ   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Thử chiều ngược lại. Ở hai mươi độ C, khí vừa chiếm mười ô. Mình làm ấm lên bốn mươi độ. Hai mươi lên bốn mươi, nghe như gấp đôi. Bạn đặt thử sợi dây thứ hai ở ô hai mươi đi. Ơ, pít tông dừng rồi. Nó còn chưa đi hết một ô nữa cơ mà.
+**Kiến thức:** Với lượng khí cố định và áp ngoài không đổi, V₂/V₁ = 313,15/293,15 ≈ 1,068. [2]
+**Hình ảnh & chuyển động:** Đưa về 20 °C tại 10 ô, dây xanh ở 20 ô. Dấu thật dừng tại 10,68 ô.
+
+### Khung 07 — Thiếu mất đoạn đầu   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Bạn kéo thước nhiệt độ xuống tới số không độ C xem. Lúc ấy, trong ống vẫn còn cả một đám khí chiếm hơn chín ô. Mình đã bắt đầu đếm từ giữa đường rồi. Muốn so xem thể tích gấp mấy lần, phải đếm nhiệt độ từ độ không tuyệt đối. Đó là cách chia của thang kelvin.
+**Kiến thức:** 0 °C cho khoảng 9,32 ô theo mô hình. V tỉ lệ T tuyệt đối tại áp không đổi. [2]
+**Hình ảnh & chuyển động:** Đặt 0 °C bên 273,15 K, 20 cạnh 293,15 K. Kéo dài nét đứt về gốc lý tưởng, không thể hiện không khí thực hóa thành điểm.
+
+### Khung 08 — Trả lại cái vòng   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Tính theo thang ấy, hai trăm chín mươi ba lên ba trăm mười ba. Tăng khoảng bảy phần trăm. Thể tích khí cũng tăng chừng ấy. Đó là định luật Charles. Quả bóng còn có lớp cao su nên mình không gán cho nó đúng con số này. Giờ đổi sang cái vòng rộng hơn chút nữa xem. Khỏi cần bỏ tủ lạnh rồi!
+**Kiến thức:** Hệ quả định lượng chỉ áp dụng cho xi lanh, còn phép thử qua vòng có ngưỡng. [1,2]
+**Hình ảnh & chuyển động:** Dây xanh dịch sát 10,68. Cùng bóng ban đầu rơi qua vòng lớn hơn. Giữ ngôi sao trên nút.
+
+## Bảng nguồn
+
+[1] BYU, Pressure & Gas Laws. Bóng co khi lạnh và nở lại khi ấm.
+https://open.byu.edu/general_college_chemistry/pressure_and_gas_laws
+
+[2] NASA Glenn, Charles and Gay-Lussac’s Law. Pít tông di động khi áp suất ngoài không đổi.
+https://www.grc.nasa.gov/www/k-12/airplane/glussac.html
+
+[3] OpenStax, University Physics 2, §2.2. Va chạm với thành bình, động năng tịnh tiến và tốc độ căn quân phương.
+https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed

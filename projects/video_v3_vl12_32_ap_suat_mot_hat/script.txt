@@ -1,0 +1,78 @@
+# Giữa hai tiếng gõ, áp suất trong hộp có biến mất? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.7 giây · 8 khung · 482 tiếng
+**Phong cách:** what-if
+
+**Góc 1:** Bỏ dần hạt khí, giữ lại đúng một hạt thì máy ghi gì?
+**Góc 2:** Vì sao hạt chạy nhanh gấp hai lại ép mạnh gấp bốn?
+**Góc 3:** Lực từng cú rời rạc sao tay thấy đều?
+**Mở 1:** Mình gắn cho thành hộp này một cái loa. Bạn nghe thử nhé.
+**Mở 2:** Cho hạt chạy nhanh gấp đôi, lực ép tăng gấp mấy?
+**Mở 3:** Bạn đo áp suất trong một phần trăm giây được không?
+**Chọn mở:** 1
+**Lý do chọn:** Âm thanh cho thấy từng va chạm, nghe được cả khoảng lặng. Câu hai dễ thành đố số, câu ba thiếu vật quan sát.
+**Từ điều đã biết:** Mỗi cú gõ ngắn có thể góp vào một tràng âm liên tục.
+**Mạch thắc mắc:** Loa rào rào → một tiếng → chọn khoảng đo → đếm cả đường về → thêm tốc độ → thêm xung lượng → đổi góc → đông hạt.
+**Thử đổi điều kiện:** Giảm thời gian ghi rồi cho hạt bay xiên.
+**Điều kiện và giới hạn:** Hộp đứng yên, va chạm đàn hồi với vách nhẵn. Hạt điểm chạy qua lại trên quãng 1 m với tốc độ tự chọn để dễ tính. Âm thanh quy ước. Đo lực trung bình trên cả vách trong nhiều chu kỳ, không suy trạng thái cân bằng nhiệt của cả khí từ một quỹ đạo.
+
+**Thẩm định độc lập, người xem — Đạt.** “Mỗi lần có một hạt khí đập vào vách bên phải, loa kêu một tiếng.” Quy ước đủ rõ để nghe khác biệt giữa chỗ im và đoạn dài có tiếng.
+**Thẩm định độc lập, học sinh — Đạt.** “Mỗi lần vách nhận gấp đôi, mà số lần còn gấp đôi nữa.” Cặp hình diện tích xung lực và số vạch cho phép dự đoán lực gấp bốn thay vì gấp hai.
+**Thẩm định độc lập, khoa học — Đạt.** “Vách nhẵn chỉ đảo chiều chuyển động ngang ấy.” Khớp hình 2.10 OpenStax. Đếm sau lúc hạt rời vách cho 10 và 20 lần trong 10 giây. Lấy lực trung bình trên đúng diện tích một vách, không khái quát thành áp suất cân bằng của một hạt.
+
+### Khung 01 — Lọc bớt tiếng ồn   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Mình gắn cho thành hộp này một cái loa. Bạn nghe thử nhé. Rào rào, y như trời mưa. Quy ước của mình đơn giản lắm. Mỗi lần có một hạt khí đập vào vách bên phải, loa kêu một tiếng. Giờ mình bớt dần số hạt đi. Bớt nữa. Để lại đúng một hạt màu vàng.
+**Kiến thức:** Loa tượng trưng tín hiệu va chạm chứ không phát âm thật của phân tử khí. [1]
+**Hình ảnh & chuyển động:** Hộp ngang trong. Vách phải nối loa, cạnh có vệt xung ngắn. Giảm dần nhiều hạt về đúng một chấm vàng.
+
+### Khung 02 — Chọn lát cắt   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Cộc. Rồi sao nữa? Phải đợi nó bay sang tận bên trái, đập vào vách bên ấy, quay về đây. Cộc. Bạn lấy kéo cắt giúp mình đoạn ghi âm nằm giữa hai tiếng này. Im phăng phắc. Trong khoảng ấy, vách bên phải chẳng nhận được cú đẩy nào từ hạt vàng cả. Thế áp suất bằng không à?
+**Kiến thức:** Khoảng đo không chứa va chạm thì lực do hạt lên vách phải bằng 0. [1]
+**Hình ảnh & chuyển động:** Hạt đi về, chỉ nháy loa ở vách phải. Kéo mảnh giấy ghi xung có cửa sổ nằm giữa hai đỉnh.
+
+### Khung 03 — Đường về   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Mình đổi cái kéo lấy một cây thước. Coi như hộp dài một mét, hạt bay thẳng ngang, mỗi giây đi hai mét. Bạn đếm từ lúc hạt vừa rời vách phải nhé. Đi một mét sang trái, thêm một mét trở về. Vừa tròn một giây. Nếu nghe liền mười giây, bạn đếm được mấy tiếng?
+**Kiến thức:** Δt = 2L/v. Đếm trong (0,10] s, bỏ cú đầu, tính cú cuối. [1]
+**Hình ảnh & chuyển động:** Thước 1 m cố định. Bám đúng một vòng qua lại, rồi thu thành mười dấu trên dải thời gian.
+
+### Khung 04 — Gõ nhanh gấp đôi   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Mười tiếng. Mình tua lại, lần này cho hạt chạy bốn mét mỗi giây. Khoảng cách hai vách vẫn thế. Chỉ mất nửa giây là đã có tiếng tiếp theo. Mười giây được hai mươi tiếng rồi. Vậy tính trung bình, lực đẩy lên vách phải tăng gấp đôi chứ gì? Bạn còn bỏ sót một chuyện.
+**Kiến thức:** Tần suất gấp đôi. Dùng hạt cùng khối lượng và thời gian quan sát như nhau. [1]
+**Hình ảnh & chuyển động:** Hai dải ghi song song, mười và hai mươi mốc, chỉ đếm số, chưa lộ diện tích.
+
+### Khung 05 — Đỡ bóng   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Bạn tưởng tượng dùng lòng bàn tay đỡ một quả bóng đang bay tới. Muốn bóng dừng, bạn phải hãm nó lại. Muốn nó bật ngược về nhanh như lúc bay tới, bạn còn phải đẩy tiếp theo chiều ngược lại. Hạt vàng của mình cũng bật ngược. Và vách hộp nhận một cú đẩy theo chiều đối diện.
+**Kiến thức:** Va chạm đàn hồi làm đổi dấu thành phần động lượng pháp tuyến. [1]
+**Hình ảnh & chuyển động:** Bóng đè vào lòng bàn tay, động lượng giảm về 0 rồi đảo dấu. Chuyển về chấm vàng.
+
+### Khung 06 — Hai cái gấp đôi   `[68 tiếng · ~19.9 s]`
+
+**Voice:** Hạt chạy nhanh gấp đôi thì riêng việc hãm nó đã cần gấp đôi xung lượng. Đẩy nó trở lại cũng vậy. Mỗi lần vách nhận gấp đôi, mà số lần còn gấp đôi nữa. Vậy trong cùng mười giây, vách nhận tất cả gấp bốn. Lực trung bình tăng gấp bốn, chia lực ấy cho cùng một diện tích vách, áp suất trung bình cũng gấp bốn.
+**Kiến thức:** J = 2mv, F trung bình = ΣJ/Δt, p = F/A với A cố định. [1]
+**Hình ảnh & chuyển động:** Mỗi vạch nở thành ô có diện tích xung lượng tương ứng. Hàng dưới có 20 ô lớn gấp đôi 10 ô hàng trên.
+
+### Khung 07 — Bẻ hướng   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Thử cho hạt bay xiên đi. Bạn nhìn cái bóng của nó trên cây thước ngang nhé. Vách nhẵn chỉ đảo chiều chuyển động ngang ấy. Hạt vẫn có thể trượt theo phương dọc vách với tốc độ như cũ. Muốn tính lực ép ở đây, mình chỉ cần theo dõi xem cái bóng trên thước chạy nhanh thế nào.
+**Kiến thức:** Tốc độ pháp tuyến quyết định xung lượng và tần số va chạm với vách bên. [1]
+**Hình ảnh & chuyển động:** Vệt xiên, nối đường dóng xuống thước. Chạm vách phải, hình chiếu ngang đổi chiều. Không cho hạt bám vách.
+
+### Khung 08 — Cất kéo   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Giờ mình bỏ tất cả các hạt còn lại vào hộp. Các tiếng gõ lại chen kín cả đoạn ghi âm. Bạn thử chọn đúng khúc im lặng ban nãy xem. Rào rào rồi. Với một hạt, đo giữa hai cú chạm thì được số không. Đo qua nhiều lần đi về rồi lấy trung bình, riêng nó cũng ép được lên vách đấy.
+**Kiến thức:** Nhiều hạt làm nhỏ dao động tương đối. Một hạt có vận tốc pháp tuyến khác không gây ứng suất trung bình theo thời gian. [1,2]
+**Hình ảnh & chuyển động:** Trả các hạt về bình, giữ nguyên cửa sổ cắt. Đặt dải xung một hạt cạnh dải dày, so vùng thời gian dài.
+
+## Bảng nguồn
+
+[1] OpenStax, University Physics 2, §2.2. Va chạm với thành bình, động năng tịnh tiến và tốc độ căn quân phương.
+https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+
+[2] OpenStax, University Physics 2, §2.1. Khí lý tưởng, áp suất tuyệt đối, lượng chất, phương trình khí thực.
+https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas

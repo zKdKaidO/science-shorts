@@ -1,0 +1,81 @@
+# Đảo một công tắc thì hai dây đẩy nhau. Đảo cả hai thì sao? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 144.6 giây · 8 khung · 492 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Mỗi người gạt một công tắc, có triệt tiêu tác dụng của nhau?
+**Góc 2:** Tại sao dây thứ hai chưa có điện vẫn nằm trong từ trường?
+**Góc 3:** Đưa hai dây lại gần nhau thì lực đổi bao nhiêu?
+**Mở 1:** Bạn cầm công tắc đỏ. Mình cầm công tắc xanh. Đố bạn làm hai sợi dây này xích lại gần nhau mà chẳng cần chạm vào.
+**Mở 2:** Hai sợi dây điện có thể tự đẩy nhau ra xa đến đâu?
+**Mở 3:** Có một từ trường ở chỗ dây đang tắt. Nó từ đâu ra?
+**Chọn mở:** 1
+**Lý do chọn:** Chọn thử thách thao tác cùng nhau. Mở hai phụ thuộc độ căng và cơ tính, mở ba cần hiểu trường trước khi xem.
+**Từ điều đã biết:** Đổi chiều dòng trong một dây đặt trong trường có sẵn sẽ đổi chiều lực.
+**Mạch thắc mắc:** Hút → gạt một bên → đặt câu hỏi đảo cả hai → xem tiết diện → kiểm một lực → đảo liên tiếp → gạt cùng lúc → thu khoảng cách.
+**Thử đổi điều kiện:** Đảo cả hai rồi giảm khoảng cách ban đầu còn một nửa.
+**Điều kiện và giới hạn:** Thiết bị thí nghiệm chuyên dụng. Đoạn giữa gần thẳng, dài so với khoảng cách. Dây hồi xa, dòng duy trì như nhau qua các lần so, không có từ trường ngoài đáng kể. Tính lực trên đơn vị chiều dài lúc mới bật trước khi dây cong đáng kể.
+
+**Thẩm định độc lập, người xem — Đạt.** “Bạn cầm công tắc đỏ. Mình cầm công tắc xanh.” Phân vai cho hai tay gạt khiến việc đổi cả hai dòng có ý nghĩa ngay.
+**Thẩm định độc lập, học sinh — Đạt.** “Bây giờ chính nó quay ngược lại.” Theo từng lần đổi chiều cho thấy riêng rẽ cái gì làm lực đổi hướng.
+**Thẩm định độc lập, khoa học — Đạt.** “lực hút trên mỗi mét dây lúc vừa bật sẽ lớn gần gấp đôi.” Đã so UCF và UT Austin. Dây dài cùng chiều hút nhau, độ lớn lực trên một đơn vị dài tỉ lệ nghịch khoảng cách. Ở góc nhìn từ trên, dòng đi ra màn hình tạo trường ngược chiều kim đồng hồ.
+
+### Khung 01 — Hai người cùng chơi   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Bạn cầm công tắc đỏ. Mình cầm công tắc xanh. Đố bạn làm hai sợi dây này xích lại gần nhau mà chẳng cần chạm vào. Mình gạt lên trước nhé. Dây bên trái có dòng điện chạy lên. Giờ bạn cũng gạt lên xem. Nhìn cái khe giữa hai sợi dây kìa. Nó đang hẹp lại!
+**Kiến thức:** Hai dây có dòng cùng chiều hút nhau. [1,2]
+**Hình ảnh & chuyển động:** Hai dải dây mềm thẳng đứng trên khung. Công tắc xanh trái, đỏ phải. Mỗi nút có trung điểm tắt. Bật lần lượt, chỉ cong nhẹ ở giữa.
+
+### Khung 02 — Một lần gạt   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bạn gạt xuống đi. Ơ, hai sợi lại tránh nhau rồi. Mình đưa cả hai nút về chỗ cũ. Lại hút nhau. Vậy bây giờ nếu mình đếm đến ba, hai đứa cùng gạt xuống một lượt thì sao? Có khi nào bạn làm hai dây đẩy nhau còn mình lại làm chúng hút nhau, thành ra dây đứng yên không?
+**Kiến thức:** Đổi một dòng làm đảo lực tương tác. Câu cuối đặt giả thuyết để thử. [1]
+**Hình ảnh & chuyển động:** Hiện hai mũi tên lên xuống khác chiều, rồi cả hai lên. Giữ lại một bóng mờ vị trí ban đầu, không gạt cùng lúc vội.
+
+### Khung 03 — Bỏ bớt một dây   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình tạm tắt bên đỏ. Bạn nhìn thẳng từ trên xuống nhé. Dây trái bây giờ chỉ còn là một chấm. Dòng điện đi lên, hướng về phía bạn. Thử giơ tay phải ra, ngón cái hướng về phía mình, bốn ngón còn lại khum quanh cái chấm. Đấy là chiều của từ trường do dây trái tạo ra.
+**Kiến thức:** Dòng hướng ra khỏi mặt hình cho đường sức ngược chiều kim đồng hồ. [1,3]
+**Hình ảnh & chuyển động:** Nhìn từ đỉnh xuống. Chấm ở tâm trái, tên dòng hướng ra người xem. Bàn tay phải, ngón cái hướng về người xem, vòng trường ngược chiều kim đồng hồ.
+
+### Khung 04 — Vị trí bên phải   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bạn dò ngón tay tới đúng chỗ dây bên phải đi. Dù công tắc đỏ đang tắt, tại đây đã có từ trường của dây bên trái. Mình giữ lại đúng một mũi tên màu vàng ở chỗ này thôi. Giờ bạn bật dòng điện đi lên. Sợi dây phải lập tức trở thành một dây có dòng điện đặt trong từ trường.
+**Kiến thức:** Tại điểm bên phải, trường riêng của dây trái hướng lên trên trang ở góc nhìn từ đỉnh. [1]
+**Hình ảnh & chuyển động:** Xóa dần các vòng khác. Giữ mũi vàng đứng ở điểm phải, dòng bằng chấm hướng ra. Đừng vẽ lực trước khi bật bên đỏ.
+
+### Khung 05 — Tìm chiều lực   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bạn thử đặt bàn tay trái sao cho mũi tên vàng đi vào lòng bàn tay. Bốn ngón duỗi theo chiều dòng điện, hướng về phía bạn. Ngón cái choãi ra chỉ đi đâu? Sang trái. Dây phải bị kéo về phía dây trái. Đổi vai cho nhau, làm y như thế, bạn thấy dây trái cũng bị kéo về phía dây phải.
+**Kiến thức:** Lực theo Iℓ × B. Hướng ra nhân hướng lên trang cho kết quả sang trái. Hai lực đối nhau. [1,3]
+**Hình ảnh & chuyển động:** Cận mũi tên về trái. Chuyển qua dây trái, mũi vàng tại đó hướng xuống và lực hướng phải. Cặp lực đặt trên hai dây riêng.
+
+### Khung 06 — Gạt từng cái   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Thử gạt chậm từng bên nhé. Bạn gạt nút đỏ xuống. Mũi tên vàng do dây trái tạo ra vẫn giữ nguyên. Chỉ dòng điện bên phải đổi chiều. Thế là lực trên dây phải đổi từ kéo vào thành đẩy ra. Đến lượt mình gạt nút xanh xuống. Bạn nhìn mũi tên vàng xem. Bây giờ chính nó quay ngược lại.
+**Kiến thức:** Hai lần đảo tác động vào hai thừa số của lực. [1]
+**Hình ảnh & chuyển động:** Đỏ gạt, chấm phải thành dấu nhân, lực phải ra ngoài. Xanh gạt, chấm trái thành dấu nhân, mũi vàng lật xuống.
+
+### Khung 07 — Hai lần đổi chiều   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Vậy là lực trên dây phải lại đổi chiều thêm một lần. Đẩy ra rồi kéo vào. Bạn thấy rồi đấy, đảo cả hai dòng thì hai dây vẫn hút nhau. Giờ chơi thật nhé. Hai công tắc cùng hướng lên. Một, hai, ba, gạt! Hai mũi tên dòng điện quay xuống cả rồi, còn cái khe chẳng chịu mở ra.
+**Kiến thức:** Dòng cùng chiều cho lực hút trước và sau đảo. So trạng thái ổn định, không kết luận quá trình chuyển mạch. [1,2]
+**Hình ảnh & chuyển động:** Về góc trước. Sau khi cả hai công tắc đã ổn định, khe vẫn thu hẹp. Không minh họa hai dây chập nhau.
+
+### Khung 08 — Còn một cách   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Mình còn một cách làm chúng hút nhau mạnh hơn mà chẳng cần tăng dòng điện. Bạn kéo hai giá đỡ lại gần, để khoảng cách ban đầu chỉ còn một nửa. Ở gần dây trái hơn thì từ trường do nó tạo ra mạnh hơn. Với hai dây thẳng dài này, lực hút trên mỗi mét dây lúc vừa bật sẽ lớn gần gấp đôi.
+**Kiến thức:** Lực trên mỗi mét tỉ lệ nghịch khoảng cách hai trục ở cùng cường độ dòng. [1,3]
+**Hình ảnh & chuyển động:** Tắt cả hai trước khi dịch giá. Thu khoảng cách hai trục từ d xuống d/2. Bật lại, dừng ngay ở lực ban đầu. Gấp đôi mũi tên lực, không gấp đôi độ võng.
+
+## Bảng nguồn
+
+[1] Washington State University, Ampère’s Force Law · Tương tác hai dòng song song, độ lớn theo khoảng cách và dấu lực.
+https://wpcdn.web.wsu.edu/wp-labs/uploads/sites/946/2016/05/Lecture_2-3_Amperes-force-law.pdf
+
+[2] University of Texas at Austin, Forces on Current in Wires · Bố trí dây treo để nhận ra lực hút và đẩy.
+https://lecturedemos.ph.utexas.edu/demo/232
+
+[3] OpenStax, University Physics II, mục 12.3 tại UCF · Vectơ trường của từng dây và lực trên đơn vị chiều dài.
+https://pressbooks.online.ucf.edu/osuniversityphysics2/chapter/magnetic-force-between-two-parallel-currents/

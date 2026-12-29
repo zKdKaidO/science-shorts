@@ -1,0 +1,78 @@
+# Áp kế đúng, nhiệt kế đúng, sao công thức lại hụt mất ba vạch? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 146.9 giây · 8 khung · 500 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Khi nào nên ngừng tin kim tính trước?
+**Góc 2:** Hai yếu tố nào kéo số đo về hai phía?
+**Góc 3:** Hai kim gặp lại nhau có chứng minh khí lý tưởng?
+**Mở 1:** Bạn vẽ giúp mình một vạch đỏ vào đúng số một trăm nhé.
+**Mở 2:** Nếu phân tử đột nhiên to lên, áp suất có đổi không?
+**Mở 3:** Hai kim trùng nhau là đủ để tin phép tính chưa?
+**Chọn mở:** 1
+**Lý do chọn:** Mốc đỏ buộc người xem định nghĩa sai bao nhiêu là đáng kể. Câu hai làm sai biến cần thay. Câu ba dành cho lần giao nhau.
+**Từ điều đã biết:** Kim thật có thể đi lệch vạch dự kiến vì dụng cụ đo hoặc cách tính.
+**Mạch thắc mắc:** Hụt ba vạch → đặt ngưỡng → so tại cùng thể tích → lực hút → chèn chặt → hai sai lệch bù nhau → đổi ngưỡng.
+**Thử đổi điều kiện:** Đổi độ lệch chấp nhận từ hai phần trăm sang năm phần trăm.
+**Điều kiện và giới hạn:** 100 và 97 là số minh họa cùng đơn vị, không khẳng định số liệu một khí hay thí nghiệm thật. Khảo sát một pha ở nhiệt độ cố định trong miền chưa hóa lỏng. Ngưỡng do bài toán đặt ra. Không đưa hướng dẫn nén bình.
+
+**Thẩm định độc lập, người xem — Đạt.** “Bạn cho qua hay bắt mình tính lại từ đầu?” Một sai khác ba vạch đặt ra quyết định cụ thể. Đổi mức chấp nhận ở cuối làm thay đổi đáp án dù giữ nguyên bình.
+**Thẩm định độc lập, học sinh — Đạt.** “có lúc hai kim vừa khít nhau kìa.” Chi tiết này kiểm tra khả năng phân biệt hai hiệu ứng có thể bù nhau với việc không có tương tác.
+**Thẩm định độc lập, khoa học — Đạt.** “mình lấy số đo chia cho số tính” đúng với Z = pV/(nRT) ở cùng lượng, nhiệt độ và thể tích. OpenStax giải thích hai chiều sai lệch theo tương tác và thể tích riêng. Độ lệch 3% tính theo số lý tưởng 100 là tiêu chí minh họa.
+
+### Khung 01 — Đặt cược ba vạch   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Bạn vẽ giúp mình một vạch đỏ vào đúng số một trăm nhé. Mình vừa tính thử áp suất của khí trong cái bình này. Theo công thức khí lý tưởng, kim phải chỉ đúng ở đó. Giả sử đọc trên mặt đồng hồ lại được chín mươi bảy. Bạn cho qua hay bắt mình tính lại từ đầu?
+**Kiến thức:** Sai lệch minh họa quy theo dự báo, cùng đơn vị áp suất tuyệt đối. [1]
+**Hình ảnh & chuyển động:** Mặt áp kế có vạch kỳ vọng và kim đo. Vẽ đích 100, kéo gần để thấy 97.
+
+### Khung 02 — Đổi đồng hồ   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Thử thay cái đồng hồ khác. Vẫn chín mươi bảy. Kiểm tra nhiệt độ, lượng khí, thể tích, chẳng sai chỗ nào. Mình với bạn hẹn nhau từ đầu chỉ được phép lệch hai phần trăm so với số tính ra. Giờ thiếu ba trên một trăm. Vượt mất rồi. Hay là xem lại chính cái bình mình hình dung lúc tính nhỉ?
+**Kiến thức:** Sai lệch tương đối so với lý tưởng là 3%. Giả sử bỏ qua sai số thiết bị. [1]
+**Hình ảnh & chuyển động:** Đưa đồng hồ thứ hai vào cùng đường đo trên bàn vẽ. Tô vùng 98–102 và vị trí 97.
+
+### Khung 03 — Chiếc bình trong đầu   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Trong đầu mình, mỗi phân tử chỉ là một chấm bé xíu. Còn rất nhiều chỗ trống để nó chạy lung tung. Hai chấm ở xa nhau cứ việc bay thẳng, mình bỏ qua chuyện chúng có thể hút nhau. Với khí đủ loãng, cách nghĩ ấy thường khá ổn. Nhưng giờ thử đẩy pít tông vào từ từ xem.
+**Kiến thức:** Kích thước và lực tương tác bị bỏ qua trong mô hình lý tưởng. [1,2]
+**Hình ảnh & chuyển động:** Bình suy nghĩ bằng nét trong, bên cạnh bình thật là nét đậm. Cố định số hạt trong mỗi bình.
+
+### Khung 04 — Hai kim cùng chạy   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Mình giữ nhiệt độ không đổi. Cứ thu nhỏ thể tích lại một chút, mình lại tính áp suất mới. Thêm một cái kim màu đỏ chạy theo kết quả tính. Kim đen chạy theo số đo. Cả hai cùng nhích lên. Để xem chúng cách nhau bao xa, mình lấy số đo chia cho số tính. Hai kim trùng nhau thì được một.
+**Kiến thức:** Z = p thực/p lý tưởng = pV/(nRT). [1]
+**Hình ảnh & chuyển động:** Kim đỏ thay vạch cố định ban đầu. Bên trong mặt đồng hồ có thang tỷ số, tránh lẫn áp suất với tỷ số.
+
+### Khung 05 — Kéo áo   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Bạn bám theo hạt sắp đập vào thành bình nhé. Đằng sau nó có cả đám hạt khác. Khi đủ gần, lực hút của đám hạt ấy có thể níu nó lại. Giống như bạn đang chạy tới mà có người kéo nhẹ vạt áo từ phía sau. Thành bình nhận cú đập yếu đi. Kim đen có thể tụt lại phía sau kim đỏ.
+**Kiến thức:** Minh họa đóng góp hút làm giảm áp suất so với lý tưởng ở một số điều kiện. [1]
+**Hình ảnh & chuyển động:** Một hạt cận thành, mũi tên lực hút hướng vào trong. Hai kim vẫn tiến, tỷ số dưới 1.
+
+### Khung 06 — Hết chỗ chen   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Tiếp tục thu nhỏ cái bình. Bây giờ bạn thay những chấm khi nãy bằng những viên bi có kích thước hẳn hoi. Tâm viên này không thể chạy xuyên vào giữa viên kia. Ngoài đời, ép hai phân tử sát quá, chúng đẩy nhau rất mạnh. Đến đây, mình phải ép mạnh hơn cả dự tính. Kim đen có thể vượt lên trước.
+**Kiến thức:** Hiệu ứng thể tích loại trừ và lực đẩy tầm ngắn. [1,2]
+**Hình ảnh & chuyển động:** Nét viền làm lộ kích thước vốn có, không tăng bán kính theo áp suất. Khi nén lại, khoảng hở ngắn, kim đen vượt kim đỏ.
+
+### Khung 07 — Khoảnh khắc gặp nhau   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Tua lại một chút. Khoan, có lúc hai kim vừa khít nhau kìa. Vậy ở chỗ ấy các phân tử tự dưng bé lại, hết hút nhau rồi à? Đâu có. Một bên làm áp suất thấp đi, một bên làm cao lên. Có lúc chúng vừa khéo bù nhau. Tỉ số mình theo dõi lúc nãy gọi là hệ số nén.
+**Kiến thức:** Hai đóng góp có thể triệt tiêu trong khoảng hẹp dù khí không lý tưởng. [1]
+**Hình ảnh & chuyển động:** Tua ngược về giao điểm, hai mũi tên đối chiều vẫn hiện trên lát cắt. Mốc Z = 1 rõ.
+
+### Khung 08 — Cho qua hay tính lại   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Vậy nén đến đâu thì công thức bắt đầu lệch quá nhiều? Còn tùy khí gì, nhiệt độ bao nhiêu và bạn cho lệch tới mức nào. Thử đổi đúng một chuyện thôi. Bây giờ mình chấp nhận lệch năm phần trăm. Bạn lấy lại cái đồng hồ chỉ chín mươi bảy đi. Vẫn thiếu ba vạch. Lần này bạn cho qua chưa?
+**Kiến thức:** Đổi dung sai, giữ phép đo và dự báo. Không có ngưỡng áp suất chung. [1]
+**Hình ảnh & chuyển động:** Hiện lại 97 và 100 như đầu, dải cho phép mở thành 95–105. Vệt đen nằm gọn bên trong.
+
+## Bảng nguồn
+
+[1] OpenStax, Chemistry 2e, §9.6. Hình 9.35, 9.36 và tương tác hút, hiệu ứng thể tích hữu hạn.
+https://openstax.org/books/chemistry-2e/pages/9-6-non-ideal-gas-behavior
+
+[2] OpenStax, University Physics 2, §2.1. Khí lý tưởng, áp suất tuyệt đối, lượng chất, phương trình khí thực.
+https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas

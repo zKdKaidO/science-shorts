@@ -1,0 +1,81 @@
+# Dọn hết đồ, căn phòng vẫn còn gần 70 ký gì thế? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.7 giây · 8 khung · 482 tiếng
+**Phong cách:** intuition-trap
+
+**Góc 1:** Đã dọn hết đồ, khối lượng khí còn lại có hơn chủ nhà?
+**Góc 2:** Giơ tay qua một khối khí có phải kéo cả phòng theo?
+**Góc 3:** Mỗi mét trần thêm bao nhiêu ký không khí?
+**Mở 1:** Giúp mình khiêng nốt cái ghế ra ngoài nhé.
+**Mở 2:** Một mét khối không khí có nặng hơn một lít nước?
+**Mở 3:** Trần thấp đi một mét, phòng nhẹ đi bao nhiêu?
+**Chọn mở:** 1
+**Lý do chọn:** Bắt đầu bằng dọn nhà để cho chữ trống hai nghĩa. Câu hai cần hình dung lượng khí. Hạ trần hợp để thử lại.
+**Từ điều đã biết:** Thùng đồ rỗng cầm rất nhẹ.
+**Mạch thắc mắc:** Hết đồ → chia phòng → đếm từng ô → cân một nhóm → nhân lại → bước xuyên qua → hạ trần.
+**Thử đổi điều kiện:** Ở cùng áp suất và nhiệt độ, chỉ đổi chiều cao phòng.
+**Điều kiện và giới hạn:** Khí khô xấp xỉ lý tưởng ở 100 kPa và 300 K. Dùng khối lượng lý thuyết, tránh cân trực tiếp túi khí trong không khí khi chưa hiệu chỉnh lực đẩy nổi. Phòng thứ hai thấp hơn, hở thông với khí quyển.
+
+**Thẩm định độc lập, người xem — Đạt.** “Giúp mình khiêng nốt cái ghế ra ngoài nhé.” Dọn phòng lập tức đặt người xem vào phép so với con số 65 ký. Chiếc ghế trở lại cuối bài khép mạch.
+**Thẩm định độc lập, học sinh — Đạt.** “Bạn xóa đi một lớp khung xem.” Một lớp chính là 20 mét khối. Người chưa học phương trình vẫn dự đoán được khối lượng còn hai phần ba.
+**Thẩm định độc lập, khoa học — Đạt.** “Một mol không khí khô” khớp bảng 1 NIST ghi 0,02896546 kg/mol. Từ phương trình khí lý tưởng của NASA, 100000 × 60 × 0,02896546/(8,314 × 300) ≈ 69,7 kg, phòng thấp hơn còn 46,4 kg.
+
+### Khung 01 — Chuyến cuối   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Giúp mình khiêng nốt cái ghế ra ngoài nhé. Xong. Tủ đi rồi, giường đi rồi. Bạn đứng trên cái cân kia xem. Sáu mươi lăm ký. Bây giờ mời bạn bước hẳn ra khỏi phòng. Mình cá riêng đám không khí bạn vừa để lại trong phòng còn nặng hơn cả bạn đấy. Tin được không?
+**Kiến thức:** Người 65 kg là mốc so sánh giả định, tính khi phòng đã trống. [1]
+**Hình ảnh & chuyển động:** Ghế ra cửa, bạn đứng cân ở hành lang. Góc máy xuyên tường nhìn vào phòng. Lưu số 65 trên thẻ nhỏ của cân.
+
+### Khung 02 — Đóng thùng   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Mình còn mấy cái thùng chuyển nhà. Tưởng tượng mỗi thùng là một khối vuông, dài rộng cao đều một mét. Bỏ hết các mặt bìa đi, giữ lại cái khung thôi. Căn phòng này ngang bốn mét, sâu năm mét. Bạn xếp giúp mình một lớp những cái khung như vậy cho kín sàn xem.
+**Kiến thức:** Mỗi khung bao 1 m³. Một lớp có 20 m³ khí. [1]
+**Hình ảnh & chuyển động:** Thùng mở nắp chuyển thành khung lập phương. Xếp bốn theo chiều ngang, năm dọc, tránh chồng.
+
+### Khung 03 — Ba tầng không khí   `[55 tiếng · ~16.2 s]`
+
+**Voice:** Hai mươi cái. Trần cao ba mét, vậy xếp được ba lớp. Sáu mươi cái tất cả. Chỉ cần mỗi ô chứa hơn một ký không khí chút xíu là cuộc đua bắt đầu gay go rồi. Vấn đề là mấy cái khung này chẳng có đáy. Làm cách nào cân được một ô đây?
+**Kiến thức:** Thể tích 60 m³. Ngưỡng thắng 65/60 ≈ 1,083 kg/m³. [1]
+**Hình ảnh & chuyển động:** Bật ba tầng, tách riêng một khối. Vệt khí đi xuyên đáy khung, không đặt khung lên cân.
+
+### Khung 04 — Lấy một ô thôi   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Mình tạm giữ một ô ngay trước mặt. Trong đó có vô số phân tử cứ đập vào thành nếu mình bọc kín khung này lại. Giữ nhiệt độ như nhau, cùng một hộp, càng nhốt nhiều phân tử thì càng nhiều cú đập, áp suất càng cao. Thế thì biết áp suất, có thể lần ngược ra số phân tử chứ nhỉ?
+**Kiến thức:** Áp suất tỷ lệ mật độ hạt ở cùng nhiệt độ. Hộp kín tưởng tượng tương đương, không gán va chạm vào khung hở. [1,3]
+**Hình ảnh & chuyển động:** Đổi sang hộp kín trong suốt cùng thể tích. Chớp sáng phản ánh tần suất va chạm, đồng hồ áp suất.
+
+### Khung 05 — Đếm theo gói   `[78 tiếng · ~22.8 s]`
+
+**Voice:** Thay vì đếm từng quả trứng, mình đếm theo tá. Với phân tử thì một tá bé quá, người ta dùng một nhóm lớn hơn rất nhiều, gọi là một mol. Giả sử phòng đang ở hai mươi bảy độ C, áp suất một trăm nghìn pascal. Mình đổi nhiệt độ ra ba trăm kelvin, rồi nhập cả ba con số trên màn hình. Phương trình khí lý tưởng cho biết mỗi ô chứa khoảng bốn mươi mol.
+**Kiến thức:** n = pV/RT ≈ 40,1 mol cho 1 m³ ở 300 K. [1]
+**Hình ảnh & chuyển động:** Khay 12 quả thu thành gói đếm, tách biệt biểu tượng mol. Thay số vào n = 100000/(8,314 × 300), ra 40,1.
+
+### Khung 06 — Một ô nặng bao nhiêu   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Một mol không khí khô, chủ yếu gồm nitơ và ôxy, nặng khoảng hai mươi chín gam. Bốn mươi nhóm như vậy, bạn nhân giúp mình nhé. Một nghìn một trăm sáu mươi gam. Riêng cái ô trông rỗng tuếch này đã chứa hơn một ký rồi. Bê nguyên con số ấy về từng ô trong phòng xem.
+**Kiến thức:** Khối lượng mol trung bình xấp xỉ 29 g/mol. 40 × 29 g = 1,16 kg. [2]
+**Hình ảnh & chuyển động:** Khoanh một gói 29 g. Ghép 40 gói vào một khối, số 1,16 kg theo khối về phòng.
+
+### Khung 07 — Ai thắng rồi   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Sáu mươi ô. Gần bảy mươi ký! Thế mà bạn đi một mạch từ cửa đến cửa sổ, có thấy mình vừa đẩy cả một người ra khỏi đường đâu. Nhìn lại từ trên xuống nhé. Bạn đi tới đâu, không khí ngay trước người bạn tạt sang hai bên, rồi lại lấp vào khoảng trống phía sau.
+**Kiến thức:** Khối lượng ước tính 69,7 kg, không khí dịch chuyển cục bộ. [1,2]
+**Hình ảnh & chuyển động:** So 69,7 với 65. Đường dòng vòng quanh người đang đi qua, không dịch nguyên lưới theo người.
+
+### Khung 08 — Thấp đi một mét   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Sang phòng bên cạnh nào. Ngang, dài y như cũ. Cùng nhiệt độ, cùng áp suất, chỉ có trần thấp hơn đúng một mét. Bạn xóa đi một lớp khung xem. Còn bốn mươi ô. Chừng bốn mươi sáu ký. Lần này bạn thắng rồi. Mình gửi lại bạn cái ghế, khiêng về giúp mình luôn nhé.
+**Kiến thức:** Phòng 40 m³ chứa khoảng 46,45 kg. Khí khô giống nhau. [1,2]
+**Hình ảnh & chuyển động:** Bước sang phòng mới, một tầng tham chiếu mờ đi. Cân ban đầu hiện lại 65 kg. Ghế từ đầu trượt ngang cửa.
+
+## Bảng nguồn
+
+[1] OpenStax, University Physics 2, §2.1. Khí lý tưởng, áp suất tuyệt đối, lượng chất, phương trình khí thực.
+https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas
+
+[2] NIST, thành phần khí khô, bảng 1. Khối lượng mol 28,96546 g/mol theo giá trị trong bảng.
+https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=921756#page=3
+
+[3] NASA Glenn, Equation of State. Quan hệ giữa áp suất, nhiệt độ tuyệt đối và thể tích của một lượng khí xác định.
+https://www.grc.nasa.gov/www/k-12/airplane/eqstat.html

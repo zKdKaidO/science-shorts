@@ -1,0 +1,84 @@
+# Giọt nước nóng nhất nhà máy điện hạt nhân có đi qua tua bin? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 146.9 giây · 8 khung · 500 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Theo dấu hai giọt nước để tìm giọt qua tua bin.
+**Góc 2:** Sau tấm che là nhà máy than hay hạt nhân?
+**Góc 3:** Thứ gì đi qua thành ống dù nước ở nguyên hai bên?
+**Mở 1:** Bạn đánh dấu đỏ lên một giọt nước vừa đi qua chỗ nóng nhất trong đường ống này nhé.
+**Mở 2:** Nhìn riêng tua bin, bạn nhận ra nhà máy điện hạt nhân không?
+**Mở 3:** Có thể đun sôi nước mà nước nóng hơn vẫn chưa sôi không?
+**Chọn mở:** 1
+**Lý do chọn:** Giọt đỏ di chuyển được và tưởng như có đích đến rõ. Giấu sơ đồ đòi quen thiết bị. Câu hai đòi nắm quan hệ nhiệt độ sôi và áp suất.
+**Từ điều đã biết:** Hơi nước đẩy cánh, kim loại truyền nhiệt, nước không lọt qua ống kín.
+**Mạch thắc mắc:** Đánh dấu giọt đỏ → cụt đường → tìm giọt xanh → áp suất → nguồn nhiệt → theo hơi → quay lại tấm che.
+**Thử đổi điều kiện:** Ẩn nguồn nhiệt, ghép cạnh một nhà máy điện than dùng tua bin hơi.
+**Điều kiện và giới hạn:** Chỉ xét sơ đồ lò nước áp lực hoạt động bình thường. Màu nhận diện hai dòng chất lỏng. Giọt tượng trưng cho đường nước, bỏ qua trộn trong cùng một vòng.
+
+**Thẩm định độc lập, người xem — Đạt.** “Có đợi thêm trăm vòng cũng vậy.” Câu đố về thời điểm giọt đỏ tới tua bin được trả bằng hình ống quay đầu.
+**Thẩm định độc lập, học sinh — Đạt.** “Hai giọt áp sát hai bên một vách kim loại mỏng.” Đặt cạnh nhau cho phép theo đường truyền nhiệt trong khi hai vòng nước tách biệt.
+**Thẩm định độc lập, khoa học — Đạt.** “kiểu nước áp lực” là giới hạn quan trọng, đúng tài liệu NRC và DOE. Illinois xác nhận năng lượng chuyển động của mảnh phân hạch chuyển thành nhiệt, EIA xác nhận vai trò máy phát.
+
+### Khung 01 — Đặt cược một giọt   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Bạn đánh dấu đỏ lên một giọt nước vừa đi qua chỗ nóng nhất trong đường ống này nhé. Kia là cái bánh xe đầy cánh, gọi là tua bin. Mình đang ở một nhà máy điện hạt nhân kiểu nước áp lực. Cược xem bao lâu nữa giọt đỏ sẽ tới được cánh đầu tiên. Mở đường cho nó chạy nào.
+**Kiến thức:** Theo dấu đường sơ cấp đi từ vùng nhận nhiệt [1,2].
+**Hình ảnh & chuyển động:** Ống trên bàn với chấm đỏ vừa rời lò bên trái, bộ trao đổi ở giữa và tua bin bên phải. Truy dấu bằng màu, không ghi chú góc.
+
+### Khung 02 — Đường vòng   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Nó chạy thẳng về phía tua bin. Sắp đến rồi. Ê, sao lại quay đầu? Bạn nhìn chỗ ống cong này nhé. Chạy hết khúc cua, giọt nước chui xuống dưới, qua một cái bơm rồi về đúng chỗ ban đầu. Có đợi thêm trăm vòng cũng vậy. Thế mà bên kia tua bin vẫn quay. Nước ở đâu ra thế?
+**Kiến thức:** Nước sơ cấp trở về qua bơm trong mạch riêng [1].
+**Hình ảnh & chuyển động:** Theo khúc ống chữ U kín, lướt qua cánh bơm. Giữ tua bin quay bên kia. Chấm đỏ về đúng đầu.
+
+### Khung 03 — Cắt đôi khúc cua   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Cắt ngang khúc cua xem sao. Bên trong ống có giọt đỏ của bạn. Phía ngoài ống, mình đánh dấu xanh lên một giọt nước khác. Hai giọt áp sát hai bên một vách kim loại mỏng. Bên đỏ nóng hơn. Qua vách này, nước không đi xuyên được, còn nhiệt thì truyền sang. Giọt xanh nóng lên, biến thành hơi rồi đi tiếp.
+**Kiến thức:** Truyền nhiệt qua vách ống, mạch thứ cấp nhận nhiệt [1,2].
+**Hình ảnh & chuyển động:** Mở mặt cắt ống. Chỉ mũi tên năng lượng đi qua vách. Xanh đổi thành dấu theo hơi vọt lên ống trên.
+
+### Khung 04 — Bên nóng vẫn lỏng   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Khoan đã. Nếu giọt xanh đã sôi thành hơi, sao giọt đỏ nóng hơn lại còn là nước lỏng? Bạn nhớ cái nồi áp suất không? Áp suất càng cao, nước phải nóng hơn mới sôi. Trong đường ống đỏ, người ta duy trì áp suất đủ cao để dòng nước vẫn ở thể lỏng. Giờ mình theo nó về chỗ lấy nhiệt nhé.
+**Kiến thức:** Giới hạn trong khoảng vận hành lò nước áp lực [1,2].
+**Hình ảnh & chuyển động:** Kính tròn chuyển sang nồi áp suất trong một nhịp. Giữ dòng đỏ liền, luồng xanh tách bọt khí. Quay về trái.
+
+### Khung 05 — Lấy nhiệt ở đâu   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Trong lõi lò, một hạt nhân nặng hấp thụ một neutron rồi có thể tách làm hai mảnh, đồng thời giải phóng thêm neutron. Chuyện ấy gọi là phân hạch. Hai mảnh vừa tách lao đi rất nhanh. Chỉ một đoạn cực ngắn sau, tương tác với vật chất xung quanh đã khiến chúng chậm hẳn lại. Năng lượng chuyển động đi đâu mất rồi?
+**Kiến thức:** Phần lớn năng lượng tức thời thành động năng mảnh, sau đó nhiệt hóa [2,3].
+**Hình ảnh & chuyển động:** Phóng vào vật liệu nhiên liệu, hai mảnh giảm quãng mỗi nhịp. Chuyển sang rung nhiệt lân cận, không vẽ mảnh đi xuyên ống.
+
+### Khung 06 — Chuyền tay nhau   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bạn nhìn những hạt ở gần đó, chúng chuyển động hỗn loạn mạnh hơn. Nhiên liệu nóng lên. Nước ở đường ống đỏ nhận nhiệt rồi mang tới khúc cua. Bây giờ đến lượt giọt xanh. Hơi nước giãn nở, đẩy qua từng dãy cánh, làm quay trục tua bin. Gắn vào đầu trục một máy phát điện. Bóng đèn sáng rồi đấy.
+**Kiến thức:** Dẫn truyền tới vòng nước, giãn nở qua tua bin, máy phát [1–4].
+**Hình ảnh & chuyển động:** Rút về hai vòng. Sáng dần đường truyền nhiệt, tua bin, máy phát và đèn. Máy phát cùng trục với tua bin.
+
+### Khung 07 — Đón nó về   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Giọt xanh đi đâu rồi? Qua hết dãy cánh, hơi tới một chùm ống lạnh hơn. Nó nhường nhiệt, ngưng tụ thành nước, rồi được bơm về khúc cua. Vậy là cả hai giọt lại gặp nhau, mỗi giọt một bên vách. Mình thử lấy tờ giấy che phần bên trái của cả nhà máy nhé.
+**Kiến thức:** Bình ngưng thải nhiệt sang hệ làm mát riêng [1].
+**Hình ảnh & chuyển động:** Vẽ ống làm mát tách biệt dưới bình ngưng. Cho giọt xanh về đúng vị trí, hai chấm cạnh nhau. Tấm bìa che nguồn nhiệt.
+
+### Khung 08 — Hai nhà máy   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Đặt cạnh nó một nhà máy điện đốt than, cũng che chỗ đun nước đi. Bên nào cũng có hơi đẩy cánh, quay trục máy phát. Khó phân biệt thật. Kéo tờ giấy ra nào. Một bên đốt than, một bên dùng phân hạch. Và giọt nước đỏ của bạn vẫn chưa tới được tua bin. Chỉ có năng lượng nó mang theo là tới.
+**Kiến thức:** So phần phát điện dùng tua bin hơi [2,4].
+**Hình ảnh & chuyển động:** Giữ đường hơi hai máy cùng hướng. Mở hai tờ che. Theo chấm đỏ quay đầu lần cuối, cánh phía bên kia vẫn chạy.
+
+## Bảng nguồn
+
+[1] US Nuclear Regulatory Commission, Pressurized Water Reactors. Hai vòng nước tách biệt, hơi nước, bình ngưng.
+https://www.nrc.gov/reactors/power/pwrs
+
+[2] U.S. Department of Energy, Nuclear 101. Nguồn nhiệt và đường trao đổi năng lượng kiểu nước áp lực.
+https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work
+
+[3] University of Illinois, Physics Van. Chuyển động của mảnh phân hạch làm nóng vật liệu.
+https://van.physics.illinois.edu/ask/listing/15684
+
+[4] U.S. Energy Information Administration, How electricity is generated. Hơi qua cánh và máy phát điện.
+https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php

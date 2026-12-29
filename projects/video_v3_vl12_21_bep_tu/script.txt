@@ -1,0 +1,81 @@
+# Đặt nồi lên rồi, sao bếp từ vẫn bảo chưa có nồi? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 143.7 giây · 8 khung · 489 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Làm sao bếp nhận ra nồi nếu chưa đun nóng?
+**Góc 2:** Nam châm trên tủ lạnh giúp chọn đúng nồi ra sao?
+**Góc 3:** Vì sao nhấc nồi rồi kính vẫn còn nóng?
+**Mở 1:** Bạn nhìn hộ mình cái bếp này với. Rõ ràng có cả một nồi nước trên mặt bếp, sao nó vẫn cứ báo thiếu nồi?
+**Mở 2:** Bạn sẽ chọn chiếc nồi nhôm nào bằng một cục nam châm?
+**Mở 3:** Nếu đáy nồi nóng trước, chỗ kính dưới nồi nóng bằng cách nào?
+**Chọn mở:** 1
+**Lý do chọn:** Tiếng báo và nồi nước cho mâu thuẫn trong vài giây. Hai cách kia đã lộ ngăn thử và chiều truyền nhiệt.
+**Từ điều đã biết:** Nam châm không bám vào thân nồi nhôm, nhưng có thể bám ở lớp đáy ghép.
+**Mạch thắc mắc:** Báo thiếu → đổi nồi → lật đáy → theo trường qua kính → theo vòng dòng → đọc tín hiệu phản hồi → dự đoán vùng kính còn nóng.
+**Thử đổi điều kiện:** Cùng vật liệu thân, thay lớp đáy và quan sát cặp dấu thời gian điện áp, dòng điện trên bộ điều khiển mẫu.
+**Điều kiện và giới hạn:** Xét bếp gia đình thông dụng có nhận diện đáy nhiễm từ đủ cỡ. Mạch dùng độ lệch pha là một thiết kế cụ thể. Không mở bếp hay thử chạm kính. Thử nam châm trên nồi nguội ở bàn, không coi là đảm bảo tương thích.
+
+**Thẩm định độc lập, người xem — Đạt.** “sao nó vẫn cứ báo thiếu nồi?” Một lỗi quen thuộc khiến phép đổi nồi đáng thử ngay.
+**Thẩm định độc lập, học sinh — Đạt.** “Bạn giữ mắt ở mép kính nhé.” Mép kính giúp tách riêng cuộn dây, trường biến đổi và dòng cảm ứng ngay trong kim loại.
+**Thẩm định độc lập, khoa học — Đạt.** “Có loại bếp so nhịp lên xuống của dòng điện với nhịp lên xuống của điện áp ngay trên cuộn dây.” Đã đối chiếu đúng phần Pan detection trang 53 tài liệu Infineon [2], DOE và hướng dẫn Franke. Đây là một phương pháp, không áp cho mọi bếp. Giữ cảnh báo nhiệt dư trên kính.
+
+### Khung 01 — Nồi có thật   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bạn nhìn hộ mình cái bếp này với. Rõ ràng có cả một nồi nước trên mặt bếp, sao nó vẫn cứ báo thiếu nồi? Mình nhấc xuống, đặt lại ngay giữa. Vẫn kêu. Đổi sang cái nồi bên cạnh, cũng bằng nhôm, đáy cũng rộng từng ấy. Lần này im rồi. Một lúc sau nước bắt đầu nóng lên.
+**Kiến thức:** Nồi sai vật liệu có thể bị coi là vắng. So đúng vị trí, cùng kích thước. [1,2]
+**Hình ảnh & chuyển động:** Góc trên, hai nồi cùng đường kính, quai xanh và cam. Đặt giữa vòng. Biểu tượng thiếu nồi tắt chỉ khi đổi nồi, tiếng báo ở lượt đầu.
+
+### Khung 02 — Hai cái đáy   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Bạn nghĩ hai cái nồi khác nhau ở đâu? Quay về lúc cả hai còn nguội nhé. Mình mượn cục nam châm trên cửa tủ lạnh, thử lên thành nồi. Cả hai bên đều tuột. Bây giờ lật hai cái đáy lên. Một bên vẫn tuột. Bên kia, mình nghiêng nồi thế này nó còn bám được. Đúng cái nồi bếp vừa nhận.
+**Kiến thức:** Phép thử nam châm gợi ý vật liệu đáy. [1,3]
+**Hình ảnh & chuyển động:** Trở về bàn gỗ, hai nồi trống nguội nằm nghiêng. Thử bên thành rồi mặt đáy dựng dốc. Trên đáy nồi quai cam có lớp thép.
+
+### Khung 03 — Miếng kim loại giấu bên dưới   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Cái nồi này có thêm một lớp thép hút nam châm dưới đáy. Mình thử nhìn xuyên qua tấm kính xem thứ gì đang chờ nó ở bên kia. Một sợi dây đồng cuốn thành vòng xoắn dẹt. Mỗi lần dòng điện trong dây đổi chiều, từ trường do cuộn dây tạo ra cũng đổi chiều theo.
+**Kiến thức:** Cấu tạo cuộn dẹt, dòng xoay chiều tần số cao. [1,2]
+**Hình ảnh & chuyển động:** Tách đáy thành các lớp trên hình. Cắt ngang bếp đã đóng kín, hiện vòng đồng dưới kính. Cả hai chiều dòng có mũi tên trường tương ứng.
+
+### Khung 04 — Cách nhau một tấm kính   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Bạn giữ mắt ở mép kính nhé. Dây đồng kết thúc ở dưới này, nhưng từ trường có thể vươn tới tận đáy nồi. Và nó đổi chiều rất nhanh. Bây giờ tưởng tượng vẽ một vòng tròn ngay trên đáy thép. Phần từ trường xuyên qua vòng ấy cứ thay đổi. Thế là các điện tích ngay trong đáy nồi bị đẩy đi.
+**Kiến thức:** Từ thông biến thiên tạo điện trường cảm ứng trong vật dẫn. [2]
+**Hình ảnh & chuyển động:** Vẽ vòng trắng cố định trên mặt thép, mũi tên từ trường xuyên diện tích. Đặt chấm điện tích trong thép. Không vẽ điện tích vượt kính.
+
+### Khung 05 — Tự thành chỗ đun   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Ở đây chẳng cần ai quấn thêm một sợi dây nào. Bản thân tấm kim loại đã dẫn điện. Dòng điện có thể chạy thành từng vòng ngay trong nó. Người ta gọi là dòng điện xoáy. Đáy nồi có điện trở, dòng điện chạy qua làm nó nóng lên. Rồi chính đáy nồi truyền nhiệt cho nước ở phía trên.
+**Kiến thức:** Tỏa nhiệt do dòng xoáy, vật liệu từ có thể thêm tổn hao khác. [1,2]
+**Hình ảnh & chuyển động:** Thuận máy theo các vòng trong đáy, giữ vòng khép kín. Chỉ lớp đáy sáng ấm trước, nước nhận nhiệt và đối lưu sau.
+
+### Khung 06 — Bếp nhìn bằng gì   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Nhưng chờ chút. Nước còn chưa kịp nóng, sao bếp biết mình vừa đổi nồi? Bạn nhớ dòng điện xoáy ở đáy thép chứ? Dòng điện ấy cũng tạo ra từ trường riêng, tác động ngược về cuộn dây dưới kính. Đặt đúng nồi lên, dòng điện chạy qua cuộn dây bên dưới cũng thay đổi theo. Vậy là có dấu hiệu để tìm rồi.
+**Kiến thức:** Tải ghép điện từ làm đổi đáp ứng cuộn sơ cấp. [2]
+**Hình ảnh & chuyển động:** Giữ cắt dọc. Thêm trường do dòng đáy tạo ra, chuyển sang đầu đo bên cuộn. Không mô tả thuật toán là hệ thống cân khối lượng.
+
+### Khung 07 — So hai nhịp   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Có loại bếp so nhịp lên xuống của dòng điện với nhịp lên xuống của điện áp ngay trên cuộn dây. Bạn nhìn hai vạch màu này. Lúc chưa có nồi, chúng cách nhau một khoảng. Đặt nồi phù hợp lên, khoảng ấy đổi đi. Nhờ vậy, bếp có thể nhận ra chiếc nồi mà chẳng cần đợi nước sôi.
+**Kiến thức:** Mẫu Infineon mục 3.3.3 nhận diện dựa vào pha giữa dòng và điện áp. [2]
+**Hình ảnh & chuyển động:** Lấy cùng mốc trên hai đường tuần hoàn ở hai chế độ minh họa. Vẽ hai đường dọc nối mốc tới cùng trục thời gian. Không gán ngưỡng số.
+
+### Khung 08 — Bỏ nồi đi   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Mình tắt bếp, nhấc nồi ra nhé. Cái phần vừa làm nóng nước cũng đi theo luôn. Thế thì mặt kính nguội rồi chứ? Khoan chạm vào đấy. Khi nấu, đáy nồi nóng truyền nhiệt lên trên cho nước, mà cũng truyền ngược xuống tấm kính. Nồi đi rồi, cái vòng nóng dưới nồi vẫn có thể ở lại.
+**Kiến thức:** Nguy cơ nhiệt dư từ vật nấu truyền sang mặt kính. [3]
+**Hình ảnh & chuyển động:** Sau khi tắt bếp, nồi rời vùng nấu. Giữ vệt ấm tròn trên ảnh nhiệt quy ước đúng chỗ đặt nồi. Lấy góc trên giống lúc đầu.
+
+## Bảng nguồn
+
+[1] U.S. Department of Energy, Making the Switch to Induction Stoves or Cooktops · Vật nấu và phép thử nam châm.
+https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops
+
+[2] Infineon, Smart Induction Cooktop Reference Design · Mục 3.3.3 xác định vật nấu theo pha dòng và điện áp, cơ chế sinh dòng xoáy trong đáy.
+https://www.infineon.com/assets/row/public/documents/24/44/infineon-ug-2024-05-smart-induction-cooktop-usermanual-en.pdf
+
+[3] Franke, hướng dẫn bếp FMY 839 HI · Nhiệt dư ở mặt kính do tiếp xúc với nồi nóng, nhận dạng đáy phù hợp.
+https://www.franke.com/content/dam/franke/ch/en/home-solutions/images/aarburg-digital-showroom-documents/block-2/340.0597.249.pdf.coredownload.pdf

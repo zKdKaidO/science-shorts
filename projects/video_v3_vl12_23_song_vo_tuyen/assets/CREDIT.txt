@@ -1,0 +1,4 @@
+vo_tay.wav — Khung 01, 02 và 08. Tiếng hai bàn tay chạm nhau trong khoang và tiếng tái tạo tại máy thu.
+Nguồn tự tổng hợp riêng cho kênh Nhật Nam ngày 29/12/2026 bằng Python, NumPy và SciPy. Hạt ngẫu nhiên 301223. Năm dải nhiễu, xung cộng hưởng tắt dần và bốn phản xạ ngắn. PCM16 mono 48 kHz, 0,176 giây.
+Không sử dụng nhạc, mẫu ghi âm thương mại hoặc âm thanh từ bên thứ ba. Kênh được sử dụng và chỉnh sửa trực tiếp, không yêu cầu ghi công ngoài.
+SHA-256 0980da65eaed75641edb2159e1ace4de24e0ed4598f896fea984e48412e76c4a

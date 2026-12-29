@@ -1,0 +1,84 @@
+# Xe vừa chạy một vòng, ai bơm thêm hơi vào cả bốn lốp? — bản biên tập V3, đã thẩm định độc lập · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 142.9 giây · 8 khung · 486 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Tại sao áp kế tự tăng sau khi chạy?
+**Góc 2:** Số không trên đồng hồ lốp xe thật sự đo cái gì?
+**Góc 3:** Bị uốn rồi duỗi hàng nghìn lần, vỏ lốp thay đổi ra sao?
+**Mở 1:** Bạn chụp hộ mình bốn con số trên màn hình xe nhé.
+**Mở 2:** Khí nóng lên mười phần trăm, sao đồng hồ nhảy mười lăm phần trăm?
+**Mở 3:** Bạn tìm giúp mình chỗ mềm nhất trên bánh xe nhé.
+**Chọn mở:** 1
+**Lý do chọn:** Bức ảnh cung cấp mốc đối chiếu. Hai tỷ lệ phần trăm khó đi thẳng vào chuyện. Điểm mềm chưa gắn với áp suất.
+**Từ điều đã biết:** Bơm thêm khí thì đồng hồ thường tăng.
+**Mạch thắc mắc:** Chụp ảnh → cả bốn tăng → vệt phấn biến dạng → va chạm nhiều và mạnh → lệch một vạch → tìm số không → chụp lại.
+**Thử đổi điều kiện:** Chờ nhiệt độ khí trở về giá trị ban đầu.
+**Điều kiện và giới hạn:** Tình huống tính nhẩm có áp suất khí quyển 1 bar, khí gần lý tưởng, lượng khí giữ nguyên, coi thể tích gần cố định. Nhiệt độ và số đo giả định, không phải chỉ dẫn chọn hay điều chỉnh áp suất lốp.
+
+**Thẩm định độc lập, người xem — Đạt.** “Hai, hai, hai, hai.” Dãy số đầu cuối dễ nhớ. Giữ chưa lộ phần thập phân của ảnh sau đến khi có dự đoán tạo ra phép kiểm thật sự.
+**Thẩm định độc lập, học sinh — Đạt.** “Tô vẫn ở đấy.” Thao tác trừ bì giải thích vì sao phải cộng áp suất khí quyển vào trước rồi trừ lại sau. Có thể tự đoán kết quả khi xe nguội.
+**Thẩm định độc lập, khoa học — Đạt.** “Nếu thể tích hầu như không đổi” giữ đúng giả định khí gần lý tưởng. Michelin xác nhận tổn hao nhiệt khi lốp biến dạng. Đối chiếu OpenStax, (2 + 1) × 330/300 − 1 = 2,3 bar, là ví dụ tính có điều kiện.
+
+### Khung 01 — Tấm ảnh trước lúc đi   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bạn chụp hộ mình bốn con số trên màn hình xe nhé. Hai, hai, hai, hai. Áp suất cả bốn lốp đều đang là hai bar. Bây giờ đi một vòng thật xa rồi đỗ lại đúng chỗ này. Chụp thêm tấm nữa. Ơ, cả bốn số cùng tăng. Ai đi theo xe bơm thêm hơi giỏi thế?
+**Kiến thức:** Dùng số liệu giả định, xe dừng cho cả hai ảnh, máy báo áp suất dư. [2,4]
+**Hình ảnh & chuyển động:** Quay bảng điều khiển xe đã đỗ. Lồng hai tấm ảnh, che phần thập phân kết quả bằng mép ảnh đầu.
+
+### Khung 02 — Dấu phấn trắng   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Mình vẽ một vòng tròn bằng phấn lên bên hông lốp. Cho bánh xe lăn chậm lại nhé. Để ý lúc vòng tròn xuống gần mặt đường. Nó méo đi. Lăn qua chỗ ấy thì tròn lại. Vậy là cứ mỗi vòng bánh xe, chỗ cao su này lại bị ép rồi thả ra một lần.
+**Kiến thức:** Vùng tiếp xúc khiến lốp biến dạng theo chu kỳ. Dấu phấn để dẫn mắt. [1]
+**Hình ảnh & chuyển động:** Góc thấp ngang trục, dấu phấn đi cùng vật liệu cao su ở hông sát vai lốp, biến dạng vừa phải theo vùng tiếp xúc.
+
+### Khung 03 — Đi đâu mất một phần   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Bạn thử tưởng tượng bóp một cục tẩy rồi để nó đẩy ngón tay mình ra. Cao su có trả lại cho mình năng lượng, nhưng không trả hết. Một phần làm nó ấm lên. Lốp xe cũng vậy. Lặp đi lặp lại hàng nghìn lần, lốp nóng dần, rồi truyền nhiệt cho cả không khí bên trong.
+**Kiến thức:** Tổn hao cơ học do biến dạng là một nguồn nhiệt của vỏ, ngoài ảnh hưởng môi trường. [1]
+**Hình ảnh & chuyển động:** Đường viền cục tẩy phục hồi, một ít năng lượng chuyển sang vùng ấm. Trở về dấu phấn, màu ấm lan từ vỏ vào trong.
+
+### Khung 04 — Hai cú đẩy   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Lấy riêng đám khí ấy nhốt vào một bình cứng cho dễ nhìn. Một phân tử bay tới, đập vào vách rồi bật ngược lại. Vách vừa nhận một cú đẩy. Khi khí nóng hơn, các phân tử bay nhanh hơn, tính trung bình. Thế thì chỉ riêng một cú đập thôi đã có thể mạnh hơn rồi.
+**Kiến thức:** Xung lượng truyền tăng theo thành phần vận tốc vuông góc nếu hạt bật đàn hồi. [3]
+**Hình ảnh & chuyển động:** Từ vỏ lốp tới cửa sổ nhìn trong bình. Chiếu chậm hai lần va trực diện cùng một hạt có hai tốc độ.
+
+### Khung 05 — Thêm một lần nữa   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Còn một chuyện nữa. Cũng quãng đường từ vách này sang vách kia rồi quay về, chạy nhanh thì về sớm hơn. Trong cùng một giây, vách còn nhận được nhiều cú đập hơn. Cả hai yếu tố cùng góp phần làm tăng lực ép trung bình lên mỗi khoảng thành bình. Đó là lý do áp suất tăng.
+**Kiến thức:** Mật độ cố định, chuyển động nhiệt đẳng hướng. Đường thẳng đi về là ví dụ một hạt. [3]
+**Hình ảnh & chuyển động:** Đếm chớp va chạm trên một mảng vách. Chuyển tới cùng tiết diện đông hạt, thêm kim áp kế.
+
+### Khung 06 — Một vạch bị thiếu   `[65 tiếng · ~19.1 s]`
+
+**Voice:** Giả sử khí trong lốp từ hai mươi bảy lên năm mươi bảy độ C. Đổi sang kelvin là từ khoảng ba trăm lên ba trăm ba mươi. Tăng mười phần trăm. Nếu thể tích hầu như không đổi, áp suất tuyệt đối cũng tăng mười phần trăm. Hai bar thành hai phẩy hai nhỉ? Bạn kéo tấm ảnh ra xem. Hai phẩy ba cơ!
+**Kiến thức:** Tỷ lệ áp suất tuyệt đối 330,15/300,15. [2]
+**Hình ảnh & chuyển động:** Đặt thẻ dự báo 2,2 bên cạnh vùng ảnh che. Trượt ảnh ra sau lời đoán, hiện 2,3 bar.
+
+### Khung 07 — Cái cân đã trừ bì   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bạn còn nhớ lúc đặt cái tô lên cân rồi bấm cho cân về số không chứ? Tô vẫn ở đấy. Đồng hồ này cũng trừ sẵn cho mình một thứ. Không khí ngoài trời đang ép vào lốp, cứ cho là một bar. Đồng hồ báo hai, tức là bên trong thực ra đang có tới ba bar tuyệt đối.
+**Kiến thức:** Áp kế quy ước p dư = p tuyệt đối − p khí quyển. [4]
+**Hình ảnh & chuyển động:** Tô rỗng trên cân về 0, khớp khối màu khí quyển trên hai cột chuẩn, đừng dựng nút chỉnh trên xe.
+
+### Khung 08 — Ghép lại hai bức ảnh   `[71 tiếng · ~20.8 s]`
+
+**Voice:** Ba bar thêm mười phần trăm thành ba phẩy ba. Trừ lại một bar bên ngoài, vừa khéo hai phẩy ba. Giờ cứ để xe ở đây. Nếu khí nguội về đúng nhiệt độ ban đầu, lốp vẫn kín, thể tích và áp suất ngoài như cũ, tấm ảnh tiếp theo của bạn sẽ giống tấm nào? Lại hai, hai, hai, hai. Lần này cũng chẳng ai xả bớt hơi cả.
+**Kiến thức:** Trong mô hình, hệ quay về áp suất ban đầu. Lốp thật có thể đổi thể tích. [2,4]
+**Hình ảnh & chuyển động:** Cột bỏ đúng 1 bar. Tua qua đồng hồ khi xe dừng. Cho tấm đầu và tấm cuối khít nhau.
+
+## Bảng nguồn
+
+[1] Michelin, Rolling resistance. Vỏ lốp liên tục biến dạng khi lăn.
+https://africa.michelin.com/en/auto/advice/tyre-basics/rolling-resistance
+
+[2] OpenStax, University Physics 2, §2.1. Khí lý tưởng, áp suất tuyệt đối, lượng chất, phương trình khí thực.
+https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas
+
+[3] OpenStax, University Physics 2, §2.2. Va chạm với thành bình, động năng tịnh tiến và tốc độ căn quân phương.
+https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+
+[4] OpenStax, University Physics 1, §14.2. Áp kế lốp xe báo chênh lệch với khí quyển.
+https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure

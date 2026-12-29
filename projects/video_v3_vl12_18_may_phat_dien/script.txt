@@ -1,0 +1,78 @@
+# Sao máy phát điện lên đỉnh đúng lúc khung dây gần như biến mất? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 141.1 giây · 8 khung · 480 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Bấm trúng đỉnh điện áp khi khung biến thành một vạch.
+**Góc 2:** Một tấm thẻ hai màu cho thấy dấu từ thông thế nào?
+**Góc 3:** Quay nhanh hơn thì số đỉnh hay độ cao của đỉnh thay đổi?
+**Mở 1:** Mình quay tay quay. Bạn chỉ việc bấm nút đỏ đúng lúc điện áp lên cao nhất nhé.
+**Mở 2:** Bạn thử xoay tấm thẻ này xem, lúc nào nó hẹp đi nhanh nhất?
+**Mở 3:** Sao nhìn thấy một cái khung rộng nhất lại đúng lúc máy phát ra điện áp bằng không?
+**Chọn mở:** 1
+**Lý do chọn:** Mở một cho người xem quyền chơi, hai chưa có động cơ để xoay, ba báo trước kết quả lượt đầu.
+**Từ điều đã biết:** Tấm thẻ nhìn nghiêng hẹp dần dù chiều rộng thật giữ nguyên.
+**Mạch thắc mắc:** Thua ở mặt rộng → cầm tấm thẻ thử → đối chiếu ba hình kề nhau → đánh dấu hai mặt → thử bấm vào lúc khung chỉ còn một vạch.
+**Thử đổi điều kiện:** Quay nhanh gấp đôi, so trong cùng khoảng thời gian.
+**Điều kiện và giới hạn:** Khung phẳng quay đều quanh một trục trong mặt khung, vuông góc với từ trường đều. Đo điện áp tức thời hở mạch bằng thiết bị ghi nhanh, bỏ qua điện áp rơi. Góc nhìn dọc theo đường sức.
+
+**Thẩm định độc lập, người xem — Đạt.** “Được hẳn một con số không tròn trĩnh.” Lần bấm hụt giúp hiểu vì sao cần xoay thử tấm thẻ.
+**Thẩm định độc lập, học sinh — Đạt.** “Một là từ thông lớn đến đâu.” Màu có dấu và so hai góc nhỏ bằng nhau cho thấy thứ quyết định đỉnh là tốc độ đổi từ thông.
+**Thẩm định độc lập, khoa học — Đạt.** “Thành thử mỗi đỉnh cũng cao gấp đôi.” OpenStax và bài giải UCSD cho kết quả nhất quán với khung quay đều trong từ trường đều. Đảo chiều chuyển mặt đảo cực tính, giữ chiều quy ước của đồng hồ.
+
+### Khung 01 — Trò bấm nút   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Mình quay tay quay. Bạn chỉ việc bấm nút đỏ đúng lúc điện áp lên cao nhất nhé. Đây là khung dây của máy phát điện, đang quay đều giữa hai cực nam châm. Lúc thì bạn thấy nguyên một hình chữ nhật, lúc lại chỉ thấy một vạch. Mình thử bấm vào lúc khung mở rộng nhất nhé. Bấm!
+**Kiến thức:** Máy phát đơn giản quay đều, quan sát dọc theo từ trường đều. [1]
+**Hình ảnh & chuyển động:** Góc xiên giới thiệu hai vành trượt và khe từ. Cắt vào mắt nhìn dọc trường. Một tay quay, nút đỏ độc lập để chụp số.
+
+### Khung 02 — Trượt rồi   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Số không. Được hẳn một con số không tròn trĩnh. Trong khi lúc ấy, nhìn dọc theo hướng từ trường, khung dây đang đón được nhiều đường sức nhất. Bạn cầm hộ mình tấm thẻ này. Màu cam ở trước, màu xanh ở sau. Mình luồn một cái trục qua giữa thẻ, y hệt cái trục của khung dây.
+**Kiến thức:** Mặt khung vuông góc từ trường, từ thông cực đại và suất điện động bằng không tại thời điểm đó. [1,2]
+**Hình ảnh & chuyển động:** Khoá ảnh khung đối diện còn tay quay ở ô bên cạnh vẫn chạy. Mặt thẻ hai màu đặt cạnh khung cho thấy trục dọc.
+
+### Khung 03 — Xoay một chút   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Bạn nhìn thẳng vào mặt cam. Mình xoay thẻ đi một góc nhỏ. So với lúc nãy, bạn thấy nó hẹp đi được bao nhiêu? Chẳng bao nhiêu nhỉ. Giờ mình xoay cho tới khi chỉ còn thấy cạnh thẻ. Từ đây lùi lại đúng cái góc nhỏ lúc nãy. Ơ, lần này hiện ra hẳn một dải màu cam.
+**Kiến thức:** Chiều rộng hình chiếu tỉ lệ với độ lớn cosin góc giữa pháp tuyến thẻ và đường nhìn. [1]
+**Hình ảnh & chuyển động:** Cùng độ xoay 15 độ. Hai ảnh 0 và 15 độ đặt cạnh hai ảnh 90 và 75 độ ở cùng tỉ lệ. Tô phần chênh.
+
+### Khung 04 — Cạnh thẻ   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Thử cho nó chạy qua luôn nhé. Một dải cam, một vạch mỏng, rồi một dải xanh. Để phân biệt hai mặt, mình cho phần màu cam tính về bên phải vạch số không, phần xanh tính về bên trái. Bạn nhìn đầu thanh màu chạy kìa. Nó lao qua số không rất nhanh, còn ra tới tận hai đầu thì sao?
+**Kiến thức:** Diện tích chiếu có hướng, hai mặt tương ứng dấu đối nhau. [1]
+**Hình ảnh & chuyển động:** Đặt thanh ngang cùng trục cạnh thẻ trong vùng minh họa. Thu từ bên phải về tâm, dài dần sang trái, chậm ở biên. Không dùng thanh thời lượng.
+
+### Khung 05 — Thứ thay đổi nhanh nhất   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Chậm dần, dừng một thoáng rồi quay lại. Bây giờ tháo tấm thẻ ra. Tưởng tượng khung dây bao quanh chỗ vừa tô màu. Trong từ trường đều này, diện tích bạn nhìn thấy, có tính cả việc đang nhìn mặt nào, cho mình biết từ thông qua khung. Tới đây mình có hai thứ rất dễ nhầm với nhau.
+**Kiến thức:** Từ thông mỗi vòng bằng trường nhân diện tích chiếu có hướng. [1]
+**Hình ảnh & chuyển động:** Giữ đường bao, bỏ thẻ. Phần tô nhạt nằm trong khung. Đầu thanh chấm vị trí thành đường cosin, kẻ nhẹ trục 0.
+
+### Khung 06 — Chụp lần hai   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Một là từ thông lớn đến đâu. Hai là từ thông đang đổi nhanh cỡ nào. Điện áp giữa hai đầu khung khi chưa nối tải phụ thuộc vào cái thứ hai. Nào, giờ mình che số đi. Bạn nhìn khung thu nhỏ dần. Đợi chút nữa. Còn đúng một vạch. Bấm! Đây rồi, trúng đỉnh.
+**Kiến thức:** Độ lớn suất điện động tỉ lệ tốc độ biến thiên từ thông, bằng điện áp hở mạch lý tưởng. [1,2]
+**Hình ảnh & chuyển động:** Ba vệt ảnh thời gian đều ở gần lúc nhìn cạnh. Lưu ảnh tại một phần tư vòng, nút đỏ sáng trùng đỉnh dương.
+
+### Khung 07 — Lại một vạch   `[57 tiếng · ~16.8 s]`
+
+**Voice:** Mình quay tiếp nửa vòng nữa nhé. Khung lại biến thành một vạch. Bấm thử xem. Ơ, lần này có dấu trừ. Vẫn lớn từng ấy, nhưng vừa rồi là từ cam sang xanh. Bây giờ lại từ xanh sang cam. Từ thông đổi theo chiều ngược lại nên hai đầu dây cũng đổi vai cho nhau.
+**Kiến thức:** Hai cực trị ngược dấu, đảo cực tính với cùng hai đầu đo. [1]
+**Hình ảnh & chuyển động:** Giữ đầu đo cố định. Ghép hai ảnh khung nhìn cạnh. Vẽ hai đoạn đồ thị trái dấu, mỗi điểm gắn đúng mặt đi tới.
+
+### Khung 08 — Đổi nhịp   `[66 tiếng · ~19.4 s]`
+
+**Voice:** Bạn có muốn chơi khó hơn không? Mình quay nhanh gấp đôi. Cùng một giây, bạn phải bấm nhiều gấp đôi số lần mới bắt đủ các đỉnh. Mà cùng một lượt đổi từ mặt cam sang mặt xanh giờ chỉ mất nửa thời gian. Thành thử mỗi đỉnh cũng cao gấp đôi. Đừng đợi thấy rõ cái khung nhé. Nó sắp biến mất rồi kìa!
+**Kiến thức:** Biên độ và tần số gấp đôi ở cùng số vòng, diện tích, trường và tốc độ góc mới gấp đôi. [1]
+**Hình ảnh & chuyển động:** Hai sóng trên cùng thang, cùng khoảng thời gian. Nhấn chụp các đỉnh dương. Kết tại cạnh khung và nút đỏ.
+
+## Bảng nguồn
+
+[1] OpenStax, University Physics II, mục 13.6 tại UPRM · Hình 13.29, suất điện động, điện áp đỉnh và tần số theo tốc độ quay.
+https://charma.uprm.edu/~mendez/Lectures/OpenStax_v2/v2_ed0_openstax_13.pdf#page=29
+
+[2] University of California San Diego, Physics 1B, lời giải máy phát · Cực trị độ lớn khi mặt vòng song song với từ trường.
+https://courses.physics.ucsd.edu/2010/Summer/session1/physics1b/documents/phys1b_finalexamsolns.pdf#page=11

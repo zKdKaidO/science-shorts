@@ -105,7 +105,7 @@ def main(args=None):
         module,directory=load_project(name)
         from core import pipeline
         pipeline.configure(module,directory)
-        if kiem:
+        if kiem or (pipeline.VISUAL_PROJECT is not None and name != "template" and "--help" not in args and "-h" not in args):
             dung=preflight_render(directory,args)
             if dung is not None:
                 return dung
@@ -136,4 +136,8 @@ def utf8_cli_streams():
 
 if __name__=='__main__':
     utf8_cli_streams()
-    sys.exit(main())
+    if len(sys.argv) <= 1 or '--list' in sys.argv:
+        sys.exit(main())
+    from tools.gpu_lock import exclusive
+    with exclusive():
+        sys.exit(main())

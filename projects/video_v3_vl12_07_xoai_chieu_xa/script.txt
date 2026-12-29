@@ -1,0 +1,81 @@
+# Xoài đã chiếu xạ, có cần đợi cho hết tia mới ăn? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 143.4 giây · 8 khung · 488 tiếng
+**Phong cách:** everyday-mystery
+
+**Góc 1:** Có cần chờ tia thoát hết khỏi xoài không?
+**Góc 2:** Một quả xoài nhận năng lượng có thành nguồn phát không?
+**Góc 3:** Nhãn trên thùng xoài cho biết được những gì?
+**Mở 1:** Bạn đặt đồng hồ cạnh quả xoài nhé.
+**Mở 2:** Xoài có thể mang tia gamma từ nhà máy về nhà bạn không?
+**Mở 3:** Bạn chụp X quang xong có mang tia X về nhà không?
+**Chọn mở:** 1
+**Lý do chọn:** Chiếc đồng hồ đặt cạnh nhãn biến chuyện đợi thành một quyết định. Tia gamma khó hình dung trước khi thấy nguồn. Chụp phim có ích khi đã biết cần so điều gì.
+**Từ điều đã biết:** Được chụp ảnh và là thiết bị phát sáng là hai việc khác nhau.
+**Mạch thắc mắc:** Nhãn xoài → định bấm giờ → truy dấu nguồn và năng lượng → kiểm nguyên tử → so với bụi bám → đọc nhãn lại.
+**Thử đổi điều kiện:** Đổi một chùm tia lấy hạt vật chất có thể bám lại để phân biệt hai tình huống.
+**Điều kiện và giới hạn:** Chỉ nói về xử lý thực phẩm được phép, đúng quy trình. Không kết luận mọi bức xạ đều không gây hoạt hóa. Nêu công dụng chung, không đưa thông số vận hành hay chỉ dẫn thí nghiệm.
+
+**Thẩm định độc lập, người xem — Đạt.** “Bạn định vặn mấy phút?” Mở bằng việc người xem có thể làm và đóng bằng cất đồng hồ, dễ theo dõi.
+**Thẩm định độc lập, học sinh — Đạt.** “vòng đỏ bé xíu sẽ đi cùng vòng vàng ra ngoài.” Thay bằng bụi phóng xạ khiến người xem hiểu khác biệt giữa truyền năng lượng và chất bám trên vật.
+**Thẩm định độc lập, khoa học — Đạt.** “Với cách chiếu và mức năng lượng được phép dùng cho thực phẩm” giới hạn kết luận đúng phạm vi FDA, EPA. CDC phân biệt nhiễm bẩn và phơi nhiễm, không lấy hình ảnh hai vòng thay cho điều kiện năng lượng.
+
+### Khung 01 — Đặt mấy phút   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Bạn đặt đồng hồ cạnh quả xoài nhé. Trên thùng có dòng chữ đã chiếu xạ. Nếu tia đi xuyên qua cả vỏ, liệu mình có cần để quả xoài ở đây một lúc cho hết tia rồi mới ăn không? Bạn định vặn mấy phút? Khoan bấm. Mình thử theo quả xoài này về tận chỗ nó được chiếu nhé.
+**Kiến thức:** Câu hỏi về dư lượng bức xạ sau xử lý [1,2].
+**Hình ảnh & chuyển động:** Xoài có một chiếc lá cong, nằm trước thùng mang nhãn. Tay vừa chạm núm đồng hồ, thời gian chạy ngược theo thùng.
+
+### Khung 02 — Đánh dấu hai thứ   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Đây là một cơ sở dùng tia gamma. Mình khoanh một vòng màu đỏ quanh nơi chứa chất phóng xạ. Còn quả xoài có cái lá cong này, bạn khoanh màu vàng nhé. Thùng đi qua khu vực xử lý. Bạn để ý xem hai vòng có chạm nhau lần nào không. Vòng vàng đi tiếp. Vòng đỏ vẫn ở nguyên trong phòng.
+**Kiến thức:** Nguồn ở khu vực kiểm soát riêng, không tiếp xúc thực phẩm [1,2].
+**Hình ảnh & chuyển động:** Góc cắt phòng đơn giản. Nguồn kín đứng riêng dưới vòng đỏ. Băng chuyền mang thùng và vòng vàng qua, dừng lúc cách nhau.
+
+### Khung 03 — Cái gì đi qua   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Vậy thứ gì đã đi từ bên đỏ sang bên vàng? Bạn thử nhớ lại lần chụp X quang. Lúc chụp, tia X đi qua người bạn tới bộ phận ghi ảnh. Chụp xong, bạn có thể cầm tấm phim về nhà. Còn cái máy vẫn ở bệnh viện. Ở đây cũng vậy, có thứ truyền năng lượng qua khoảng trống giữa hai vòng.
+**Kiến thức:** Phân biệt tiếp xúc bức xạ với nhiễm vật chất phóng xạ [3].
+**Hình ảnh & chuyển động:** Hai vòng biến thành đầu máy và tấm thu trong một nhịp. Hình bàn tay tĩnh trên phim, rồi khớp trở lại thùng.
+
+### Khung 04 — Lần theo một tia   `[64 tiếng · ~18.8 s]`
+
+**Voice:** Cho thùng trở lại giữa phòng nhé. Chất phóng xạ trong nguồn phát ra tia gamma. Mình lần theo một hạt ánh sáng có năng lượng rất cao trong chùm tia ấy. Nó có thể đi xuyên qua, cũng có thể truyền bớt năng lượng cho một electron trong quả xoài, đủ sức làm electron bật khỏi nguyên tử.
+**Kiến thức:** Một khả năng tương tác dẫn tới ion hóa [1,2].
+**Hình ảnh & chuyển động:** Chấm sáng đi qua quả, lần hai đổi hướng, một electron tách ra. Chỉ hiện đường tia trong cảnh cắt lớp.
+
+### Khung 05 — Điều còn lại   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Một nguyên tử mất electron thì mang điện. Những thay đổi ở mức nhỏ như vậy có thể kéo theo thay đổi hóa học. Nhờ tác dụng của bức xạ, người ta có thể kiểm soát côn trùng trong trái cây. Nhưng muốn biết quả xoài có phát tia tiếp hay không, bạn nhìn vào giữa nguyên tử này.
+**Kiến thức:** Ion hóa và mục tiêu kiểm dịch chung [1,2].
+**Hình ảnh & chuyển động:** Vòng ngoài thiếu một dấu âm. Biểu tượng côn trùng trên phiếu kiểm dịch. Phóng vào lõi, giữ màu proton và neutron.
+
+### Khung 06 — Nhìn vào lõi   `[63 tiếng · ~18.5 s]`
+
+**Voice:** Electron vừa bật ra nằm ở phía ngoài. Còn muốn chính nguyên tử ấy trở thành nguồn phóng xạ, phải có một hạt nhân không bền có thể tự biến đổi và phát bức xạ. Với cách chiếu và mức năng lượng được phép dùng cho thực phẩm, việc xử lý này không làm quả xoài trở thành nguồn phóng xạ.
+**Kiến thức:** Phân biệt thay đổi lớp electron với kích hoạt hạt nhân, giới hạn trong điều kiện quy định [1,2].
+**Hình ảnh & chuyển động:** Giữ lõi như cũ, hạt bên ngoài đi qua nét đứt. Đặt ngang hai hình nguyên tử trước và sau. Không dùng hiệu ứng quả phát sáng.
+
+### Khung 07 — Nếu có thứ bám lại   `[53 tiếng · ~15.6 s]`
+
+**Voice:** Nếu một hạt bụi mang chất phóng xạ bám vào vỏ thì sao? À, lúc ấy vòng đỏ bé xíu sẽ đi cùng vòng vàng ra ngoài. Đó là nhiễm bẩn phóng xạ. Tua lại chuyến đi của thùng xoài nào. Từ đầu tới cuối, chính nguồn phát vẫn ở lại bên trong.
+**Kiến thức:** Giả định vật chất bám vào khác với chiếu xạ đúng quy trình [2,3].
+**Hình ảnh & chuyển động:** Minh họa riêng bụi bằng một tấm thẻ có dấu hỏi. Cất thẻ, phát lại hai vòng trong khu xử lý.
+
+### Khung 08 — Đồng hồ ở lại   `[58 tiếng · ~17.1 s]`
+
+**Voice:** Cất đồng hồ được rồi nhé. Chẳng có chùm tia nào nằm trong xoài chờ thoát ra cả. Nhưng bạn đừng cất quả xoài ở đây mãi đấy. Dòng chữ ấy cho biết nó đã qua một công đoạn xử lý. Quả vẫn có thể chín, hỏng, và mình vẫn cần rửa sạch, bảo quản như bình thường.
+**Kiến thức:** Xử lý không thay cho thực hành vệ sinh và bảo quản [1].
+**Hình ảnh & chuyển động:** Trở lại xoài và nhãn. Dời đồng hồ còn ở số không. Cho quả xoài thay đổi màu nhẹ rồi đưa tới vòi nước sạch.
+
+## Bảng nguồn
+
+[1] FDA, Food Irradiation: What You Need to Know. Tia gamma, nhãn, kiểm soát côn trùng, giới hạn bảo quản và phóng xạ.
+https://www.fda.gov/food/buy-store-serve-safe-food/food-irradiation-what-you-need-know
+
+[2] US EPA, Food Irradiation. Khái niệm ion hóa, xử lý thực phẩm, phân biệt với nhiễm bẩn.
+https://www.epa.gov/radtown/food-irradiation
+
+[3] CDC, Radiation Contamination Versus Exposure. So sánh với chụp X quang.
+https://www.cdc.gov/radiation-emergencies/infographic/contamination-versus-exposure.html

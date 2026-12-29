@@ -1,0 +1,84 @@
+# Đảo hai dây, vì sao chỉ hai trong ba tia chịu đổi hướng? — kịch bản V3 (bản 1, đã thẩm định độc lập) · đã duyệt theo lô ngày 29/12/2026
+
+**Quy trình:** Science Shorts V3
+**Thời lượng:** khoảng 145.7 giây · 8 khung · 496 tiếng
+**Phong cách:** build-from-scratch
+
+**Góc 1:** Chế máy chia ba tia bằng điện trường.
+**Góc 2:** Rời hạt nhân bốn hạt thì nó đổi tên thế nào?
+**Góc 3:** Vì sao một tia đi thẳng mà hạt nhân vẫn mất năng lượng?
+**Mở 1:** Bạn kéo ba cái hộp này xếp chồng lên nhau nhé.
+**Mở 2:** Thứ gì bay ra mà chẳng lấy đi một proton nào?
+**Mở 3:** Bị hút lên trên thì hạt ấy mang điện gì?
+**Chọn mở:** 1
+**Lý do chọn:** Thao tác nhận ba chùm vào ba cửa đặt một đích rõ ràng. Hai câu còn lại chỉ kiểm một phần cơ chế.
+**Từ điều đã biết:** Điện tích trái dấu hút nhau. Số proton trong lõi quyết định tên nguyên tố.
+**Mạch thắc mắc:** Ba tia chung cửa → hai bản tích điện → kiểm từng vệt bằng phần lõi còn lại → đảo cực → thử giới hạn.
+**Thử đổi điều kiện:** Đảo hai bản trước khi cho lượt mới đi qua, rồi thêm một hạt trung hòa ngoài danh sách.
+**Điều kiện và giới hạn:** Chỉ nhận dạng trong danh sách alpha, beta trừ và gamma. Xét điện trường đều lý tưởng trong chân không. Không suy loại tia từ độ cong. Thiết bị vẽ là thí nghiệm tư duy.
+
+**Thẩm định độc lập, người xem — Đạt.** “Khoan dán chết cái nhãn này.” Ba hộp biến phân loại thành việc cụ thể, thêm neutron làm lần thử cuối có ý nghĩa.
+**Thẩm định độc lập, học sinh — Đạt.** “Bạn đảo dấu hai tấm kim loại giúp mình nhé.” Sẽ đổi hai phía của alpha và bêta trừ, còn đường thẳng không tự chứng minh đó là gamma.
+**Thẩm định độc lập, khoa học — Đạt.** “một electron và một phản neutrino được tạo ra” đúng phân rã bêta trừ theo DOE. Purdue và WPI xác nhận chiều lệch, EPA xác nhận chuỗi radi. Từ 226 và 88 trừ 4 và 2 còn 222 và 86.
+
+### Khung 01 — Ba cửa   `[56 tiếng · ~16.5 s]`
+
+**Voice:** Bạn kéo ba cái hộp này xếp chồng lên nhau nhé. Mình muốn hứng ba loại tia, mỗi loại vào một hộp. Có tia alpha, tia bêta trừ và tia gamma. Cả ba vừa chui tọt vào đúng cái hộp ở giữa. Quên mất, mình vẫn còn hai tấm kim loại chưa lắp vào.
+**Kiến thức:** Ba chùm hẹp đi ngang, ban đầu chưa có trường [1].
+**Hình ảnh & chuyển động:** Góc ngang. Ba cửa thu đen có vành đồng xếp đứng bên phải. Ba lượt nối tiếp, cùng nhắm tâm.
+
+### Khung 02 — Lắp thêm hai bản   `[60 tiếng · ~17.6 s]`
+
+**Voice:** Kẹp một tấm phía trên đường bay, một tấm phía dưới. Cho tấm trên mang điện âm, tấm dưới mang điện dương. Bạn theo dõi lần này nhé. Một vệt cong lên. Một vệt cong xuống. Một vệt cứ thế đi thẳng. Tách được rồi. Giờ mình muốn dán tên lên từng hộp. Bắt đầu từ hộp trên cùng nhé.
+**Kiến thức:** Điện trường đều hướng lên trên, lực có chiều theo dấu điện tích [1].
+**Hình ảnh & chuyển động:** Hai tấm cách xa đủ để tia không đâm vào. Vệt cong trong vùng giữa bản, thẳng theo tiếp tuyến khi ra khỏi.
+
+### Khung 03 — Cửa trên   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Phía trên mang điện âm, hút hạt mang điện dương. Mở hộp xem nào. Có hai proton mang điện dương cùng hai neutron không mang điện đi thành một cụm. Nhận ra người quen chưa? Chính là hạt nhân heli bốn. Cả cụm này gọi là hạt alpha. Bây giờ nhìn lại nơi nó vừa rời đi. Bên ấy thiếu những gì?
+**Kiến thức:** Hạt alpha mang hai điện tích dương, hai proton và hai neutron [2].
+**Hình ảnh & chuyển động:** Cận hộp trên với hai đỏ hai xám. Trượt nhãn α. Tua lại vệt tới hình hạt nhân ban đầu.
+
+### Khung 04 — Lùi hai nhà   `[59 tiếng · ~17.4 s]`
+
+**Voice:** Lấy một hạt nhân radi có tổng cộng hai trăm hai mươi sáu hạt, trong đó có tám mươi tám proton. Mất cả cụm bốn hạt, nó còn hai trăm hai mươi hai. Mất hai proton, số nhà trên bảng tuần hoàn cũng lùi hai ô. Tới ô tám mươi sáu. À, bên này bây giờ là radon rồi.
+**Kiến thức:** Ra 226 phân rã alpha thành Rn 222 [2,4].
+**Hình ảnh & chuyển động:** Trượt số khối từ 226 về 222. Dải ô lùi 88 qua 87 tới 86. Giữ nhãn nguyên tố gắn đúng ô.
+
+### Khung 05 — Cửa dưới   `[62 tiếng · ~18.2 s]`
+
+**Voice:** Tấm dương hút về phía nó một hạt mang điện âm. Đó là electron, trong trường hợp này gọi là tia bêta trừ. Bạn nghĩ xem, hạt electron này có phải vừa bị giật khỏi lớp vỏ nguyên tử không? Tua ngược đường đi của nó nhé. Ơ, nó đi ra từ trong hạt nhân cơ mà.
+**Kiến thức:** Electron beta trừ sinh ra khi phân rã [2,3].
+**Hình ảnh & chuyển động:** Dán β⁻ dưới. Tua vệt cũ, qua vỏ còn đủ electron để vào phần lõi của một nguyên tử khác.
+
+### Khung 06 — Thêm một nhà   `[61 tiếng · ~17.9 s]`
+
+**Voice:** Ngay lúc một neutron trong lõi biến đổi thành proton, một electron và một phản neutrino được tạo ra rồi bay đi. Bạn thử đếm lại. Viên xám vừa đổi thành viên đỏ. Tổng số viên trong lõi vẫn vậy, nhưng riêng số proton lại tăng thêm một. Lần này mình phải tiến một ô trên bảng tuần hoàn.
+**Kiến thức:** Beta trừ giữ số khối, tăng số hiệu một đơn vị [3].
+**Hình ảnh & chuyển động:** Chuyển xám sang đỏ, electron và phản neutrino rời đi riêng. Nhấn hai hàng trước sau cùng tổng.
+
+### Khung 07 — Cửa giữa   `[69 tiếng · ~20.2 s]`
+
+**Voice:** Chỉ còn hộp ở giữa. Hạt nhân đang dư năng lượng có thể hạ xuống một mức thấp hơn bằng cách phát ra một hạt ánh sáng năng lượng cao. Đấy là tia gamma. Nó không mang điện nên đi thẳng qua khoảng giữa hai bản. Nhìn lại lõi, số proton và neutron đều y nguyên. Chỉ đếm hạt thôi thì mình bỏ lỡ chuyện vừa xảy ra.
+**Kiến thức:** Chuyển mức gamma không đổi số khối và số hiệu [1,2].
+**Hình ảnh & chuyển động:** Mũi tên chuyển mức hạ xuống. Photon trung hòa đi tới tâm. Dán γ, giữ số đỏ xám.
+
+### Khung 08 — Đổi dây   `[67 tiếng · ~19.6 s]`
+
+**Voice:** Bạn đảo dấu hai tấm kim loại giúp mình nhé. Lượt tiếp theo, alpha xuống dưới, bêta trừ lên trên. Gamma vẫn vào hộp giữa. Khoan dán chết cái nhãn này. Nếu giờ mình cho thêm một neutron đi ngang thì nó cũng đi thẳng. Ba cái hộp vừa đủ dùng là vì ngay từ đầu mình đã biết chỉ có ba ứng viên thôi.
+**Kiến thức:** Giới hạn nhận dạng qua lực điện trong tập ứng viên đã biết [1,2].
+**Hình ảnh & chuyển động:** Đảo hai đầu dây trước lượt mới. Hai nhãn trên dưới đổi chỗ. Thử thêm chấm xám đi vào giữa.
+
+## Bảng nguồn
+
+[1] Purdue University, Ernest Rutherford, mục đầu. Ba loại bức xạ trong điện trường.
+https://chemed.chem.purdue.edu/genchem/history/rutherford
+
+[2] Worcester Polytechnic Institute, Radiation Safety Training and Reference Manual. Alpha, beta, gamma và biến đổi hạt nhân.
+https://www.wpi.edu/offices/environmental-health-safety/radiation/training/reference
+
+[3] U.S. Department of Energy, DOE Explains Beta Decay. Phân rã beta trừ và phản neutrino.
+https://www.energy.gov/science/doe-explainsbeta-decay
+
+[4] U.S. EPA, Radionuclide Basics – Radium. Chuỗi radi 226 và radon 222.
+https://www.epa.gov/radiation/radionuclide-basics-radium
